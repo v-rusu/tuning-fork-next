@@ -506,7 +506,7 @@
       "generatorLink": "tone generator",
       "notesLink": "note pages",
       "notListed": "For a frequency that is not a reference pitch, use the {link}.",
-      "a4Note": "As a note, this A has its own page, which shows where to play it on guitar, bass and ukulele: {link}."
+      "a4Note": "This A is the note {link}; its page shows where to play it on guitar, bass and ukulele."
     }
   },
   "browse": {

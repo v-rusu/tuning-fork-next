@@ -437,7 +437,7 @@
     "chords": "Griffbilder",
     "chordsDesc": "Gitarren- und Ukulele-Akkorde mit Fingersatz.",
     "toneGenerator": "Tongenerator",
-    "toneGeneratorDesc": "Spielt jede Frequenz von {min} bis {max} Hz. Geben Sie sie ein oder stellen Sie sie am Schieberegler ein.",
+    "toneGeneratorDesc": "Spielt jede Frequenz von {min} bis {max} Hz, eingetippt oder am Schieberegler eingestellt.",
     "notes": "Tonfrequenzen",
     "notesDesc": "Die Frequenz einzelner Töne in Hertz und ihre Lagen auf Gitarre, Bass und Ukulele.",
     "decimalSeparator": ",",
@@ -538,7 +538,7 @@
       "generatorLink": "Tongenerator",
       "notesLink": "Tonfrequenzen",
       "notListed": "Eine Frequenz, die kein Stimmton ist, spielt der {link} ab.",
-      "a4Note": "Als Ton hat dieses A eine eigene Seite mit seinen Lagen auf Gitarre, Bass und Ukulele: {link}."
+      "a4Note": "Dieses A ist der {link}; seine Seite zeigt die Lagen auf Gitarre, Bass und Ukulele."
     }
   },
   "browse": {

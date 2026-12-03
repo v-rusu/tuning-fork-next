@@ -538,7 +538,7 @@
       "generatorLink": "générateur de fréquence",
       "notesLink": "pages des notes",
       "notListed": "Pour une fréquence qui ne figure pas parmi ces diapasons, utilisez le {link}.",
-      "a4Note": "En tant que note, ce La a sa propre page, avec sa place sur la guitare, la basse et le ukulélé : {link}."
+      "a4Note": "Ce La est la note {link} ; sa page indique où la jouer à la guitare, à la basse et au ukulélé."
     }
   },
   "browse": {

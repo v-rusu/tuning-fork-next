@@ -538,7 +538,7 @@
       "generatorLink": "generador de tonos",
       "notesLink": "páginas de notas",
       "notListed": "Para una frecuencia que no sea de referencia, usa el {link}.",
-      "a4Note": "Como nota, este La tiene su propia página, con sus posiciones en la guitarra, el bajo y el ukelele: {link}."
+      "a4Note": "Este La es la nota {link}; su página muestra dónde tocarla en la guitarra, el bajo y el ukelele."
     }
   },
   "browse": {
