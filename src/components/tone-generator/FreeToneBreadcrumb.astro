@@ -1,0 +1,19 @@
+---
+/** The trail shown above a tone page's `<h1>`: Tools / Tone generator / 1000 Hz. */
+import type { Breadcrumb } from '@/components/tone-generator/FreeToneCopy';
+
+interface Props {
+  breadcrumb: Breadcrumb;
+}
+
+const { breadcrumb } = Astro.props;
+---
+<nav class="mb-4 text-sm">
+  {breadcrumb.links.map((link) => (
+    <Fragment>
+      <a href={link.href} class="text-text-secondary hover:text-white">{link.text}</a>
+      <span class="text-text-muted mx-2">/</span>
+    </Fragment>
+  ))}
+  <span class="text-white">{breadcrumb.current}</span>
+</nav>

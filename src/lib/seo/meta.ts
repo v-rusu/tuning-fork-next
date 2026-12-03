@@ -18,7 +18,7 @@
  * `src/lib/seo/<feature>.ts`, not here (see "Adding a feature" in agents.md).
  */
 import type { Locale } from '@/i18n/utils';
-import { getDefaultFrequency, referenceFrequencies, type ReferenceFrequency } from '@/lib/data/frequencies';
+import { featuredFrequencies, getDefaultFrequency, pitchParams, type ReferenceFrequency } from '@/lib/data/frequencies';
 import type { Instrument, Tuning } from '@/lib/data/instruments';
 import { getChordsByInstrument, type Chord, type ChordQuality, type InstrumentChords } from '@/lib/data/chords';
 import type { Artist } from '@/lib/data/artists';
@@ -118,10 +118,10 @@ export function toolsHubMeta(locale: Locale): PageMeta {
   };
 }
 
-/** `/tools/tuning-fork/` */
+/** `/tools/tuning-fork/`: the description names the pitches its select offers (the featured ones). */
 export function tuningForkHubMeta(locale: Locale): PageMeta {
   const standard = getDefaultFrequency();
-  const others = referenceFrequencies.filter((frequency) => frequency.id !== standard.id);
+  const others = featuredFrequencies.filter((frequency) => frequency.id !== standard.id);
   return {
     title: titleFrom(locale, 'seo', 'tuningForkHubTitle'),
     description: descriptionFrom(locale, 'seo', 'tuningForkHubDescription', {
@@ -139,7 +139,7 @@ export function tuningForkFrequencyMeta(locale: Locale, frequency: ReferenceFreq
   const params = {
     frequency: frequency.frequency,
     label: optional(locale, 'seo', `pitchLabels.${frequency.id}`) ?? pitchShort(locale, frequency),
-    info: optional(locale, 'tools', `forkPages.pitchInfo.${frequency.id}`) ?? frequency.description,
+    info: fill(required(locale, 'tools', `forkPages.pitchInfo.${frequency.id}`), pitchParams(frequency)),
   };
   return {
     title: titleFrom(locale, 'seo', 'tuningForkTitle', params),

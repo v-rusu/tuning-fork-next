@@ -17,7 +17,10 @@
     "tools": "Outils",
     "tuner": "Accordeur",
     "tuningFork": "Diapason",
-    "chords": "Accords"
+    "metronome": "Métronome",
+    "toneGenerator": "Générateur de fréquence",
+    "chords": "Accords",
+    "notes": "Fréquence des notes"
   },
   "home": {
     "heading": "Accordeur et diapason en ligne",
@@ -27,6 +30,11 @@
       "text": "Un son sinusoïdal qui tient jusqu'à ce que vous l'arrêtiez. Accordez dessus la corde de La, puis les autres à partir de celle-ci. Sur une guitare, le La à vide sonne deux octaves plus bas : jouez plutôt l'harmonique à la 5e case de cette corde, qui sonne comme le diapason quand la corde est juste.",
       "pitchLabel": "La de référence",
       "pages": "Chaque fréquence a aussi sa propre page :"
+    },
+    "metronome": {
+      "heading": "Métronome",
+      "text": "Sur le {link}, le balancier montre quand tombe le prochain clic : il sonne au moment où le balancier atteint le repère allumé.",
+      "link": "métronome en ligne"
     },
     "tuner": {
       "heading": "Accordeur",
@@ -54,7 +62,10 @@
         "a444": "Le plus haut de la liste, environ 16 cents au-dessus du 440."
       },
       "text": "La page du {link} propose les mêmes fréquences, avec le choix de la forme d'onde et un bouton par corde de guitare.",
-      "link": "diapason en ligne"
+      "link": "diapason en ligne",
+      "more": "Pour toute autre fréquence, il y a le {generator}, et les {notes} donnent celle d'une note précise.",
+      "generatorLink": "générateur de fréquence",
+      "notesLink": "pages des notes"
     },
     "artists": {
       "heading": "Comment s'accordent les guitaristes",
@@ -254,7 +265,7 @@
   "seo": {
     "homeTitle": "Accordeur et diapason en ligne gratuits",
     "homeDescription": "Faites sonner le La 440 ou passez à 415, 432, 442 ou 444 Hz. L'accordeur vous écoute par le micro et indique si chaque corde est trop haute ou trop basse.",
-    "toolsDescription": "Accordeur, diapason et diagrammes d'accords, gratuits dans le navigateur. L'accordeur écoute par le micro, le diapason donne le La 440 et d'autres diapasons.",
+    "toolsDescription": "Accordeur par le micro, diapason, métronome, générateur de fréquence, diagrammes d'accords et fréquence des notes, le tout gratuit dans le navigateur.",
     "tuningForkHubTitle": "Diapason en ligne gratuit – son de référence La 440 Hz",
     "tuningForkHubDescription": "Un diapason en ligne gratuit. Il donne le {default} par défaut et propose aussi {others}. Fonctionne sur mobile comme sur ordinateur.",
     "pitchShort": "La {frequency}",
@@ -263,7 +274,15 @@
       "a432": "La 432 (diapason de Verdi)",
       "a415": "La 415 baroque",
       "a442": "La 442",
-      "a444": "La 444"
+      "a444": "La 444",
+      "a392": "La 392 baroque français",
+      "a430": "La 430 classique",
+      "a435": "La 435 (diapason normal)",
+      "a439": "La 439 (New Philharmonic)",
+      "a441": "La 441",
+      "a443": "La 443",
+      "a452": "La 452 (Old Philharmonic)",
+      "a466": "La 466 (Chorton)"
     },
     "tuningForkTitle": [
       "Diapason {frequency} Hz en ligne – son de référence {label}",
@@ -407,8 +426,11 @@
     "bassTuner": "Accordeur de Basse",
     "ukuleleTuner": "Accordeur d'Ukulélé",
     "a440TuningFork": "Diapason A440",
+    "metronome": "Métronome",
     "guitarChords": "Accords de Guitare",
-    "ukuleleChords": "Accords d'Ukulélé"
+    "ukuleleChords": "Accords d'Ukulélé",
+    "toneGenerator": "Générateur de fréquence",
+    "notes": "Fréquence des notes"
   },
   "artists": {
     "title": "Accordages et cordes des guitaristes",
@@ -455,14 +477,20 @@
     "gaugeRange": "Tirants : de {thinnest} à {thickest} (la source ne donne que ces deux-là)"
   },
   "tools": {
-    "title": "Accordeur, diapason et accords",
-    "description": "Les trois fonctionnent dans le navigateur, sans rien installer.",
+    "title": "Accordeur, métronome, sons de référence et accords",
+    "description": "Tout fonctionne dans le navigateur, sans rien installer.",
     "tuner": "Accordeur chromatique",
     "tunerDesc": "Affiche la note que vous jouez devant le micro et de combien de cents elle est trop haute ou trop basse.",
     "tuningFork": "Diapason",
     "tuningForkDesc": "Donne le La à 440 Hz ou un autre diapason, jusqu'à ce que vous l'arrêtiez.",
+    "metronome": "Métronome",
+    "metronomeDesc": "Donne le tempo de {min} à {max} battements par minute, avec un balancier qui montre quand tombe le prochain clic.",
     "chords": "Diagrammes d'accords",
     "chordsDesc": "Doigtés d'accords pour guitare et ukulélé.",
+    "toneGenerator": "Générateur de fréquence",
+    "toneGeneratorDesc": "Joue n'importe quelle fréquence de {min} à {max} Hz, tapée au clavier ou réglée au curseur.",
+    "notes": "Fréquence des notes",
+    "notesDesc": "La fréquence en hertz de notes isolées et leur place sur la guitare, la basse et le ukulélé.",
     "decimalSeparator": ",",
     "tunerPages": {
       "hubHeading": "Accordeur chromatique",
@@ -515,15 +543,57 @@
         "a432": "La 432 (Verdi)",
         "a415": "La 415 (baroque)",
         "a442": "La 442",
-        "a444": "La 444"
+        "a444": "La 444",
+        "a392": "La 392 (baroque français)",
+        "a430": "La 430 (classique)",
+        "a435": "La 435 (diapason normal)",
+        "a439": "La 439 (New Philharmonic)",
+        "a441": "La 441",
+        "a443": "La 443",
+        "a452": "La 452 (Old Philharmonic)",
+        "a466": "La 466 (Chorton)"
       },
       "pitchInfo": {
         "a440": "Le diapason standard international (ISO 16), réglé par défaut sur les accordeurs électroniques.",
-        "a432": "Environ 32 cents plus bas que le 440, souvent appelé diapason de Verdi.",
+        "a432": "Environ {cents} cents plus bas que le 440, souvent appelé diapason de Verdi.",
         "a415": "Le diapason baroque habituel, presque un demi-ton exact sous le 440, celui des ensembles sur instruments anciens.",
-        "a442": "Environ 8 cents plus haut que le 440. Beaucoup d'orchestres d'Europe continentale s'accordent ainsi.",
-        "a444": "Environ 16 cents plus haut que le 440, plus haut que la plupart des orchestres aujourd'hui."
-      }
+        "a442": "Environ {cents} cents plus haut que le 440. Beaucoup d'orchestres d'Europe continentale s'accordent ainsi.",
+        "a444": "Environ {cents} cents plus haut que le 440, le haut de la fourchette habituelle des orchestres d'Europe continentale.",
+        "a392": "Environ {cents} cents plus bas que le 440, un ton entier. On le prend sur instruments anciens pour la musique française du XVIIe.",
+        "a430": "Environ {cents} cents plus bas que le 440. Les orchestres sur instruments anciens le prennent pour Mozart et le répertoire classique.",
+        "a435": "Environ {cents} cents plus bas que le 440. La France l'a fixé par la loi en 1859, et une grande partie de l'Europe a suivi.",
+        "a439": "Environ {cents} cents plus bas que le 440. La Philharmonic Society de Londres l'a adopté en 1896.",
+        "a441": "Environ {cents} cents plus haut que le 440. Une liste de diapasons d'orchestres le donne pour quelques orchestres britanniques.",
+        "a443": "Environ {cents} cents plus haut que le 440. Beaucoup d'orchestres allemands et autrichiens s'accordent ainsi.",
+        "a452": "Environ {cents} cents plus haut que le 440, proche du diapason élevé des orchestres londoniens avant 1896.",
+        "a466": "Environ {cents} cents plus haut que le 440, presque un demi-ton au-dessus. C'est le Chorton de la musique d'église allemande baroque."
+      },
+      "pitchHistory": {
+        "a440": "Une conférence internationale réunie à Londres a recommandé le 440 Hz en 1939. L'ISO l'a confirmé en 1955, puis en 1975 avec la norme ISO 16, qui fixe le la à 440 Hz. Il est très répandu comme diapason de concert en Grande-Bretagne et aux États-Unis, alors qu'en Europe continentale le la varie couramment entre 440 et 444 Hz.",
+        "a432": "Verdi a demandé le 435 Hz, le diapason officiel français, pour son Requiem en 1874. Il a ensuite exprimé une légère préférence pour le 432 Hz, plus confortable pour les chanteurs, et a envoyé Arrigo Boito le défendre en 1881 à un congrès de musiciens italiens à Milan. Le ministère italien de la Guerre a imposé le 432 Hz aux musiques militaires en 1884, mais la conférence de Vienne de 1885 a retenu le 435 Hz. Aucune preuve scientifique solide n'indique que la musique accordée à 432 Hz ait des vertus curatives ou d'autres effets particuliers.",
+        "a415": "Beaucoup d'ensembles spécialisés dans la musique baroque ont adopté le 415 Hz comme référence. Il a été retenu parce qu'il se situe presque exactement un demi-ton ({cents} cents) sous le 440 : les claviéristes pouvaient transposer d'un demi-ton vers le bas sur leurs instruments à 440, et les facteurs de clavecins pouvaient construire des instruments dont le clavier se décale d'un demi-ton.",
+        "a442": "Une liste de diapasons d'orchestres établie par le facteur de pianos Franz Nistl donne 442 Hz pour la plupart des orchestres suisses, ainsi que pour l'Orchestre du Concertgebouw et la Filarmonica della Scala.",
+        "a444": "Une liste de diapasons d'orchestres établie par le facteur de pianos Franz Nistl donne 444 Hz pour plusieurs orchestres allemands, dont l'Orchestre symphonique de Bamberg et l'orchestre du Festival de Bayreuth. Vers 1950, Arthur Mendel a constaté que les musiciens d'orchestre new-yorkais revenaient à environ 444 Hz même après s'être accordés à 440.",
+        "a392": "On l'appelle diapason de chambre français. Le Centre de musique baroque de Versailles cite le 392 Hz et le 400 Hz comme les diapasons couramment employés pour le répertoire du XVIIe siècle sur des instruments copiés de modèles français.",
+        "a430": "La Handel and Haydn Society joue habituellement Mozart à 430 Hz, et The Mozartists en font leur diapason classique de référence, avec le 415 Hz pour la musique baroque.",
+        "a435": "Une loi française du 16 février 1859 a fixé le la à 435 Hz : c'est le diapason normal. En 1885, une conférence réunie à Vienne l'a établi en Italie, en Autriche, en Hongrie, en Russie, en Suède et dans plusieurs États allemands. C'est la même hauteur que le 439 Hz britannique de 1896, les deux valeurs s'entendant à des températures différentes.",
+        "a439": "La Philharmonic Society l'a obtenu en recalculant le 435 Hz français pour une salle à 68 °F, croyant à tort que la valeur française s'entendait à 59 °F ; mesurés chacun à sa température, les deux donnent la même hauteur. Henry Wood a fait passer les Proms de l'ancien high pitch à ce diapason quand le Dr Cathcart a proposé de financer les concerts à cette condition. La conférence de Londres de 1939 a retenu le 440 Hz ; la BBC produisait sa note d'accord avec des diviseurs électroniques capables de donner 440 Hz, mais pas 439, nombre premier.",
+        "a441": "Une liste de diapasons d'orchestres établie par le facteur de pianos Franz Nistl donne 441 Hz pour le London Symphony Orchestra et le Scottish Chamber Orchestra. Selon une enquête de 1964 auprès de 31 grands orchestres américains, 19 s'accordaient à 440 Hz et les autres à 441 ou 442 Hz. Les accordeurs dont on peut changer la référence vont en général d'environ 435 à 445 Hz par pas de 1 Hz.",
+        "a443": "Une liste de diapasons d'orchestres établie par le facteur de pianos Franz Nistl donne 443 Hz pour la plupart des orchestres allemands et autrichiens qu'elle recense, dont l'Orchestre philharmonique de Vienne. En 2003, Die Zeit rapportait que l'Orchestre philharmonique de Berlin était redescendu à 443 Hz après un diapason plus élevé sous Karajan.",
+        "a452": "Les sources le donnent autour de 452 Hz, avec de légers écarts ; en Grande-Bretagne, on l'appelait high pitch. La Philharmonic Society l'a abandonné en 1896, mais les orchestres de province l'ont gardé au moins jusqu'aux années 1920, et la plupart des brass bands jusqu'au milieu des années 1960.",
+        "a466": "Le Chorton était le diapason de certains orgues d'église allemands. On l'emploie couramment pour des œuvres du baroque allemand, dont les cantates de Bach antérieures à sa période de Leipzig. Le 466 Hz est l'un des diapasons des orgues de Silbermann."
+      },
+      "hubListHeading": "Tous les diapasons",
+      "centsBelow": "{cents} cents sous le 440",
+      "centsAbove": "{cents} cents au-dessus du 440",
+      "sourcesHeading": "Sources",
+      "sourceLanguage": "en {language}",
+      "allPitches": "Les {count} diapasons",
+      "otherFrequencies": "Pour toute autre fréquence, utilisez le {generator} ; pour celle d'une note précise, les {notes}.",
+      "generatorLink": "générateur de fréquence",
+      "notesLink": "pages des notes",
+      "notListed": "Pour une fréquence qui ne figure pas parmi ces diapasons, utilisez le {link}.",
+      "a4Note": "Ce La est la note {link} ; sa page indique où la jouer à la guitare, à la basse et au ukulélé."
     }
   },
   "browse": {
