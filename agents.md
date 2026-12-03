@@ -14,7 +14,7 @@ Notes for coding agents and developers. Everything here was checked against the 
 - Locales: `en` (default, no URL prefix), `es`, `de`, `fr` (prefixed: `/es/...`). Every locale uses the English slugs: `/es/tools/tuner/guitar/drop-d/`.
 - UI strings live in `src/i18n/locales/{en,es,de,fr}.json`. Add a new key to all four files.
 - Helpers in `src/i18n/utils.ts`: `getMessages(locale)`, `getClientMessages(locale)`, `useTranslations(locale, namespace)` (a plain function, not a React hook; its `t(key, params)` returns the key itself when the key is missing), `getLocaleFromUrl`, `getPathnameWithoutLocale`, `getLocalizedPath`.
-- React islands do not load strings themselves; they get them as a prop, which is serialised into the page HTML. Page islands get `messages={getClientMessages(locale)}`: every namespace except `seo`. `BaseLayout` gives `Header` only `nav` and `Footer` only `footer`. Never pass `seo` (or the whole of `getMessages(locale)`) to an island; only build-time code reads it.
+- React islands do not load strings themselves; they get them as a prop, which is serialised into the page HTML. Page islands get `messages={getClientMessages(locale)}`: every namespace except `seo` and `home`. `BaseLayout` gives `Header` only `nav` and `Footer` only `footer`. Never pass `seo` (or the whole of `getMessages(locale)`) to an island; only build-time code reads it.
 - `src/lib/data/slugs.ts` and `genreSlugs` in `src/lib/data/genres.ts` contain translated slugs, but no page uses them. Do not build URLs from them.
 - The locale list is repeated in `astro.config.mjs`, `src/i18n/utils.ts`, `ogLocales` in `src/lib/seo/alternates.ts`, `localeNames` in `src/components/layout/LocaleSwitcher.tsx`, and the `getStaticPaths` of every page under `src/pages/[locale]/`.
 
@@ -23,6 +23,7 @@ Notes for coding agents and developers. Everything here was checked against the 
 - Page templates exist twice: `src/pages/<path>.astro` (English, `const locale = 'en' as const`) and `src/pages/[locale]/<path>.astro` (es/de/fr; `getStaticPaths` lists the three locales and `locale` comes from `Astro.params.locale`). A change to a page almost always needs both files.
 - Apart from `getStaticPaths` and `locale`, the copies differ today only in unused imports and one HTML comment. Keep it that way: diff the pair after editing.
 - Only `src/pages/404.astro` (English, `noindex`) and `src/pages/robots.txt.ts` have a single copy.
+- The home pages (`src/pages/index.astro`, `src/pages/[locale]/index.astro`) only set the title, description and JSON-LD; both render `src/components/home/HomePage.astro`: the tuning fork (`src/components/home/HomeTuningFork.tsx`) and the microphone tuner (`src/components/tuner/HomeTuner.tsx`) as islands, then links to the instrument tuners, tone pages, artists and chord libraries. Its wording is the `home` namespace, which `HomePage.astro` reads at build time; a missing key fails the build. `getClientMessages` leaves `home` out, so no other page carries the home copy and a wording change in `home` changes only the four home pages. The two islands get only the namespaces their components read, plus the fork's pitch label from `home`, so `common` (with its "Loading...") stays out of the page.
 
 ## Legal pages
 
@@ -51,7 +52,7 @@ Every page renders inside `BaseLayout`. Props: `title` and `locale` (required), 
 
 ## Titles and descriptions: `src/lib/seo/meta.ts`
 
-- Every page except the home pages and `404.astro` gets its `title` and `description` from one function of `meta.ts` per page type (`toolsHubMeta`, `tuningTunerMeta`, `artistMeta`, ...), called by both trees. The home pages use `artists.title` + ` | TuningFork` and `artists.description`; `404.astro` hard-codes its title.
+- Every page except `404.astro` gets its `title` and `description` from one function of `meta.ts` per page type (`homeMeta`, `toolsHubMeta`, `tuningTunerMeta`, `artistMeta`, ...), called by both trees. `404.astro` hard-codes its title.
 - The wording is in the `seo` namespace of the locale files. A missing template or label, a `{placeholder}` without a value, or no template within the length rules (title at most 70 characters, ` | TuningFork` added only if the result stays within 60; description 70 to 160) throws, so the build fails instead of publishing a raw key. Translated names (instruments, tunings, notes, genres, pitch labels) fall back to the English data.
 
 ## Structured data: `src/lib/seo/structured-data.ts`

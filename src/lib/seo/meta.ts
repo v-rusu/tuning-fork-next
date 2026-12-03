@@ -159,6 +159,14 @@ function exampleArtistCandidates(locale: Locale, key: string, artists: Artist[],
 
 // Page types
 
+/** `/` and `/{locale}/`: the home page is the tuner and the tuning fork. */
+export function homeMeta(locale: Locale): PageMeta {
+  return {
+    title: titleFrom(locale, 'homeTitle'),
+    description: descriptionFrom(locale, 'homeDescription'),
+  };
+}
+
 /** `/tools/`: keeps the `tools.title` title. */
 export function toolsHubMeta(locale: Locale): PageMeta {
   return {
