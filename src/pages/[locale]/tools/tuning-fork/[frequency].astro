@@ -1,9 +1,10 @@
 ---
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import type { GetStaticPaths } from 'astro';
-import { type Locale, getMessages, useTranslations } from '@/i18n/utils';
+import { type Locale, getClientMessages } from '@/i18n/utils';
 import { referenceFrequencies, getFrequencyBySlug } from '@/lib/data/frequencies';
 import { FrequencyPageIsland } from '@/components/pages/FrequencyPageIsland';
+import { tuningForkFrequencyMeta } from '@/lib/seo/meta';
 
 export const getStaticPaths: GetStaticPaths = () => {
   const locales = ['es', 'de', 'fr'] as const;
@@ -13,15 +14,13 @@ export const getStaticPaths: GetStaticPaths = () => {
 };
 
 const locale = Astro.params.locale as Locale;
-const messages = getMessages(locale);
+const messages = getClientMessages(locale);
 const { frequency: frequencySlug } = Astro.params;
 const freq = getFrequencyBySlug(frequencySlug);
-const tSeo = useTranslations(locale, 'seo');
-const title = freq
-  ? tSeo('tuningForkTitle', { frequency: String(freq.frequency) })
-  : 'Tuning Fork | TuningFork';
+if (!freq) throw new Error(`No reference frequency "${frequencySlug}"`);
+const { title, description } = tuningForkFrequencyMeta(locale, freq);
 ---
-<BaseLayout title={`${title} | TuningFork`} locale={locale}>
+<BaseLayout title={title} description={description} locale={locale}>
   <FrequencyPageIsland
     client:load
     frequencySlug={frequencySlug}

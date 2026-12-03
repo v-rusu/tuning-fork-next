@@ -3,6 +3,7 @@ import BaseLayout from '@/layouts/BaseLayout.astro';
 import type { GetStaticPaths } from 'astro';
 import { useTranslations, getLocalizedPath } from '@/i18n/utils';
 import { getAllArtists, getArtistBySlug, getSimilarArtists, groupSongsByTuning } from '@/lib/data/artists';
+import { artistHeading, artistMeta } from '@/lib/seo/meta';
 
 export const getStaticPaths: GetStaticPaths = () => {
   const artists = getAllArtists();
@@ -21,10 +22,7 @@ if (!artist) {
 const similarArtists = getSimilarArtists(artist, 5);
 const songsByTuning = groupSongsByTuning(artist);
 
-const title = artist.band
-  ? `${artist.name} (${artist.band}) - Guitar Setup & Tunings | TuningFork`
-  : `${artist.name} - Guitar Setup & Tunings | TuningFork`;
-const description = `Discover ${artist.name}'s guitar tunings, string gauge (${artist.stringGauge}), and gear setup. Learn to play like ${artist.name} with ${artist.primaryTunings[0]} tuning.`;
+const { title, description } = artistMeta(locale, artist);
 ---
 <BaseLayout title={title} description={description} locale={locale}>
   <div class="container mx-auto px-4 py-6 sm:py-10">
@@ -39,7 +37,7 @@ const description = `Discover ${artist.name}'s guitar tunings, string gauge (${a
       </nav>
 
       <h1 class="text-3xl sm:text-4xl font-bold text-white">
-        {artist.name} - Guitar Setup & Tunings
+        {artistHeading(locale, artist)}
       </h1>
       {artist.band && (
         <p class="text-xl text-text-secondary mt-1">{artist.band}</p>

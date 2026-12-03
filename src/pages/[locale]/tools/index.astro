@@ -2,6 +2,7 @@
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import type { GetStaticPaths } from 'astro';
 import { type Locale, useTranslations, getLocalizedPath } from '@/i18n/utils';
+import { toolsHubMeta } from '@/lib/seo/meta';
 
 export const getStaticPaths: GetStaticPaths = () => {
   return [
@@ -13,8 +14,9 @@ export const getStaticPaths: GetStaticPaths = () => {
 
 const locale = Astro.params.locale as Locale;
 const t = useTranslations(locale, 'tools');
+const { title, description } = toolsHubMeta(locale);
 ---
-<BaseLayout title={`${t('title')} | TuningFork`} description={t('description')} locale={locale}>
+<BaseLayout title={title} description={description} locale={locale}>
   <div class="container mx-auto px-4 py-6 sm:py-10">
     <header class="text-center mb-10">
       <h1 class="text-3xl sm:text-4xl font-bold text-white mb-3">

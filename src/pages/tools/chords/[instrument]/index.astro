@@ -1,8 +1,9 @@
 ---
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import type { GetStaticPaths } from 'astro';
-import { getMessages, useTranslations } from '@/i18n/utils';
+import { getClientMessages } from '@/i18n/utils';
 import { InstrumentChordsPageIsland } from '@/components/pages/InstrumentChordsPageIsland';
+import { instrumentChordsMeta } from '@/lib/seo/meta';
 
 export const getStaticPaths: GetStaticPaths = () => {
   return [
@@ -12,13 +13,11 @@ export const getStaticPaths: GetStaticPaths = () => {
 };
 
 const locale = 'en' as const;
-const messages = getMessages(locale);
+const messages = getClientMessages(locale);
 const { instrument: instrumentSlug } = Astro.params;
-const tSeo = useTranslations(locale, 'seo');
-const instrumentName = instrumentSlug === 'guitar' ? 'Guitar' : 'Ukulele';
-const title = tSeo('chordsTitle', { instrument: instrumentName });
+const { title, description } = instrumentChordsMeta(locale, instrumentSlug as 'guitar' | 'ukulele');
 ---
-<BaseLayout title={`${title} | TuningFork`} locale={locale}>
+<BaseLayout title={title} description={description} locale={locale}>
   <InstrumentChordsPageIsland
     client:load
     instrumentSlug={instrumentSlug}
