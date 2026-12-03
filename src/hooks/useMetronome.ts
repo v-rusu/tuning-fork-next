@@ -27,11 +27,13 @@
 // - The screen is kept awake while running (Screen Wake Lock), re-requested
 //   when the page is shown again (the browser releases it when hidden), and
 //   released on stop. Nothing is stored and nothing is sent.
-// - While it runs with a sound, the page declares a playback audio session
-//   (`navigator.audioSession.type`, where the browser has it), so that an
-//   iPhone set to silent plays the clicks; on stop, or with the sound off,
-//   the type goes back to auto. src/lib/metronome/audio-session.ts says why
-//   and what it costs.
+// - While it runs with a sound, it holds a playback claim on the page's audio
+//   session (`navigator.audioSession.type`, where the browser has it), so
+//   that an iPhone set to silent plays the clicks; it gives the claim back on
+//   stop, with the sound set to off, and on unmount. The page is on playback
+//   only while a player sounds and the microphone is not in use:
+//   src/lib/audio/audio-session.ts, shared with the other players and the
+//   tuner, says why and what it costs.
 
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { BeatScheduler, type Beat } from '@/lib/metronome/scheduler';
@@ -40,7 +42,8 @@ import { clampBeatsPerBar, DEFAULT_BEATS_PER_BAR } from '@/lib/metronome/bar';
 import { addTap, tempoFromTaps } from '@/lib/metronome/tap';
 import { bell, clickSamples, type ClickSound } from '@/lib/metronome/sounds';
 import { armFraction, currentBeat, headingSide, type Side } from '@/lib/metronome/pendulum';
-import { audioSessionType, setAudioSessionType } from '@/lib/metronome/audio-session';
+import { pageAudioSession } from '@/lib/audio/audio-session';
+import { metronomeSessionClaim } from '@/lib/metronome/audio-session';
 
 export type SoundChoice = ClickSound | 'off';
 
@@ -132,6 +135,8 @@ class MetronomeEngine {
   private suspendTimer: ReturnType<typeof setTimeout> | null = null;
   /** Smoothed difference between the audio clock as heard and performance.now(), seconds. */
   private clockOffset: number | null = null;
+  /** The playback claim on the page's audio session, held while running with a sound. */
+  private readonly sessionClaim = metronomeSessionClaim(pageAudioSession);
 
   constructor(settings: MetronomeSettings) {
     this.settings = { ...settings };
@@ -373,9 +378,9 @@ class MetronomeEngine {
     return ms / 1000 + this.clockOffset;
   }
 
-  /** Playback while running with a sound, auto otherwise, where the browser has the Audio Session API. */
+  /** Holds the page's playback claim while running with a sound, and gives it back otherwise. */
   private updateAudioSession(running: boolean): void {
-    setAudioSessionType(typeof navigator === 'undefined' ? undefined : navigator, audioSessionType(running, this.settings.sound));
+    this.sessionClaim(running, this.settings.sound);
   }
 
   private resumeIfNeeded(): void {

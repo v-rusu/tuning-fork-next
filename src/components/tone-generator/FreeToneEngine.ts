@@ -1,4 +1,5 @@
 import type { WaveformType } from '@/lib/tuner/tone-generator';
+import { pageAudioSession, type Release } from '../../lib/audio/audio-session';
 
 /**
  * Highest gain the tone generator can reach: the ceiling of the site's
@@ -53,13 +54,31 @@ export const webAudioSupported = () => audioContextClass() !== undefined;
  * - A new waveform cross-fades from the old oscillator to a new one.
  * - A stopped voice ends itself (`stop(when)` on the audio clock) and is
  *   disconnected on `ended`, so a quick stop and start cannot cut the new voice.
+ * - The engine holds a playback claim on the page's audio session
+ *   (src/lib/audio/audio-session.ts), so that an iPhone set to silent plays
+ *   the tone; the page stays on auto while the microphone is in use. The claim
+ *   is taken in `start()`, before the context resumes, and held while a tone
+ *   is asked for, sounds or fades out: it is given back on the `ended` of the
+ *   last voice to fade out, when that voice has fallen silent, so the switch
+ *   back to auto cannot mute a tone still at full level. A start during a fade, and the cross-fade of a
+ *   waveform change, keep the one claim, with no auto in between. If the
+ *   browser suspends the context during a fade, `ended` waits with it, and the
+ *   claim too; nothing sounds meanwhile. With no voice fading, a `stop()`
+ *   before the voice exists and a `start()` whose context does not resume give
+ *   it back at once; `dispose()` always does, fading voices included, as their
+ *   context is closed and their `ended` may never come. A frequency or volume
+ *   change keeps it.
  */
 export class FreeToneEngine {
   private context: AudioContext | null = null;
   private voice: Voice | null = null;
+  /** Stopped voices still fading out, until their `ended`. */
+  private readonly fading = new Set<Voice>();
   /** Whether the visitor last asked to play; a start that resolves after a stop does nothing. */
   private wanted = false;
   private settings: FreeToneSettings;
+  /** The playback claim on the page's audio session, held from `start()` until the last voice has faded out. */
+  private releaseSession: Release | null = null;
 
   constructor(settings: FreeToneSettings) {
     this.settings = { ...settings };
@@ -72,7 +91,19 @@ export class FreeToneEngine {
       if (!Context) throw new Error('The Web Audio API is not available');
       this.context = new Context();
     }
-    if (this.context.state !== 'running') await this.context.resume();
+    // Before the context resumes, inside the visitor's gesture, as the metronome does.
+    this.releaseSession ??= pageAudioSession.playback();
+    if (this.context.state !== 'running') {
+      try {
+        await this.context.resume();
+      } catch (error) {
+        if (!this.voice) {
+          this.wanted = false;
+          this.giveSessionBackIfSilent();
+        }
+        throw error;
+      }
+    }
     if (!this.wanted || this.voice || !this.context) return;
     this.voice = this.startVoice(this.context);
   }
@@ -81,6 +112,8 @@ export class FreeToneEngine {
     this.wanted = false;
     if (this.voice && this.context) this.releaseVoice(this.voice, this.context);
     this.voice = null;
+    // Given back now only if no voice fades out; else on the last one's `ended`.
+    this.giveSessionBackIfSilent();
   }
 
   setFrequency(frequency: number): void {
@@ -109,9 +142,24 @@ export class FreeToneEngine {
   /** Stops the tone and closes the AudioContext (when the island unmounts). */
   dispose(): void {
     this.stop();
+    // The context closes, so a fading voice may never reach its `ended`: the
+    // claim is given back now (a late `ended` finds nothing more to give back).
+    this.fading.clear();
+    this.giveSessionBack();
     const context = this.context;
     this.context = null;
     if (context && context.state !== 'closed') void context.close().catch(() => undefined);
+  }
+
+  /** Gives the playback claim back, if the engine holds it. */
+  private giveSessionBack(): void {
+    this.releaseSession?.();
+    this.releaseSession = null;
+  }
+
+  /** Gives the claim back once no tone is asked for, sounds or fades out. */
+  private giveSessionBackIfSilent(): void {
+    if (!this.wanted && !this.voice && this.fading.size === 0) this.giveSessionBack();
   }
 
   private gainValue(): number {
@@ -132,12 +180,16 @@ export class FreeToneEngine {
     return { oscillator, gain };
   }
 
-  private releaseVoice({ oscillator, gain }: Voice, context: AudioContext): void {
+  private releaseVoice(voice: Voice, context: AudioContext): void {
+    const { oscillator, gain } = voice;
     const now = context.currentTime;
+    this.fading.add(voice);
     gain.gain.setTargetAtTime(0, now, FADE_TIME_CONSTANT);
     oscillator.addEventListener('ended', () => {
       oscillator.disconnect();
       gain.disconnect();
+      this.fading.delete(voice);
+      this.giveSessionBackIfSilent();
     });
     oscillator.stop(now + STOP_AFTER);
   }
