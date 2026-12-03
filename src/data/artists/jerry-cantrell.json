@@ -1,0 +1,89 @@
+{
+  "name": "Jerry Cantrell",
+  "bands": ["Alice in Chains"],
+  "genre": "grunge_alt_rock",
+  "checked": "2026-01-21",
+  "status": "legacy",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.reddit.com/r/AliceInChains/comments/ht1p5i/does_jerry_cantrell_know_what_standard_tuning_is/"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.guitarguitar.co.uk/news/141772/"
+    },
+    {
+      "id": "s3",
+      "url": "https://www.ernieball.com/stringtheory/jerry-cantrell"
+    }
+  ],
+  "tunings": [
+    {
+      "tuning": "halfStepDown",
+      "asWritten": "Eb Standard"
+    },
+    {
+      "tuning": "dropCSharp",
+      "asWritten": "Drop Db"
+    },
+    {
+      "tuning": "dropB",
+      "asWritten": "Drop Cb"
+    }
+  ],
+  "songs": [
+    {
+      "title": "Man in the Box",
+      "tuning": "halfStepDown",
+      "asWritten": "Eb Standard"
+    },
+    {
+      "title": "Rooster",
+      "tuning": "halfStepDown",
+      "asWritten": "Eb Standard"
+    },
+    {
+      "title": "Would?",
+      "tuning": "halfStepDown",
+      "asWritten": "Eb Standard"
+    },
+    {
+      "title": "Them Bones",
+      "tuning": "dropCSharp",
+      "asWritten": "Drop Db"
+    },
+    {
+      "title": "Dam That River",
+      "tuning": "dropCSharp",
+      "asWritten": "Drop Db"
+    },
+    {
+      "title": "Down in a Hole",
+      "tuning": "halfStepDown",
+      "asWritten": "Eb Standard"
+    },
+    {
+      "title": "Angry Chair",
+      "tuning": "dropCSharp",
+      "asWritten": "Drop Db"
+    },
+    {
+      "title": "No Excuses",
+      "tuning": "halfStepDown",
+      "asWritten": "Eb Standard"
+    },
+    {
+      "title": "Sludge Factory",
+      "tuning": "dropCSharp",
+      "asWritten": "Drop Db"
+    }
+  ],
+  "strings": [],
+  "legacy": {
+    "bio": "Jerry Fulton Cantrell Jr. (born 1966) is the primary songwriter and guitarist of Alice in Chains, one of grunge's most influential bands. His heavy riffs combined with Layne Staley's (and later William DuVall's) vocals created a dark, sludgy sound distinct from Seattle peers. Cantrell's use of the talk box and wah pedal became signature elements. After Staley's death in 2002, Cantrell continued with solo work and eventually reformed Alice in Chains. His riff-writing influenced countless metal and alternative bands. Alice in Chains has sold over 30 million albums worldwide.",
+    "gearNotes": "Cantrell has stated that Eb standard is 'standard tuning' for Alice in Chains - essentially everything is down a half-step. He uses remarkably light .010 gauge strings even for Drop Db tuning, proving heavy tones don't require heavy strings. His G&L Rampage guitars and later his signature models feature hot pickups that compensate for lighter string tension. Cantrell's riffs often emphasize semitones and dissonant intervals that define the AIC sound. His use of the Dunlop wah and talk box (heard on 'Man in the Box') became integral to the band's identity.",
+    "stringBrand": "Ernie Ball",
+    "stringGauge": ".010-.046"
+  }
+}

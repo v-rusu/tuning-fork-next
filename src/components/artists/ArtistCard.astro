@@ -3,7 +3,7 @@
 import { getLocalizedPath, type Locale } from '@/i18n/utils';
 import type { Artist } from '@/lib/data/artists';
 import { genreName } from '@/lib/i18n/names';
-import { artistText } from './artistText';
+import { bandsText, cardStringsText, mainTuningName } from './artistText';
 import { pageCopy } from './copy';
 
 interface Props {
@@ -13,7 +13,8 @@ interface Props {
 
 const { locale, artist } = Astro.props;
 const { count } = pageCopy(locale, 'artists');
-const data = artistText(locale, artist);
+const band = bandsText(artist);
+const strings = cardStringsText(artist) ?? '';
 ---
 <a
   href={getLocalizedPath(`/artists/${artist.slug}`, locale)}
@@ -23,19 +24,19 @@ const data = artistText(locale, artist);
     <h3 class="text-lg font-semibold text-white group-hover:text-primary-500 transition-colors">
       {artist.name}
     </h3>
-    {data.band && (
-      <p class="text-sm text-text-secondary mt-0.5">{data.band}</p>
+    {band && (
+      <p class="text-sm text-text-secondary mt-0.5">{band}</p>
     )}
     <div class="mt-3 flex flex-wrap gap-2">
       <span class="inline-flex items-center px-2 py-0.5 rounded text-xs bg-primary-500/20 text-primary-400">
-        {data.mainTuning}
+        {mainTuningName(locale, artist)}
       </span>
       <span class="inline-flex items-center px-2 py-0.5 rounded text-xs bg-tuner-faded text-text-secondary">
         {genreName(locale, artist.genre)}
       </span>
     </div>
     <p class="mt-3 text-sm text-text-secondary line-clamp-2 flex-grow">
-      {data.stringGauge}
+      {strings}
     </p>
     <div class="mt-3 text-xs text-text-secondary">
       {count('songs', artist.songs.length)}

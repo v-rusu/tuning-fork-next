@@ -345,6 +345,12 @@
       ],
       "noPreset": [
         "Hauptstimmung von {name}: {tuning}. Saiten: {gauge}. Dazu die Songs nach Stimmung."
+      ],
+      "presetNoStrings": [
+        "Hauptstimmung von {name}: {tuning}. Dazu die Songs nach Stimmung mit Quellenangaben und ein fertig eingestelltes Stimmgerät."
+      ],
+      "noPresetNoStrings": [
+        "Hauptstimmung von {name}: {tuning}. Dazu die Songs nach Stimmung, jeweils mit Quelle."
       ]
     },
     "artistHeading": "{name}: Stimmung, Saiten & Gitarren-Setup",
@@ -418,7 +424,14 @@
     "tunerHeading": "Hauptstimmung: {tuning}",
     "openTuner": "Stimmgerät öffnen",
     "otherTunings": "Weitere Stimmungen",
-    "similarArtists": "Ähnliche Gitarristen"
+    "similarArtists": "Ähnliche Gitarristen",
+    "tunings": "Stimmungen",
+    "notesFromLow": "Von tief nach hoch: {notes}",
+    "lastChecked": "Zuletzt geprüft: {date}",
+    "sourceLanguage": "(auf {language})",
+    "sourceRef": "Quelle {number}",
+    "gauges": "Saitenstärken, dünnste zuerst: {gauges}",
+    "gaugeRange": "Saitenstärken: {thinnest} bis {thickest} (die Quelle nennt nur diese beiden)"
   },
   "tools": {
     "title": "Stimmgerät, Stimmgabel und Akkorde",

@@ -1,0 +1,84 @@
+{
+  "name": "Tom Morello",
+  "bands": ["Rage Against the Machine"],
+  "genre": "grunge_alt_rock",
+  "checked": "2026-01-21",
+  "status": "legacy",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.ultimate-guitar.com/news/general_music_news/tom_morello_i_recorded_every_song_i_made_in_drop-d_on_this_one_guitar.html"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.guitareo.com/riff/5-top-rage-against-the-machine-riffs/"
+    },
+    {
+      "id": "s3",
+      "url": "https://www.reddit.com/r/todayilearned/comments/kbgu2k/til_that_the_iconic_riff_to_rage_against_the/"
+    }
+  ],
+  "tunings": [
+    {
+      "tuning": "dropD",
+      "asWritten": "Drop D"
+    },
+    {
+      "tuning": "standard",
+      "asWritten": "E Standard"
+    },
+    {
+      "tuning": "dropCSharp",
+      "asWritten": "Drop Db"
+    }
+  ],
+  "songs": [
+    {
+      "title": "Killing in the Name",
+      "tuning": "dropD",
+      "asWritten": "Drop D"
+    },
+    {
+      "title": "Bulls on Parade",
+      "tuning": "dropD",
+      "asWritten": "Drop D"
+    },
+    {
+      "title": "Guerrilla Radio",
+      "tuning": "dropD",
+      "asWritten": "Drop D"
+    },
+    {
+      "title": "Bombtrack",
+      "tuning": "dropD",
+      "asWritten": "Drop D"
+    },
+    {
+      "title": "Know Your Enemy",
+      "tuning": "dropD",
+      "asWritten": "Drop D"
+    },
+    {
+      "title": "Sleep Now in the Fire",
+      "tuning": "dropD",
+      "asWritten": "Drop D"
+    },
+    {
+      "title": "Testify",
+      "tuning": "dropD",
+      "asWritten": "Drop D"
+    },
+    {
+      "title": "Wake Up",
+      "tuning": "dropD",
+      "asWritten": "Drop D"
+    }
+  ],
+  "strings": [],
+  "legacy": {
+    "bio": "Thomas Baptist Morello (born 1964) redefined what the electric guitar could do in Rage Against the Machine. A Harvard political science graduate, Morello created DJ-like scratching, turntable effects, and electronic sounds using only a guitar, amp, and pedals - no samples. His arsenal of unconventional techniques (using the toggle switch, rubbing cables against pickups, feedback manipulation) influenced hip-hop producers and guitarists alike. After RATM, he co-founded Audioslave and Prophets of Rage. A vocal activist, Morello has used music as political protest throughout his career.",
+    "gearNotes": "Morello's famous 'Arm the Homeless' guitar (a custom parts Stratocaster) and his signature 'Soul Power' Telecaster are both set up with standard .010-.046 strings in Drop D. His innovations come from technique and pedals, not specialized setups. The Digitech Whammy pedal is essential to his sound, creating synth-like pitch shifts. Morello's approach proves that radical sounds can come from conventional equipment used unconventionally. His killswitch (toggle switch) technique creates rhythmic stuttering effects. The story goes that 'Killing in the Name''s riff was invented while teaching a student Drop D tuning.",
+    "stringBrand": "Ernie Ball",
+    "stringGauge": ".010-.046"
+  }
+}

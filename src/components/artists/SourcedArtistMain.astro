@@ -1,0 +1,211 @@
+---
+/**
+ * The main column of a `sourced` artist page (`ArtistPage.astro`): the
+ * summary, the tunings, the songs grouped by tuning, the strings, the setup
+ * notes and the numbered Sources list. Every statement cites the numbers of
+ * its sources (`Cite.astro`); the loader refuses a sourced file with a
+ * statement without one. Texts are the artist file's, in the page's language.
+ *
+ * A site tuning is named in the page's language, shows its notes and links to
+ * its tuner page; a described tuning shows its label and notes and no link.
+ */
+import { getLocalizedPath, type Locale } from '@/i18n/utils';
+import { groupSongsByTuning, type Artist } from '@/lib/data/artists';
+import { tuningName } from '@/lib/i18n/names';
+import {
+  dateText,
+  formatGauge,
+  languageName,
+  localized,
+  noteText,
+  refName,
+  refNotes,
+  stringsName,
+} from './artistText';
+import { CORRECTIONS_EMAIL, pageCopy } from './copy';
+import Cite from './Cite.astro';
+
+interface Props {
+  locale: Locale;
+  artist: Artist;
+}
+
+const { locale, artist } = Astro.props;
+const { t, count, around } = pageCopy(locale, 'artists');
+const text = artist.text;
+if (!text) throw new Error(`artist pages: ${artist.file} is sourced but has no text`);
+const where = (field: string) => `${artist.file} ${field}`;
+const tunerPath = (slug: string) => getLocalizedPath(`/tools/tuner/guitar/${slug}`, locale);
+const tunerLink = (ref: Artist['tunings'][number]['ref']) =>
+  ref.kind === 'site' ? { href: tunerPath(ref.tuning.slug), text: t('tunerLink', { tuning: tuningName(locale, ref.tuning) }) } : undefined;
+const notesLine = (ref: Artist['tunings'][number]['ref']) => {
+  const notes = refNotes(ref);
+  return notes.length > 0 ? t('notesFromLow', { notes: notes.join(' ') }) : undefined;
+};
+
+const summary = { text: localized(text.summary.text, locale, where('text.summary')), sources: text.summary.sources };
+
+const tunings = artist.tunings.map((tuning, index) => ({
+  name: refName(locale, tuning.ref),
+  main: index === 0,
+  notes: notesLine(tuning.ref),
+  note: noteText(artist, tuning.note, locale, `tunings[${index}].note`),
+  tuner: tunerLink(tuning.ref),
+  sources: tuning.sources,
+}));
+
+const songGroups = groupSongsByTuning(artist).map((group) => ({
+  heading: count('tuningGroup', group.songs.length, { tuning: refName(locale, group.ref) }),
+  notes: notesLine(group.ref),
+  tuner: tunerLink(group.ref),
+  songs: group.songs.map((song) => ({
+    title: song.title,
+    note: noteText(artist, song.note, locale, `songs[${artist.songs.indexOf(song)}].note`),
+    sources: song.sources,
+  })),
+}));
+
+const strings = artist.strings.map((entry, index) => ({
+  name: stringsName(entry),
+  gauges: entry.range
+    ? t('gaugeRange', { thinnest: formatGauge(entry.gauges[0]), thickest: formatGauge(entry.gauges[1]) })
+    : t('gauges', { gauges: entry.gauges.map(formatGauge).join(' ') }),
+  note: noteText(artist, entry.note, locale, `strings[${index}].note`),
+  sources: entry.sources,
+}));
+
+const setup = text.setup.map((paragraph, index) => ({
+  text: localized(paragraph.text, locale, where(`text.setup[${index}]`)),
+  sources: paragraph.sources,
+}));
+
+const sources = artist.sources.map((source) => ({
+  number: source.number,
+  href: source.url,
+  title: source.title,
+  publisher: source.publisher,
+  language: source.language && t('sourceLanguage', { language: languageName(locale, source.language) }),
+}));
+
+const corrections = around('corrections', 'email');
+---
+<!-- Summary -->
+<section>
+  <p class="text-lg text-white leading-relaxed">{summary.text}<Cite locale={locale} artist={artist} sources={summary.sources} /></p>
+</section>
+
+<!-- Tunings -->
+<section>
+  <h2 class="text-xl font-semibold text-white mb-4">{t('tunings')}</h2>
+  <ul class="space-y-3">
+    {tunings.map((tuning) => (
+      <li class="bg-tuner-card rounded-lg p-4">
+        <div class="flex flex-wrap items-baseline gap-x-3 gap-y-1">
+          <h3 class="font-semibold text-white">
+            {tuning.name}<Cite locale={locale} artist={artist} sources={tuning.sources} />
+          </h3>
+          {tuning.main && (
+            <span class="inline-flex items-center px-2 py-0.5 rounded text-xs bg-primary-500/20 text-primary-400">{t('primaryTuning')}</span>
+          )}
+        </div>
+        {tuning.notes && <p class="mt-1 text-sm text-text-secondary font-mono">{tuning.notes}</p>}
+        {tuning.note && <p class="mt-1 text-sm text-text-secondary">{tuning.note}</p>}
+        {tuning.tuner && (
+          <a href={tuning.tuner.href} class="inline-block mt-2 text-sm text-primary-500 hover:text-primary-400">
+            {tuning.tuner.text} &rarr;
+          </a>
+        )}
+      </li>
+    ))}
+  </ul>
+</section>
+
+<!-- Songs by tuning -->
+{songGroups.length > 0 && (
+  <section>
+    <h2 class="text-xl font-semibold text-white mb-4">{t('songsByTuning')}</h2>
+    <div class="space-y-6">
+      {songGroups.map((group) => (
+        <div class="bg-tuner-card rounded-lg p-5">
+          <div class="mb-3">
+            <h3 class="font-semibold text-white">{group.heading}</h3>
+            {group.notes && <p class="mt-1 text-sm text-text-secondary font-mono">{group.notes}</p>}
+            {group.tuner && (
+              <a href={group.tuner.href} class="inline-block mt-1 text-xs text-primary-500 hover:text-primary-400">
+                {group.tuner.text} &rarr;
+              </a>
+            )}
+          </div>
+          <ul class="space-y-2">
+            {group.songs.map((song) => (
+              <li class="text-text-secondary">
+                <span class="text-white">{song.title}</span><Cite locale={locale} artist={artist} sources={song.sources} />
+                {song.note && <span class="block text-sm">{song.note}</span>}
+              </li>
+            ))}
+          </ul>
+        </div>
+      ))}
+    </div>
+  </section>
+)}
+
+<!-- Strings and setup -->
+{(strings.length > 0 || setup.length > 0) && (
+  <section>
+    <h2 class="text-xl font-semibold text-white mb-4">{t('stringSetup')}</h2>
+    <div class="bg-tuner-card rounded-lg p-5 space-y-4">
+      {strings.length > 0 && (
+        <div>
+          <h3 class="text-sm font-medium text-text-secondary uppercase tracking-wide mb-2">
+            {t('brandAndGauge')}
+          </h3>
+          <ul class="space-y-3">
+            {strings.map((entry) => (
+              <li>
+                <p class="text-white font-medium">{entry.name}<Cite locale={locale} artist={artist} sources={entry.sources} /></p>
+                <p class="text-text-secondary text-sm">{entry.gauges}</p>
+                {entry.note && <p class="text-text-secondary text-sm">{entry.note}</p>}
+              </li>
+            ))}
+          </ul>
+        </div>
+      )}
+      {setup.length > 0 && (
+        <div>
+          <h3 class="text-sm font-medium text-text-secondary uppercase tracking-wide mb-2">
+            {t('gearNotes')}
+          </h3>
+          <div class="space-y-3">
+            {setup.map((paragraph) => (
+              <p class="text-text-secondary text-sm leading-relaxed">{paragraph.text}<Cite locale={locale} artist={artist} sources={paragraph.sources} /></p>
+            ))}
+          </div>
+        </div>
+      )}
+    </div>
+  </section>
+)}
+
+<!-- Sources -->
+<section>
+  <h2 class="text-xl font-semibold text-white mb-4">{t('sources')}</h2>
+  <ol class="space-y-2 list-decimal pl-6 text-sm text-text-secondary">
+    {sources.map((source) => (
+      <li id={`source-${source.number}`} class="break-words">
+        <a href={source.href} target="_blank" rel="noopener noreferrer" class="text-primary-500 hover:text-primary-400">{source.title}</a>, {source.publisher}{source.language && <> {source.language}</>}
+      </li>
+    ))}
+  </ol>
+</section>
+
+<!-- Footer -->
+<footer class="border-t border-tuner-faded/30 pt-6 text-sm text-text-secondary">
+  <p>{t('lastChecked', { date: dateText(locale, artist.checked) })}</p>
+  <p class="mt-1">
+    {corrections.before}<a
+      href={`mailto:${CORRECTIONS_EMAIL}`}
+      class="text-primary-500 hover:text-primary-400 underline underline-offset-2"
+    >{CORRECTIONS_EMAIL}</a>{corrections.after}
+  </p>
+</footer>

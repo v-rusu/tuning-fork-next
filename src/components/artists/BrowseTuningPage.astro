@@ -29,7 +29,7 @@ const browse = pageCopy(locale, 'browse');
 const artistsCopy = pageCopy(locale, 'artists');
 const name = tuningName(locale, tuning);
 
-const artists = getArtistsByTuning(tuning.slug);
+const artists = getArtistsByTuning(tuning);
 const { title, description } = browseTuningMeta(locale, tuning, artists);
 const jsonLd = browseTuningJsonLd(Astro.site, locale, tuning, artists);
 ---

@@ -1,0 +1,90 @@
+{
+  "name": "Adam Jones",
+  "bands": ["Tool"],
+  "genre": "metal",
+  "checked": "2026-01-21",
+  "status": "legacy",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.guitarguitar.co.uk/news/142408/"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.guitarworld.com/lessons/artist-lessons/adam-jones-drop-d-riffs"
+    },
+    {
+      "id": "s3",
+      "url": "https://www.uberproaudio.com/who-plays-what/141-tools-adam-jones-guitar-gear-rig-and-equipment"
+    }
+  ],
+  "tunings": [
+    {
+      "tuning": "dropD",
+      "asWritten": "Drop D"
+    },
+    {
+      "tuning": "dropB",
+      "asWritten": "Drop B"
+    }
+  ],
+  "songs": [
+    {
+      "title": "Schism",
+      "tuning": "dropD",
+      "asWritten": "Drop D"
+    },
+    {
+      "title": "Lateralus",
+      "tuning": "dropD",
+      "asWritten": "Drop D"
+    },
+    {
+      "title": "Sober",
+      "tuning": "dropD",
+      "asWritten": "Drop D"
+    },
+    {
+      "title": "Forty Six & 2",
+      "tuning": "dropD",
+      "asWritten": "Drop D"
+    },
+    {
+      "title": "Stinkfist",
+      "tuning": "dropD",
+      "asWritten": "Drop D"
+    },
+    {
+      "title": "Aenima",
+      "tuning": "dropD",
+      "asWritten": "Drop D"
+    },
+    {
+      "title": "The Pot",
+      "tuning": "dropD",
+      "asWritten": "Drop D"
+    },
+    {
+      "title": "Vicarious",
+      "tuning": "dropD",
+      "asWritten": "Drop D"
+    },
+    {
+      "title": "Fear Inoculum",
+      "tuning": "dropD",
+      "asWritten": "Drop D"
+    },
+    {
+      "title": "7empest",
+      "tuning": "dropB",
+      "asWritten": "Drop B"
+    }
+  ],
+  "strings": [],
+  "legacy": {
+    "bio": "Adam Thomas Jones (born 1965) creates Tool's dense, hypnotic guitar layers. Originally a special effects artist in Hollywood (working on Jurassic Park and other films), Jones brings a visual artist's sensibility to his compositions. Tool's music features complex polyrhythms, odd time signatures, and progressive structures. Jones' playing is restrained compared to typical metal virtuosos - his parts are compositional, serving the song rather than showcasing technique. Tool has sold over 13 million albums in the US alone. Their releases are rare and meticulously crafted, with Fear Inoculum (2019) arriving 13 years after their previous album.",
+    "gearNotes": "Jones plays almost exclusively in Drop D, making it essentially his 'standard' tuning. His .010-.052 strings (Ernie Ball Skinny Top Heavy Bottom) provide flexibility on top and stability on bottom for the dropped sixth string. Recent Tool material ('7empest') uses Drop B, requiring even heavier bottom strings. Jones' Gibson Les Paul Custom and signature models through Diezel and Marshall amplifiers create Tool's thick, sustained tone. His approach emphasizes precision and composition over flash - every note is deliberate. The heavy bottom string maintains clarity in Tool's bass-heavy mix.",
+    "stringBrand": "Ernie Ball Skinny Top Heavy Bottom",
+    "stringGauge": ".010-.052"
+  }
+}

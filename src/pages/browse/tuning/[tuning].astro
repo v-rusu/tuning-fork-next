@@ -1,8 +1,7 @@
 ---
 import type { GetStaticPaths } from 'astro';
 import BrowseTuningPage from '@/components/artists/BrowseTuningPage.astro';
-import { getAllUsedTunings } from '@/lib/data/artists';
-import { getGuitarTuning } from '@/lib/data/tuningMappings';
+import { getAllUsedTunings, getGuitarTuningBySlug } from '@/lib/data/artists';
 
 export const getStaticPaths: GetStaticPaths = () => {
   const tunings = getAllUsedTunings();
@@ -11,7 +10,7 @@ export const getStaticPaths: GetStaticPaths = () => {
 
 const locale = 'en' as const;
 const { tuning: tuningSlug } = Astro.params;
-const tuning = getGuitarTuning(tuningSlug);
+const tuning = getGuitarTuningBySlug(tuningSlug);
 
 if (!tuning) {
   return Astro.redirect('/404');

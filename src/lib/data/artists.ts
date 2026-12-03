@@ -1,246 +1,116 @@
-import artistData from '../../../artists_guitar_data.json';
+/**
+ * The artists: one JSON file per artist in `src/data/artists/<slug>.json`,
+ * loaded and checked at build time (and under Vitest) by `loadArtistFiles` in
+ * `artistValidation.ts`. Any problem in any file fails the build with the file
+ * and the field. The model is described in `artistModel.ts` and agents.md.
+ *
+ * Tunings are exact: an artist's tuning is the id of a guitar tuning of the
+ * site or a tuning described by its notes, never a name matched to the
+ * closest preset. A browse page lists the artists whose `tunings` include its
+ * tuning, and nothing else.
+ */
+import { instruments, type Tuning } from './instruments';
+import { genres } from './genres';
 import { getArtistSlug } from './artistSlugs';
-import { getGenreById, type Genre } from './genres';
-import { mapArtistTuningToSlug, getPrimaryAppTuning, getAllAppTunings } from './tuningMappings';
-import type { Tuning } from './instruments';
+import { compareArtistOrder, LEGACY_ORDER } from './artistOrder';
+import { loadArtistFiles, ArtistDataError } from './artistValidation';
+import { tuningKey, type Artist, type ArtistSong, type TuningRef } from './artistModel';
 
-// Raw data types from JSON
-interface RawSong {
-  song: string;
-  tuning: string;
+export type { Artist, ArtistSong, ArtistTuning, ArtistStrings, ArtistSource, TuningRef } from './artistModel';
+
+const files = import.meta.glob('../../data/artists/*.json', { eager: true, import: 'default' }) as Record<string, unknown>;
+
+/** The guitar tunings of the site: an artist's tuning id must be one of these. */
+export const guitarTunings: Tuning[] = instruments.find((instrument) => instrument.id === 'guitar')!.tunings;
+
+/** A guitar tuning of the site by its slug (`drop-d`), or undefined. */
+export function getGuitarTuningBySlug(slug: string): Tuning | undefined {
+  return guitarTunings.find((tuning) => tuning.slug === slug);
 }
 
-interface RawArtist {
-  name: string;
-  band?: string;
-  primary_tunings: string[];
-  string_brand: string;
-  string_gauge: string;
-  popular_songs: RawSong[];
-  bio: string;
-  gear_notes: string;
-  sources: string[];
-}
-
-interface RawArtistData {
-  classic_rock: RawArtist[];
-  grunge_alt_rock: RawArtist[];
-  metal: RawArtist[];
-  metadata: {
-    generated_date: string;
-    total_artists: number;
-    categories: string[];
-    data_sources: string[];
-    notes: string;
-  };
-}
-
-// Processed types for the app
-export interface Song {
-  title: string;
-  tuning: string;
-  tuningSlug?: string; // Maps to app tuning if available
-}
-
-export interface Artist {
-  id: string;
-  name: string;
-  slug: string;
-  band?: string;
-  genreId: string;
-  genre: Genre;
-  primaryTunings: string[];
-  stringBrand: string;
-  stringGauge: string;
-  songs: Song[];
-  bio: string;
-  gearNotes: string;
-  sources: string[];
-  // Computed fields
-  primaryAppTuning?: Tuning;
-  appTunings: Tuning[];
-}
-
-// Process raw artist data into app format
-function processArtist(raw: RawArtist, genreId: string): Artist {
-  const genre = getGenreById(genreId);
-  if (!genre) {
-    throw new Error(`Genre not found: ${genreId}`);
-  }
-
-  const songs: Song[] = raw.popular_songs.map((s) => ({
-    title: s.song,
-    tuning: s.tuning,
-    tuningSlug: mapArtistTuningToSlug(s.tuning),
-  }));
-
-  return {
-    id: getArtistSlug(raw.name),
-    name: raw.name,
-    slug: getArtistSlug(raw.name),
-    band: raw.band,
-    genreId,
-    genre,
-    primaryTunings: raw.primary_tunings,
-    stringBrand: raw.string_brand,
-    stringGauge: raw.string_gauge,
-    songs,
-    bio: raw.bio,
-    gearNotes: raw.gear_notes,
-    sources: raw.sources,
-    primaryAppTuning: getPrimaryAppTuning(raw.primary_tunings),
-    appTunings: getAllAppTunings(raw.primary_tunings),
-  };
-}
-
-// Load and process all artists
-function loadArtists(): Artist[] {
-  const data = artistData as RawArtistData;
-  const artists: Artist[] = [];
-
-  // Process each genre category
-  for (const rawArtist of data.classic_rock) {
-    artists.push(processArtist(rawArtist, 'classic_rock'));
-  }
-  for (const rawArtist of data.grunge_alt_rock) {
-    artists.push(processArtist(rawArtist, 'grunge_alt_rock'));
-  }
-  for (const rawArtist of data.metal) {
-    artists.push(processArtist(rawArtist, 'metal'));
-  }
-
-  return artists;
-}
-
-// Cached artists array
-let _artists: Artist[] | null = null;
-
-/**
- * Get all artists
- */
-export function getAllArtists(): Artist[] {
-  if (!_artists) {
-    _artists = loadArtists();
-  }
-  return _artists;
-}
-
-/**
- * Get artist by slug
- */
-export function getArtistBySlug(slug: string): Artist | undefined {
-  return getAllArtists().find((a) => a.slug === slug);
-}
-
-/**
- * Get artists by genre
- */
-export function getArtistsByGenre(genreId: string): Artist[] {
-  return getAllArtists().filter((a) => a.genreId === genreId);
-}
-
-/**
- * Get artists by tuning slug
- */
-export function getArtistsByTuning(tuningSlug: string): Artist[] {
-  return getAllArtists().filter((a) =>
-    a.appTunings.some((t) => t.slug === tuningSlug)
+function load(): Artist[] {
+  // Paths as the error messages show them: src/data/artists/<slug>.json
+  const named = Object.fromEntries(
+    Object.entries(files).map(([path, data]) => [path.replace(/^(\.\.\/)+/, 'src/'), data]),
   );
-}
-
-/**
- * Get similar artists based on genre and tuning overlap
- */
-export function getSimilarArtists(artist: Artist, limit: number = 4): Artist[] {
-  const allArtists = getAllArtists();
-
-  // Score each artist based on similarity
-  const scored = allArtists
-    .filter((a) => a.id !== artist.id)
-    .map((a) => {
-      let score = 0;
-
-      // Same genre: +3 points
-      if (a.genreId === artist.genreId) {
-        score += 3;
-      }
-
-      // Shared tunings: +1 point each
-      for (const tuning of a.appTunings) {
-        if (artist.appTunings.some((t) => t.slug === tuning.slug)) {
-          score += 1;
-        }
-      }
-
-      return { artist: a, score };
-    })
-    .filter((s) => s.score > 0)
-    .sort((a, b) => b.score - a.score);
-
-  return scored.slice(0, limit).map((s) => s.artist);
-}
-
-/**
- * Get featured artists (for home page)
- */
-export function getFeaturedArtists(limit: number = 6): Artist[] {
-  const artists = getAllArtists();
-  // Pick diverse selection from each genre
-  const featured: Artist[] = [];
-  const genres = ['classic_rock', 'grunge_alt_rock', 'metal'];
-
-  for (const genre of genres) {
-    const genreArtists = artists.filter((a) => a.genreId === genre);
-    const count = Math.ceil(limit / genres.length);
-    featured.push(...genreArtists.slice(0, count));
+  const artists = loadArtistFiles(named, { guitarTunings, genres, slugOf: getArtistSlug });
+  const missing = LEGACY_ORDER.filter((slug) => !artists.some((artist) => artist.slug === slug));
+  if (missing.length > 0) {
+    throw new ArtistDataError(missing.map((slug) => `src/lib/data/artistOrder.ts: LEGACY_ORDER: "${slug}" has no file src/data/artists/${slug}.json`));
   }
-
-  return featured.slice(0, limit);
+  return artists.sort(compareArtistOrder);
 }
 
-/**
- * Search artists by name or band
- */
-export function searchArtists(query: string): Artist[] {
-  const normalizedQuery = query.toLowerCase().trim();
-  if (!normalizedQuery) return [];
+let cache: Artist[] | null = null;
 
-  return getAllArtists().filter((a) => {
-    const nameMatch = a.name.toLowerCase().includes(normalizedQuery);
-    const bandMatch = a.band?.toLowerCase().includes(normalizedQuery);
-    return nameMatch || bandMatch;
-  });
+/** Every artist, in list order (`artistOrder.ts`). */
+export function getAllArtists(): Artist[] {
+  cache ??= load();
+  return cache;
 }
 
-/**
- * Get all unique tunings used by artists
- */
+export function getArtistBySlug(slug: string): Artist | undefined {
+  return getAllArtists().find((artist) => artist.slug === slug);
+}
+
+export function getArtistsByGenre(genreId: string): Artist[] {
+  return getAllArtists().filter((artist) => artist.genreId === genreId);
+}
+
+/** The artists whose `tunings` include this guitar tuning of the site. */
+export function getArtistsByTuning(tuning: Tuning): Artist[] {
+  return getAllArtists().filter((artist) => artist.siteTunings.some((t) => t.id === tuning.id));
+}
+
+/** Every site tuning some artist lists, each once, in the order the artists list them. */
 export function getAllUsedTunings(): Tuning[] {
-  const tunings = new Map<string, Tuning>();
+  const used = new Map<string, Tuning>();
+  for (const artist of getAllArtists()) for (const tuning of artist.siteTunings) if (!used.has(tuning.id)) used.set(tuning.id, tuning);
+  return [...used.values()];
+}
 
-  for (const artist of getAllArtists()) {
-    for (const tuning of artist.appTunings) {
-      if (!tunings.has(tuning.slug)) {
-        tunings.set(tuning.slug, tuning);
-      }
-    }
-  }
+/** Other artists by similarity: the same genre counts 3, each shared site tuning 1; ties keep list order. */
+export function getSimilarArtists(artist: Artist, limit = 4): Artist[] {
+  return getAllArtists()
+    .filter((other) => other.slug !== artist.slug)
+    .map((other) => ({
+      artist: other,
+      score:
+        (other.genreId === artist.genreId ? 3 : 0) +
+        other.siteTunings.filter((tuning) => artist.siteTunings.some((t) => t.id === tuning.id)).length,
+    }))
+    .filter((entry) => entry.score > 0)
+    .sort((a, b) => b.score - a.score)
+    .slice(0, limit)
+    .map((entry) => entry.artist);
+}
 
-  return Array.from(tunings.values());
+/** The home page's artist cards: the first artists of each genre, in list order. */
+export function getFeaturedArtists(limit = 6): Artist[] {
+  const genreIds = ['classic_rock', 'grunge_alt_rock', 'metal'];
+  const perGenre = Math.ceil(limit / genreIds.length);
+  return genreIds.flatMap((genreId) => getArtistsByGenre(genreId).slice(0, perGenre)).slice(0, limit);
+}
+
+export interface SongGroup {
+  ref: TuningRef;
+  /** The old data's label (legacy artists), which the legacy page shows as the group heading. */
+  asWritten?: string;
+  songs: ArtistSong[];
 }
 
 /**
- * Group songs by tuning for an artist
+ * The songs grouped by tuning, groups in the order of their first song: by the
+ * tuning itself for a sourced artist, by the old label (`asWritten`) for a
+ * legacy one, as the legacy page always grouped them.
  */
-export function groupSongsByTuning(artist: Artist): Map<string, Song[]> {
-  const groups = new Map<string, Song[]>();
-
+export function groupSongsByTuning(artist: Artist): SongGroup[] {
+  const groups = new Map<string, SongGroup>();
   for (const song of artist.songs) {
-    const key = song.tuning;
-    const existing = groups.get(key) || [];
-    existing.push(song);
-    groups.set(key, existing);
+    const key = artist.status === 'legacy' ? `label:${song.asWritten}` : tuningKey(song.ref);
+    const group = groups.get(key) ?? { ref: song.ref, asWritten: song.asWritten, songs: [] };
+    group.songs.push(song);
+    groups.set(key, group);
   }
-
-  return groups;
+  return [...groups.values()];
 }

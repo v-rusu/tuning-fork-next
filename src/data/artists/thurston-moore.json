@@ -1,0 +1,123 @@
+{
+  "name": "Thurston Moore",
+  "bands": ["Sonic Youth"],
+  "genre": "grunge_alt_rock",
+  "checked": "2026-01-21",
+  "status": "legacy",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "http://www.sonicyouth.com/mustang/tab/tuninglist.html"
+    },
+    {
+      "id": "s2",
+      "url": "https://stringjoy.com/sonic-youth-alternate-tunings/"
+    },
+    {
+      "id": "s3",
+      "url": "https://www.guitarworld.com/artists/guitarists/how-and-why-thurston-moore-started-using-alternative-tunings"
+    }
+  ],
+  "tunings": [
+    {
+      "tuning": {
+        "unresolved": "Numerous alternate tunings (30+)"
+      },
+      "asWritten": "Numerous alternate tunings (30+)"
+    },
+    {
+      "tuning": {
+        "label": "F#F#F#F#EB",
+        "notes": ["F#", "F#", "F#", "F#", "E", "B"]
+      },
+      "asWritten": "F#F#F#F#EB"
+    },
+    {
+      "tuning": {
+        "label": "GABDEG",
+        "notes": ["G", "A", "B", "D", "E", "G"]
+      },
+      "asWritten": "GABDEG"
+    },
+    {
+      "tuning": {
+        "label": "DD#A#D#GG",
+        "notes": ["D", "D#", "A#", "D#", "G", "G"]
+      },
+      "asWritten": "DD#A#D#GG"
+    }
+  ],
+  "songs": [
+    {
+      "title": "Teenage Riot",
+      "tuning": {
+        "label": "GABDEG",
+        "notes": ["G", "A", "B", "D", "E", "G"]
+      },
+      "asWritten": "GABDEG"
+    },
+    {
+      "title": "Kool Thing",
+      "tuning": {
+        "label": "F#F#F#F#EB",
+        "notes": ["F#", "F#", "F#", "F#", "E", "B"]
+      },
+      "asWritten": "F#F#F#F#EB"
+    },
+    {
+      "title": "100%",
+      "tuning": {
+        "label": "F#F#F#F#EB",
+        "notes": ["F#", "F#", "F#", "F#", "E", "B"]
+      },
+      "asWritten": "F#F#F#F#EB"
+    },
+    {
+      "title": "Incinerate",
+      "tuning": {
+        "label": "DD#A#D#GG",
+        "notes": ["D", "D#", "A#", "D#", "G", "G"]
+      },
+      "asWritten": "DD#A#D#GG"
+    },
+    {
+      "title": "Bull in the Heather",
+      "tuning": {
+        "label": "GGDDDD",
+        "notes": ["G", "G", "D", "D", "D", "D"]
+      },
+      "asWritten": "GGDDDD"
+    },
+    {
+      "title": "Silver Rocket",
+      "tuning": {
+        "label": "F#F#GGAA",
+        "notes": ["F#", "F#", "G", "G", "A", "A"]
+      },
+      "asWritten": "F#F#GGAA"
+    },
+    {
+      "title": "Schizophrenia",
+      "tuning": {
+        "label": "F#F#F#F#EB",
+        "notes": ["F#", "F#", "F#", "F#", "E", "B"]
+      },
+      "asWritten": "F#F#F#F#EB"
+    },
+    {
+      "title": "Sunday",
+      "tuning": {
+        "label": "CGDGCD",
+        "notes": ["C", "G", "D", "G", "C", "D"]
+      },
+      "asWritten": "CGDGCD"
+    }
+  ],
+  "strings": [],
+  "legacy": {
+    "bio": "Thurston Joseph Moore (born 1958) co-founded Sonic Youth in 1981 with Lee Ranaldo and Kim Gordon, pioneering noise rock and alternative guitar approaches. Sonic Youth's use of altered tunings, prepared guitars (objects inserted between strings), and controlled feedback created a new guitar vocabulary. Moore's approach rejected traditional technique in favor of texture, atmosphere, and noise as musical elements. The band influenced virtually every alternative act that followed. After Sonic Youth's dissolution in 2011, Moore continued solo work and collaborations. His intellectual approach to guitar expanded what the instrument could express.",
+    "gearNotes": "Sonic Youth maintained a fleet of guitars, each permanently in different tunings - retuning between songs was impractical given their extreme variations. Moore often used two identical gauge strings (like two A strings) for the bottom two positions to accommodate his unison tunings. His F#F#F#F#EB tuning became a staple across multiple albums. The band used screwdrivers, drumsticks, and other objects between strings to create prepared guitar sounds. Moore's approach required understanding that traditional scales and patterns don't apply - you must discover new shapes for each tuning. Their Fender Jazzmasters became associated with the Sonic Youth sound.",
+    "stringBrand": "Various (often used two identical strings for 5th and 6th positions)",
+    "stringGauge": "Variable (often used A strings for both low strings)"
+  }
+}

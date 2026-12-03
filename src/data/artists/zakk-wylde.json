@@ -1,0 +1,114 @@
+{
+  "name": "Zakk Wylde",
+  "bands": [],
+  "genre": "metal",
+  "checked": "2026-01-21",
+  "status": "legacy",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://stringjoy.com/zakk-wyldes-guitar-string-gauges/"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.jimdunlop.com/zakk-wylde-string-lab-electric-guitar-strings-10-60/"
+    },
+    {
+      "id": "s3",
+      "url": "https://www.ghsstrings.com/products/10914-zakk-wylde-signature"
+    }
+  ],
+  "tunings": [
+    {
+      "tuning": "halfStepDown",
+      "asWritten": "Eb Standard"
+    },
+    {
+      "tuning": "dropCSharp",
+      "asWritten": "Drop Db"
+    },
+    {
+      "tuning": "fullStepDown",
+      "asWritten": "D Standard"
+    },
+    {
+      "tuning": {
+        "unresolved": "Drop A"
+      },
+      "asWritten": "Drop A"
+    }
+  ],
+  "songs": [
+    {
+      "title": "No More Tears",
+      "tuning": "fullStepDown",
+      "note": {
+        "en": "Ozzy"
+      },
+      "asWritten": "D Standard (Ozzy)"
+    },
+    {
+      "title": "Mama, I'm Coming Home",
+      "tuning": "standard",
+      "note": {
+        "en": "Ozzy"
+      },
+      "asWritten": "E Standard (Ozzy)"
+    },
+    {
+      "title": "Fire It Up",
+      "tuning": "dropCSharp",
+      "note": {
+        "en": "BLS"
+      },
+      "asWritten": "Drop Db (BLS)"
+    },
+    {
+      "title": "Stillborn",
+      "tuning": "dropCSharp",
+      "note": {
+        "en": "BLS"
+      },
+      "asWritten": "Drop Db (BLS)"
+    },
+    {
+      "title": "In This River",
+      "tuning": "standard",
+      "note": {
+        "en": "BLS"
+      },
+      "asWritten": "E Standard (BLS)"
+    },
+    {
+      "title": "Suicide Messiah",
+      "tuning": "dropCSharp",
+      "note": {
+        "en": "BLS"
+      },
+      "asWritten": "Drop Db (BLS)"
+    },
+    {
+      "title": "Miracle Man",
+      "tuning": "halfStepDown",
+      "note": {
+        "en": "Ozzy"
+      },
+      "asWritten": "Eb Standard (Ozzy)"
+    },
+    {
+      "title": "Concrete Jungle",
+      "tuning": "dropCSharp",
+      "note": {
+        "en": "BLS"
+      },
+      "asWritten": "Drop Db (BLS)"
+    }
+  ],
+  "strings": [],
+  "legacy": {
+    "bio": "Jeffery Phillip Wielandt (born 1967), known as Zakk Wylde, became Ozzy Osbourne's guitarist at 19, a position he held for most of three decades. His aggressive style combines pinch harmonics, wide vibrato, and classical-influenced patterns. Black Label Society, his own band, channels Southern rock and metal. Wylde's work ethic and practice routine are legendary - he still practices scales for hours daily. His signature bullseye Gibson Les Paul design became one of metal's most recognizable guitars. Beyond metal, he's a skilled pianist and has explored country music. Wylde remains one of metal's most consistent and influential players.",
+    "gearNotes": "Wylde uses heavy gauge strings (.010-.060 typically) for his down-tuned work, going even heavier (.011-.070) for extreme drop tunings. His signature Dunlop and GHS strings are designed for stability in dropped tunings. The EMG pickups in his signature Les Pauls handle the heavy strings without muddiness. Wylde's picking attack is extremely aggressive, requiring durable strings. His use of the wah pedal (often leaving it in a fixed position for a midrange boost) contributes to his cutting tone. The heavy bottom strings maintain definition even in drop A tuning.",
+    "stringBrand": "Dunlop (String Lab), GHS Boomers (Signature)",
+    "stringGauge": ".010-.060 (heavy), .011-.070 (extra heavy for extreme drop tunings)"
+  }
+}

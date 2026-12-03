@@ -1,0 +1,95 @@
+{
+  "name": "Chris Cornell",
+  "bands": ["Soundgarden"],
+  "genre": "grunge_alt_rock",
+  "checked": "2026-01-21",
+  "status": "legacy",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.guitarworld.com/artists/guitarists/kim-thayil-on-the-time-chris-cornell-tuned-all-his-guitar-strings-to-e"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.premierguitar.com/rig-rundown-soundgardens-kim-thayil-chris-cornell-and-ben-shepherd"
+    },
+    {
+      "id": "s3",
+      "url": "https://www.scribd.com/doc/296053855/Soundgarden-Tunings"
+    }
+  ],
+  "tunings": [
+    {
+      "tuning": "dropD",
+      "asWritten": "Drop D"
+    },
+    {
+      "tuning": {
+        "unresolved": "Various alternate tunings"
+      },
+      "asWritten": "Various alternate tunings"
+    },
+    {
+      "tuning": {
+        "label": "EEEEEE",
+        "notes": ["E", "E", "E", "E", "E", "E"]
+      },
+      "asWritten": "EEEEEE (all strings to E)"
+    }
+  ],
+  "songs": [
+    {
+      "title": "Black Hole Sun",
+      "tuning": "dropD",
+      "asWritten": "Drop D"
+    },
+    {
+      "title": "Outshined",
+      "tuning": "dropD",
+      "asWritten": "Drop D"
+    },
+    {
+      "title": "Spoonman",
+      "tuning": "dropD",
+      "asWritten": "Drop D"
+    },
+    {
+      "title": "Rusty Cage",
+      "tuning": "dropD",
+      "asWritten": "Drop D"
+    },
+    {
+      "title": "Burden in My Hand",
+      "tuning": "dropD",
+      "asWritten": "Drop D"
+    },
+    {
+      "title": "My Wave",
+      "tuning": {
+        "label": "CGCGGE",
+        "notes": ["C", "G", "C", "G", "G", "E"]
+      },
+      "asWritten": "CGCGGE"
+    },
+    {
+      "title": "The Day I Tried to Live",
+      "tuning": "dropD",
+      "asWritten": "Drop D"
+    },
+    {
+      "title": "Pretty Noose",
+      "tuning": {
+        "label": "EEEEEE",
+        "notes": ["E", "E", "E", "E", "E", "E"]
+      },
+      "asWritten": "EEEEEE"
+    }
+  ],
+  "strings": [],
+  "legacy": {
+    "bio": "Christopher John Cornell (1964-2017) was one of rock's greatest vocalists, with a four-octave range that could shift from tender whisper to primal scream. As Soundgarden's frontman and rhythm guitarist, he helped pioneer grunge. The band's experimentation with odd time signatures and alternate tunings set them apart from peers. Cornell later fronted Audioslave, combining his vocals with RATM's musicians. His solo career and Temple of the Dog collaboration (with Pearl Jam members) expanded his legacy. Cornell's suicide in 2017 shocked the music world. His voice remains instantly recognizable and irreplaceable.",
+    "gearNotes": "Cornell used numerous alternate tunings, most famously tuning all six strings to E for 'Pretty Noose' (reportedly after a joke from Pearl Jam's Jeff Ament). Soundgarden's catalog requires multiple guitars in different tunings. Cornell's rhythm playing supported Kim Thayil's lead work while he focused on vocals. The band's dark, heavy sound came partly from dropped tunings combined with unusual chord voicings. Cornell's acoustic work showcased his songwriting outside the heavy context. His live performances required careful guitar organization to handle the variety of tunings.",
+    "stringBrand": "GHS",
+    "stringGauge": ".009-.046 (varied by tuning)"
+  }
+}

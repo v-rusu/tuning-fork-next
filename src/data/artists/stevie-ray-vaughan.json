@@ -1,0 +1,76 @@
+{
+  "name": "Stevie Ray Vaughan",
+  "bands": [],
+  "genre": "classic_rock",
+  "checked": "2026-01-21",
+  "status": "legacy",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://stringjoy.com/stevie-ray-vaughans-guitar-string-gauges-3/"
+    },
+    {
+      "id": "s2",
+      "url": "https://srvarchive.com/guitar-strings"
+    },
+    {
+      "id": "s3",
+      "url": "https://www.guitarguitar.co.uk/news/142212/"
+    }
+  ],
+  "tunings": [
+    {
+      "tuning": "halfStepDown",
+      "asWritten": "Eb Standard (Half-step down)"
+    }
+  ],
+  "songs": [
+    {
+      "title": "Pride and Joy",
+      "tuning": "halfStepDown",
+      "asWritten": "Eb Standard"
+    },
+    {
+      "title": "Texas Flood",
+      "tuning": "halfStepDown",
+      "asWritten": "Eb Standard"
+    },
+    {
+      "title": "Couldn't Stand the Weather",
+      "tuning": "halfStepDown",
+      "asWritten": "Eb Standard"
+    },
+    {
+      "title": "Cold Shot",
+      "tuning": "halfStepDown",
+      "asWritten": "Eb Standard"
+    },
+    {
+      "title": "The Sky Is Crying",
+      "tuning": "halfStepDown",
+      "asWritten": "Eb Standard"
+    },
+    {
+      "title": "Scuttle Buttin'",
+      "tuning": "halfStepDown",
+      "asWritten": "Eb Standard"
+    },
+    {
+      "title": "Mary Had a Little Lamb",
+      "tuning": "halfStepDown",
+      "asWritten": "Eb Standard"
+    },
+    {
+      "title": "Rude Mood",
+      "tuning": "halfStepDown",
+      "asWritten": "Eb Standard"
+    }
+  ],
+  "strings": [],
+  "legacy": {
+    "bio": "Stevie Ray Vaughan (1954-1990) brought blues back to mainstream rock in the 1980s with his virtuosic playing and passionate performances. His debut album Texas Flood (1983) announced an extraordinary talent who combined the influence of Albert King, Jimi Hendrix, and Buddy Guy into something uniquely powerful. SRV's tone was famously thick and aggressive, achieved through his unusually heavy strings and fierce attack. He battled addiction and emerged clean in 1988, only to die in a helicopter crash in 1990 at age 35. His influence on blues guitar remains immeasurable.",
+    "gearNotes": "SRV's use of .013 gauge strings (sometimes going to .012-.062) is legendary - these heavy gauges combined with Eb tuning gave his tone unmatched thickness and sustain. The lighter tension from tuning down balanced the heavy gauges somewhat, but playing SRV's setup still requires significant hand strength. His strings were wound by GHS to his specifications. When his fingers got sore, he'd temporarily drop to .011 gauges. His Stratocasters had higher action than typical, and he used the tremolo bar extensively. Super Glue on his fingertips became necessary during long performances.",
+    "stringBrand": "GHS Nickel Rockers",
+    "stringGauge": ".013, .015, .019p, .028, .038, .058 (Custom heavy gauge)"
+  }
+}

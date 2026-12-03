@@ -345,6 +345,12 @@
       ],
       "noPreset": [
         "Chez {name}, accordage principal : {tuning}. Cordes : {gauge}. Les morceaux classés par accordage."
+      ],
+      "presetNoStrings": [
+        "Chez {name}, accordage principal : {tuning}. Les morceaux classés par accordage, chacun avec sa source, et un accordeur déjà réglé."
+      ],
+      "noPresetNoStrings": [
+        "Chez {name}, accordage principal : {tuning}. Les morceaux classés par accordage, chacun avec sa source."
       ]
     },
     "artistHeading": "{name} : accordage, cordes et setup guitare",
@@ -418,7 +424,14 @@
     "tunerHeading": "Accordage principal : {tuning}",
     "openTuner": "Ouvrir l'accordeur",
     "otherTunings": "Autres accordages",
-    "similarArtists": "Guitaristes similaires"
+    "similarArtists": "Guitaristes similaires",
+    "tunings": "Accordages",
+    "notesFromLow": "Du grave à l'aigu : {notes}",
+    "lastChecked": "Dernière vérification : {date}",
+    "sourceLanguage": "(en {language})",
+    "sourceRef": "Source {number}",
+    "gauges": "Tirants, du plus fin au plus gros : {gauges}",
+    "gaugeRange": "Tirants : de {thinnest} à {thickest} (la source ne donne que ces deux-là)"
   },
   "tools": {
     "title": "Accordeur, diapason et accords",

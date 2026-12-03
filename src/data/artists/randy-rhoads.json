@@ -1,0 +1,79 @@
+{
+  "name": "Randy Rhoads",
+  "bands": [],
+  "genre": "metal",
+  "checked": "2026-01-21",
+  "status": "legacy",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.jeffperrinmusic.com/blog/string-gauges-of-50-legendary-guitar-players/"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.guitarguitar.co.uk/news/142212/"
+    },
+    {
+      "id": "s3",
+      "url": "https://equipboard.com/pros/randy-rhoads"
+    }
+  ],
+  "tunings": [
+    {
+      "tuning": "standard",
+      "asWritten": "E Standard"
+    }
+  ],
+  "songs": [
+    {
+      "title": "Crazy Train",
+      "tuning": "standard",
+      "asWritten": "E Standard"
+    },
+    {
+      "title": "Mr. Crowley",
+      "tuning": "standard",
+      "asWritten": "E Standard"
+    },
+    {
+      "title": "Dee",
+      "tuning": "standard",
+      "note": {
+        "en": "Classical"
+      },
+      "asWritten": "E Standard (Classical)"
+    },
+    {
+      "title": "Flying High Again",
+      "tuning": "standard",
+      "asWritten": "E Standard"
+    },
+    {
+      "title": "Over the Mountain",
+      "tuning": "standard",
+      "asWritten": "E Standard"
+    },
+    {
+      "title": "Revelation (Mother Earth)",
+      "tuning": "standard",
+      "asWritten": "E Standard"
+    },
+    {
+      "title": "S.A.T.O.",
+      "tuning": "standard",
+      "asWritten": "E Standard"
+    },
+    {
+      "title": "Diary of a Madman",
+      "tuning": "standard",
+      "asWritten": "E Standard"
+    }
+  ],
+  "strings": [],
+  "legacy": {
+    "bio": "Randall William Rhoads (1956-1982) merged classical music with heavy metal in ways that permanently changed guitar. Joining Ozzy Osbourne's solo band at 23, he recorded two landmark albums before dying in a plane crash at 25. Rhoads was classically trained and continued taking lessons throughout his career, incorporating baroque and classical concepts into metal. His harmonic approach, technical precision, and compositional sophistication elevated metal guitar beyond blues-based pentatonics. The brief glimpse of his potential makes his loss even more poignant. He influenced the neoclassical metal movement that followed.",
+    "gearNotes": "Rhoads used standard E tuning exclusively - his heavy sound came from technique and amplification, not detuning. He played Jackson guitars (the Randy Rhoads model was one of the first signature guitars) through Marshall amplifiers. His string gauges were moderate (.009-.042 or .010-.046), prioritizing playability for his classical-influenced runs. Rhoads' precise technique required consistent string tension and action. His vibrato was wide and controlled, influenced by classical violin technique. The white Jackson V and offset V designs became iconic in metal. He practiced relentlessly, even during tours.",
+    "stringBrand": "Various (no signature set - died before string endorsements were common)",
+    "stringGauge": ".009-.042 or .010-.046"
+  }
+}

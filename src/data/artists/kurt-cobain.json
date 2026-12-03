@@ -1,0 +1,96 @@
+{
+  "name": "Kurt Cobain",
+  "bands": ["Nirvana"],
+  "genre": "grunge_alt_rock",
+  "checked": "2026-01-21",
+  "status": "legacy",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.uberproaudio.com/who-plays-what/76-nirvana-kurt-cobain-guitar-gear-rig-and-equipment"
+    },
+    {
+      "id": "s2",
+      "url": "https://mixdownmag.com.au/features/rig-rundown-kurt-cobain/"
+    },
+    {
+      "id": "s3",
+      "url": "https://www.groundguitar.com/kurt-cobain-gear/"
+    }
+  ],
+  "tunings": [
+    {
+      "tuning": "standard",
+      "asWritten": "E Standard"
+    },
+    {
+      "tuning": "halfStepDown",
+      "asWritten": "Eb Standard"
+    },
+    {
+      "tuning": "dropD",
+      "asWritten": "Drop D"
+    },
+    {
+      "tuning": "dropCSharp",
+      "asWritten": "Drop Db"
+    }
+  ],
+  "songs": [
+    {
+      "title": "Smells Like Teen Spirit",
+      "tuning": "standard",
+      "asWritten": "E Standard"
+    },
+    {
+      "title": "Come as You Are",
+      "tuning": "standard",
+      "note": {
+        "en": "with chorus effect"
+      },
+      "asWritten": "E Standard (with chorus effect)"
+    },
+    {
+      "title": "Lithium",
+      "tuning": "standard",
+      "asWritten": "E Standard"
+    },
+    {
+      "title": "In Bloom",
+      "tuning": "standard",
+      "asWritten": "E Standard"
+    },
+    {
+      "title": "Heart-Shaped Box",
+      "tuning": "dropCSharp",
+      "asWritten": "Drop Db"
+    },
+    {
+      "title": "All Apologies",
+      "tuning": "dropD",
+      "asWritten": "Drop D"
+    },
+    {
+      "title": "About a Girl",
+      "tuning": "standard",
+      "asWritten": "E Standard"
+    },
+    {
+      "title": "Polly",
+      "tuning": "dropD",
+      "asWritten": "Drop D"
+    },
+    {
+      "title": "Drain You",
+      "tuning": "standard",
+      "asWritten": "E Standard"
+    }
+  ],
+  "strings": [],
+  "legacy": {
+    "bio": "Kurt Donald Cobain (1967-1994) was the reluctant voice of Generation X, channeling punk attitude through melodic sensibilities that created grunge. His songwriting combined pop hooks with abrasive distortion, screamed vocals with whispered verses. Cobain's lyrics addressed alienation, social issues, and personal demons with raw honesty. Nirvana's Nevermind (1991) sold over 30 million copies and ended hair metal's commercial dominance. His death by suicide at 27 left an artistic legacy still influential today. Cobain proved that punk values and mainstream success weren't mutually exclusive.",
+    "gearNotes": "Cobain preferred light-top, heavy-bottom strings (.010-.052) for the flexibility to play both clean arpeggios and heavy power chords. He used various Fender guitars (Jaguars, Mustangs, Jag-Stangs) with their shorter scale lengths and floating tremolos. His approach was deliberately anti-virtuoso - he valued emotion over technique. Cobain's use of the Boss DS-1 and DS-2 distortion pedals, Small Clone chorus, and cheap Fender amps defined grunge guitar tone. His aggressive strumming often broke strings, and his guitars were notoriously beaten up.",
+    "stringBrand": "Dean Markley",
+    "stringGauge": ".010-.052 (Light top, heavy bottom)"
+  }
+}

@@ -5,60 +5,65 @@
  * `src/pages/[locale]/artists/[artist].astro` (es, de, fr), which only set
  * `locale` and find the artist.
  *
+ * Two layouts, by the artist's `status` (`src/lib/data/artistModel.ts`):
+ * - `sourced`: the summary, the tunings, the songs grouped by tuning, the
+ *   strings and the setup notes, every statement citing its numbers in the
+ *   Sources list (`SourcedArtistMain.astro`). Texts in the page's language.
+ * - `legacy`: the page as it was before the model, from the old English data
+ *   (`LegacyArtistMain.astro`), with exact tuner links.
+ *
  * Chrome: `artists` namespace (`./copy.ts`). App tuning and genre names:
- * `src/lib/i18n/names.ts`. Artist data (English for now): `./artistText.ts`,
- * the one place a translation of it would go. Title, description and `<h1>`:
- * `src/lib/seo/meta.ts`.
+ * `src/lib/i18n/names.ts`. Artist data as text: `./artistText.ts`. Title,
+ * description and `<h1>`: `src/lib/seo/meta.ts`.
  */
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import { getLocalizedPath, type Locale } from '@/i18n/utils';
-import { getSimilarArtists, groupSongsByTuning, type Artist } from '@/lib/data/artists';
-import { getGuitarTuning } from '@/lib/data/tuningMappings';
+import { getSimilarArtists, type Artist } from '@/lib/data/artists';
 import { artistHeading, artistMeta } from '@/lib/seo/meta';
 import { artistJsonLd } from '@/lib/seo/structured-data';
-import { genreName, tuningName } from '@/lib/i18n/names';
-import { artistText, dataMonth } from './artistText';
+import { tuningName } from '@/lib/i18n/names';
+import { bandsText, mainTuningName } from './artistText';
 import { pageCopy } from './copy';
+import Cite from './Cite.astro';
+import LegacyArtistMain from './LegacyArtistMain.astro';
+import SourcedArtistMain from './SourcedArtistMain.astro';
 
 interface Props {
   locale: Locale;
   artist: Artist;
 }
 
-/** The address for corrections; it is also on the privacy and terms pages. */
-const CORRECTIONS_EMAIL = 'vtsoftware@vladr.com';
-
 const { locale, artist } = Astro.props;
-const { t, count, around } = pageCopy(locale, 'artists');
-const data = artistText(locale, artist);
+const { t } = pageCopy(locale, 'artists');
+const sourced = artist.status === 'sourced';
+const band = bandsText(artist);
 const tunerPath = (slug: string) => getLocalizedPath(`/tools/tuner/guitar/${slug}`, locale);
 
 const similarArtists = getSimilarArtists(artist, 5).map((similar) => ({
   artist: similar,
-  data: artistText(locale, similar),
+  band: bandsText(similar),
+  tuning: mainTuningName(locale, similar),
 }));
 
-/** The songs grouped under the artist's own tuning label, with the app tuning the label maps to, if any. */
-const tuningGroups = Array.from(groupSongsByTuning(artist).entries()).map(([label, songs]) => {
-  const slug = songs[0]?.tuningSlug;
-  const appTuning = slug ? getGuitarTuning(slug) : undefined;
-  if (slug && !appTuning) throw new Error(`artist pages: "${label}" maps to "${slug}", which is not a guitar tuning`);
-  return {
-    heading: count('tuningGroup', songs.length, { tuning: data.tuningLabel(label) }),
-    songs,
-    tuner: appTuning && { href: tunerPath(appTuning.slug), text: t('tunerLink', { tuning: tuningName(locale, appTuning) }) },
-  };
-});
-
-/** The artist's other app tunings, each a link to the tuner (the main one is the button). */
-const otherTunings =
-  artist.appTunings.length > 1
-    ? artist.appTunings
-        .filter((tuning) => tuning.slug !== artist.primaryAppTuning?.slug)
-        .map((tuning) => ({ href: tunerPath(tuning.slug), name: tuningName(locale, tuning) }))
-    : [];
-
-const corrections = around('corrections', 'email');
+/**
+ * The tuner box of the sidebar, shown when the main tuning (the first of
+ * `tunings`) is a site tuning, as before the model: its name, its notes and the
+ * button to its tuner. A legacy page also lists the artist's other site tunings
+ * there, as links to the tuner; a sourced page cites the main tuning's sources
+ * instead (its tunings section lists and links the rest).
+ */
+const main = artist.mainTuning;
+const mainSite = main.ref.kind === 'site' ? main.ref.tuning : undefined;
+const tunerBox = mainSite && {
+  heading: t('tunerHeading', { tuning: tuningName(locale, mainSite) }),
+  notes: mainSite.strings.map((string) => ({ note: string.note, octave: String(string.octave) })),
+  href: tunerPath(mainSite.slug),
+  others: sourced
+    ? []
+    : artist.siteTunings
+        .filter((tuning) => tuning.id !== mainSite.id)
+        .map((tuning) => ({ href: tunerPath(tuning.slug), name: tuningName(locale, tuning) })),
+};
 
 const { title, description } = artistMeta(locale, artist);
 const jsonLd = artistJsonLd(Astro.site, locale, artist);
@@ -78,143 +83,29 @@ const jsonLd = artistJsonLd(Astro.site, locale, artist);
       <h1 class="text-3xl sm:text-4xl font-bold text-white">
         {artistHeading(locale, artist)}
       </h1>
-      {data.band && (
-        <p class="text-xl text-text-secondary mt-1">{data.band}</p>
+      {band && (
+        <p class="text-xl text-text-secondary mt-1">{band}</p>
       )}
     </header>
 
     <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
       <!-- Main content -->
       <div class="lg:col-span-2 space-y-10">
-        <!-- Quick Facts -->
-        <section class="bg-tuner-card rounded-lg p-6">
-          <h2 class="text-lg font-semibold text-white mb-4">{t('quickFacts')}</h2>
-          <dl class="grid grid-cols-2 gap-4">
-            <div>
-              <dt class="text-xs text-text-secondary uppercase tracking-wide">{t('primaryTuning')}</dt>
-              <dd class="text-white font-medium mt-1">
-                {data.mainTuning}
-              </dd>
-            </div>
-            <div>
-              <dt class="text-xs text-text-secondary uppercase tracking-wide">{t('stringGauge')}</dt>
-              <dd class="text-white font-medium mt-1 text-sm">{data.stringGauge}</dd>
-            </div>
-            <div>
-              <dt class="text-xs text-text-secondary uppercase tracking-wide">{t('stringBrand')}</dt>
-              <dd class="text-white font-medium mt-1 text-sm">{data.stringBrand}</dd>
-            </div>
-            <div>
-              <dt class="text-xs text-text-secondary uppercase tracking-wide">{t('genre')}</dt>
-              <dd class="text-white font-medium mt-1">{genreName(locale, artist.genre)}</dd>
-            </div>
-          </dl>
-        </section>
-
-        <!-- About the artist -->
-        <section>
-          <h2 class="text-xl font-semibold text-white mb-4">
-            {t('about', { name: artist.name })}
-          </h2>
-          <p class="text-text-secondary leading-relaxed">{data.bio}</p>
-        </section>
-
-        <!-- Songs by tuning -->
-        <section>
-          <h2 class="text-xl font-semibold text-white mb-4">{t('songsByTuning')}</h2>
-          <div class="space-y-6">
-            {tuningGroups.map((group) => (
-              <div class="bg-tuner-card rounded-lg p-5">
-                <div class="flex items-center justify-between mb-3">
-                  <h3 class="font-semibold text-white">
-                    {group.heading}
-                  </h3>
-                </div>
-                <ul class="space-y-2">
-                  {group.songs.map((song) => (
-                    <li class="flex items-center justify-between">
-                      <span class="text-text-secondary">{data.songTitle(song)}</span>
-                      {group.tuner && (
-                        <a
-                          href={group.tuner.href}
-                          class="text-xs text-primary-500 hover:text-primary-400"
-                        >
-                          {group.tuner.text} &rarr;
-                        </a>
-                      )}
-                    </li>
-                  ))}
-                </ul>
-              </div>
-            ))}
-          </div>
-        </section>
-
-        <!-- Strings and setup -->
-        <section>
-          <h2 class="text-xl font-semibold text-white mb-4">{t('stringSetup')}</h2>
-          <div class="bg-tuner-card rounded-lg p-5 space-y-4">
-            <div>
-              <h3 class="text-sm font-medium text-text-secondary uppercase tracking-wide mb-2">
-                {t('brandAndGauge')}
-              </h3>
-              <p class="text-white font-medium">{data.stringBrand}</p>
-              <p class="text-text-secondary text-sm">{data.stringGauge}</p>
-            </div>
-            <div>
-              <h3 class="text-sm font-medium text-text-secondary uppercase tracking-wide mb-2">
-                {t('gearNotes')}
-              </h3>
-              <p class="text-text-secondary text-sm leading-relaxed">{data.gearNotes}</p>
-            </div>
-          </div>
-        </section>
-
-        <!-- Sources -->
-        {data.sources.length > 0 && (
-          <section>
-            <h2 class="text-xl font-semibold text-white mb-4">{t('sources')}</h2>
-            <ul class="space-y-2">
-              {data.sources.map((source) => (
-                <li>
-                  <a
-                    href={source.href}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    class="text-sm text-primary-500 hover:text-primary-400"
-                  >
-                    {source.label}
-                  </a>
-                </li>
-              ))}
-            </ul>
-          </section>
-        )}
-
-        <!-- Footer -->
-        <footer class="border-t border-tuner-faded/30 pt-6 text-sm text-text-secondary">
-          <p>{t('lastUpdated', { date: dataMonth(locale) })}</p>
-          <p class="mt-1">
-            {corrections.before}<a
-              href={`mailto:${CORRECTIONS_EMAIL}`}
-              class="text-primary-500 hover:text-primary-400 underline underline-offset-2"
-            >{CORRECTIONS_EMAIL}</a>{corrections.after}
-          </p>
-        </footer>
+        {sourced ? <SourcedArtistMain locale={locale} artist={artist} /> : <LegacyArtistMain locale={locale} artist={artist} />}
       </div>
 
       <!-- Sidebar -->
       <aside class="space-y-6">
         <!-- Main tuning in the tuner -->
-        {artist.primaryAppTuning && (
+        {tunerBox && (
           <section class="bg-tuner-card rounded-lg p-5">
             <h2 class="text-lg font-semibold text-white mb-4">
-              {t('tunerHeading', { tuning: tuningName(locale, artist.primaryAppTuning) })}
+              {tunerBox.heading}{sourced && <Cite locale={locale} artist={artist} sources={main.sources} />}
             </h2>
 
             <!-- Tuning display -->
             <div class="flex justify-center gap-2 mb-4">
-              {artist.primaryAppTuning.strings.map((string) => (
+              {tunerBox.notes.map((string) => (
                 <div class="text-center">
                   <div class="w-9 h-9 rounded-full bg-tuner-faded flex items-center justify-center">
                     <span class="text-white font-mono text-sm">
@@ -227,18 +118,18 @@ const jsonLd = artistJsonLd(Astro.site, locale, artist);
             </div>
 
             <a
-              href={tunerPath(artist.primaryAppTuning.slug)}
+              href={tunerBox.href}
               class="block w-full py-3 px-4 border-2 border-accent text-accent hover:bg-accent hover:text-black text-center rounded-lg font-medium transition-colors"
             >
               {t('openTuner')}
             </a>
 
             <!-- The artist's other tunings, each a link to the tuner -->
-            {otherTunings.length > 0 && (
+            {tunerBox.others.length > 0 && (
               <div class="mt-4">
                 <p class="text-xs text-text-secondary uppercase tracking-wide mb-2">{t('otherTunings')}</p>
                 <ul class="flex flex-wrap gap-2">
-                  {otherTunings.map((tuning) => (
+                  {tunerBox.others.map((tuning) => (
                     <li>
                       <a
                         href={tuning.href}
@@ -259,17 +150,17 @@ const jsonLd = artistJsonLd(Astro.site, locale, artist);
           <section>
             <h2 class="text-lg font-semibold text-white mb-4">{t('similarArtists')}</h2>
             <div class="space-y-2">
-              {similarArtists.map(({ artist: similar, data: similarData }) => (
+              {similarArtists.map((similar) => (
                 <a
-                  href={getLocalizedPath(`/artists/${similar.slug}`, locale)}
+                  href={getLocalizedPath(`/artists/${similar.artist.slug}`, locale)}
                   class="block bg-tuner-card rounded-lg p-3 hover:bg-tuner-faded transition-colors"
                 >
-                  <h3 class="font-medium text-white text-sm">{similar.name}</h3>
-                  {similarData.band && (
-                    <p class="text-xs text-text-secondary mt-0.5">{similarData.band}</p>
+                  <h3 class="font-medium text-white text-sm">{similar.artist.name}</h3>
+                  {similar.band && (
+                    <p class="text-xs text-text-secondary mt-0.5">{similar.band}</p>
                   )}
                   <p class="text-xs text-primary-500 mt-1">
-                    {similarData.mainTuning}
+                    {similar.tuning}
                   </p>
                 </a>
               ))}

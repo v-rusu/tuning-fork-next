@@ -1,0 +1,76 @@
+{
+  "name": "Carlos Santana",
+  "bands": [],
+  "genre": "classic_rock",
+  "checked": "2026-01-21",
+  "status": "legacy",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.groundguitar.com/carlos-santana-guitars-and-gear/"
+    },
+    {
+      "id": "s2",
+      "url": "https://lordofthestrings.com/en/brands/ghs"
+    },
+    {
+      "id": "s3",
+      "url": "https://www.stringsandbeyond.com/ghsstrings.html"
+    }
+  ],
+  "tunings": [
+    {
+      "tuning": "standard",
+      "asWritten": "E Standard"
+    }
+  ],
+  "songs": [
+    {
+      "title": "Black Magic Woman",
+      "tuning": "standard",
+      "asWritten": "E Standard"
+    },
+    {
+      "title": "Oye Como Va",
+      "tuning": "standard",
+      "asWritten": "E Standard"
+    },
+    {
+      "title": "Smooth",
+      "tuning": "standard",
+      "asWritten": "E Standard"
+    },
+    {
+      "title": "Europa",
+      "tuning": "standard",
+      "asWritten": "E Standard"
+    },
+    {
+      "title": "Samba Pa Ti",
+      "tuning": "standard",
+      "asWritten": "E Standard"
+    },
+    {
+      "title": "Evil Ways",
+      "tuning": "standard",
+      "asWritten": "E Standard"
+    },
+    {
+      "title": "Maria Maria",
+      "tuning": "standard",
+      "asWritten": "E Standard"
+    },
+    {
+      "title": "Soul Sacrifice",
+      "tuning": "standard",
+      "asWritten": "E Standard"
+    }
+  ],
+  "strings": [],
+  "legacy": {
+    "bio": "Carlos Augusto Santana (born 1947) fused rock, Latin, blues, and jazz into a distinctive sound that has spanned six decades. His breakthrough at Woodstock 1969 with 'Soul Sacrifice' introduced his sustained, singing tone to millions. The Santana band's rhythmic complexity - combining timbales, congas, and Hammond organ with rock guitar - created an entirely new genre. After commercial decline in the late '70s and '80s, Santana's 1999 comeback album Supernatural won nine Grammy Awards and sold over 30 million copies. He's one of the best-selling artists of all time.",
+    "gearNotes": "Santana's signature 'Big Core' strings use an unusual gauge progression designed by his tech Rene Martinez. The thicker core wire produces more fundamental tone with less overtones, contributing to his smooth, violin-like sustain. His PRS guitars feature a shorter 24.5\" scale length (compared to Fender's 25.5\"), which combined with his string choice creates his characteristic easy playability and warm tone. Santana's Mesa Boogie amplifiers were essentially developed in collaboration with him - the company's first amps were built specifically for his needs.",
+    "stringBrand": "GHS Nickel Rockers (Big Core series)",
+    "stringGauge": ".0095, .0115, .016, .025, .033, .043 (Custom 'Big Core' gauges)"
+  }
+}
