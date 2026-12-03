@@ -1,0 +1,23 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import MetronomePage from '@/components/metronome/MetronomePage.astro';
+import type { GetStaticPaths } from 'astro';
+import type { Locale } from '@/i18n/utils';
+import { metronomeMeta } from '@/lib/seo/metronome';
+
+export const getStaticPaths: GetStaticPaths = () => {
+  return [
+    { params: { locale: 'es' } },
+    { params: { locale: 'de' } },
+    { params: { locale: 'fr' } },
+  ];
+};
+
+const locale = Astro.params.locale as Locale;
+// Hidden until a later change publishes it: noindex, left out of the sitemap
+// (astro.config.mjs) and linked from no other page.
+const { title, description } = metronomeMeta(locale);
+---
+<BaseLayout title={title} description={description} locale={locale} noindex>
+  <MetronomePage locale={locale} />
+</BaseLayout>
