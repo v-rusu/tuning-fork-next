@@ -1,8 +1,10 @@
 ---
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import type { GetStaticPaths } from 'astro';
-import { type Locale, getMessages } from '@/i18n/utils';
+import { type Locale, getClientMessages } from '@/i18n/utils';
 import { TuningForkPageIsland } from '@/components/pages/TuningForkPageIsland';
+import { tuningForkHubMeta } from '@/lib/seo/meta';
+import { tuningForkHubJsonLd } from '@/lib/seo/structured-data';
 
 export const getStaticPaths: GetStaticPaths = () => {
   return [
@@ -13,8 +15,10 @@ export const getStaticPaths: GetStaticPaths = () => {
 };
 
 const locale = Astro.params.locale as Locale;
-const messages = getMessages(locale);
+const messages = getClientMessages(locale);
+const { title, description } = tuningForkHubMeta(locale);
+const jsonLd = tuningForkHubJsonLd(Astro.site, locale);
 ---
-<BaseLayout title="Online Tuning Fork - A440Hz | TuningFork" locale={locale}>
+<BaseLayout title={title} description={description} locale={locale} jsonLd={jsonLd}>
   <TuningForkPageIsland client:load locale={locale} messages={messages} />
 </BaseLayout>

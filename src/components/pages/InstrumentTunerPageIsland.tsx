@@ -1,4 +1,4 @@
-import { useState, useCallback, useEffect } from 'react';
+import { useState, useCallback, Fragment } from 'react';
 import { useTuner } from '@/hooks/useTuner';
 import { TunerDisplay } from '@/components/tuner/TunerDisplay';
 import { StringIndicator } from '@/components/tuner/StringIndicator';
@@ -31,7 +31,11 @@ export function InstrumentTunerPageIsland({ instrumentSlug, locale, messages }: 
     return value;
   };
 
-  const [selectedTuning, setSelectedTuning] = useState<Tuning | null>(null);
+  // Initialised synchronously (not in an effect) so the server render already
+  // shows the default tuning, and the first client render matches it.
+  const [selectedTuning, setSelectedTuning] = useState<Tuning | null>(
+    instrument ? getDefaultTuning(instrument) : null
+  );
 
   const {
     isListening,
@@ -42,24 +46,12 @@ export function InstrumentTunerPageIsland({ instrumentSlug, locale, messages }: 
     stopListening,
   } = useTuner();
 
-  useEffect(() => {
-    if (instrument && !selectedTuning) {
-      setSelectedTuning(getDefaultTuning(instrument));
-    }
-  }, [instrument, selectedTuning]);
-
   const handleTuningChange = useCallback((tuning: Tuning) => {
     setSelectedTuning(tuning);
   }, []);
 
   if (!instrument || !selectedTuning) {
-    return (
-      <div className="container mx-auto px-4 py-8">
-        <div className="max-w-lg mx-auto flex justify-center">
-          <div className="animate-pulse text-text-secondary">Loading...</div>
-        </div>
-      </div>
-    );
+    return <div className="container mx-auto px-4 py-8 text-center text-text-secondary">Not found</div>;
   }
 
   const instrumentName = messages.instruments?.[instrument.id] || instrument.name;
@@ -137,7 +129,18 @@ export function InstrumentTunerPageIsland({ instrumentSlug, locale, messages }: 
             {t('tuner', 'aboutTuningDesc', { instrument: instrumentName.toLowerCase() })}
           </p>
           <p>
-            {t('tuner', 'availableTunings')}: {instrument.tunings.map((tuning) => messages.tunings?.[tuning.id] || tuning.name).join(', ')}
+            {t('tuner', 'availableTunings')}:{' '}
+            {instrument.tunings.map((tuning, index) => (
+              <Fragment key={tuning.id}>
+                {index > 0 && ', '}
+                <a
+                  href={getLocalizedPath(`/tools/tuner/${instrument.slug}/${tuning.slug}`, locale)}
+                  className="underline hover:text-white"
+                >
+                  {messages.tunings?.[tuning.id] || tuning.name}
+                </a>
+              </Fragment>
+            ))}
           </p>
         </div>
       </div>

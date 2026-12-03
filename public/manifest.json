@@ -25,12 +25,5 @@
       "purpose": "maskable"
     }
   ],
-  "categories": ["music", "utilities", "education"],
-  "screenshots": [
-    {
-      "src": "/screenshots/tuner.png",
-      "sizes": "1080x1920",
-      "type": "image/png"
-    }
-  ]
+  "categories": ["music", "utilities", "education"]
 }

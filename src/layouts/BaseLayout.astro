@@ -8,6 +8,7 @@ import { Header } from '@/components/layout/Header';
 import { Footer } from '@/components/layout/Footer';
 import { getMessages, locales, type Locale } from '@/i18n/utils';
 import { getAlternateLinks, ogLocales, type AlternateLink } from '@/lib/seo/alternates';
+import { serializeJsonLd, type JsonLdNode } from '@/lib/seo/structured-data';
 
 interface Props {
   title: string;
@@ -17,8 +18,10 @@ interface Props {
   canonicalPath?: string;
   ogTitle?: string;
   ogDescription?: string;
-  /** Keep the page out of search results: emits robots noindex and omits the canonical, hreflang and og:url. */
+  /** Keep the page out of search results: emits robots noindex and omits the canonical, hreflang, og:url and JSON-LD. */
   noindex?: boolean;
+  /** schema.org objects for the page, from the builders in src/lib/seo/structured-data.ts; emitted as one JSON-LD `@graph`. */
+  jsonLd?: JsonLdNode[];
 }
 
 const {
@@ -29,6 +32,7 @@ const {
   ogTitle,
   ogDescription,
   noindex = false,
+  jsonLd,
 } = Astro.props;
 const messages = getMessages(locale);
 if (!Astro.site) {
@@ -56,6 +60,7 @@ if (!noindex) {
 
 const ogLocaleAlternates = locales.filter((other) => other !== locale).map((other) => ogLocales[other]);
 const ogDescriptionContent = ogDescription || description;
+const jsonLdScript = !noindex && jsonLd && jsonLd.length > 0 ? serializeJsonLd(jsonLd) : undefined;
 ---
 
 <!doctype html>
@@ -77,8 +82,35 @@ const ogDescriptionContent = ogDescription || description;
     <meta property="og:locale" content={ogLocales[locale]} />
     {ogLocaleAlternates.map((ogLocale) => <meta property="og:locale:alternate" content={ogLocale} />)}
     <meta name="twitter:card" content="summary" />
+    <link rel="icon" href="/favicon.ico" sizes="32x32" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
     <link rel="manifest" href="/manifest.json" />
+    {jsonLdScript && <script type="application/ld+json" set:html={jsonLdScript} />}
+    {/*
+      Visit statistics with Umami Cloud: page views, and clicks on links to other websites (next script).
+      Record only what the privacy policy, src/legal/<locale>/privacy.md, describes; anything more needs the
+      policy updated first, in all four languages. data-domains: only tuningfork.co records, so local builds,
+      previews and copies on other hosts record nothing. data-do-not-track: with Do Not Track on, the script
+      loads but sends nothing. is:inline: Astro emits both tags as written instead of bundling them.
+    */}
+    <script is:inline defer src="https://cloud.umami.is/script.js" data-website-id="830e6424-11e7-4a99-9bf6-17fe6d28ba85" data-domains="tuningfork.co" data-do-not-track="true"></script>
+    {/*
+      Outbound links, as in Umami's "Track outbound links" guide: a clicked http(s) link to another host gets
+      data-umami-event="outbound-link-click" and data-umami-event-url, so Umami records one event with the
+      link's address. Internal and mailto: links get nothing. The attributes are set on click, in the capture
+      phase on window, which runs before Umami's click listener on document, so links that islands render
+      or re-render after load are covered too.
+    */}
+    <script is:inline>
+      addEventListener('click', (event) => {
+        const link = event.target instanceof Element && event.target.closest('a[href]');
+        if (link && (link.protocol === 'http:' || link.protocol === 'https:') && link.host !== location.host && !link.hasAttribute('data-umami-event')) {
+          link.setAttribute('data-umami-event', 'outbound-link-click');
+          link.setAttribute('data-umami-event-url', link.href);
+        }
+      }, true);
+    </script>
   </head>
   <body class="font-sans antialiased bg-tuner-background">
     <div class="flex flex-col min-h-screen">
