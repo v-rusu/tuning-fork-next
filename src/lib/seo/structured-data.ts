@@ -17,87 +17,39 @@
  * "All Artists / Drop D" trail shown on those pages does.
  *
  * Mark up only what the page shows: no ratings, reviews, FAQ or company details.
+ *
+ * The building blocks (page URL, breadcrumb list, item list, web application,
+ * the home and tools trails, nav labels, serialisation) are in
+ * `structured-data-core.ts`; a new feature's builders go in
+ * `src/lib/seo/<feature>.ts`, not here (see "Adding a feature" in agents.md).
  */
-import { getLocalizedPath, type Locale } from '@/i18n/utils';
+import type { Locale } from '@/i18n/utils';
 import { artistHeading, chordName, fill, instrumentParams, optional, required, tuningName } from '@/lib/seo/meta';
+import {
+  breadcrumbList,
+  homeTrail,
+  itemList,
+  navLabel,
+  pageUrl,
+  toolsTrail,
+  webApplication,
+  type JsonLdNode,
+  type PageRef,
+} from '@/lib/seo/structured-data-core';
 import { getChordsByInstrument, type Chord, type InstrumentChords } from '@/lib/data/chords';
 import type { Instrument, Tuning } from '@/lib/data/instruments';
 import type { ReferenceFrequency } from '@/lib/data/frequencies';
 import type { Artist } from '@/lib/data/artists';
 import type { Genre } from '@/lib/data/genres';
 
-/** One schema.org object; BaseLayout adds the `@context`. */
-export type JsonLdNode = { '@type': string } & Record<string, unknown>;
+// Moved to `structured-data-core.ts`; still exported here for BaseLayout, which
+// imports them from this module.
+export { serializeJsonLd, type JsonLdNode } from '@/lib/seo/structured-data-core';
 
 /** The same name as BaseLayout's `og:site_name`. */
 const SITE_NAME = 'TuningFork';
 
-/**
- * The body of the page's `<script type="application/ld+json">`: one `@graph`.
- * Every '<' is written as `<`, which JSON reads as the same character, so
- * no value can close the script element (`</script>`) or open a comment.
- */
-export function serializeJsonLd(nodes: JsonLdNode[]): string {
-  return JSON.stringify({ '@context': 'https://schema.org', '@graph': nodes }).replace(/</g, '\\u003c');
-}
-
-/** A page by its English path (`/tools/tuner`) and its name in the page's language. */
-interface PageRef {
-  name: string;
-  path: string;
-}
-
-/** The absolute URL of an English page path in `locale`: on `site`, ending in '/', like BaseLayout's canonical URL. */
-function pageUrl(site: URL | undefined, locale: Locale, path: string): string {
-  if (!site) throw new Error('structured data: `site` must be set in astro.config.mjs to build absolute URLs.');
-  const url = new URL(getLocalizedPath(path, locale), site);
-  if (!url.pathname.endsWith('/')) url.pathname += '/';
-  return url.href;
-}
-
-function breadcrumbList(site: URL | undefined, locale: Locale, trail: PageRef[]): JsonLdNode {
-  return {
-    '@type': 'BreadcrumbList',
-    itemListElement: trail.map((page, index) => ({
-      '@type': 'ListItem',
-      position: index + 1,
-      name: page.name,
-      item: pageUrl(site, locale, page.path),
-    })),
-  };
-}
-
-/** The pages a listing page links to, in the order it shows them. */
-function itemList(site: URL | undefined, locale: Locale, pages: PageRef[]): JsonLdNode {
-  return {
-    '@type': 'ItemList',
-    itemListElement: pages.map((page, index) => ({
-      '@type': 'ListItem',
-      position: index + 1,
-      name: page.name,
-      url: pageUrl(site, locale, page.path),
-    })),
-  };
-}
-
-/** A free tool that runs in the browser. */
-function webApplication(site: URL | undefined, locale: Locale, page: PageRef): JsonLdNode {
-  return {
-    '@type': 'WebApplication',
-    name: page.name,
-    url: pageUrl(site, locale, page.path),
-    applicationCategory: 'MusicApplication',
-    operatingSystem: 'Any',
-    isAccessibleForFree: true,
-    offers: { '@type': 'Offer', price: 0, priceCurrency: 'USD' },
-    inLanguage: locale,
-  };
-}
-
 // Names, as the pages show them.
-
-/** The header's label for a section (`nav.home`, `nav.tools`, ...). */
-const navLabel = (locale: Locale, key: string) => required(locale, 'nav', key);
 
 /** `{instrument}` as the islands and `meta.ts` name it. */
 const instrumentName = (locale: Locale, id: string, fallback: string) =>
@@ -137,13 +89,6 @@ const frequencyLabel = (frequency: ReferenceFrequency) => `${frequency.frequency
 const genreName = (locale: Locale, genre: Genre) => optional(locale, 'seo', `genreNames.${genre.id}`) ?? genre.name;
 
 // Breadcrumb trails, from the home page down to the page itself.
-
-const homeTrail = (locale: Locale): PageRef[] => [{ name: navLabel(locale, 'home'), path: '/' }];
-
-const toolsTrail = (locale: Locale): PageRef[] => [
-  ...homeTrail(locale),
-  { name: navLabel(locale, 'tools'), path: '/tools' },
-];
 
 const tunerTrail = (locale: Locale): PageRef[] => [
   ...toolsTrail(locale),
