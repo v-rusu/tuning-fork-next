@@ -95,5 +95,9 @@
   },
   "sources": {
     "heading": "Sources"
+  },
+  "generator": {
+    "text": "Pour écouter une autre fréquence, utilisez le {link}.",
+    "link": "générateur de fréquence"
   }
 }

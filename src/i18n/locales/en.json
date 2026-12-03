@@ -17,7 +17,9 @@
     "tools": "Tools",
     "tuner": "Tuner",
     "tuningFork": "Tuning Fork",
-    "chords": "Chords"
+    "chords": "Chords",
+    "toneGenerator": "Tone Generator",
+    "notes": "Note Frequencies"
   },
   "home": {
     "heading": "Online tuner and tuning fork",
@@ -54,7 +56,10 @@
         "a444": "The highest pitch here, about 16 cents above 440."
       },
       "text": "The {link} page plays the same pitches with a choice of waveform, plus a button for each guitar string.",
-      "link": "online tuning fork"
+      "link": "online tuning fork",
+      "more": "For any other frequency there is the {generator}, and the {notes} give the frequency of a single note.",
+      "generatorLink": "tone generator",
+      "notesLink": "note pages"
     },
     "artists": {
       "heading": "How guitarists tune",
@@ -246,7 +251,7 @@
   "seo": {
     "homeTitle": "Free Online Tuner and Tuning Fork",
     "homeDescription": "Play A440 or switch to 415, 432, 442 or 444 Hz. The tuner listens through your microphone and shows how far each string is from the note.",
-    "toolsDescription": "A tuner, a tuning fork and chord charts, free in the browser. The tuner listens through your microphone; the fork plays A440 and a few other reference pitches.",
+    "toolsDescription": "A tuner that listens through your microphone, a tuning fork, a tone generator for any frequency, chord charts and note frequencies, free in your browser.",
     "tuningForkHubTitle": "Online Tuning Fork – Free A440 Reference Tone",
     "tuningForkHubDescription": "A free online tuning fork. It plays {default} by default and also offers {others}. Works the same on a phone or a computer.",
     "pitchShort": "A{frequency}",
@@ -349,7 +354,9 @@
     "ukuleleTuner": "Ukulele Tuner",
     "a440TuningFork": "A440 Tuning Fork",
     "guitarChords": "Guitar Chords",
-    "ukuleleChords": "Ukulele Chords"
+    "ukuleleChords": "Ukulele Chords",
+    "toneGenerator": "Tone Generator",
+    "notes": "Note Frequencies"
   },
   "artists": {
     "title": "Guitarists' tunings and strings",
@@ -389,14 +396,18 @@
     "similarArtists": "Similar guitarists"
   },
   "tools": {
-    "title": "Tuner, tuning fork and chords",
-    "description": "All three run in your browser, with nothing to install.",
+    "title": "Tuner, tuning fork, tone generator, chords and note frequencies",
+    "description": "Everything here works in your browser, with nothing to install.",
     "tuner": "Chromatic tuner",
     "tunerDesc": "Shows the note you play into the microphone and how many cents sharp or flat it is.",
     "tuningFork": "Tuning fork",
     "tuningForkDesc": "Plays A at 440 Hz or another reference pitch until you stop it.",
     "chords": "Chord charts",
     "chordsDesc": "Fingering charts for guitar and ukulele chords.",
+    "toneGenerator": "Tone generator",
+    "toneGeneratorDesc": "Plays any frequency from {min} to {max} Hz. Type it in or set it with the slider.",
+    "notes": "Note frequencies",
+    "notesDesc": "The frequency of single notes in hertz, and where to play each one on guitar, bass and ukulele.",
     "decimalSeparator": ".",
     "tunerPages": {
       "hubHeading": "Chromatic tuner",
@@ -490,7 +501,12 @@
       "centsAbove": "{cents} cents above 440",
       "sourcesHeading": "Sources",
       "sourceLanguage": "in {language}",
-      "allPitches": "All {count} reference pitches"
+      "allPitches": "All {count} reference pitches",
+      "otherFrequencies": "For any other frequency, use the {generator}, and for the frequency of a single note, the {notes}.",
+      "generatorLink": "tone generator",
+      "notesLink": "note pages",
+      "notListed": "For a frequency that is not a reference pitch, use the {link}.",
+      "a4Note": "This A is the note {link}; its page shows where to play it on guitar, bass and ukulele."
     }
   },
   "browse": {

@@ -17,7 +17,9 @@
     "tools": "Herramientas",
     "tuner": "Afinador",
     "tuningFork": "Diapasón",
-    "chords": "Acordes"
+    "chords": "Acordes",
+    "toneGenerator": "Generador de tonos",
+    "notes": "Frecuencia de las notas"
   },
   "home": {
     "heading": "Afinador y diapasón online",
@@ -54,7 +56,10 @@
         "a444": "La frecuencia más alta de la lista, unos 16 cents por encima de 440."
       },
       "text": "En la página del {link} están las mismas frecuencias, con varias formas de onda y un botón para cada cuerda de la guitarra.",
-      "link": "diapasón online"
+      "link": "diapasón online",
+      "more": "Para cualquier otra frecuencia tienes el {generator}, y las {notes} dan la frecuencia de una nota concreta.",
+      "generatorLink": "generador de tonos",
+      "notesLink": "páginas de notas"
     },
     "artists": {
       "heading": "Cómo afinan los guitarristas",
@@ -246,7 +251,7 @@
   "seo": {
     "homeTitle": "Afinador y diapasón online gratis",
     "homeDescription": "Haz sonar el La 440 o cambia a 415, 432, 442 o 444 Hz. El afinador te escucha por el micrófono y te dice si cada cuerda está alta o baja.",
-    "toolsDescription": "Afinador, diapasón y acordes en el navegador, gratis. El afinador te escucha por el micro y el diapasón da el La 440 y otras referencias.",
+    "toolsDescription": "Afinador por micrófono, diapasón, generador de tonos para cualquier frecuencia, diagramas de acordes y frecuencias de notas, gratis en el navegador.",
     "tuningForkHubTitle": "Diapasón online gratis – tono de referencia La 440 Hz",
     "tuningForkHubDescription": "Un diapasón online y gratis. Suena en {default} por defecto y también tiene {others}. Funciona igual en el móvil que en el ordenador.",
     "pitchShort": "La {frequency}",
@@ -381,7 +386,9 @@
     "ukuleleTuner": "Afinador de Ukelele",
     "a440TuningFork": "Diapasón A440",
     "guitarChords": "Acordes de Guitarra",
-    "ukuleleChords": "Acordes de Ukelele"
+    "ukuleleChords": "Acordes de Ukelele",
+    "toneGenerator": "Generador de tonos",
+    "notes": "Frecuencia de las notas"
   },
   "artists": {
     "title": "Afinaciones y cuerdas de los guitarristas",
@@ -421,14 +428,18 @@
     "similarArtists": "Guitarristas parecidos"
   },
   "tools": {
-    "title": "Afinador, diapasón y acordes",
-    "description": "Los tres funcionan en el navegador, sin instalar nada.",
+    "title": "Afinador, diapasón, generador de tonos, acordes y frecuencias de notas",
+    "description": "Todo funciona en el navegador, sin instalar nada.",
     "tuner": "Afinador cromático",
     "tunerDesc": "Te escucha por el micrófono y muestra la nota que tocas y cuántos cents estás alto o bajo.",
     "tuningFork": "Diapasón",
     "tuningForkDesc": "Da el La a 440 Hz u otra frecuencia de referencia hasta que lo paras.",
     "chords": "Diagramas de acordes",
     "chordsDesc": "Digitaciones de acordes para guitarra y ukelele.",
+    "toneGenerator": "Generador de tonos",
+    "toneGeneratorDesc": "Da cualquier frecuencia de {min} a {max} Hz. Escríbela o ajústala con el deslizador.",
+    "notes": "Frecuencia de las notas",
+    "notesDesc": "La frecuencia de notas sueltas en hercios y dónde tocarlas en la guitarra, el bajo y el ukelele.",
     "decimalSeparator": ",",
     "tunerPages": {
       "hubHeading": "Afinador cromático",
@@ -522,7 +533,12 @@
       "centsAbove": "{cents} cents por encima de 440",
       "sourcesHeading": "Fuentes",
       "sourceLanguage": "en {language}",
-      "allPitches": "Las {count} frecuencias de referencia"
+      "allPitches": "Las {count} frecuencias de referencia",
+      "otherFrequencies": "Para cualquier otra frecuencia, usa el {generator}; para la frecuencia de una nota concreta, las {notes}.",
+      "generatorLink": "generador de tonos",
+      "notesLink": "páginas de notas",
+      "notListed": "Para una frecuencia que no sea de referencia, usa el {link}.",
+      "a4Note": "Este La es la nota {link}; su página muestra dónde tocarla en la guitarra, el bajo y el ukelele."
     }
   },
   "browse": {

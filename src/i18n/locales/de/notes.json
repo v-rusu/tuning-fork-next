@@ -108,5 +108,9 @@
   },
   "sources": {
     "heading": "Quellen"
+  },
+  "generator": {
+    "text": "Jede andere Frequenz spielt der {link} ab.",
+    "link": "Tongenerator"
   }
 }

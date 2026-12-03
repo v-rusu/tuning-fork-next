@@ -1,6 +1,6 @@
 ---
 import BaseLayout from '@/layouts/BaseLayout.astro';
-import { getClientMessages } from '@/i18n/utils';
+import { getClientMessages, getLocalizedPath } from '@/i18n/utils';
 import {
   centsFromStandard,
   featuredFrequencies,
@@ -11,6 +11,7 @@ import {
 import { TuningForkPageIsland, type PitchLinkText, type PitchText } from '@/components/pages/TuningForkPageIsland';
 import { fill, required, tuningForkHubMeta } from '@/lib/seo/meta';
 import { tuningForkHubJsonLd } from '@/lib/seo/structured-data';
+import { TONE_GENERATOR_PATH } from '@/lib/seo/toneGenerator';
 
 const locale = 'en' as const;
 const { title, description } = tuningForkHubMeta(locale);
@@ -37,6 +38,22 @@ const list: PitchLinkText[] = referenceFrequencies.map((frequency) => {
     offset: cents === 0 ? undefined : t(cents < 0 ? 'centsBelow' : 'centsAbove', frequency),
   };
 });
+/**
+ * Under the list: the tone generator for any other frequency, the note pages
+ * for the frequency of a single note. The sentence is cut at its `{generator}`
+ * and `{notes}`; the build fails unless each is there once and no other is left.
+ */
+const links: Record<string, { href: string; text: string }> = {
+  generator: { href: getLocalizedPath(TONE_GENERATOR_PATH, locale), text: t('generatorLink') },
+  notes: { href: getLocalizedPath('/notes', locale), text: t('notesLink') },
+};
+const otherParts = required(locale, 'tools', 'forkPages.otherFrequencies').split(/\{(\w+)\}/);
+const otherNames = otherParts.filter((_, index) => index % 2 === 1);
+if (otherNames.length !== 2 || !otherNames.includes('generator') || !otherNames.includes('notes')) {
+  throw new Error(`tools.forkPages.otherFrequencies in the ${locale} locale file must contain {generator} and {notes} once each`);
+}
+const otherFrequencies = otherParts.map((part, index) => (index % 2 === 0 ? part : links[part]));
+const textLink = 'text-primary-500 hover:text-primary-400 underline underline-offset-2';
 ---
 <BaseLayout title={title} description={description} locale={locale} jsonLd={jsonLd}>
   <TuningForkPageIsland
@@ -48,4 +65,9 @@ const list: PitchLinkText[] = referenceFrequencies.map((frequency) => {
     list={list}
     messages={{ tuningFork }}
   />
+  <div class="container mx-auto px-4 mb-8">
+    <p class="max-w-lg mx-auto text-sm text-text-secondary">
+      {otherFrequencies.map((part) => (typeof part === 'string' ? part : <a href={part.href} class={textLink}>{part.text}</a>))}
+    </p>
+  </div>
 </BaseLayout>

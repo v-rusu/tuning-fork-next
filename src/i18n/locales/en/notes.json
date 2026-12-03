@@ -98,5 +98,9 @@
   },
   "sources": {
     "heading": "Sources"
+  },
+  "generator": {
+    "text": "To play any other frequency, use the {link}.",
+    "link": "tone generator"
   }
 }

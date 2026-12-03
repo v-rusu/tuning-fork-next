@@ -17,7 +17,9 @@
     "tools": "Werkzeuge",
     "tuner": "Stimmgerät",
     "tuningFork": "Stimmgabel",
-    "chords": "Akkorde"
+    "chords": "Akkorde",
+    "toneGenerator": "Tongenerator",
+    "notes": "Tonfrequenzen"
   },
   "home": {
     "heading": "Stimmgerät und Stimmgabel online",
@@ -54,7 +56,10 @@
         "a444": "Der höchste Ton hier, etwa 16 Cent über 440."
       },
       "text": "Die {link} spielt dieselben Töne, mit wählbarer Wellenform und einer Taste für jede Gitarrensaite.",
-      "link": "Online-Stimmgabel"
+      "link": "Online-Stimmgabel",
+      "more": "Jede andere Frequenz spielt der {generator} ab, und unter {notes} steht die Frequenz einzelner Töne.",
+      "generatorLink": "Tongenerator",
+      "notesLink": "Tonfrequenzen"
     },
     "artists": {
       "heading": "So stimmen Gitarristen",
@@ -246,7 +251,7 @@
   "seo": {
     "homeTitle": "Stimmgerät und Stimmgabel online, kostenlos",
     "homeDescription": "Kammerton A440 spielen oder auf 415, 432, 442 oder 444 Hz wechseln. Das Stimmgerät hört über das Mikrofon und zeigt, ob eine Saite zu hoch oder zu tief ist.",
-    "toolsDescription": "Stimmgerät, Stimmgabel und Griffbilder im Browser, kostenlos. Das Stimmgerät hört über das Mikrofon, die Stimmgabel spielt A440 und weitere Referenztöne.",
+    "toolsDescription": "Stimmgerät über das Mikrofon, Stimmgabel, Tongenerator für jede Frequenz, Griffbilder und Tonfrequenzen, kostenlos im Browser.",
     "tuningForkHubTitle": "Stimmgabel online – kostenloser Referenzton A 440 Hz",
     "tuningForkHubDescription": "Kostenlose Stimmgabel online. Sie spielt den Kammerton {default}, auf Wunsch auch {others}, und läuft auf Smartphone und Computer.",
     "pitchShort": "A{frequency}",
@@ -381,7 +386,9 @@
     "ukuleleTuner": "Ukulele-Stimmgerät",
     "a440TuningFork": "A440 Stimmgabel",
     "guitarChords": "Gitarrenakkorde",
-    "ukuleleChords": "Ukulele-Akkorde"
+    "ukuleleChords": "Ukulele-Akkorde",
+    "toneGenerator": "Tongenerator",
+    "notes": "Tonfrequenzen"
   },
   "artists": {
     "title": "Stimmungen und Saiten der Gitarristen",
@@ -421,14 +428,18 @@
     "similarArtists": "Ähnliche Gitarristen"
   },
   "tools": {
-    "title": "Stimmgerät, Stimmgabel und Akkorde",
-    "description": "Alle drei laufen im Browser, ohne Installation.",
+    "title": "Stimmgerät, Stimmgabel, Tongenerator, Akkorde und Tonfrequenzen",
+    "description": "Alles läuft im Browser, ohne Installation.",
     "tuner": "Chromatisches Stimmgerät",
     "tunerDesc": "Zeigt den Ton, den Sie ins Mikrofon spielen, und wie viele Cent er zu hoch oder zu tief ist.",
     "tuningFork": "Stimmgabel",
     "tuningForkDesc": "Spielt A mit 440 Hz oder einen anderen Stimmton, bis Sie ihn stoppen.",
     "chords": "Griffbilder",
     "chordsDesc": "Gitarren- und Ukulele-Akkorde mit Fingersatz.",
+    "toneGenerator": "Tongenerator",
+    "toneGeneratorDesc": "Spielt jede Frequenz von {min} bis {max} Hz, eingetippt oder am Schieberegler eingestellt.",
+    "notes": "Tonfrequenzen",
+    "notesDesc": "Die Frequenz einzelner Töne in Hertz und ihre Lagen auf Gitarre, Bass und Ukulele.",
     "decimalSeparator": ",",
     "tunerPages": {
       "hubHeading": "Chromatisches Stimmgerät",
@@ -522,7 +533,12 @@
       "centsAbove": "{cents} Cent über 440",
       "sourcesHeading": "Quellen",
       "sourceLanguage": "auf {language}",
-      "allPitches": "Alle {count} Stimmtöne"
+      "allPitches": "Alle {count} Stimmtöne",
+      "otherFrequencies": "Jede andere Frequenz spielt der {generator} ab; die Frequenz eines einzelnen Tons finden Sie unter {notes}.",
+      "generatorLink": "Tongenerator",
+      "notesLink": "Tonfrequenzen",
+      "notListed": "Eine Frequenz, die kein Stimmton ist, spielt der {link} ab.",
+      "a4Note": "Dieses A ist der {link}; seine Seite zeigt die Lagen auf Gitarre, Bass und Ukulele."
     }
   },
   "browse": {

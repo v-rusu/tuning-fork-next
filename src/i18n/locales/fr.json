@@ -17,7 +17,9 @@
     "tools": "Outils",
     "tuner": "Accordeur",
     "tuningFork": "Diapason",
-    "chords": "Accords"
+    "chords": "Accords",
+    "toneGenerator": "Générateur de fréquence",
+    "notes": "Fréquence des notes"
   },
   "home": {
     "heading": "Accordeur et diapason en ligne",
@@ -54,7 +56,10 @@
         "a444": "Le plus haut de la liste, environ 16 cents au-dessus du 440."
       },
       "text": "La page du {link} propose les mêmes fréquences, avec le choix de la forme d'onde et un bouton par corde de guitare.",
-      "link": "diapason en ligne"
+      "link": "diapason en ligne",
+      "more": "Pour toute autre fréquence, il y a le {generator}, et les {notes} donnent celle d'une note précise.",
+      "generatorLink": "générateur de fréquence",
+      "notesLink": "pages des notes"
     },
     "artists": {
       "heading": "Comment s'accordent les guitaristes",
@@ -246,7 +251,7 @@
   "seo": {
     "homeTitle": "Accordeur et diapason en ligne gratuits",
     "homeDescription": "Faites sonner le La 440 ou passez à 415, 432, 442 ou 444 Hz. L'accordeur vous écoute par le micro et indique si chaque corde est trop haute ou trop basse.",
-    "toolsDescription": "Accordeur, diapason et diagrammes d'accords, gratuits dans le navigateur. L'accordeur écoute par le micro, le diapason donne le La 440 et d'autres diapasons.",
+    "toolsDescription": "Accordeur par le micro, diapason, générateur de fréquence, diagrammes d'accords et fréquence des notes, le tout gratuit dans le navigateur.",
     "tuningForkHubTitle": "Diapason en ligne gratuit – son de référence La 440 Hz",
     "tuningForkHubDescription": "Un diapason en ligne gratuit. Il donne le {default} par défaut et propose aussi {others}. Fonctionne sur mobile comme sur ordinateur.",
     "pitchShort": "La {frequency}",
@@ -381,7 +386,9 @@
     "ukuleleTuner": "Accordeur d'Ukulélé",
     "a440TuningFork": "Diapason A440",
     "guitarChords": "Accords de Guitare",
-    "ukuleleChords": "Accords d'Ukulélé"
+    "ukuleleChords": "Accords d'Ukulélé",
+    "toneGenerator": "Générateur de fréquence",
+    "notes": "Fréquence des notes"
   },
   "artists": {
     "title": "Accordages et cordes des guitaristes",
@@ -421,14 +428,18 @@
     "similarArtists": "Guitaristes similaires"
   },
   "tools": {
-    "title": "Accordeur, diapason et accords",
-    "description": "Les trois fonctionnent dans le navigateur, sans rien installer.",
+    "title": "Accordeur, diapason, générateur de fréquence, accords et notes",
+    "description": "Tout fonctionne dans le navigateur, sans rien installer.",
     "tuner": "Accordeur chromatique",
     "tunerDesc": "Affiche la note que vous jouez devant le micro et de combien de cents elle est trop haute ou trop basse.",
     "tuningFork": "Diapason",
     "tuningForkDesc": "Donne le La à 440 Hz ou un autre diapason, jusqu'à ce que vous l'arrêtiez.",
     "chords": "Diagrammes d'accords",
     "chordsDesc": "Doigtés d'accords pour guitare et ukulélé.",
+    "toneGenerator": "Générateur de fréquence",
+    "toneGeneratorDesc": "Joue n'importe quelle fréquence de {min} à {max} Hz, tapée au clavier ou réglée au curseur.",
+    "notes": "Fréquence des notes",
+    "notesDesc": "La fréquence en hertz de notes isolées et leur place sur la guitare, la basse et le ukulélé.",
     "decimalSeparator": ",",
     "tunerPages": {
       "hubHeading": "Accordeur chromatique",
@@ -522,7 +533,12 @@
       "centsAbove": "{cents} cents au-dessus du 440",
       "sourcesHeading": "Sources",
       "sourceLanguage": "en {language}",
-      "allPitches": "Les {count} diapasons"
+      "allPitches": "Les {count} diapasons",
+      "otherFrequencies": "Pour toute autre fréquence, utilisez le {generator} ; pour celle d'une note précise, les {notes}.",
+      "generatorLink": "générateur de fréquence",
+      "notesLink": "pages des notes",
+      "notListed": "Pour une fréquence qui ne figure pas parmi ces diapasons, utilisez le {link}.",
+      "a4Note": "Ce La est la note {link} ; sa page indique où la jouer à la guitare, à la basse et au ukulélé."
     }
   },
   "browse": {
