@@ -11,25 +11,37 @@ import {
 } from '@/lib/data/instruments';
 import { getLocalizedPath, type Locale } from '@/i18n/utils';
 
+/** The page's own wording, built at build time from `tools.tunerPages` and the `instruments` namespace. */
+export interface InstrumentTunerText {
+  /** Breadcrumb link to `/tools/tuner/` ("Chromatic tuner"). */
+  hubLink: string;
+  /** The instrument's name, last in the breadcrumb. */
+  instrument: string;
+  heading: string;
+  howToHeading: string;
+  howToText: string;
+  /** Introduces the list of tuning links ("All guitar tunings:"). */
+  allTunings: string;
+}
+
 interface InstrumentTunerPageIslandProps {
   instrumentSlug: string;
   locale: Locale;
-  messages: Record<string, any>;
+  decimalSeparator: string;
+  text: InstrumentTunerText;
+  /** The labels the tuner components read: `tuner`, `tunings`. */
+  messages: { tuner: Record<string, any>; tunings: Record<string, any> };
 }
 
-export function InstrumentTunerPageIsland({ instrumentSlug, locale, messages }: InstrumentTunerPageIslandProps) {
+/** `/tools/tuner/{instrument}/`: the tuner set to one instrument, opening in its first tuning. */
+export function InstrumentTunerPageIsland({
+  instrumentSlug,
+  locale,
+  decimalSeparator,
+  text,
+  messages,
+}: InstrumentTunerPageIslandProps) {
   const instrument = getInstrumentBySlug(instrumentSlug);
-
-  const t = (ns: string, key: string, params?: Record<string, string | number>): string => {
-    const value = messages[ns]?.[key];
-    if (typeof value !== 'string') return key;
-    if (params) {
-      return value.replace(/\{(\w+)\}/g, (_, k: string) =>
-        params[k] !== undefined ? String(params[k]) : `{${k}}`
-      );
-    }
-    return value;
-  };
 
   // Initialised synchronously (not in an effect) so the server render already
   // shows the default tuning, and the first client render matches it.
@@ -54,22 +66,20 @@ export function InstrumentTunerPageIsland({ instrumentSlug, locale, messages }: 
     return <div className="container mx-auto px-4 py-8 text-center text-text-secondary">Not found</div>;
   }
 
-  const instrumentName = messages.instruments?.[instrument.id] || instrument.name;
+  const tuningName = (tuning: Tuning) => messages.tunings?.[tuning.id] || tuning.name;
 
   return (
     <div className="container mx-auto px-4 py-8">
       <div className="max-w-lg mx-auto">
         <nav className="mb-4 text-sm">
           <a href={getLocalizedPath('/tools/tuner', locale)} className="text-text-secondary hover:text-white">
-            {t('tuner', 'chromatic')}
+            {text.hubLink}
           </a>
           <span className="text-text-muted mx-2">/</span>
-          <span className="text-white">{instrumentName}</span>
+          <span className="text-white">{text.instrument}</span>
         </nav>
 
-        <h1 className="text-2xl sm:text-3xl font-bold text-white text-center mb-8">
-          {t('tuner', 'title', { instrument: instrumentName })}
-        </h1>
+        <h1 className="text-2xl sm:text-3xl font-bold text-white text-center mb-8">{text.heading}</h1>
 
         <div className="mb-8">
           <TunerDisplay pitch={currentPitch} isListening={isListening} messages={messages} />
@@ -80,6 +90,7 @@ export function InstrumentTunerPageIsland({ instrumentSlug, locale, messages }: 
             strings={selectedTuning.strings}
             activeNote={currentPitch?.note}
             activeOctave={currentPitch?.octave}
+            decimalSeparator={decimalSeparator}
           />
         </div>
 
@@ -103,7 +114,7 @@ export function InstrumentTunerPageIsland({ instrumentSlug, locale, messages }: 
                       : 'bg-tuner-card text-text-secondary hover:bg-tuner-faded'
                   }`}
                 >
-                  {messages.tunings?.[tuning.id] || tuning.name}
+                  {tuningName(tuning)}
                 </a>
               ))}
             </div>
@@ -122,14 +133,10 @@ export function InstrumentTunerPageIsland({ instrumentSlug, locale, messages }: 
         </div>
 
         <div className="mt-12 text-text-secondary text-sm">
-          <h2 className="text-lg font-semibold text-white mb-4">
-            {t('tuner', 'aboutTuning', { instrument: instrumentName })}
-          </h2>
-          <p className="mb-4">
-            {t('tuner', 'aboutTuningDesc', { instrument: instrumentName.toLowerCase() })}
-          </p>
+          <h2 className="text-lg font-semibold text-white mb-4">{text.howToHeading}</h2>
+          <p className="mb-4">{text.howToText}</p>
           <p>
-            {t('tuner', 'availableTunings')}:{' '}
+            {text.allTunings}{' '}
             {instrument.tunings.map((tuning, index) => (
               <Fragment key={tuning.id}>
                 {index > 0 && ', '}
@@ -137,7 +144,7 @@ export function InstrumentTunerPageIsland({ instrumentSlug, locale, messages }: 
                   href={getLocalizedPath(`/tools/tuner/${instrument.slug}/${tuning.slug}`, locale)}
                   className="underline hover:text-white"
                 >
-                  {messages.tunings?.[tuning.id] || tuning.name}
+                  {tuningName(tuning)}
                 </a>
               </Fragment>
             ))}

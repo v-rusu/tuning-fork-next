@@ -1,7 +1,31 @@
-import type { ChordPosition } from '@/lib/data/chords';
+import type { Chord, ChordPosition, ChordQuality } from '@/lib/data/chords';
+
+const SYMBOL_SUFFIX: Record<ChordQuality, string> = {
+  major: '',
+  minor: 'm',
+  '7': '7',
+  maj7: 'maj7',
+  min7: 'm7',
+  dim: 'dim',
+  aug: 'aug',
+  sus2: 'sus2',
+  sus4: 'sus4',
+};
+
+/**
+ * The chord symbol in the page's language: the root's name (`seo.noteNames`,
+ * passed in by the page: "La" in es and fr, "H" for B in de) plus the usual
+ * suffix, so "Am" is "Lam" in es and fr and "B7" is "H7" in de.
+ */
+export function chordSymbol(chord: Chord, rootName: string): string {
+  return rootName + SYMBOL_SUFFIX[chord.quality];
+}
 
 interface ChordDiagramProps {
-  name: string;
+  /** Shown above the chart: the chord symbol in the page's language ("C", "Lam", "H7"). */
+  label: string;
+  /** The chart's accessible name in the page's language (`chords.diagramLabel`). */
+  ariaLabel: string;
   position: ChordPosition;
   stringCount?: number;
   fretCount?: number;
@@ -9,7 +33,8 @@ interface ChordDiagramProps {
 }
 
 export function ChordDiagram({
-  name,
+  label,
+  ariaLabel,
   position,
   stringCount = 6,
   fretCount = 4,
@@ -48,7 +73,8 @@ export function ChordDiagram({
     <svg
       viewBox={`0 0 ${svgWidth} ${svgHeight}`}
       className="chord-diagram"
-      aria-label={`${name} chord diagram`}
+      role="img"
+      aria-label={ariaLabel}
     >
       {/* Chord name */}
       <text
@@ -58,7 +84,7 @@ export function ChordDiagram({
         className="fill-white text-sm font-bold"
         fontSize={size === 'lg' ? 16 : size === 'md' ? 14 : 12}
       >
-        {name}
+        {label}
       </text>
 
       {/* Nut (if base fret is 1) */}

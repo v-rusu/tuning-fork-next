@@ -1,26 +1,8 @@
-import {
-  rootNotes,
-  chordQualities,
-  type RootNote,
-  type ChordQuality,
-} from '@/lib/data/chords';
+import type { RootNote, ChordQuality } from '@/lib/data/chords';
 
-function createT(msgs: Record<string, any>) {
-  return (key: string, params?: Record<string, string | number>): string => {
-    const parts = key.split('.');
-    let value: any = msgs;
-    for (const part of parts) {
-      if (value == null || typeof value !== 'object') return key;
-      value = value[part];
-    }
-    if (typeof value !== 'string') return key;
-    if (params) {
-      return value.replace(/\{(\w+)\}/g, (_: string, k: string) =>
-        params[k] !== undefined ? String(params[k]) : `{${k}}`
-      );
-    }
-    return value;
-  };
+interface Option<T extends string> {
+  value: T;
+  label: string;
 }
 
 interface ChordSearchProps {
@@ -30,7 +12,11 @@ interface ChordSearchProps {
   onSearchChange: (query: string) => void;
   onRootChange: (root: RootNote | '') => void;
   onQualityChange: (quality: ChordQuality | '') => void;
-  messages: { chords: Record<string, any> };
+  /** The roots and chord types the chart list contains, labelled in the page's language. */
+  rootOptions: Option<RootNote>[];
+  qualityOptions: Option<ChordQuality>[];
+  /** `chords.search`: label, placeholder, root, type, allRoots, allTypes. */
+  messages: { chords: { search: Record<string, string> } };
 }
 
 export function ChordSearch({
@@ -40,9 +26,11 @@ export function ChordSearch({
   onSearchChange,
   onRootChange,
   onQualityChange,
+  rootOptions,
+  qualityOptions,
   messages,
 }: ChordSearchProps) {
-  const t = createT(messages.chords);
+  const t = (key: string) => messages.chords.search[key] ?? key;
 
   return (
     <div className="card mb-6">
@@ -53,14 +41,14 @@ export function ChordSearch({
             htmlFor="chord-search"
             className="block text-sm font-medium text-text-secondary mb-2"
           >
-            {t('searchPlaceholder')}
+            {t('label')}
           </label>
           <input
             id="chord-search"
             type="text"
             value={searchQuery}
             onChange={(e) => onSearchChange(e.target.value)}
-            placeholder={t('searchPlaceholder')}
+            placeholder={t('placeholder')}
             className="w-full bg-tuner-card text-white rounded-lg px-4 py-2 border border-tuner-faded/50 focus:outline-none focus:ring-2 focus:ring-primary-500"
           />
         </div>
@@ -71,7 +59,7 @@ export function ChordSearch({
             htmlFor="root-filter"
             className="block text-sm font-medium text-text-secondary mb-2"
           >
-            {t('filterByRoot')}
+            {t('root')}
           </label>
           <select
             id="root-filter"
@@ -80,9 +68,9 @@ export function ChordSearch({
             className="w-full bg-tuner-card text-white rounded-lg px-4 py-2 border border-tuner-faded/50 focus:outline-none focus:ring-2 focus:ring-primary-500"
           >
             <option value="">{t('allRoots')}</option>
-            {rootNotes.map((note) => (
-              <option key={note} value={note}>
-                {note}
+            {rootOptions.map((option) => (
+              <option key={option.value} value={option.value}>
+                {option.label}
               </option>
             ))}
           </select>
@@ -94,7 +82,7 @@ export function ChordSearch({
             htmlFor="quality-filter"
             className="block text-sm font-medium text-text-secondary mb-2"
           >
-            {t('filterByQuality')}
+            {t('type')}
           </label>
           <select
             id="quality-filter"
@@ -102,10 +90,10 @@ export function ChordSearch({
             onChange={(e) => onQualityChange(e.target.value as ChordQuality | '')}
             className="w-full bg-tuner-card text-white rounded-lg px-4 py-2 border border-tuner-faded/50 focus:outline-none focus:ring-2 focus:ring-primary-500"
           >
-            <option value="">{t('allQualities')}</option>
-            {chordQualities.map((quality) => (
-              <option key={quality.value} value={quality.value}>
-                {quality.label}
+            <option value="">{t('allTypes')}</option>
+            {qualityOptions.map((option) => (
+              <option key={option.value} value={option.value}>
+                {option.label}
               </option>
             ))}
           </select>

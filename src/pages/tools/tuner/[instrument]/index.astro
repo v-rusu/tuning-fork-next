@@ -3,27 +3,42 @@ import BaseLayout from '@/layouts/BaseLayout.astro';
 import type { GetStaticPaths } from 'astro';
 import { getClientMessages } from '@/i18n/utils';
 import { instruments, getInstrumentBySlug } from '@/lib/data/instruments';
-import { InstrumentTunerPageIsland } from '@/components/pages/InstrumentTunerPageIsland';
-import { instrumentTunerMeta } from '@/lib/seo/meta';
-import { instrumentTunerJsonLd } from '@/lib/seo/structured-data';
+import { InstrumentTunerPageIsland, type InstrumentTunerText } from '@/components/pages/InstrumentTunerPageIsland';
+import { fill, instrumentParams, instrumentTunerMeta, required } from '@/lib/seo/meta';
+import { instrumentTunerHeading, instrumentTunerJsonLd } from '@/lib/seo/structured-data';
 
 export const getStaticPaths: GetStaticPaths = () => {
   return instruments.map((i) => ({ params: { instrument: i.slug } }));
 };
 
 const locale = 'en' as const;
-const messages = getClientMessages(locale);
 const { instrument: instrumentSlug } = Astro.params;
 const instrument = getInstrumentBySlug(instrumentSlug);
 if (!instrument) throw new Error(`No instrument "${instrumentSlug}"`);
 const { title, description } = instrumentTunerMeta(locale, instrument);
 const jsonLd = instrumentTunerJsonLd(Astro.site, locale, instrument);
+
+// The island gets only the namespaces its components read, plus this page's wording.
+const { tuner, tunings } = getClientMessages(locale);
+const t = (key: string, params: Record<string, string | number> = {}) =>
+  fill(required(locale, 'tools', `tunerPages.${key}`), params);
+const names = instrumentParams(locale, instrument.id, instrument.name);
+const text: InstrumentTunerText = {
+  hubLink: t('hubHeading'),
+  instrument: String(names.instrument),
+  heading: instrumentTunerHeading(locale, instrument),
+  howToHeading: t('howToHeading'),
+  howToText: t('howToText'),
+  allTunings: t('allTunings', names),
+};
 ---
 <BaseLayout title={title} description={description} locale={locale} jsonLd={jsonLd}>
   <InstrumentTunerPageIsland
     client:load
     instrumentSlug={instrumentSlug}
     locale={locale}
-    messages={messages}
+    decimalSeparator={required(locale, 'tools', 'decimalSeparator')}
+    text={text}
+    messages={{ tuner, tunings }}
   />
 </BaseLayout>

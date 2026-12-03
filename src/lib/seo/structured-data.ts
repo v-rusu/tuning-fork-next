@@ -103,8 +103,32 @@ const navLabel = (locale: Locale, key: string) => required(locale, 'nav', key);
 const instrumentName = (locale: Locale, id: string, fallback: string) =>
   String(instrumentParams(locale, id, fallback).instrument);
 
-/** The `<h1>` of the instrument and tuning tuner pages: `tuner.title` ("Online {instrument} Tuner"). */
-const tunerHeading = (locale: Locale, instrument: string) => fill(required(locale, 'tuner', 'title'), { instrument });
+const capitalize = (locale: Locale, text: string) => text.charAt(0).toLocaleUpperCase(locale) + text.slice(1);
+
+/**
+ * The `<h1>` of `/tools/tuner/{instrument}/` ("Guitar tuner"), from
+ * `tools.tunerPages.instrumentHeading`. The page template calls it too, so the
+ * heading and the `WebApplication` name are the same string.
+ */
+export const instrumentTunerHeading = (locale: Locale, instrument: Instrument) =>
+  capitalize(
+    locale,
+    fill(required(locale, 'tools', 'tunerPages.instrumentHeading'), instrumentParams(locale, instrument.id, instrument.name)),
+  );
+
+/**
+ * The `<h1>` of `/tools/tuner/{instrument}/{tuning}/` ("Drop D guitar tuner"):
+ * one whole sentence per tuning in `tools.tunerPages.tuningHeadings`, with the
+ * instrument as a placeholder. The page template calls it too.
+ */
+export const tuningTunerHeading = (locale: Locale, instrument: Instrument, tuning: Tuning) =>
+  capitalize(
+    locale,
+    fill(
+      required(locale, 'tools', `tunerPages.tuningHeadings.${tuning.id}`),
+      instrumentParams(locale, instrument.id, instrument.name),
+    ),
+  );
 
 /** A tone page's label in the trail it shows ("440 Hz"). */
 const frequencyLabel = (frequency: ReferenceFrequency) => `${frequency.frequency} Hz`;
@@ -189,7 +213,7 @@ export function instrumentTunerJsonLd(site: URL | undefined, locale: Locale, ins
   const page = last(trail);
   return [
     breadcrumbList(site, locale, trail),
-    webApplication(site, locale, { name: tunerHeading(locale, page.name), path: page.path }),
+    webApplication(site, locale, { name: instrumentTunerHeading(locale, instrument), path: page.path }),
   ];
 }
 
@@ -205,7 +229,7 @@ export function tuningTunerJsonLd(
   return [
     breadcrumbList(site, locale, [...parent, page]),
     webApplication(site, locale, {
-      name: tunerHeading(locale, `${last(parent).name} ${page.name}`),
+      name: tuningTunerHeading(locale, instrument, tuning),
       path: page.path,
     }),
   ];

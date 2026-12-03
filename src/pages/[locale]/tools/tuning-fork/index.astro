@@ -2,8 +2,9 @@
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import type { GetStaticPaths } from 'astro';
 import { type Locale, getClientMessages } from '@/i18n/utils';
-import { TuningForkPageIsland } from '@/components/pages/TuningForkPageIsland';
-import { tuningForkHubMeta } from '@/lib/seo/meta';
+import { referenceFrequencies } from '@/lib/data/frequencies';
+import { TuningForkPageIsland, type PitchText } from '@/components/pages/TuningForkPageIsland';
+import { fill, required, tuningForkHubMeta } from '@/lib/seo/meta';
 import { tuningForkHubJsonLd } from '@/lib/seo/structured-data';
 
 export const getStaticPaths: GetStaticPaths = () => {
@@ -15,10 +16,27 @@ export const getStaticPaths: GetStaticPaths = () => {
 };
 
 const locale = Astro.params.locale as Locale;
-const messages = getClientMessages(locale);
 const { title, description } = tuningForkHubMeta(locale);
 const jsonLd = tuningForkHubJsonLd(Astro.site, locale);
+
+// The island gets only the namespace its components read, plus this page's wording.
+const { tuningFork } = getClientMessages(locale);
+const t = (key: string) => fill(required(locale, 'tools', `forkPages.${key}`), {});
+/** All five pitches: the select switches between them on the page. */
+const pitches: Record<string, PitchText> = Object.fromEntries(
+  referenceFrequencies.map((frequency) => [
+    frequency.id,
+    { name: t(`pitchNames.${frequency.id}`), info: t(`pitchInfo.${frequency.id}`) },
+  ]),
+);
 ---
 <BaseLayout title={title} description={description} locale={locale} jsonLd={jsonLd}>
-  <TuningForkPageIsland client:load locale={locale} messages={messages} />
+  <TuningForkPageIsland
+    client:load
+    locale={locale}
+    decimalSeparator={required(locale, 'tools', 'decimalSeparator')}
+    text={{ heading: t('hubHeading'), intro: t('hubIntro') }}
+    pitches={pitches}
+    messages={{ tuningFork }}
+  />
 </BaseLayout>

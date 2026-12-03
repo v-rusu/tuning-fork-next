@@ -1,8 +1,8 @@
 ---
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import type { GetStaticPaths } from 'astro';
-import { type Locale, useTranslations, getLocalizedPath } from '@/i18n/utils';
-import { toolsHubMeta } from '@/lib/seo/meta';
+import { type Locale, getLocalizedPath } from '@/i18n/utils';
+import { required, toolsHubMeta } from '@/lib/seo/meta';
 import { toolsHubJsonLd } from '@/lib/seo/structured-data';
 
 export const getStaticPaths: GetStaticPaths = () => {
@@ -14,7 +14,7 @@ export const getStaticPaths: GetStaticPaths = () => {
 };
 
 const locale = Astro.params.locale as Locale;
-const t = useTranslations(locale, 'tools');
+const t = (key: string) => required(locale, 'tools', key);
 const { title, description } = toolsHubMeta(locale);
 const jsonLd = toolsHubJsonLd(Astro.site, locale);
 ---

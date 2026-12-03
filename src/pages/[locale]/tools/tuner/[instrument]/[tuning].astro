@@ -1,11 +1,11 @@
 ---
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import type { GetStaticPaths } from 'astro';
-import { type Locale, getClientMessages, useTranslations } from '@/i18n/utils';
+import { type Locale, getClientMessages } from '@/i18n/utils';
 import { instruments, getInstrumentBySlug, getTuningBySlug } from '@/lib/data/instruments';
-import { TuningTunerPageIsland } from '@/components/pages/TuningTunerPageIsland';
-import { tuningTunerMeta } from '@/lib/seo/meta';
-import { tuningTunerJsonLd } from '@/lib/seo/structured-data';
+import { TuningTunerPageIsland, type TuningTunerText } from '@/components/pages/TuningTunerPageIsland';
+import { fill, instrumentParams, required, tuningTunerMeta } from '@/lib/seo/meta';
+import { tuningTunerHeading, tuningTunerJsonLd } from '@/lib/seo/structured-data';
 
 export const getStaticPaths: GetStaticPaths = () => {
   const locales = ['es', 'de', 'fr'] as const;
@@ -19,13 +19,27 @@ export const getStaticPaths: GetStaticPaths = () => {
 };
 
 const locale = Astro.params.locale as Locale;
-const messages = getClientMessages(locale);
 const { instrument: instrumentSlug, tuning: tuningSlug } = Astro.params;
 const instrument = getInstrumentBySlug(instrumentSlug);
 const tuning = instrument ? getTuningBySlug(instrument, tuningSlug) : undefined;
 if (!instrument || !tuning) throw new Error(`No tuning "${tuningSlug}" for instrument "${instrumentSlug}"`);
 const { title, description } = tuningTunerMeta(locale, instrument, tuning);
 const jsonLd = tuningTunerJsonLd(Astro.site, locale, instrument, tuning);
+
+// The island gets only the namespaces its components read, plus this page's wording.
+const { tuner, tunings } = getClientMessages(locale);
+const t = (key: string, params: Record<string, string | number> = {}) =>
+  fill(required(locale, 'tools', `tunerPages.${key}`), params);
+const names = instrumentParams(locale, instrument.id, instrument.name);
+const text: TuningTunerText = {
+  hubLink: t('hubHeading'),
+  instrument: String(names.instrument),
+  heading: tuningTunerHeading(locale, instrument, tuning),
+  description: required(locale, 'tuningDescriptions', `${instrument.id}.${tuning.id}`),
+  tuningNotes: t('tuningNotes'),
+  stringN: required(locale, 'tools', 'tunerPages.stringN'),
+  otherTunings: t('otherTunings', names),
+};
 ---
 <BaseLayout title={title} description={description} locale={locale} jsonLd={jsonLd}>
   <TuningTunerPageIsland
@@ -33,6 +47,8 @@ const jsonLd = tuningTunerJsonLd(Astro.site, locale, instrument, tuning);
     instrumentSlug={instrumentSlug}
     tuningSlug={tuningSlug}
     locale={locale}
-    messages={messages}
+    decimalSeparator={required(locale, 'tools', 'decimalSeparator')}
+    text={text}
+    messages={{ tuner, tunings }}
   />
 </BaseLayout>

@@ -2,8 +2,8 @@
   "common": {
     "appName": "TuningFork",
     "tagline": "Kostenloses Online-Stimmgerät",
-    "loading": "Laden...",
-    "error": "Ein Fehler ist aufgetreten",
+    "loading": "Wird geladen",
+    "error": "Etwas ist schiefgelaufen",
     "close": "Schließen",
     "back": "Zurück",
     "next": "Weiter",
@@ -80,39 +80,33 @@
     }
   },
   "tuner": {
-    "title": "Online {instrument} Stimmgerät",
-    "description": "Kostenloses Online {instrument} Stimmgerät mit Mikrofon-Unterstützung. Stimmen Sie Ihre {instrument} in {tuning} Stimmung.",
-    "selectInstrument": "Instrument Wählen",
-    "selectTuning": "Stimmung Wählen",
-    "startListening": "Stimmen Starten",
+    "selectInstrument": "Instrument",
+    "selectTuning": "Stimmung",
+    "startListening": "Stimmgerät starten",
     "stopListening": "Stopp",
-    "permissionRequired": "Mikrofonzugriff erforderlich",
-    "permissionDenied": "Mikrofonberechtigung verweigert. Bitte aktivieren Sie sie in den Browsereinstellungen.",
-    "grantPermission": "Berechtigung Erteilen",
-    "inTune": "Gestimmt!",
-    "tooSharp": "Zu Hoch",
-    "tooFlat": "Zu Tief",
-    "flat": "Tief",
-    "sharp": "Hoch",
+    "inTune": "Gestimmt",
+    "tooSharp": "Zu hoch",
+    "tooFlat": "Zu tief",
+    "flat": "Zu tief",
+    "sharp": "Zu hoch",
     "cents": "Cent",
-    "string": "Saite",
-    "frequency": "Hz",
-    "noSignal": "Spielen Sie eine Note...",
-    "chromatic": "Chromatisch",
-    "aboutTuning": "Über {instrument} Stimmung",
-    "aboutTuningDesc": "Dieses kostenlose Online {instrument} Stimmgerät verwendet das Mikrofon Ihres Geräts, um die Tonhöhe Ihres Instruments zu erkennen. Spielen Sie einfach eine Note und beobachten Sie die Anzeige, um zu sehen, ob Sie zu hoch, zu tief oder gestimmt sind.",
-    "availableTunings": "Verfügbare Stimmungen",
-    "tuningNotes": "{tuning} Stimmungsnoten",
-    "otherTunings": "Andere {instrument} Stimmungen"
+    "noSignal": "Spielen Sie einen Ton",
+    "errors": {
+      "denied": "Der Browser blockiert das Mikrofon. Erlauben Sie den Zugriff in den Website-Einstellungen und drücken Sie dann erneut die Taste.",
+      "notFound": "Kein Mikrofon gefunden.",
+      "inUse": "Eine andere App verwendet gerade das Mikrofon.",
+      "unsupported": "Dieser Browser erlaubt der Seite keinen Zugriff auf das Mikrofon.",
+      "generic": "Das Mikrofon konnte nicht gestartet werden."
+    }
   },
   "instruments": {
     "guitar": "Gitarre",
     "bass": "Bass",
-    "bass5": "5-Saiter Bass",
+    "bass5": "5-Saiter-Bass",
     "ukulele": "Ukulele",
-    "baritoneUkulele": "Bariton Ukulele",
+    "baritoneUkulele": "Bariton-Ukulele",
     "banjo": "Banjo",
-    "violin": "Violine",
+    "violin": "Geige",
     "mandolin": "Mandoline"
   },
   "tunings": {
@@ -123,123 +117,130 @@
     "openE": "Open E",
     "openA": "Open A",
     "dadgad": "DADGAD",
-    "halfStepDown": "Halbton Tiefer",
-    "fullStepDown": "Ganzton Tiefer",
+    "halfStepDown": "Halbton tiefer",
+    "fullStepDown": "Ganzton tiefer",
     "dropC": "Drop C",
-    "lowG": "Tiefes G",
+    "lowG": "Low G",
     "dTuning": "D-Stimmung",
     "baritone": "Bariton",
     "tenor": "Tenor",
-    "doubleC": "Doppel-C",
-    "sawmill": "Sawmill (Mountain Modal)"
+    "doubleC": "Double C",
+    "sawmill": "Sawmill"
   },
   "tuningDescriptions": {
     "guitar": {
-      "standard": "Standard EADGBE Stimmung für Gitarre",
-      "dropD": "Drop D Stimmung mit tiefer E-Saite auf D herabgestimmt",
-      "openG": "Open G Stimmung für Slide-Gitarre und Blues",
-      "openD": "Open D Stimmung für Slide und Fingerstyle",
-      "dadgad": "DADGAD keltische Stimmung",
-      "halfStepDown": "Halbton tiefer Stimmung (Eb Standard)",
-      "fullStepDown": "Ganzton tiefer Stimmung (D Standard)",
-      "dropC": "Drop C Stimmung für Heavy Metal",
-      "openE": "Open E Stimmung für Slide-Gitarre",
-      "openA": "Open A Stimmung"
+      "standard": "Die Stimmung, in der die meisten Gitarrennoten und Tabs notiert sind.",
+      "dropD": "Standardstimmung mit der tiefen E-Saite einen Ganzton tiefer auf D. Leer gespielt ergeben die drei tiefen Saiten dann einen D-Powerchord.",
+      "openG": "Leer angeschlagen klingen die Saiten als G-Dur-Akkord. Ausgehend von der Standardstimmung werden die Saiten 6, 5 und 1 einen Ganzton tiefer gestimmt. Beliebt für Slide und Blues.",
+      "openD": "Leer angeschlagen klingen die Saiten als D-Dur-Akkord. Ausgehend von der Standardstimmung werden die Saiten 6, 2 und 1 einen Ganzton und Saite 3 einen Halbton tiefer gestimmt.",
+      "dadgad": "Benannt nach ihren Tönen. Leer angeschlagen klingt ein Dsus4, weder Dur noch Moll; verbreitet in keltischer Musik und im Folk.",
+      "halfStepDown": "Alle Saiten einen Halbton unter der Standardstimmung, auch Es-Stimmung genannt. Die Griffe bleiben gleich und klingen einen Halbton tiefer.",
+      "fullStepDown": "Alle Saiten einen Ganzton unter der Standardstimmung, auch D-Standard genannt. Die Griffe bleiben gleich und klingen einen Ganzton tiefer.",
+      "dropC": "D-Standard mit der 6. Saite einen weiteren Ganzton tiefer auf C.",
+      "openE": "Leer angeschlagen klingen die Saiten als E-Dur-Akkord. Ausgehend von der Standardstimmung werden die Saiten 5 und 4 einen Ganzton und Saite 3 einen Halbton höher gestimmt.",
+      "openA": "Leer angeschlagen klingen die Saiten als A-Dur-Akkord. Ausgehend von der Standardstimmung werden die Saiten 4, 3 und 2 einen Ganzton höher gestimmt."
     },
     "bass": {
-      "standard": "Standard 4-Saiter Bass Stimmung",
-      "dropD": "Drop D Bass Stimmung",
-      "halfStepDown": "Halbton tiefer Bass Stimmung",
-      "fullStepDown": "Ganzton tiefer Bass Stimmung (D Standard)"
+      "standard": "Die übliche Stimmung des Viersaiters, E A D G: dieselben Töne wie die vier tiefen Saiten der Gitarre.",
+      "dropD": "Standardstimmung mit der E-Saite einen Ganzton tiefer auf D.",
+      "halfStepDown": "Alle Saiten einen Halbton unter der Standardstimmung (Es-Stimmung), passend zu Gitarren in derselben Stimmung.",
+      "fullStepDown": "Alle Saiten einen Ganzton unter der Standardstimmung, auch D-Standard genannt."
     },
     "bass5": {
-      "standard": "Standard 5-Saiter Bass Stimmung",
-      "tenor": "5-Saiter Bass Tenor Stimmung"
+      "standard": "Die üblichen vier Saiten E A D G und dazu eine tiefe H-Saite.",
+      "tenor": "Eine hohe C-Saite über E A D G statt der tiefen H-Saite."
     },
     "ukulele": {
-      "standard": "Standard Sopran/Konzert/Tenor Ukulele Stimmung",
-      "lowG": "Tiefes G Ukulele Stimmung",
-      "dTuning": "D-Stimmung (ADF#B) für Ukulele",
-      "baritone": "Bariton Ukulele Stimmung (wie Gitarre obere 4 Saiten)"
+      "standard": "G C E A, wobei die G-Saite höher gestimmt ist als die C-Saite daneben. Die Stimmung für Sopran-, Konzert- und Tenor-Ukulele.",
+      "lowG": "Dieselben Töne wie in der Standardstimmung, aber mit der G-Saite eine Oktave tiefer, sodass die Saiten von G bis A ansteigen. Dafür braucht es eine dickere G-Saite.",
+      "dTuning": "Alle Saiten einen Ganzton über der Standardstimmung: A D Fis H. Viele ältere Liederbücher verwenden sie.",
+      "baritone": "D G H E, wie die vier hohen Saiten der Gitarre. Die übliche Stimmung der Bariton-Ukulele."
     },
     "banjo": {
-      "openG": "Standard 5-Saiter Banjo Open G Stimmung",
-      "doubleC": "Doppel-C Banjo Stimmung für Old-Time",
-      "sawmill": "Sawmill/Mountain Modal Banjo Stimmung"
+      "openG": "Die übliche Stimmung des fünfsaitigen Banjos, g D G H D: Die kurze fünfte Saite ist das hohe g. Leer angeschlagen klingt ein G-Dur-Akkord.",
+      "doubleC": "Ausgehend von Open G wird die 4. Saite auf C gesenkt und die 2. auf C angehoben: g C G C D. Verbreitet im Old-Time-Clawhammer.",
+      "sawmill": "Ausgehend von Open G wird die 2. Saite von H auf C angehoben: g D G C D. Auch Mountain Modal genannt; passt zu modalen Old-Time-Stücken."
     },
     "violin": {
-      "standard": "Standard Violine Stimmung GDAE"
+      "standard": "G D A E im Quintabstand, von der tiefsten Saite aufwärts."
     },
     "mandolin": {
-      "standard": "Standard Mandoline Stimmung GDAE (wie Violine)"
+      "standard": "G D A E wie bei der Geige, jedes Saitenpaar auf denselben Ton gestimmt."
     }
   },
   "tuningFork": {
-    "title": "Online Stimmgabel - {frequency}Hz",
-    "description": "Spielen Sie einen {frequency}Hz Referenzton online. Perfekt zum Stimmen von Instrumenten nach Gehör.",
-    "playTone": "Ton Spielen",
+    "playTone": "Ton abspielen",
     "stopTone": "Stopp",
-    "selectFrequency": "Referenzfrequenz",
-    "frequency440": "A440 (Standard)",
-    "frequency432": "A432 (Verdi)",
-    "frequency415": "A415 (Barock)",
+    "selectFrequency": "Kammerton",
     "waveform": "Wellenform",
-    "sine": "Sinus (Rein)",
-    "triangle": "Dreieck (Weich)",
-    "sawtooth": "Sägezahn (Hell)",
-    "volume": "Lautstärke",
-    "playStringTones": "Saiten-Referenztöne Spielen",
-    "aboutFrequency": "Über {frequency} Hz",
-    "otherFrequencies": "Andere Referenzfrequenzen",
-    "howToUse": "So Verwenden Sie Diese Online-Stimmgabel",
-    "howToUseSteps": {
-      "step1": "Klicken Sie auf den Wiedergabe-Button, um den {frequency} Hz Referenzton zu hören",
-      "step2": "Spielen Sie die entsprechende Note auf Ihrem Instrument",
-      "step3": "Passen Sie Ihr Instrument an, bis die Töne übereinstimmen",
-      "step4": "Verwenden Sie die Saiten-Buttons, um einzelne Saitenfrequenzen zu spielen"
-    }
+    "sine": "Sinus",
+    "triangle": "Dreieck",
+    "sawtooth": "Sägezahn",
+    "square": "Rechteck",
+    "volumeLevel": "Lautstärke: {percent} %",
+    "playStringTones": "Gitarrensaiten in Standardstimmung",
+    "playString": "{note} abspielen ({frequency} Hz)"
   },
   "chords": {
-    "title": "{instrument} Akkorde",
-    "description": "Lernen Sie den {chord} Akkord auf {instrument}. Fingerpositionen und Variationen anzeigen.",
-    "searchPlaceholder": "Akkorde suchen...",
-    "filterByRoot": "Grundton",
-    "filterByQuality": "Qualität",
-    "allRoots": "Alle Noten",
-    "allQualities": "Alle Typen",
-    "major": "Dur",
-    "minor": "Moll",
-    "seventh": "Septakkord",
-    "majorSeventh": "Dur Septakkord",
-    "minorSeventh": "Moll Septakkord",
-    "diminished": "Vermindert",
-    "augmented": "Übermäßig",
-    "suspended": "Suspendiert",
-    "fret": "Bund",
-    "finger": "Finger",
-    "muted": "Gedämpft",
-    "open": "Offen",
-    "chordLibrary": "Akkord-Bibliothek",
-    "chordLibraryDesc": "Lernen Sie Akkorde für Gitarre und Ukulele mit unseren kostenlosen Akkorddiagrammen",
-    "viewAllChords": "Alle {count}-Saiten-Akkorddiagramme anzeigen",
-    "popularChords": "Beliebte Gitarrenakkorde",
-    "diagramsAvailable": "{count} Akkorddiagramme verfügbar",
-    "learningChords": "{instrument} Akkorde Lernen",
-    "learningChordsDesc": "Unsere {instrument}-Akkordbibliothek enthält Diagramme für alle wesentlichen Akkorde, die Sie brauchen, um Tausende von Songs zu spielen. Jedes Diagramm zeigt die korrekten Fingerpositionen auf dem Griffbrett.",
-    "learningChordsTip": "Beginnen Sie mit den grundlegenden offenen Akkorden (C, D, E, G, A) und deren Moll-Variationen, dann gehen Sie zu Barré-Akkorden und komplexeren Voicings über.",
-    "aboutChord": "Über {chord}",
-    "rootNote": "Grundton",
-    "quality": "Qualität",
-    "notesInChord": "Noten im Akkord",
-    "fingerPositions": "Fingerpositionen",
-    "relatedChords": "Verwandte Akkorde",
-    "howToPlay": "So Spielen Sie {chord} auf {instrument}",
-    "howToPlaySteps": {
-      "step1": "Positionieren Sie Ihre Finger gemäß dem Diagramm oben",
-      "step2": "Mit × markierte Saiten sollten nicht gespielt werden (gedämpft oder vermieden)",
-      "step3": "Mit ○ markierte Saiten werden offen gespielt (kein Finger)",
-      "step4": "Zahlen in den Punkten zeigen an, welchen Finger Sie verwenden sollen",
-      "step5": "Schlagen Sie alle nicht gedämpften Saiten zusammen an, um den Akkord zu spielen"
+    "search": {
+      "label": "Akkord suchen",
+      "placeholder": "z. B. Am oder G7",
+      "root": "Grundton",
+      "type": "Typ",
+      "allRoots": "Alle",
+      "allTypes": "Alle",
+      "noResults": "Kein Akkord passt zu dieser Suche."
+    },
+    "qualities": {
+      "major": "Dur",
+      "minor": "Moll",
+      "7": "Septakkord",
+      "maj7": "Major-Septakkord",
+      "min7": "Moll-Septakkord"
+    },
+    "diagramLabel": "Griffbild für {chord}",
+    "detail": {
+      "root": "Grundton",
+      "type": "Akkordtyp",
+      "notes": "Töne im Akkord",
+      "stringN": "Saite {number}",
+      "fretN": "{fret}. Bund",
+      "fingerN": "Finger {finger}",
+      "muted": "Nicht anschlagen",
+      "open": "Leer"
+    },
+    "page": {
+      "library": "Gitarren- und Ukulele-Akkorde",
+      "libraryIntro": "Jedes Griffbild zeigt, wo die Finger hingehören. Auf der Seite eines Akkords stehen seine Töne und der Griff Saite für Saite.",
+      "instrumentTitles": {
+        "guitar": "Gitarrenakkorde",
+        "ukulele": "Ukulele-Akkorde"
+      },
+      "chordCount": "{count} Griffbilder",
+      "starterChords": "Offene Akkorde für den Anfang",
+      "instrumentIntro": "{count} Griffbilder. Suchen Sie nach Name oder Ton, oder filtern Sie nach Grundton und Typ.",
+      "tipsHeading": "Der Einstieg",
+      "chartHelp": "Auf jedem Griffbild sind die senkrechten Linien die Saiten, links Saite {strings}, und die waagerechten Linien die Bünde, mit dem Sattel oben. Ein Punkt zeigt, wo ein Finger greift; welcher Finger, steht auf der Seite des Akkords.",
+      "tips": {
+        "guitar": "Fangen Sie mit den offenen Akkorden ohne Barré an: C, D, E, G und A, dazu a-Moll, d-Moll und e-Moll sowie die Septakkorde. F-Dur, H-Dur und die Mollakkorde auf C, F, G und H brauchen einen Barré: Ein Finger drückt mehrere Saiten gleichzeitig.",
+        "ukulele": "C-Dur und a-Moll greift man mit einem Finger, F-Dur und A-Dur mit zwei: Damit fangen Sie am besten an. G-Dur, D-Dur, e-Moll und c-Moll brauchen drei Finger."
+      },
+      "chordHeadings": {
+        "guitar": "Gitarrenakkord {chord}",
+        "ukulele": "Ukulele-Akkord {chord}"
+      },
+      "chordIntro": "Ein Griff für {chord}, mit Bund und Finger für jede Saite.",
+      "aboutChord": "Aufbau des Akkords",
+      "fingering": "Saite für Saite",
+      "related": "Verwandte Akkorde",
+      "howToRead": "So lesen Sie das Griffbild",
+      "howToReadSteps": {
+        "step1": "Die senkrechten Linien sind die Saiten, links Saite {strings}, rechts Saite 1. Die waagerechten Linien sind die Bünde; der dicke Balken oben ist der Sattel.",
+        "step2": "Ein Punkt ist ein gegriffener Ton, die Zahl darin der Finger: 1 Zeigefinger, 2 Mittelfinger, 3 Ringfinger, 4 kleiner Finger.",
+        "step3": "Ein Balken über mehrere Saiten ist ein Barré: Ein Finger drückt sie alle.",
+        "step4": "Ein x über einer Saite heißt: nicht anschlagen. Ein Kreis heißt: leer anschlagen.",
+        "step5": "Schlagen Sie alle Saiten ohne x an."
+      }
     }
   },
   "seo": {
@@ -255,13 +256,6 @@
       "a415": "A=415 (Barockstimmung)",
       "a442": "A442",
       "a444": "A444"
-    },
-    "pitchInfo": {
-      "a440": "Der Standard-Kammerton, auf den die meisten modernen Instrumente und Orchester weltweit stimmen.",
-      "a432": "Alternative Stimmung, auch „Verdi-Stimmung“ oder „philosophische Stimmung“ genannt. Manche Musiker schätzen ihren wärmeren Klang.",
-      "a415": "Barockstimmung, etwa einen Halbton tiefer als der heutige Kammerton. Üblich in der historischen Aufführungspraxis.",
-      "a442": "Etwas höherer Kammerton, den einige europäische Orchester für einen brillanteren Klang nutzen.",
-      "a444": "Höherer Kammerton, der manchmal für einen helleren, brillanteren Klang genutzt wird."
     },
     "tuningForkTitle": [
       "Stimmgabel {frequency} Hz online – Referenzton {label}",
@@ -283,7 +277,7 @@
       "Stimmgerät für {instrument}: {tuning} ({notes})",
       "Stimmgerät für {instrument}: {tuning}"
     ],
-    "tuningTunerDescription": "{instrument} auf {tuning} stimmen ({notes}), mit dem Mikrofon von Handy oder Computer. Kostenlos und ohne Installation.",
+    "tuningTunerDescription": "{tuning} ({notes}): {instrument} mit dem Mikrofon von Handy oder Computer stimmen. Kostenlos und ohne Installation.",
     "chordsHubDescription": "Kostenlose Griffbilder für Gitarre und Ukulele, mit Fingersatz für jede Saite und den Tönen jedes Akkords.",
     "chordsTitle": "Akkorde für {instrument} – kostenlose Griffbilder",
     "chordsDescription": "{count} Griffbilder für {instrument} mit Fingersatz: {families}. Jeder Akkord hat eine eigene Seite mit seinen Tönen und dem Griff Saite für Saite.",
@@ -346,11 +340,11 @@
       ]
     },
     "artistHeading": "{name}: Stimmung, Saiten & Gitarren-Setup",
-    "browseTuningTitle": "Songs und Gitarristen in der Stimmung {tuning}",
+    "browseTuningTitle": "{tuning}: Songs und Gitarristen",
     "browseTuningDescription": {
-      "one": "Die Stimmung {tuning} bei {artists}, mit Saitenstärke und Link zum Stimmgerät.",
-      "all": "Die Stimmung {tuning} bei {count} Gitarristen: {artists}. Mit Saitenstärken und Link zum Stimmgerät.",
-      "some": "Die Stimmung {tuning} bei {count} Gitarristen, darunter {artists}. Mit Saitenstärken und Link zum Stimmgerät."
+      "one": "{tuning}: gespielt von {artists}, mit Saitenstärke und einem Link zum passenden Stimmgerät.",
+      "all": "{tuning}: gespielt von {count} Gitarristen, {artists}. Mit Saitenstärken und Link zum Stimmgerät.",
+      "some": "{tuning}: gespielt von {count} Gitarristen, darunter {artists}. Mit Saitenstärken und Link zum Stimmgerät."
     },
     "browseGenreTitle": [
       "{genre}-Gitarristen: Stimmungen, Saiten und Setups",
@@ -412,14 +406,72 @@
     "metal": "Metal"
   },
   "tools": {
-    "title": "Gitarren-Werkzeuge",
-    "description": "Kostenlose Gitarren-Werkzeuge einschließlich Stimmgerät, Stimmgabel und Akkord-Bibliothek",
-    "tuner": "Gitarren-Stimmgerät",
-    "tunerDesc": "Stimmen Sie Ihre Gitarre mit Mikrofon-Tonerkennung",
+    "title": "Stimmgerät, Stimmgabel und Akkorde",
+    "description": "Alle drei laufen im Browser, ohne Installation.",
+    "tuner": "Chromatisches Stimmgerät",
+    "tunerDesc": "Zeigt den Ton, den Sie ins Mikrofon spielen, und wie viele Cent er zu hoch oder zu tief ist.",
     "tuningFork": "Stimmgabel",
-    "tuningForkDesc": "Spielen Sie Referenztöne bei 440Hz, 432Hz und mehr",
-    "chords": "Akkord-Bibliothek",
-    "chordsDesc": "Lernen Sie Gitarren- und Ukulele-Akkorde mit Diagrammen"
+    "tuningForkDesc": "Spielt A mit 440 Hz oder einen anderen Stimmton, bis Sie ihn stoppen.",
+    "chords": "Griffbilder",
+    "chordsDesc": "Griffbilder für Gitarren- und Ukulele-Akkorde.",
+    "decimalSeparator": ",",
+    "tunerPages": {
+      "hubHeading": "Chromatisches Stimmgerät",
+      "instrumentHeading": "Stimmgerät für {instrument}",
+      "tuningHeadings": {
+        "standard": "{instrument} in Standardstimmung stimmen",
+        "dropD": "{instrument} auf Drop D stimmen",
+        "openG": "{instrument} auf Open G stimmen",
+        "openD": "{instrument} auf Open D stimmen",
+        "openE": "{instrument} auf Open E stimmen",
+        "openA": "{instrument} auf Open A stimmen",
+        "dadgad": "{instrument} auf DADGAD stimmen",
+        "halfStepDown": "{instrument} einen Halbton tiefer stimmen",
+        "fullStepDown": "{instrument} einen Ganzton tiefer stimmen",
+        "dropC": "{instrument} auf Drop C stimmen",
+        "lowG": "{instrument} auf Low G stimmen",
+        "dTuning": "{instrument} in D stimmen",
+        "baritone": "Bariton-{instrument} stimmen",
+        "tenor": "{instrument} in Tenor-Stimmung stimmen",
+        "doubleC": "{instrument} auf Double C stimmen",
+        "sawmill": "{instrument} auf Sawmill stimmen"
+      },
+      "howToHeading": "Saite für Saite stimmen",
+      "howToText": "Drücken Sie die Mikrofontaste und erlauben Sie den Zugriff, wenn der Browser fragt. Spielen Sie eine Saite nach der anderen und lassen Sie sie klingen: Das Stimmgerät zeigt den erkannten Ton und wie viele Cent er zu hoch oder zu tief ist. Bleibt der Punkt in der Mitte stehen und wird grün, ist die Saite gestimmt. Die Tasten darüber sind die Saiten der gewählten Stimmung; die gespielte Saite leuchtet auf.",
+      "allTunings": "Alle Stimmungen für {instrument}:",
+      "stringN": "Saite {number}",
+      "tuningNotes": "Ton und Frequenz jeder Saite",
+      "otherTunings": "Weitere Stimmungen für {instrument}"
+    },
+    "forkPages": {
+      "hubHeading": "Stimmgabel online: Kammerton 440 Hz und weitere Stimmtöne",
+      "hubIntro": "Wählen Sie einen Stimmton und eine Wellenform und klicken Sie auf „Ton abspielen“. Der Ton klingt, bis Sie ihn stoppen.",
+      "toneHeading": "Stimmgabel online mit {frequency} Hz",
+      "toneIntro": "Ein Klick auf „Ton abspielen“ startet ein gleichmäßiges A mit {frequency} Hz, als Sinuston, wenn Sie keine andere Wellenform wählen. Über einen Handylautsprecher sind Dreieck und Sägezahn besser zu hören als der Sinus.",
+      "aboutPitch": "Der Stimmton {frequency} Hz",
+      "otherPitches": "Weitere Stimmtöne",
+      "howToHeading": "So stimmen Sie mit der Stimmgabel",
+      "howToSteps": {
+        "step1": "Klicken Sie auf „Ton abspielen“. Der Ton mit {frequency} Hz klingt, bis Sie auf „Stopp“ klicken.",
+        "step2": "Spielen Sie die A-Saite und stimmen Sie, bis die Schwebung zwischen beiden Tönen langsamer wird und verschwindet.",
+        "step3": "Auf der Gitarre spielen Sie besser das Flageolett am 5. Bund der A-Saite: Es klingt zwei Oktaven über der leeren Saite, also auf der Höhe der Stimmgabel.",
+        "step4": "Stimmen Sie die übrigen Saiten nach der A-Saite. Die Saitentasten spielen die leeren Saiten einer Gitarre in Standardstimmung, mit A = 440 Hz."
+      },
+      "pitchNames": {
+        "a440": "A440 (Kammerton)",
+        "a432": "A432 (Verdi-Stimmung)",
+        "a415": "A415 (Barockstimmung)",
+        "a442": "A442",
+        "a444": "A444"
+      },
+      "pitchInfo": {
+        "a440": "Der internationale Normstimmton (ISO 16) und die Grundeinstellung elektronischer Stimmgeräte.",
+        "a432": "Etwa 32 Cent unter 440, oft Verdi-Stimmung genannt.",
+        "a415": "Die übliche Barockstimmung, fast genau einen Halbton unter 440. Darauf stimmen Ensembles mit historischen Instrumenten.",
+        "a442": "Etwa 8 Cent über 440. Viele Orchester in Kontinentaleuropa stimmen so.",
+        "a444": "Etwa 16 Cent über 440, höher, als die meisten Orchester heute stimmen."
+      }
+    }
   },
   "browse": {
     "byGenre": "Künstler nach Genre",

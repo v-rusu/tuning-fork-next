@@ -16,6 +16,20 @@ function createT(msgs: Record<string, any>) {
   };
 }
 
+/**
+ * `useTuner` reports errors as English text. Each known text maps to a key of
+ * `tuner.errors`; anything else (a browser's own message) shows `errors.generic`,
+ * so the visitor always reads the page's language.
+ */
+const ERROR_KEYS: Record<string, string> = {
+  'Microphone permission denied': 'denied',
+  'No microphone found': 'notFound',
+  'Microphone is in use by another app': 'inUse',
+  'Microphone not supported in this browser': 'unsupported',
+  'AudioContext not supported': 'unsupported',
+  'HTTPS required for microphone access': 'unsupported',
+};
+
 interface MicrophoneButtonProps {
   isListening: boolean;
   hasPermission: boolean | null;
@@ -93,8 +107,8 @@ export function MicrophoneButton({
       </span>
 
       {error && (
-        <div className="text-sm text-red-400 text-center max-w-xs">
-          {error}
+        <div role="alert" className="text-sm text-red-400 text-center max-w-xs">
+          {t(`errors.${ERROR_KEYS[error] ?? 'generic'}`)}
         </div>
       )}
     </div>

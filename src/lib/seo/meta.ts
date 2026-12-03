@@ -167,7 +167,7 @@ export function homeMeta(locale: Locale): PageMeta {
   };
 }
 
-/** `/tools/`: keeps the `tools.title` title. */
+/** `/tools/`: its `<h1>`, `tools.title`, is the title. */
 export function toolsHubMeta(locale: Locale): PageMeta {
   return {
     title: pickTitle([required(locale, 'tools', 'title')]),
@@ -191,12 +191,12 @@ export function tuningForkHubMeta(locale: Locale): PageMeta {
   };
 }
 
-/** `/tools/tuning-fork/{frequency}/`: what the pitch is comes from `frequencies.ts`, translated in `seo.pitchInfo`. */
+/** `/tools/tuning-fork/{frequency}/`: what the pitch is comes from `tools.forkPages.pitchInfo`, which the page shows too. */
 export function tuningForkFrequencyMeta(locale: Locale, frequency: ReferenceFrequency): PageMeta {
   const params = {
     frequency: frequency.frequency,
     label: optional(locale, 'seo', `pitchLabels.${frequency.id}`) ?? pitchShort(locale, frequency),
-    info: optional(locale, 'seo', `pitchInfo.${frequency.id}`) ?? frequency.description,
+    info: optional(locale, 'tools', `forkPages.pitchInfo.${frequency.id}`) ?? frequency.description,
   };
   return {
     title: titleFrom(locale, 'tuningForkTitle', params),
@@ -241,10 +241,10 @@ export function tuningTunerMeta(locale: Locale, instrument: Instrument, tuning: 
   };
 }
 
-/** `/tools/chords/`: keeps the `chords.chordLibrary` title. */
+/** `/tools/chords/`: its `<h1>`, `chords.page.library`, is the title. */
 export function chordsHubMeta(locale: Locale): PageMeta {
   return {
-    title: pickTitle([required(locale, 'chords', 'chordLibrary')]),
+    title: pickTitle([required(locale, 'chords', 'page.library')]),
     description: descriptionFrom(locale, 'chordsHubDescription'),
   };
 }
