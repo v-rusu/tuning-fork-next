@@ -382,7 +382,7 @@
     "ukuleleChords": "Ukulele-Akkorde"
   },
   "artists": {
-    "title": "Gitarren-Setups von Künstlern",
+    "title": "Stimmungen und Saiten der Gitarristen",
     "description": "Zu jedem Gitarristen die Hauptstimmung und die Saitenstärke, dazu die Songs nach Stimmung sortiert.",
     "artistsCount": {
       "one": "1 Gitarrist",
@@ -429,6 +429,8 @@
     "chordsDesc": "Lernen Sie Gitarren- und Ukulele-Akkorde mit Diagrammen"
   },
   "browse": {
+    "tuningHeading": "Stimmung {tuning}",
+    "genreHeading": "{genre}-Gitarristen",
     "openTuner": "Stimmgerät für {tuning} öffnen",
     "tuningArtists": "Gitarristen mit Songs in der Stimmung {tuning}",
     "empty": "Keine Gitarristen eingetragen.",

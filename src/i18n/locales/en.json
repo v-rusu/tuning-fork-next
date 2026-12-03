@@ -343,7 +343,7 @@
     "ukuleleChords": "Ukulele Chords"
   },
   "artists": {
-    "title": "Artist Guitar Setups",
+    "title": "Guitarists' tunings and strings",
     "description": "Each guitarist's main tuning and string gauge, with their songs sorted by tuning.",
     "artistsCount": {
       "one": "1 guitarist",
@@ -390,6 +390,8 @@
     "chordsDesc": "Learn guitar and ukulele chords with diagrams"
   },
   "browse": {
+    "tuningHeading": "{tuning} tuning",
+    "genreHeading": "{genre} guitarists",
     "openTuner": "Open the {tuning} tuner",
     "tuningArtists": "Guitarists with songs in {tuning} tuning",
     "empty": "No guitarists listed.",

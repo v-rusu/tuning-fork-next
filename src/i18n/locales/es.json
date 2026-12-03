@@ -382,7 +382,7 @@
     "ukuleleChords": "Acordes de Ukelele"
   },
   "artists": {
-    "title": "Configuraciones de Guitarra de Artistas",
+    "title": "Afinaciones y cuerdas de los guitarristas",
     "description": "La afinación principal y el calibre de cuerdas de cada guitarrista, con sus canciones ordenadas por afinación.",
     "artistsCount": {
       "one": "1 guitarrista",
@@ -429,6 +429,8 @@
     "chordsDesc": "Aprende acordes de guitarra y ukelele con diagramas"
   },
   "browse": {
+    "tuningHeading": "Afinación {tuning}",
+    "genreHeading": "Guitarristas de {genre}",
     "openTuner": "Abrir el afinador en {tuning}",
     "tuningArtists": "Guitarristas con canciones en afinación {tuning}",
     "empty": "No hay guitarristas en la lista.",

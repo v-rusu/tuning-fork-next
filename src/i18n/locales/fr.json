@@ -382,7 +382,7 @@
     "ukuleleChords": "Accords d'Ukulélé"
   },
   "artists": {
-    "title": "Configurations Guitare des Artistes",
+    "title": "Accordages et cordes des guitaristes",
     "description": "Pour chaque guitariste, l'accordage principal et le tirant de cordes, avec les morceaux classés par accordage.",
     "artistsCount": {
       "one": "1 guitariste",
@@ -429,6 +429,8 @@
     "chordsDesc": "Apprenez les accords de guitare et ukulélé avec des diagrammes"
   },
   "browse": {
+    "tuningHeading": "Accordage {tuning}",
+    "genreHeading": "Guitaristes de {genre}",
     "openTuner": "Ouvrir l'accordeur réglé sur {tuning}",
     "tuningArtists": "Guitaristes avec des morceaux en accordage {tuning}",
     "empty": "Aucun guitariste dans la liste.",

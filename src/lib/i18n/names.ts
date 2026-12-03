@@ -20,16 +20,21 @@ import type { Tuning } from '@/lib/data/instruments';
  */
 export { tuningName };
 
-/** `seo.genreNames` is written for the middle of a sentence ("rock clásico"); a label starts with a capital. */
-const capitalize = (text: string, locale: Locale) => text.charAt(0).toLocaleUpperCase(locale) + text.slice(1);
+/** A text that starts a label or heading: its first letter upper case. */
+export const capitalize = (text: string, locale: Locale) => text.charAt(0).toLocaleUpperCase(locale) + text.slice(1);
 
 /**
- * A genre's name as a label (heading, chip, tag, breadcrumb): the
- * `seo.genreNames` name of the `browseGenreMeta` title, capitalized, else the
- * English data name ("Classic Rock").
+ * A genre's name in the middle of a sentence, exactly as the `browseGenreMeta`
+ * title has it: `seo.genreNames` ("rock clásico"), else the English data name
+ * ("Classic Rock").
  */
+export function genreNameInSentence(locale: Locale, genre: Genre): string {
+  return optional(locale, 'seo', `genreNames.${genre.id}`) ?? genre.name;
+}
+
+/** A genre's name as a label (chip, tag, breadcrumb): the same name, capitalized ("Rock clásico"). */
 export function genreName(locale: Locale, genre: Genre): string {
-  return capitalize(optional(locale, 'seo', `genreNames.${genre.id}`) ?? genre.name, locale);
+  return capitalize(genreNameInSentence(locale, genre), locale);
 }
 
 /** What a guitar tuning is, as the tuner page says it: `tuningDescriptions.guitar`, else the English data. */
