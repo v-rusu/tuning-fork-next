@@ -6,6 +6,7 @@ import {
   createPitchTracker,
   type PitchTracker,
 } from '@/lib/tuner/pitch-tracker';
+import { pageAudioSession, type Release } from '@/lib/audio/audio-session';
 
 export interface TunerResult {
   note: string;
@@ -51,6 +52,8 @@ export function useTuner(options: UseTunerOptions = {}) {
   const trackerRef = useRef<PitchTracker | null>(null);
   const bufferRef = useRef<Float32Array<ArrayBuffer> | null>(null);
   const lastAnalysisRef = useRef<number>(-Infinity);
+  /** Microphone claims on the page's audio session, given back on stop. */
+  const microphoneClaimsRef = useRef<Release[]>([]);
 
   // Runs on every animation frame and analyses every ANALYSIS_INTERVAL_MS
   // (the slack keeps it at every third frame on a 60 Hz display). The
@@ -88,6 +91,7 @@ export function useTuner(options: UseTunerOptions = {}) {
   }, []);
 
   const startListening = useCallback(async () => {
+    let releaseMicrophone: Release | null = null;
     try {
       setState((prev) => ({ ...prev, error: null }));
 
@@ -95,6 +99,11 @@ export function useTuner(options: UseTunerOptions = {}) {
       if (!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia) {
         throw new Error('Microphone not supported in this browser');
       }
+
+      // The microphone wins: the page's audio session leaves playback before
+      // the microphone opens (src/lib/audio/audio-session.ts).
+      releaseMicrophone = pageAudioSession.microphone();
+      microphoneClaimsRef.current.push(releaseMicrophone);
 
       // Request microphone permission
       const stream = await navigator.mediaDevices.getUserMedia({
@@ -146,6 +155,7 @@ export function useTuner(options: UseTunerOptions = {}) {
       // Start pitch detection
       animationFrameRef.current = requestAnimationFrame(analyse);
     } catch (error) {
+      releaseMicrophone?.();
       console.error('Microphone error:', error);
 
       let errorMessage = 'Failed to access microphone';
@@ -195,6 +205,8 @@ export function useTuner(options: UseTunerOptions = {}) {
     analyserRef.current = null;
     bufferRef.current = null;
     trackerRef.current = null;
+
+    microphoneClaimsRef.current.splice(0).forEach((release) => release());
 
     setState((prev) => ({
       ...prev,
