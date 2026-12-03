@@ -383,33 +383,40 @@
   },
   "artists": {
     "title": "Configurations Guitare des Artistes",
-    "description": "Découvrez les accordages, calibres de cordes et équipements utilisés par les guitaristes légendaires",
-    "allArtists": "Tous les Artistes",
-    "artistsCount": "{count} artistes",
-    "viewAll": "Voir Tout",
-    "quickFacts": "Infos Rapides",
-    "primaryTuning": "Accordage Principal",
-    "stringGauge": "Calibre des Cordes",
-    "stringBrand": "Marque de Cordes",
+    "description": "Pour chaque guitariste, l'accordage principal et le tirant de cordes, avec les morceaux classés par accordage.",
+    "artistsCount": {
+      "one": "1 guitariste",
+      "other": "{count} guitaristes"
+    },
+    "browseByGenre": "Par genre",
+    "genrePage": "Page du genre",
+    "allArtists": "Tous les guitaristes",
+    "songs": {
+      "one": "1 morceau",
+      "other": "{count} morceaux"
+    },
+    "quickFacts": "En bref",
+    "primaryTuning": "Accordage principal",
+    "stringGauge": "Tirant de cordes",
+    "stringBrand": "Marque de cordes",
     "genre": "Genre",
-    "band": "Groupe",
-    "songsByTuning": "Chansons par Accordage",
-    "stringSetup": "Configuration des Cordes",
-    "gearNotes": "Notes sur l'Équipement",
-    "similarArtists": "Artistes Similaires",
+    "about": "Biographie",
+    "songsByTuning": "Morceaux par accordage",
+    "tuningGroup": {
+      "one": "{tuning} : 1 morceau",
+      "other": "{tuning} : {count} morceaux"
+    },
+    "tuneTo": "Accorder en {tuning}",
+    "stringSetup": "Cordes et matériel",
+    "brandAndGauge": "Marque et tirant",
+    "gearNotes": "Notes sur le matériel",
     "sources": "Sources",
-    "tunelike": "Accordez Comme {name}",
-    "presetToTuning": "Accordeur préréglé sur l'accordage {tuning}",
-    "openTuner": "Ouvrir l'Accordeur",
-    "biography": "Biographie",
-    "browseByGenre": "Parcourir par Genre",
-    "browseByTuning": "Parcourir par Accordage",
-    "featuredArtists": "Artistes en Vedette",
-    "searchPlaceholder": "Rechercher des artistes...",
-    "noResults": "Aucun artiste trouvé",
-    "classicRock": "Rock Classique",
-    "grungeAlt": "Grunge / Alternatif",
-    "metal": "Metal"
+    "lastUpdated": "Dernière mise à jour : {date}",
+    "corrections": "Si vous repérez une erreur sur cette page, écrivez-nous à {email}.",
+    "tunerHeading": "Accordage principal : {tuning}",
+    "openTuner": "Ouvrir l'accordeur",
+    "otherTunings": "Autres accordages",
+    "similarArtists": "Guitaristes similaires"
   },
   "tools": {
     "title": "Outils Guitare",
@@ -422,10 +429,14 @@
     "chordsDesc": "Apprenez les accords de guitare et ukulélé avec des diagrammes"
   },
   "browse": {
-    "byGenre": "Artistes par Genre",
-    "byTuning": "Artistes par Accordage",
-    "genreDescription": "Explorez les guitaristes de {genre} et leurs configurations",
-    "tuningDescription": "Guitaristes qui utilisent l'accordage {tuning}"
+    "openTuner": "Ouvrir l'accordeur réglé sur {tuning}",
+    "tuningArtists": "Guitaristes avec des morceaux en accordage {tuning}",
+    "empty": "Aucun guitariste dans la liste.",
+    "genreDescriptions": {
+      "classic_rock": "Le rock des années 60 aux années 80, souvent ancré dans le blues.",
+      "grunge_alt_rock": "Le grunge de Seattle et le rock alternatif des années 80 et 90.",
+      "metal": "Le heavy metal, de Black Sabbath au thrash et au metal progressif."
+    }
   },
   "legal": {
     "privacy": {

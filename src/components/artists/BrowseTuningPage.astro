@@ -1,0 +1,101 @@
+---
+/**
+ * `/browse/tuning/{tuning}/` in every language, rendered by
+ * `src/pages/browse/tuning/[tuning].astro` (en) and
+ * `src/pages/[locale]/browse/tuning/[tuning].astro` (es, de, fr), which only
+ * set `locale` and find the tuning.
+ *
+ * Chrome: `browse` and `artists` namespaces (`./copy.ts`). The tuning's name
+ * and description: `src/lib/i18n/names.ts`, the same name as in the title and
+ * the JSON-LD breadcrumb.
+ *
+ * The `<h1>` ("{data name} Tuning") is left as it was: this change keeps the
+ * `<h1>`, title and description of the page byte for byte.
+ */
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import { getLocalizedPath, type Locale } from '@/i18n/utils';
+import { getArtistsByTuning } from '@/lib/data/artists';
+import type { Tuning } from '@/lib/data/instruments';
+import { browseTuningMeta } from '@/lib/seo/meta';
+import { browseTuningJsonLd } from '@/lib/seo/structured-data';
+import { guitarTuningDescription, tuningName } from '@/lib/i18n/names';
+import ArtistCard from './ArtistCard.astro';
+import { pageCopy } from './copy';
+
+interface Props {
+  locale: Locale;
+  tuning: Tuning;
+}
+
+const { locale, tuning } = Astro.props;
+const browse = pageCopy(locale, 'browse');
+const artistsCopy = pageCopy(locale, 'artists');
+const name = tuningName(locale, tuning);
+
+const artists = getArtistsByTuning(tuning.slug);
+const { title, description } = browseTuningMeta(locale, tuning, artists);
+const jsonLd = browseTuningJsonLd(Astro.site, locale, tuning, artists);
+---
+<BaseLayout title={title} description={description} locale={locale} jsonLd={jsonLd}>
+  <div class="container mx-auto px-4 py-6 sm:py-10">
+    <!-- Breadcrumb -->
+    <nav class="mb-6 text-sm">
+      <a href={getLocalizedPath('/artists', locale)} class="text-text-secondary hover:text-white">
+        {artistsCopy.t('allArtists')}
+      </a>
+      <span class="text-text-secondary mx-2">/</span>
+      <span class="text-white">{name}</span>
+    </nav>
+
+    <!-- Header -->
+    <header class="mb-8">
+      <h1 class="text-3xl sm:text-4xl font-bold text-white mb-3">
+        {tuning.name} Tuning
+      </h1>
+      <p class="text-text-secondary max-w-xl">
+        {guitarTuningDescription(locale, tuning)}
+      </p>
+      <p class="text-sm text-primary-500 mt-2">
+        {artistsCopy.count('artistsCount', artists.length)}
+      </p>
+
+      <!-- Tuning notes -->
+      <div class="flex gap-2 mt-4">
+        {tuning.strings.map((string) => (
+          <div class="w-10 h-10 rounded-full bg-tuner-card flex items-center justify-center">
+            <span class="text-white font-mono text-sm">
+              {string.note}
+              <sub class="text-xs text-text-secondary">{string.octave}</sub>
+            </span>
+          </div>
+        ))}
+      </div>
+
+      <!-- Link to tuner -->
+      <a
+        href={getLocalizedPath(`/tools/tuner/guitar/${tuning.slug}`, locale)}
+        class="inline-block mt-4 px-4 py-2 border-2 border-accent text-accent hover:bg-accent hover:text-black rounded-lg text-sm font-medium transition-colors"
+      >
+        {browse.t('openTuner', { tuning: name })}
+      </a>
+    </header>
+
+    <!-- Artists Grid -->
+    <section>
+      <h2 class="text-xl font-semibold text-white mb-4">
+        {browse.t('tuningArtists', { tuning: name })}
+      </h2>
+      {artists.length === 0 ? (
+        <div class="text-center py-12">
+          <p class="text-text-secondary">{browse.t('empty')}</p>
+        </div>
+      ) : (
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+          {artists.map((artist) => (
+            <ArtistCard locale={locale} artist={artist} />
+          ))}
+        </div>
+      )}
+    </section>
+  </div>
+</BaseLayout>
