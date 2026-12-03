@@ -7,9 +7,9 @@ Cette page est une traduction de l'anglais. En cas de divergence, la version ang
 TuningFork est édité par :
 
 - Société : VAR TIM SOFTWARE SRL
-- Siège social : Municipiul Timișoara, Calea Martirilor 1989, Nr. 82, Camera 2, Ap. 27, Județ Timiș, Romania
+- Siège social : Municipiul Timișoara, Calea Martirilor 1989, Nr. 82, Camera 2, Ap. 27, Județ Timiș, Roumanie
 - Numéro au registre du commerce : J35/2511/12.06.2019
-- Identifiant fiscal (CUI) : RO41256570
+- Numéro d'identification fiscale roumain (CUI) : RO41256570
 - E-mail : [vtsoftware@vladr.com](mailto:vtsoftware@vladr.com)
 
 Pour les données décrites sur cette page, nous sommes responsable du traitement au sens du règlement général sur la protection des données (RGPD).
@@ -37,7 +37,7 @@ Pour empêcher Umami d'enregistrer vos visites, une seule de ces solutions suffi
 
 **Micro (accordeur).** L'accordeur écoute par votre micro, mais seulement une fois que vous l'avez lancé et que vous avez autorisé l'accès au micro dans votre navigateur. Le son est analysé dans votre navigateur pour en déterminer la note et ne quitte jamais votre appareil. Rien n'est enregistré. Quand vous arrêtez l'accordeur, il libère le micro. Vous pouvez retirer l'autorisation à tout moment dans les réglages de votre navigateur.
 
-**E-mail.** Si vous nous écrivez, nous utilisons votre adresse e-mail et votre message uniquement pour vous répondre et traiter votre demande.
+**E-mail.** Si vous nous écrivez, nous utilisons votre adresse e-mail et votre message uniquement pour vous répondre et traiter votre demande. Vos messages sont conservés chez notre fournisseur de messagerie, qui les traite pour notre compte.
 
 Le site n'a ni comptes utilisateurs, ni formulaires, ni commentaires, ni newsletter, ni paiements, ni publicité. Nous ne collectons rien d'autre.
 
@@ -52,6 +52,7 @@ Le site n'a ni comptes utilisateurs, ni formulaires, ni commentaires, ni newslet
 
 - **GitHub, Inc.** (États-Unis) héberge le site et traite ses journaux selon sa propre [déclaration de confidentialité](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement). GitHub stocke et traite des données personnelles dans plusieurs pays, dont les États-Unis. Pour les transferts depuis l'UE, GitHub s'appuie en général sur les clauses contractuelles types de la Commission européenne, et il est certifié au titre du cadre de protection des données UE-États-Unis (EU-U.S. Data Privacy Framework).
 - **Umami Software, Inc.** (États-Unis) gère les statistiques de visite pour notre compte, en tant que sous-traitant, dans le cadre de son [accord de traitement des données](https://umami.is/dpa). Les statistiques sont stockées dans la région de données choisie pour notre compte Umami. Certains des services sur lesquels s'appuie Umami, par exemple pour la diffusion des contenus, la sécurité, l'assistance et la journalisation, peuvent se trouver hors de cette région, y compris aux États-Unis. Pour les transferts depuis l'UE, l'accord de traitement des données d'Umami intègre les clauses contractuelles types de la Commission européenne.
+- **Notre fournisseur de messagerie** conserve les messages que vous nous envoyez et les traite pour notre compte.
 
 Nous ne vendons pas de données personnelles et ne les transmettons à personne d'autre, sauf si la loi nous y oblige.
 

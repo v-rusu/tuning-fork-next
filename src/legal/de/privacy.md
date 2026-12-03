@@ -7,9 +7,9 @@ Diese Seite ist eine Übersetzung aus dem Englischen. Weicht sie von der englisc
 Betreiber von TuningFork:
 
 - Unternehmen: VAR TIM SOFTWARE SRL
-- Sitz: Municipiul Timișoara, Calea Martirilor 1989, Nr. 82, Camera 2, Ap. 27, Județ Timiș, Romania
+- Sitz: Municipiul Timișoara, Calea Martirilor 1989, Nr. 82, Camera 2, Ap. 27, Județ Timiș, Rumänien
 - Handelsregisternummer: J35/2511/12.06.2019
-- Steuernummer (CUI): RO41256570
+- Rumänische Steueridentifikationsnummer (CUI): RO41256570
 - E-Mail: [vtsoftware@vladr.com](mailto:vtsoftware@vladr.com)
 
 Für die auf dieser Seite beschriebenen Daten sind wir Verantwortlicher im Sinne der Datenschutz-Grundverordnung (DSGVO).
@@ -37,7 +37,7 @@ Jede der folgenden Möglichkeiten verhindert, dass Umami Ihre Besuche erfasst:
 
 **Mikrofon (Stimmgerät).** Das Stimmgerät hört über Ihr Mikrofon zu, aber erst, wenn Sie es starten und den Mikrofonzugriff in Ihrem Browser erlauben. Der Ton wird in Ihrem Browser ausgewertet, um die Tonhöhe zu bestimmen, und verlässt Ihr Gerät nie. Gespeichert wird nichts. Wenn Sie das Stimmgerät stoppen, gibt es das Mikrofon wieder frei. Die Berechtigung können Sie jederzeit in den Einstellungen Ihres Browsers widerrufen.
 
-**E-Mail.** Wenn Sie uns schreiben, verwenden wir Ihre E-Mail-Adresse und Ihre Nachricht nur, um Ihnen zu antworten und Ihr Anliegen zu bearbeiten.
+**E-Mail.** Wenn Sie uns schreiben, verwenden wir Ihre E-Mail-Adresse und Ihre Nachricht nur, um Ihnen zu antworten und Ihr Anliegen zu bearbeiten. Ihre Nachrichten werden bei unserem E-Mail-Anbieter gespeichert, der sie in unserem Auftrag verarbeitet.
 
 Auf der Website gibt es keine Benutzerkonten, keine Formulare, keine Kommentare, keinen Newsletter, keine Zahlungen und keine Werbung. Darüber hinaus erheben wir nichts.
 
@@ -52,6 +52,7 @@ Auf der Website gibt es keine Benutzerkonten, keine Formulare, keine Kommentare,
 
 - **GitHub, Inc.** (USA) hostet die Website und verarbeitet die Protokolle nach seiner eigenen [Datenschutzerklärung](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement). GitHub speichert und verarbeitet personenbezogene Daten in mehreren Ländern, darunter die USA. Für Übermittlungen aus der EU stützt sich GitHub in der Regel auf die Standardvertragsklauseln der Europäischen Kommission und ist nach dem EU-US-Datenschutzrahmen (EU-U.S. Data Privacy Framework) zertifiziert.
 - **Umami Software, Inc.** (USA) betreibt die Besucherstatistik als unser Auftragsverarbeiter auf Grundlage seines [Auftragsverarbeitungsvertrags](https://umami.is/dpa). Die Statistik wird in der Datenregion gespeichert, die für unser Umami-Konto gewählt wurde. Einige Dienste, auf die Umami angewiesen ist, etwa für Auslieferung, Sicherheit, Support und Protokollierung, können außerhalb dieser Region liegen, auch in den USA. Für Übermittlungen aus der EU enthält der Auftragsverarbeitungsvertrag von Umami die Standardvertragsklauseln der Europäischen Kommission.
+- **Unser E-Mail-Anbieter** speichert die Nachrichten, die Sie uns schicken, und verarbeitet sie in unserem Auftrag.
 
 Wir verkaufen keine personenbezogenen Daten und geben sie an niemanden weiter, es sei denn, das Gesetz verpflichtet uns dazu.
 

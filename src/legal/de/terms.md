@@ -7,9 +7,9 @@ Diese Seite ist eine Übersetzung aus dem Englischen. Weicht sie von der englisc
 Anbieter von TuningFork:
 
 - Unternehmen: VAR TIM SOFTWARE SRL
-- Sitz: Municipiul Timișoara, Calea Martirilor 1989, Nr. 82, Camera 2, Ap. 27, Județ Timiș, Romania
+- Sitz: Municipiul Timișoara, Calea Martirilor 1989, Nr. 82, Camera 2, Ap. 27, Județ Timiș, Rumänien
 - Handelsregisternummer: J35/2511/12.06.2019
-- Steuernummer (CUI): RO41256570
+- Rumänische Steueridentifikationsnummer (CUI): RO41256570
 - E-Mail: [vtsoftware@vladr.com](mailto:vtsoftware@vladr.com)
 
 ## 2. Kostenlos und ohne Gewähr

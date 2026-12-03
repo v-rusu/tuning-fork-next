@@ -7,9 +7,9 @@ Este texto es una traducción del original en inglés. Si hay alguna diferencia 
 El titular de TuningFork es:
 
 - Empresa: VAR TIM SOFTWARE SRL
-- Domicilio social: Municipiul Timișoara, Calea Martirilor 1989, Nr. 82, Camera 2, Ap. 27, Județ Timiș, Romania
+- Domicilio social: Municipiul Timișoara, Calea Martirilor 1989, Nr. 82, Camera 2, Ap. 27, Județ Timiș, Rumanía
 - Número de registro mercantil: J35/2511/12.06.2019
-- Número de identificación fiscal (CUI): RO41256570
+- Número de identificación fiscal rumano (CUI): RO41256570
 - Correo electrónico: [vtsoftware@vladr.com](mailto:vtsoftware@vladr.com)
 
 ## 2. Gratuito y «tal cual»

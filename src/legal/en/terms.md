@@ -9,7 +9,7 @@ TuningFork is provided by:
 - Company: VAR TIM SOFTWARE SRL
 - Registered office: Municipiul Timișoara, Calea Martirilor 1989, Nr. 82, Camera 2, Ap. 27, Județ Timiș, Romania
 - Trade Register number: J35/2511/12.06.2019
-- Tax ID (CUI): RO41256570
+- Romanian tax identification number (CUI): RO41256570
 - Email: [vtsoftware@vladr.com](mailto:vtsoftware@vladr.com)
 
 ## 2. Free, and provided as is

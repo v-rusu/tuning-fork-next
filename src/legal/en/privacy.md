@@ -9,7 +9,7 @@ TuningFork is run by:
 - Company: VAR TIM SOFTWARE SRL
 - Registered office: Municipiul Timișoara, Calea Martirilor 1989, Nr. 82, Camera 2, Ap. 27, Județ Timiș, Romania
 - Trade Register number: J35/2511/12.06.2019
-- Tax ID (CUI): RO41256570
+- Romanian tax identification number (CUI): RO41256570
 - Email: [vtsoftware@vladr.com](mailto:vtsoftware@vladr.com)
 
 For the data described on this page, we are the controller under the EU General Data Protection Regulation (GDPR).
@@ -37,7 +37,7 @@ You can stop Umami from recording your visits in any of these ways:
 
 **Microphone (tuner).** The tuner listens through your microphone, but only after you start it and allow microphone access in your browser. The sound is analysed in your browser to find its pitch and never leaves your device. Nothing is saved. When you stop the tuner, it lets go of the microphone. You can take back the permission at any time in your browser settings.
 
-**Email.** If you write to us, we use your email address and your message only to reply and to deal with your request.
+**Email.** If you write to us, we use your email address and your message only to reply and to deal with your request. Your messages are stored with our email provider, which handles them on our behalf.
 
 There are no user accounts, forms, comments, newsletter, payments or ads on the site. We collect nothing else.
 
@@ -52,6 +52,7 @@ There are no user accounts, forms, comments, newsletter, payments or ads on the 
 
 - **GitHub, Inc.** (United States) hosts the site and handles its logs under its own [Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement). GitHub stores and processes personal data in several countries, including the United States. For data leaving the EU it generally relies on the European Commission's standard contractual clauses, and it is certified under the EU-U.S. Data Privacy Framework.
 - **Umami Software, Inc.** (United States) runs the visit statistics for us, as our processor, under its [Data Processing Agreement](https://umami.is/dpa). The statistics are stored in the data region chosen for our Umami account. Some of the services Umami relies on, such as content delivery, security, support and logging, may be outside that region, including in the United States. For data leaving the EU, Umami's Data Processing Agreement includes the European Commission's standard contractual clauses.
+- **Our email provider** stores the messages you send us and handles them on our behalf.
 
 We do not sell personal data, and we do not pass it to anyone else unless the law requires us to.
 
