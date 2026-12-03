@@ -24,6 +24,8 @@ interface StringToneButtonsProps {
   isPlaying: boolean;
   onPlay: (frequency: number) => void;
   messages: { tuningFork: Record<string, any> };
+  /** Decimal sign of the frequencies in the tooltips: `tools.decimalSeparator`. */
+  decimalSeparator?: string;
 }
 
 export function StringToneButtons({
@@ -32,6 +34,7 @@ export function StringToneButtons({
   isPlaying,
   onPlay,
   messages,
+  decimalSeparator = '.',
 }: StringToneButtonsProps) {
   const t = createT(messages.tuningFork);
 
@@ -57,7 +60,10 @@ export function StringToneButtons({
                   ? 'bg-primary-500 border-primary-500 text-white scale-105'
                   : 'bg-tuner-card border-tuner-faded/50 text-text-secondary hover:border-primary-500 hover:text-white'
               }`}
-              title={`Play ${string.note}${string.octave} (${string.frequency.toFixed(1)} Hz)`}
+              title={t('playString', {
+                note: `${string.note}${string.octave}`,
+                frequency: string.frequency.toFixed(1).replace('.', decimalSeparator),
+              })}
             >
               <span className="text-lg font-bold">
                 {string.note}

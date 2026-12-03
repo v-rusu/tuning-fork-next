@@ -2,14 +2,20 @@
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import { getClientMessages } from '@/i18n/utils';
 import { TunerPageIsland } from '@/components/pages/TunerPageIsland';
-import { tunerHubMeta } from '@/lib/seo/meta';
+import { required, tunerHubMeta } from '@/lib/seo/meta';
 import { tunerHubJsonLd } from '@/lib/seo/structured-data';
 
 const locale = 'en' as const;
-const messages = getClientMessages(locale);
+// The island gets only the namespaces its components read.
+const { tuner, tunings, instruments } = getClientMessages(locale);
 const { title, description } = tunerHubMeta(locale);
 const jsonLd = tunerHubJsonLd(Astro.site, locale);
 ---
 <BaseLayout title={title} description={description} locale={locale} jsonLd={jsonLd}>
-  <TunerPageIsland client:load messages={messages} />
+  <TunerPageIsland
+    client:load
+    heading={required(locale, 'tools', 'tunerPages.hubHeading')}
+    decimalSeparator={required(locale, 'tools', 'decimalSeparator')}
+    messages={{ tuner, tunings, instruments }}
+  />
 </BaseLayout>

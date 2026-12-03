@@ -31,7 +31,7 @@ export function VolumeSlider({ value, onChange, messages }: VolumeSliderProps) {
         htmlFor="volume-slider"
         className="block text-sm font-medium text-text-secondary mb-2"
       >
-        {t('volume')}: {Math.round(value * 100)}%
+        {t('volumeLevel', { percent: Math.round(value * 100) })}
       </label>
       <div className="flex items-center gap-3">
         <svg

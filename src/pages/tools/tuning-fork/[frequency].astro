@@ -3,8 +3,8 @@ import BaseLayout from '@/layouts/BaseLayout.astro';
 import type { GetStaticPaths } from 'astro';
 import { getClientMessages } from '@/i18n/utils';
 import { referenceFrequencies, getFrequencyBySlug } from '@/lib/data/frequencies';
-import { FrequencyPageIsland } from '@/components/pages/FrequencyPageIsland';
-import { tuningForkFrequencyMeta } from '@/lib/seo/meta';
+import { FrequencyPageIsland, type FrequencyText } from '@/components/pages/FrequencyPageIsland';
+import { fill, required, tuningForkFrequencyMeta } from '@/lib/seo/meta';
 import { tuningForkFrequencyJsonLd } from '@/lib/seo/structured-data';
 
 export const getStaticPaths: GetStaticPaths = () => {
@@ -12,18 +12,38 @@ export const getStaticPaths: GetStaticPaths = () => {
 };
 
 const locale = 'en' as const;
-const messages = getClientMessages(locale);
 const { frequency: frequencySlug } = Astro.params;
 const freq = getFrequencyBySlug(frequencySlug);
 if (!freq) throw new Error(`No reference frequency "${frequencySlug}"`);
 const { title, description } = tuningForkFrequencyMeta(locale, freq);
 const jsonLd = tuningForkFrequencyJsonLd(Astro.site, locale, freq);
+
+// The island gets only the namespace its components read, plus this page's wording:
+// this pitch's description (which meta.ts also uses) and the other pitches' names.
+const { tuningFork } = getClientMessages(locale);
+const t = (key: string) => fill(required(locale, 'tools', `forkPages.${key}`), { frequency: freq.frequency });
+const text: FrequencyText = {
+  hubLink: required(locale, 'nav', 'tuningFork'),
+  heading: t('toneHeading'),
+  intro: t('toneIntro'),
+  aboutHeading: t('aboutPitch'),
+  info: t(`pitchInfo.${freq.id}`),
+  otherHeading: t('otherPitches'),
+  howToHeading: t('howToHeading'),
+  howToSteps: ['step1', 'step2', 'step3', 'step4'].map((step) => t(`howToSteps.${step}`)),
+};
+const pitchNames = Object.fromEntries(
+  referenceFrequencies.filter((other) => other.id !== freq.id).map((other) => [other.id, t(`pitchNames.${other.id}`)]),
+);
 ---
 <BaseLayout title={title} description={description} locale={locale} jsonLd={jsonLd}>
   <FrequencyPageIsland
     client:load
     frequencySlug={frequencySlug}
     locale={locale}
-    messages={messages}
+    decimalSeparator={required(locale, 'tools', 'decimalSeparator')}
+    text={text}
+    pitchNames={pitchNames}
+    messages={{ tuningFork }}
   />
 </BaseLayout>

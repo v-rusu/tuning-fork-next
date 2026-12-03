@@ -8,6 +8,12 @@ interface ChordGridProps {
   stringCount?: number;
   basePath?: '/chords' | '/tools/chords';
   locale: Locale;
+  /** Each chord's symbol in the page's language ("Lam"), shown on its chart. */
+  symbolOf: (chord: Chord) => string;
+  /** Each chart's accessible name in the page's language ("Diagrama de La menor (Am)"). */
+  ariaLabelOf: (chord: Chord) => string;
+  /** Shown when no chord matches the search: `chords.search.noResults`. */
+  noResults: string;
 }
 
 export function ChordGrid({
@@ -16,13 +22,12 @@ export function ChordGrid({
   stringCount = 6,
   basePath = '/tools/chords',
   locale,
+  symbolOf,
+  ariaLabelOf,
+  noResults,
 }: ChordGridProps) {
   if (chords.length === 0) {
-    return (
-      <div className="text-center text-text-secondary py-8">
-        No chords found matching your criteria.
-      </div>
-    );
+    return <div className="text-center text-text-secondary py-8">{noResults}</div>;
   }
 
   return (
@@ -34,7 +39,8 @@ export function ChordGrid({
           className="card hover:bg-tuner-faded transition-colors p-2"
         >
           <ChordDiagram
-            name={chord.name}
+            label={symbolOf(chord)}
+            ariaLabel={ariaLabelOf(chord)}
             position={chord.positions[0]}
             stringCount={stringCount}
             size="sm"

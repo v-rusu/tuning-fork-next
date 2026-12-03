@@ -1,9 +1,9 @@
 {
   "common": {
     "appName": "TuningFork",
-    "tagline": "Afinador de Instrumentos Gratuito",
-    "loading": "Cargando...",
-    "error": "Ocurrió un error",
+    "tagline": "Afinador de instrumentos gratis",
+    "loading": "Cargando",
+    "error": "Algo ha fallado",
     "close": "Cerrar",
     "back": "Atrás",
     "next": "Siguiente",
@@ -80,37 +80,31 @@
     }
   },
   "tuner": {
-    "title": "Afinador de {instrument} Online",
-    "description": "Afinador de {instrument} online gratuito con soporte de micrófono. Afina tu {instrument} en afinación {tuning}.",
-    "selectInstrument": "Seleccionar Instrumento",
-    "selectTuning": "Seleccionar Afinación",
-    "startListening": "Comenzar",
+    "selectInstrument": "Instrumento",
+    "selectTuning": "Afinación",
+    "startListening": "Empezar a afinar",
     "stopListening": "Detener",
-    "permissionRequired": "Se requiere acceso al micrófono",
-    "permissionDenied": "Permiso de micrófono denegado. Por favor, habilítalo en la configuración del navegador.",
-    "grantPermission": "Otorgar Permiso",
-    "inTune": "¡Afinado!",
-    "tooSharp": "Muy Agudo",
-    "tooFlat": "Muy Grave",
-    "flat": "Grave",
-    "sharp": "Agudo",
+    "inTune": "Afinado",
+    "tooSharp": "Alto",
+    "tooFlat": "Bajo",
+    "flat": "Bajo",
+    "sharp": "Alto",
     "cents": "cents",
-    "string": "Cuerda",
-    "frequency": "Hz",
-    "noSignal": "Toca una nota...",
-    "chromatic": "Cromático",
-    "aboutTuning": "Sobre la Afinación de {instrument}",
-    "aboutTuningDesc": "Este afinador de {instrument} online gratuito usa el micrófono de tu dispositivo para detectar el tono de tu instrumento. Simplemente toca una nota y observa la pantalla para ver si estás agudo, grave o afinado.",
-    "availableTunings": "Afinaciones disponibles",
-    "tuningNotes": "Notas de Afinación {tuning}",
-    "otherTunings": "Otras Afinaciones de {instrument}"
+    "noSignal": "Toca una nota",
+    "errors": {
+      "denied": "El navegador ha bloqueado el micrófono. Permítelo en los ajustes del sitio y vuelve a pulsar el botón.",
+      "notFound": "No se encuentra ningún micrófono.",
+      "inUse": "Otra aplicación está usando el micrófono.",
+      "unsupported": "Este navegador no deja que la página use el micrófono.",
+      "generic": "No se ha podido activar el micrófono."
+    }
   },
   "instruments": {
     "guitar": "Guitarra",
     "bass": "Bajo",
-    "bass5": "Bajo de 5 Cuerdas",
+    "bass5": "Bajo de 5 cuerdas",
     "ukulele": "Ukelele",
-    "baritoneUkulele": "Ukelele Barítono",
+    "baritoneUkulele": "Ukelele barítono",
     "banjo": "Banjo",
     "violin": "Violín",
     "mandolin": "Mandolina"
@@ -118,128 +112,135 @@
   "tunings": {
     "standard": "Estándar",
     "dropD": "Drop D",
-    "openG": "Sol Abierto",
-    "openD": "Re Abierto",
-    "openE": "Mi Abierto",
-    "openA": "La Abierto",
+    "openG": "Sol abierto",
+    "openD": "Re abierto",
+    "openE": "Mi abierto",
+    "openA": "La abierto",
     "dadgad": "DADGAD",
-    "halfStepDown": "Medio Tono Abajo",
-    "fullStepDown": "Tono Completo Abajo",
+    "halfStepDown": "Medio tono abajo",
+    "fullStepDown": "Un tono abajo",
     "dropC": "Drop C",
-    "lowG": "Sol Bajo",
-    "dTuning": "Afinación en Re",
+    "lowG": "Sol grave",
+    "dTuning": "Re",
     "baritone": "Barítono",
     "tenor": "Tenor",
-    "doubleC": "Doble Do",
-    "sawmill": "Sawmill (Modal de Montaña)"
+    "doubleC": "Double C",
+    "sawmill": "Sawmill"
   },
   "tuningDescriptions": {
     "guitar": {
-      "standard": "Afinación estándar EADGBE para guitarra",
-      "dropD": "Afinación Drop D con la cuerda E grave bajada a D",
-      "openG": "Afinación en Sol abierto para guitarra slide y blues",
-      "openD": "Afinación en Re abierto para slide y fingerstyle",
-      "dadgad": "Afinación celta DADGAD",
-      "halfStepDown": "Afinación medio tono abajo (Mib estándar)",
-      "fullStepDown": "Afinación tono completo abajo (Re estándar)",
-      "dropC": "Afinación Drop C para heavy metal",
-      "openE": "Afinación en Mi abierto para guitarra slide",
-      "openA": "Afinación en La abierto"
+      "standard": "La afinación en la que está escrita la mayoría de la música y las tablaturas para guitarra.",
+      "dropD": "La afinación estándar con la sexta cuerda un tono más baja, en Re. Al aire, las tres cuerdas graves forman entonces un power chord de Re.",
+      "openG": "Al aire, las cuerdas suenan como un acorde de Sol mayor. Desde la estándar, baja un tono las cuerdas 6, 5 y 1. Muy usada en slide y blues.",
+      "openD": "Al aire, las cuerdas suenan como un acorde de Re mayor. Desde la estándar, baja un tono las cuerdas 6, 2 y 1, y medio tono la 3.",
+      "dadgad": "Su nombre son sus notas. Al aire suena un Re sus4, ni mayor ni menor; muy usada en la música celta y en el folk.",
+      "halfStepDown": "Todas las cuerdas medio tono por debajo de la estándar, también llamada afinación en Mib. Las posturas no cambian y suenan medio tono más graves.",
+      "fullStepDown": "Todas las cuerdas un tono por debajo de la estándar, también llamada Re estándar. Las posturas no cambian y suenan un tono más graves.",
+      "dropC": "Un tono abajo, con la sexta cuerda bajada otro tono más, a Do.",
+      "openE": "Al aire, las cuerdas suenan como un acorde de Mi mayor. Desde la estándar, sube un tono las cuerdas 5 y 4, y medio tono la 3.",
+      "openA": "Al aire, las cuerdas suenan como un acorde de La mayor. Desde la estándar, sube un tono las cuerdas 4, 3 y 2."
     },
     "bass": {
-      "standard": "Afinación estándar de bajo de 4 cuerdas",
-      "dropD": "Afinación Drop D para bajo",
-      "halfStepDown": "Afinación de bajo medio tono abajo",
-      "fullStepDown": "Afinación de bajo tono completo abajo (Re estándar)"
+      "standard": "La afinación habitual del bajo de cuatro cuerdas, Mi La Re Sol: las mismas notas que las cuatro cuerdas graves de la guitarra.",
+      "dropD": "La afinación estándar con la cuerda de Mi un tono más baja, en Re.",
+      "halfStepDown": "Todas las cuerdas medio tono por debajo de la estándar (afinación en Mib), para tocar con guitarras afinadas igual.",
+      "fullStepDown": "Todas las cuerdas un tono por debajo de la estándar, también llamada Re estándar."
     },
     "bass5": {
-      "standard": "Afinación estándar de bajo de 5 cuerdas",
-      "tenor": "Afinación tenor de bajo de 5 cuerdas"
+      "standard": "Las cuatro cuerdas habituales, Mi La Re Sol, más un Si grave.",
+      "tenor": "Una cuerda aguda de Do por encima de Mi La Re Sol, en lugar del Si grave."
     },
     "ukulele": {
-      "standard": "Afinación estándar de ukelele soprano/concierto/tenor",
-      "lowG": "Afinación de ukelele con Sol bajo",
-      "dTuning": "Afinación en Re (ADF#B) para ukelele",
-      "baritone": "Afinación de ukelele barítono (igual que las 4 cuerdas agudas de guitarra)"
+      "standard": "Sol Do Mi La, con la cuerda de Sol afinada más aguda que la de Do, que está a su lado. Es la afinación del ukelele soprano, concierto y tenor.",
+      "lowG": "Las mismas notas que la estándar, pero con el Sol una octava más grave, así que las cuerdas van de la más grave a la más aguda. Necesita una cuerda de Sol más gruesa.",
+      "dTuning": "Todas las cuerdas un tono por encima de la estándar: La Re Fa# Si. Aparece en muchos cancioneros antiguos.",
+      "baritone": "Re Sol Si Mi, como las cuatro cuerdas agudas de la guitarra. Es la afinación habitual del ukelele barítono."
     },
     "banjo": {
-      "openG": "Afinación estándar de banjo de 5 cuerdas en Sol abierto",
-      "doubleC": "Afinación de banjo Doble Do para old-time",
-      "sawmill": "Afinación de banjo Sawmill/Modal de montaña"
+      "openG": "La afinación habitual del banjo de cinco cuerdas, Sol Re Sol Si Re: la quinta cuerda, la corta, es un Sol agudo. Al aire suena un acorde de Sol mayor.",
+      "doubleC": "Desde Sol abierto, baja la cuarta cuerda a Do y sube la segunda a Do: Sol Do Sol Do Re. Muy usada en el old-time con técnica clawhammer.",
+      "sawmill": "Desde Sol abierto, sube la segunda cuerda de Si a Do: Sol Re Sol Do Re. También se llama mountain modal y va bien con los temas modales del old-time."
     },
     "violin": {
-      "standard": "Afinación estándar de violín GDAE"
+      "standard": "Sol Re La Mi, por quintas, de la cuerda más grave a la más aguda."
     },
     "mandolin": {
-      "standard": "Afinación estándar de mandolina GDAE (igual que el violín)"
+      "standard": "Sol Re La Mi, como el violín, con cada par de cuerdas afinado a la misma nota."
     }
   },
   "tuningFork": {
-    "title": "Diapasón Online - {frequency}Hz",
-    "description": "Reproduce un tono de referencia de {frequency}Hz online. Perfecto para afinar instrumentos de oído.",
-    "playTone": "Reproducir Tono",
+    "playTone": "Reproducir",
     "stopTone": "Detener",
-    "selectFrequency": "Frecuencia de Referencia",
-    "frequency440": "A440 (Estándar)",
-    "frequency432": "A432 (Verdi)",
-    "frequency415": "A415 (Barroco)",
-    "waveform": "Forma de Onda",
-    "sine": "Senoidal (Pura)",
-    "triangle": "Triangular (Suave)",
-    "sawtooth": "Diente de Sierra (Brillante)",
-    "volume": "Volumen",
-    "playStringTones": "Reproducir Tonos de Cuerdas",
-    "aboutFrequency": "Sobre {frequency} Hz",
-    "otherFrequencies": "Otras Frecuencias de Referencia",
-    "howToUse": "Cómo Usar Este Diapasón Online",
-    "howToUseSteps": {
-      "step1": "Haz clic en el botón de reproducir para escuchar el tono de referencia de {frequency} Hz",
-      "step2": "Toca la nota correspondiente en tu instrumento",
-      "step3": "Ajusta tu instrumento hasta que los tonos coincidan",
-      "step4": "Usa los botones de cuerdas para reproducir frecuencias individuales"
-    }
+    "selectFrequency": "La de referencia",
+    "waveform": "Forma de onda",
+    "sine": "Senoidal",
+    "triangle": "Triangular",
+    "sawtooth": "Diente de sierra",
+    "square": "Cuadrada",
+    "volumeLevel": "Volumen: {percent} %",
+    "playStringTones": "Cuerdas de la guitarra en afinación estándar",
+    "playString": "Reproducir {note} ({frequency} Hz)"
   },
   "chords": {
-    "title": "Acordes de {instrument}",
-    "description": "Aprende el acorde {chord} en {instrument}. Ver posiciones de dedos y variaciones.",
-    "searchPlaceholder": "Buscar acordes...",
-    "filterByRoot": "Nota Raíz",
-    "filterByQuality": "Calidad",
-    "allRoots": "Todas las Notas",
-    "allQualities": "Todos los Tipos",
-    "major": "Mayor",
-    "minor": "Menor",
-    "seventh": "Séptima",
-    "majorSeventh": "Séptima Mayor",
-    "minorSeventh": "Séptima Menor",
-    "diminished": "Disminuido",
-    "augmented": "Aumentado",
-    "suspended": "Suspendido",
-    "fret": "Traste",
-    "finger": "Dedo",
-    "muted": "Silenciada",
-    "open": "Al Aire",
-    "chordLibrary": "Biblioteca de Acordes",
-    "chordLibraryDesc": "Aprende acordes de guitarra y ukelele con nuestros diagramas gratuitos",
-    "viewAllChords": "Ver todos los diagramas de {count} cuerdas",
-    "popularChords": "Acordes Populares de Guitarra",
-    "diagramsAvailable": "{count} diagramas de acordes disponibles",
-    "learningChords": "Aprendiendo Acordes de {instrument}",
-    "learningChordsDesc": "Nuestra biblioteca de acordes de {instrument} incluye diagramas para todos los acordes esenciales que necesitas para tocar miles de canciones. Cada diagrama muestra las posiciones correctas de los dedos en el diapasón.",
-    "learningChordsTip": "Comienza con los acordes abiertos básicos (C, D, E, G, A) y sus variaciones menores, luego progresa a acordes con cejilla y voicings más complejos.",
-    "aboutChord": "Sobre {chord}",
-    "rootNote": "Nota Raíz",
-    "quality": "Calidad",
-    "notesInChord": "Notas del Acorde",
-    "fingerPositions": "Posiciones de Dedos",
-    "relatedChords": "Acordes Relacionados",
-    "howToPlay": "Cómo Tocar {chord} en {instrument}",
-    "howToPlaySteps": {
-      "step1": "Posiciona tus dedos según el diagrama de arriba",
-      "step2": "Las cuerdas marcadas con × no deben tocarse (silenciadas o evitadas)",
-      "step3": "Las cuerdas marcadas con ○ se tocan al aire (sin dedo)",
-      "step4": "Los números dentro de los puntos indican qué dedo usar",
-      "step5": "Rasguea todas las cuerdas no silenciadas juntas para tocar el acorde"
+    "search": {
+      "label": "Buscar acorde",
+      "placeholder": "p. ej., Lam o Sol7",
+      "root": "Fundamental",
+      "type": "Tipo",
+      "allRoots": "Todas",
+      "allTypes": "Todos",
+      "noResults": "Ningún acorde coincide con la búsqueda."
+    },
+    "qualities": {
+      "major": "Mayor",
+      "minor": "Menor",
+      "7": "Séptima",
+      "maj7": "Séptima mayor",
+      "min7": "Menor séptima"
+    },
+    "diagramLabel": "Diagrama de {chord}",
+    "detail": {
+      "root": "Fundamental",
+      "type": "Tipo",
+      "notes": "Notas del acorde",
+      "stringN": "Cuerda {number}",
+      "fretN": "Traste {fret}",
+      "fingerN": "Dedo {finger}",
+      "muted": "No se toca",
+      "open": "Al aire"
+    },
+    "page": {
+      "library": "Acordes de guitarra y ukelele",
+      "libraryIntro": "Cada diagrama muestra dónde va cada dedo. Abre un acorde para ver sus notas y la digitación cuerda a cuerda.",
+      "instrumentTitles": {
+        "guitar": "Acordes de guitarra",
+        "ukulele": "Acordes de ukelele"
+      },
+      "chordCount": "{count} diagramas de acordes",
+      "starterChords": "Acordes abiertos para empezar",
+      "instrumentIntro": "{count} diagramas. Busca por nombre o por nota, o filtra por fundamental y tipo.",
+      "tipsHeading": "Por dónde empezar",
+      "chartHelp": "En cada diagrama, las líneas verticales son las cuerdas, con la {strings} a la izquierda, y las horizontales son los trastes, con la cejuela arriba. Un punto marca dónde va un dedo; en la página de cada acorde aparece también qué dedo usar.",
+      "tips": {
+        "guitar": "Empieza por los acordes abiertos, que no llevan cejilla: Do, Re, Mi, Sol y La, los menores Lam, Rem y Mim, y los de séptima. Fa, Si y los menores de Do, Fa, Sol y Si llevan cejilla: un dedo pisa varias cuerdas a la vez.",
+        "ukulele": "Do y Lam se tocan con un dedo, y Fa y La con dos: empieza por esos. Sol, Re, Mim y Dom necesitan tres."
+      },
+      "chordHeadings": {
+        "guitar": "Acorde de {chord} en la guitarra",
+        "ukulele": "Acorde de {chord} en el ukelele"
+      },
+      "chordIntro": "Una forma de tocar {chord}, con el traste y el dedo de cada cuerda.",
+      "aboutChord": "Cómo se forma el acorde",
+      "fingering": "Cuerda a cuerda",
+      "related": "Acordes relacionados",
+      "howToRead": "Cómo leer el diagrama",
+      "howToReadSteps": {
+        "step1": "Las líneas verticales son las cuerdas: la {strings} a la izquierda y la 1 a la derecha. Las horizontales son los trastes; la barra gruesa de arriba es la cejuela.",
+        "step2": "Un punto es una nota pisada, y el número indica el dedo: 1 índice, 2 medio, 3 anular, 4 meñique.",
+        "step3": "Una barra sobre varias cuerdas es una cejilla: un solo dedo las pisa todas.",
+        "step4": "Una x sobre una cuerda indica que no se toca; un círculo, que se toca al aire.",
+        "step5": "Rasguea todas las cuerdas que no tienen x."
+      }
     }
   },
   "seo": {
@@ -256,13 +257,6 @@
       "a442": "La 442",
       "a444": "La 444"
     },
-    "pitchInfo": {
-      "a440": "Diapasón de concierto estándar, el que usan la mayoría de los instrumentos modernos y las orquestas de todo el mundo.",
-      "a432": "Afinación alternativa, también llamada «diapasón de Verdi» o «afinación filosófica». Algunos músicos prefieren su sonido más cálido.",
-      "a415": "Diapasón barroco, aproximadamente un semitono más bajo que el actual. Se usa en la interpretación historicista.",
-      "a442": "Afinación algo más alta que usan algunas orquestas europeas para lograr un sonido más brillante.",
-      "a444": "Afinación más alta que se usa a veces para obtener un tono más claro y brillante."
-    },
     "tuningForkTitle": [
       "Diapasón {frequency} Hz online – tono de referencia {label}",
       "Diapasón {frequency} Hz online – {label}"
@@ -275,15 +269,15 @@
     "tunerHubDescription": "Toca una nota y verás si estás alto o bajo, y por cuántos cents. Sirve para cualquier instrumento: usa el micrófono, es gratis y no hay que instalar nada.",
     "tunerTitle": "Afinador de {instrumentLower} online gratis con micrófono",
     "tunerDescription": {
-      "one": "Afinador de {instrumentLower} que te escucha por el micro, gratis. Afinación {tuning}: {notes}.",
-      "other": "Afinador de {instrumentLower} que te escucha por el micro, gratis. Arranca en {tuning} ({notes}) y tiene {count} afinaciones."
+      "one": "Afinador de {instrumentLower} que te escucha por el micro, gratis. Cuerdas al aire: {notes}.",
+      "other": "Afinador de {instrumentLower} que te escucha por el micro, gratis. Tiene {count} afinaciones. Por defecto: {tuning} ({notes})."
     },
     "tuningTunerTitle": [
       "Afinador de {instrumentLower}: {tuning} ({notes}) – online y gratis",
       "Afinador de {instrumentLower}: {tuning} ({notes})",
       "Afinador de {instrumentLower}: {tuning}"
     ],
-    "tuningTunerDescription": "Pon tu {instrumentLower} en {tuning} ({notes}) con el micrófono del móvil o del ordenador. Gratis y sin instalar nada.",
+    "tuningTunerDescription": "{tuning} ({notes}): afina tu {instrumentLower} con el micrófono del móvil o del ordenador. Gratis y sin instalar nada.",
     "chordsHubDescription": "Diagramas de acordes gratis para guitarra y ukelele: dónde va cada dedo y qué notas tiene cada acorde.",
     "chordsTitle": "Acordes de {instrumentLower} – diagramas gratis",
     "chordsDescription": "{count} diagramas de acordes de {instrumentLower} con digitación: {families}. Cada acorde lleva sus notas y la posición cuerda a cuerda.",
@@ -346,11 +340,11 @@
       ]
     },
     "artistHeading": "{name}: afinación, cuerdas y equipo",
-    "browseTuningTitle": "Canciones y guitarristas en afinación {tuning}",
+    "browseTuningTitle": "{tuning}: canciones y guitarristas",
     "browseTuningDescription": {
-      "one": "La afinación {tuning} en el repertorio de {artists}, con su calibre de cuerdas y un enlace al afinador.",
-      "all": "{count} guitarristas con la afinación {tuning} en su repertorio: {artists}. Mira sus calibres de cuerda o abre el afinador.",
-      "some": "{count} guitarristas con la afinación {tuning} en su repertorio, entre ellos {artists}. Mira sus calibres de cuerda o abre el afinador."
+      "one": "{tuning}: la afinación de {artists} en parte de su repertorio, con su calibre de cuerdas y un enlace al afinador.",
+      "all": "{tuning}: la usan {count} guitarristas, {artists}. Mira sus calibres de cuerda o abre el afinador.",
+      "some": "{tuning}: la usan {count} guitarristas, entre ellos {artists}. Mira sus calibres de cuerda o abre el afinador."
     },
     "browseGenreTitle": [
       "Guitarristas de {genre}: afinaciones, cuerdas y equipo",
@@ -382,50 +376,121 @@
     "ukuleleChords": "Acordes de Ukelele"
   },
   "artists": {
-    "title": "Configuraciones de Guitarra de Artistas",
-    "description": "Descubre las afinaciones, calibres de cuerdas y equipos utilizados por guitarristas legendarios",
-    "allArtists": "Todos los Artistas",
-    "artistsCount": "{count} artistas",
-    "viewAll": "Ver Todo",
-    "quickFacts": "Datos Rápidos",
-    "primaryTuning": "Afinación Principal",
-    "stringGauge": "Calibre de Cuerdas",
-    "stringBrand": "Marca de Cuerdas",
+    "title": "Afinaciones y cuerdas de los guitarristas",
+    "description": "La afinación principal y el calibre de cuerdas de cada guitarrista, con sus canciones ordenadas por afinación.",
+    "artistsCount": {
+      "one": "1 guitarrista",
+      "other": "{count} guitarristas"
+    },
+    "browseByGenre": "Por género",
+    "genrePage": "Página del género",
+    "allArtists": "Todos los guitarristas",
+    "songs": {
+      "one": "1 canción",
+      "other": "{count} canciones"
+    },
+    "quickFacts": "De un vistazo",
+    "primaryTuning": "Afinación principal",
+    "stringGauge": "Calibre de cuerdas",
+    "stringBrand": "Marca de cuerdas",
     "genre": "Género",
-    "band": "Banda",
-    "songsByTuning": "Canciones por Afinación",
-    "stringSetup": "Configuración de Cuerdas",
-    "gearNotes": "Notas del Equipo",
-    "similarArtists": "Artistas Similares",
+    "about": "Sobre {name}",
+    "songsByTuning": "Canciones por afinación",
+    "tuningGroup": {
+      "one": "{tuning}: 1 canción",
+      "other": "{tuning}: {count} canciones"
+    },
+    "tunerLink": "Afinador: {tuning}",
+    "stringSetup": "Cuerdas y equipo",
+    "brandAndGauge": "Marca y calibre",
+    "gearNotes": "Notas sobre el equipo",
     "sources": "Fuentes",
-    "tunelike": "Afina Como {name}",
-    "presetToTuning": "Afinador preconfigurado en afinación {tuning}",
-    "openTuner": "Abrir Afinador",
-    "biography": "Biografía",
-    "browseByGenre": "Explorar por Género",
-    "browseByTuning": "Explorar por Afinación",
-    "featuredArtists": "Artistas Destacados",
-    "searchPlaceholder": "Buscar artistas...",
-    "noResults": "No se encontraron artistas",
-    "classicRock": "Rock Clásico",
-    "grungeAlt": "Grunge / Alternativo",
-    "metal": "Metal"
+    "lastUpdated": "Última actualización: {date}",
+    "corrections": "Si ves algún error en esta página, escríbenos a {email}.",
+    "tunerHeading": "Afinación principal: {tuning}",
+    "openTuner": "Abrir el afinador",
+    "otherTunings": "Otras afinaciones",
+    "similarArtists": "Guitarristas parecidos"
   },
   "tools": {
-    "title": "Herramientas de Guitarra",
-    "description": "Herramientas gratuitas de guitarra incluyendo afinador, diapasón y biblioteca de acordes",
-    "tuner": "Afinador de Guitarra",
-    "tunerDesc": "Afina tu guitarra con detección de tono por micrófono",
+    "title": "Afinador, diapasón y acordes",
+    "description": "Los tres funcionan en el navegador, sin instalar nada.",
+    "tuner": "Afinador cromático",
+    "tunerDesc": "Te escucha por el micrófono y muestra la nota que tocas y cuántos cents estás alto o bajo.",
     "tuningFork": "Diapasón",
-    "tuningForkDesc": "Reproduce tonos de referencia a 440Hz, 432Hz y más",
-    "chords": "Biblioteca de Acordes",
-    "chordsDesc": "Aprende acordes de guitarra y ukelele con diagramas"
+    "tuningForkDesc": "Da el La a 440 Hz u otra frecuencia de referencia hasta que lo paras.",
+    "chords": "Diagramas de acordes",
+    "chordsDesc": "Digitaciones de acordes para guitarra y ukelele.",
+    "decimalSeparator": ",",
+    "tunerPages": {
+      "hubHeading": "Afinador cromático",
+      "instrumentHeading": "Afinador de {instrumentLower}",
+      "tuningHeadings": {
+        "standard": "Afinador de {instrumentLower} en afinación estándar",
+        "dropD": "Afinador de {instrumentLower} en Drop D",
+        "openG": "Afinador de {instrumentLower} en Sol abierto",
+        "openD": "Afinador de {instrumentLower} en Re abierto",
+        "openE": "Afinador de {instrumentLower} en Mi abierto",
+        "openA": "Afinador de {instrumentLower} en La abierto",
+        "dadgad": "Afinador de {instrumentLower} en DADGAD",
+        "halfStepDown": "Afinador de {instrumentLower} medio tono abajo",
+        "fullStepDown": "Afinador de {instrumentLower} un tono abajo",
+        "dropC": "Afinador de {instrumentLower} en Drop C",
+        "lowG": "Afinador de {instrumentLower} con Sol grave",
+        "dTuning": "Afinador de {instrumentLower} en Re",
+        "baritone": "Afinador de {instrumentLower} barítono",
+        "tenor": "Afinador de {instrumentLower} en afinación tenor",
+        "doubleC": "Afinador de {instrumentLower} en Double C",
+        "sawmill": "Afinador de {instrumentLower} en Sawmill"
+      },
+      "howToHeading": "Cómo afinar cuerda a cuerda",
+      "howToText": "Pulsa el botón del micrófono y da permiso cuando el navegador te lo pida. Toca las cuerdas de una en una y déjalas sonar: el afinador muestra la nota que oye y cuántos cents estás alto o bajo. Cuando el punto se queda en el centro y se pone verde, la cuerda está afinada. Los botones de arriba son las cuerdas de la afinación elegida, y se ilumina la que estás tocando.",
+      "allTunings": "Todas las afinaciones de {instrumentLower}:",
+      "stringN": "Cuerda {number}",
+      "tuningNotes": "Nota y frecuencia de cada cuerda",
+      "otherTunings": "Otras afinaciones de {instrumentLower}"
+    },
+    "forkPages": {
+      "hubHeading": "Diapasón online con La 440 Hz y otras frecuencias",
+      "hubIntro": "Elige una frecuencia de referencia y una forma de onda, y pulsa Reproducir. El tono suena hasta que lo paras.",
+      "toneHeading": "Diapasón online a {frequency} Hz",
+      "toneIntro": "Pulsa Reproducir y sonará un La continuo a {frequency} Hz, con onda senoidal si no eliges otra. En el altavoz del móvil, la triangular o la de diente de sierra se oyen mejor que la senoidal.",
+      "aboutPitch": "El La a {frequency} Hz",
+      "otherPitches": "Otras frecuencias de referencia",
+      "howToHeading": "Cómo afinar con el diapasón",
+      "howToSteps": {
+        "step1": "Pulsa Reproducir. El tono de {frequency} Hz suena hasta que pulsas Detener.",
+        "step2": "Toca la cuerda de La y afínala hasta que el batido entre los dos sonidos se haga más lento y desaparezca.",
+        "step3": "En la guitarra, toca mejor el armónico del quinto traste de la cuerda de La: suena dos octavas por encima de la cuerda al aire, a la altura del diapasón.",
+        "step4": "Afina las demás cuerdas a partir de la de La. Los botones de cuerda dan las cuerdas al aire de una guitarra en afinación estándar, con el La a 440 Hz."
+      },
+      "pitchNames": {
+        "a440": "La 440 (estándar)",
+        "a432": "La 432 (Verdi)",
+        "a415": "La 415 (barroco)",
+        "a442": "La 442",
+        "a444": "La 444"
+      },
+      "pitchInfo": {
+        "a440": "El diapasón estándar internacional (ISO 16) y el que traen de serie los afinadores electrónicos.",
+        "a432": "Unos 32 cents por debajo de 440; se le suele llamar diapasón de Verdi.",
+        "a415": "El diapasón barroco habitual, casi un semitono exacto por debajo de 440. Lo usan los grupos con instrumentos de época.",
+        "a442": "Unos 8 cents por encima de 440. Muchas orquestas de la Europa continental afinan así.",
+        "a444": "Unos 16 cents por encima de 440, más alto de lo que afinan hoy casi todas las orquestas."
+      }
+    }
   },
   "browse": {
-    "byGenre": "Artistas por Género",
-    "byTuning": "Artistas por Afinación",
-    "genreDescription": "Explora guitarristas de {genre} y sus configuraciones",
-    "tuningDescription": "Guitarristas que usan afinación {tuning}"
+    "tuningHeading": "{tuning}: afinación de guitarra",
+    "genreHeading": "Guitarristas de {genre}",
+    "openTuner": "Abrir el afinador con esta afinación",
+    "tuningArtists": "Guitarristas con canciones en esta afinación",
+    "empty": "No hay guitarristas en la lista.",
+    "genreDescriptions": {
+      "classic_rock": "Rock de los años 60 a los 80, en buena parte con raíces en el blues.",
+      "grunge_alt_rock": "El grunge de Seattle y el rock alternativo de los años 80 y 90.",
+      "metal": "Heavy metal desde Black Sabbath hasta el thrash y el metal progresivo."
+    }
   },
   "legal": {
     "privacy": {
