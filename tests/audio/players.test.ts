@@ -32,6 +32,9 @@ afterEach(() => {
 const settle = () => vi.advanceTimersByTimeAsync(0);
 
 describe('ToneGenerator (tuning fork, pitch pages, note pages)', () => {
+  /** The oscillators of a context that sound: started and not stopped. */
+  const running = (context: FakeAudioContext) => context.oscillators.filter((oscillator) => oscillator.running);
+
   it('takes playback before the context resumes and gives it back on stop', async () => {
     const generator = new ToneGenerator();
     FakeAudioContext.autoResumeDefault = false;
@@ -64,29 +67,109 @@ describe('ToneGenerator (tuning fork, pitch pages, note pages)', () => {
     expect(fake.writes).toEqual(['playback', 'auto']);
   });
 
-  it('dispose while sounding gives the claim back once', async () => {
+  it('a start while sounding adds no oscillator and no claim', async () => {
+    const generator = new ToneGenerator();
+    await generator.start();
+    await generator.start();
+    expect(FakeAudioContext.created[0].oscillators).toHaveLength(1);
+    expect(fake.writes).toEqual(['playback']);
+    generator.dispose();
+    expect(fake.writes).toEqual(['playback', 'auto']);
+  });
+
+  it('a tone fades in from silence and a stop fades it out from the gain it has, on the audio clock, with no timer', async () => {
+    const generator = new ToneGenerator({ volume: 0.5 });
+    await generator.start();
+    const context = FakeAudioContext.created[0];
+    const [oscillator] = context.oscillators;
+    const [gain] = context.gains;
+    expect(gain.gain.events).toEqual([
+      { method: 'setValueAtTime', value: 0, time: 0 },
+      { method: 'setTargetAtTime', value: 0.5, time: 0, timeConstant: expect.any(Number) },
+    ]);
+    context.currentTime = 3;
+    generator.stop();
+    // setTargetAtTime starts from the value the gain has at that time, and no
+    // event after it remains to override it (a ramp of the fade-in ending later would).
+    expect(gain.gain.events.at(-1)).toEqual({ method: 'setTargetAtTime', value: 0, time: 3, timeConstant: expect.any(Number) });
+    expect(gain.gain.events.every((event) => event.time <= 3)).toBe(true);
+    // The oscillator ends itself once the fade is inaudible, later on the audio clock: no timer.
+    const { timeConstant } = gain.gain.events.at(-1)!;
+    expect(oscillator.stopAt).toBeCloseTo(3 + 12 * timeConstant!, 9);
+    expect(vi.getTimerCount()).toBe(0);
+    expect(oscillator.disconnected).toBe(false);
+    oscillator.end();
+    expect(oscillator.disconnected).toBe(true);
+    expect(gain.disconnected).toBe(true);
+    generator.dispose();
+  });
+
+  it('a start right after a stop keeps its tone: each tone owns its nodes, and the old one ends on its own', async () => {
+    const generator = new ToneGenerator();
+    await generator.start();
+    const context = FakeAudioContext.created[0];
+    generator.stop();
+    await generator.start();
+    const [first, second] = context.oscillators;
+    expect(fake.writes).toEqual(['playback', 'auto', 'playback']);
+    // Long after any fade the second tone sounds; the first was stopped once, ahead on the audio clock.
+    await vi.advanceTimersByTimeAsync(5000);
+    expect(second.running).toBe(true);
+    expect(first.stops).toBe(1);
+    expect(generator.getIsPlaying()).toBe(true);
+    // The first tone's `ended` disconnects its own nodes and nothing else.
+    first.end();
+    expect([first.disconnected, context.gains[0].disconnected]).toEqual([true, true]);
+    expect([second.disconnected, context.gains[1].disconnected]).toEqual([false, false]);
+    expect(fake.writes).toEqual(['playback', 'auto', 'playback']);
+    generator.stop();
+    expect(running(context)).toHaveLength(0);
+    expect(fake.writes).toEqual(['playback', 'auto', 'playback', 'auto']);
+    generator.dispose();
+    expect(fake.writes).toEqual(['playback', 'auto', 'playback', 'auto']);
+  });
+
+  it('a change after a stop leaves the fading tone alone and goes to the next one', async () => {
+    const generator = new ToneGenerator({ frequency: 440 });
+    await generator.start();
+    const context = FakeAudioContext.created[0];
+    generator.stop();
+    const fadeOut = context.gains[0].gain.events.at(-1);
+    generator.setFrequency(82.41);
+    generator.setWaveform('square');
+    generator.setVolume(0.9);
+    const [first] = context.oscillators;
+    expect(first.frequency.value).toBe(440);
+    expect(first.type).toBe('sine');
+    expect(context.gains[0].gain.events.at(-1)).toBe(fadeOut);
+    await generator.start();
+    const second = context.oscillators[1];
+    expect([second.frequency.value, second.type]).toEqual([82.41, 'square']);
+    expect(context.gains[1].gain.events.at(-1)).toMatchObject({ method: 'setTargetAtTime', value: 0.9 });
+    generator.dispose();
+  });
+
+  it('dispose while sounding gives the claim back once and closes the context', async () => {
     const generator = new ToneGenerator();
     await generator.start();
     generator.dispose();
     generator.dispose();
     await vi.advanceTimersByTimeAsync(100);
     expect(fake.writes).toEqual(['playback', 'auto']);
+    expect(FakeAudioContext.created[0].state).toBe('closed');
   });
 
-  it('dispose while the context is still resuming gives the claim back once, and the late start adds nothing', async () => {
+  it('dispose while the context is still resuming gives the claim back once, and the late start makes no tone', async () => {
     const generator = new ToneGenerator();
     FakeAudioContext.autoResumeDefault = false;
     const started = generator.start();
     const context = FakeAudioContext.created[0];
-    const outcome = started.then(
-      () => 'resolved',
-      () => 'rejected',
-    );
     generator.dispose();
     expect(fake.writes).toEqual(['playback', 'auto']);
     context.finishResume();
-    // As before this change, the start finds its context gone and fails.
-    expect(await outcome).toBe('rejected');
+    // The start was overtaken: it makes nothing, and it is not an error.
+    await expect(started).resolves.toBeUndefined();
+    expect(context.oscillators).toHaveLength(0);
     expect(fake.writes).toEqual(['playback', 'auto']);
   });
 
@@ -99,27 +182,38 @@ describe('ToneGenerator (tuning fork, pitch pages, note pages)', () => {
     expect(fake.writes).toEqual(['playback', 'auto']);
   });
 
-  it('a start within 60 ms of a stop: the earlier timer stops the new tone (as it always has), and its claim ends with it', async () => {
+  it('two starts while the context resumes leave one oscillator and one claim, and a stop silences it', async () => {
     const generator = new ToneGenerator();
-    await generator.start();
+    FakeAudioContext.autoResumeDefault = false;
+    const first = generator.start();
+    const second = generator.start();
     const context = FakeAudioContext.created[0];
+    context.finishResume();
+    await Promise.all([first, second]);
+    expect(context.oscillators).toHaveLength(1);
+    expect(fake.writes).toEqual(['playback']);
     generator.stop();
-    await generator.start();
-    expect(fake.writes).toEqual(['playback', 'auto', 'playback']);
-    await vi.advanceTimersByTimeAsync(60);
-    // The timer of the first stop has stopped the second oscillator...
-    expect(context.oscillators[1].stopAt).not.toBeNull();
-    // ...and the page is back on auto.
-    expect(fake.writes).toEqual(['playback', 'auto', 'playback', 'auto']);
-    // The generator still believes it plays, as before: stop and start do nothing, and write nothing.
-    expect(generator.getIsPlaying()).toBe(true);
-    generator.stop();
-    await generator.start();
+    expect(running(context)).toHaveLength(0);
+    expect(fake.writes).toEqual(['playback', 'auto']);
     generator.dispose();
-    expect(fake.writes).toEqual(['playback', 'auto', 'playback', 'auto']);
   });
 
-  it('a stop and a start while the context resumes: the old timer does not end the new tone or its claim', async () => {
+  it('a stop while the context resumes gives the claim back at once, and no tone starts afterwards', async () => {
+    const generator = new ToneGenerator();
+    FakeAudioContext.autoResumeDefault = false;
+    const started = generator.start();
+    const context = FakeAudioContext.created[0];
+    generator.stop();
+    expect(fake.writes).toEqual(['playback', 'auto']);
+    context.finishResume();
+    await started;
+    expect(context.oscillators).toHaveLength(0);
+    expect(generator.getIsPlaying()).toBe(false);
+    generator.dispose();
+    expect(fake.writes).toEqual(['playback', 'auto']);
+  });
+
+  it('a stop, then a start while the context resumes: the new tone sounds and keeps its claim', async () => {
     const generator = new ToneGenerator();
     await generator.start();
     const context = FakeAudioContext.created[0];
@@ -130,24 +224,32 @@ describe('ToneGenerator (tuning fork, pitch pages, note pages)', () => {
     await vi.advanceTimersByTimeAsync(60);
     context.finishResume();
     await started;
-    expect(context.oscillators[1].stopAt).toBeNull();
+    expect(context.oscillators[1].running).toBe(true);
     expect(fake.writes).toEqual(['playback', 'auto', 'playback']);
     generator.stop();
     generator.dispose();
     expect(fake.writes).toEqual(['playback', 'auto', 'playback', 'auto']);
   });
 
-  it('a second press while the context resumes takes no second claim', async () => {
+  it('start, stop, start while the context resumes: one tone sounds, with the claim of the last start', async () => {
     const generator = new ToneGenerator();
-    FakeAudioContext.autoResumeDefault = false;
-    const first = generator.start();
-    const second = generator.start();
-    FakeAudioContext.created[0].finishResume();
-    await Promise.all([first, second]);
-    expect(fake.writes).toEqual(['playback']);
+    await generator.start();
+    const context = FakeAudioContext.created[0];
     generator.stop();
-    expect(fake.writes).toEqual(['playback', 'auto']);
+    context.state = 'suspended';
+    context.autoResume = false;
+    const first = generator.start();
+    generator.stop();
+    const second = generator.start();
+    context.finishResume();
+    await Promise.all([first, second]);
+    expect(context.oscillators).toHaveLength(2);
+    expect(running(context)).toEqual([context.oscillators[1]]);
+    expect(fake.writes).toEqual(['playback', 'auto', 'playback', 'auto', 'playback']);
+    generator.stop();
+    expect(running(context)).toHaveLength(0);
     generator.dispose();
+    expect(fake.writes).toEqual(['playback', 'auto', 'playback', 'auto', 'playback', 'auto']);
   });
 
   it('two generators: one stopping keeps playback while the other sounds', async () => {
@@ -196,6 +298,7 @@ describe('ToneGenerator (tuning fork, pitch pages, note pages)', () => {
     expect(plain).toEqual({ userAgent: 'test' });
   });
 });
+
 
 describe('FreeToneEngine (tone generator, test tones)', () => {
   const settings = { frequency: 1000, waveform: 'sine' as const, volume: 0.25 };
