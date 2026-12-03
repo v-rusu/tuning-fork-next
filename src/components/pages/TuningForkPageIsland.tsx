@@ -6,7 +6,8 @@ import { WaveformSelector } from '@/components/tone-generator/WaveformSelector';
 import { VolumeSlider } from '@/components/tone-generator/VolumeSlider';
 import { StringToneButtons } from '@/components/tone-generator/StringToneButtons';
 import {
-  referenceFrequencies,
+  featuredFrequencies,
+  getDefaultFrequency,
   type ReferenceFrequency,
 } from '@/lib/data/frequencies';
 import { instruments, getDefaultTuning } from '@/lib/data/instruments';
@@ -18,22 +19,37 @@ export interface PitchText {
   info: string;
 }
 
+/** A link to a pitch page, worded at build time: `name` from `tools.forkPages.pitchNames`. */
+export interface PitchLinkText {
+  slug: string;
+  frequency: number;
+  name: string;
+  /** How far it is from 440 Hz (`tools.forkPages.centsBelow` or `.centsAbove`); none for 440 itself. */
+  offset?: string;
+}
+
 interface TuningForkPageIslandProps {
   locale: Locale;
   decimalSeparator: string;
-  /** The `<h1>` and the line under it, built at build time from `tools.forkPages`. */
-  text: { heading: string; intro: string };
-  /** Every reference pitch by id: the select switches between them on the page. */
+  /** The `<h1>`, the line under it and the heading of the full list, built at build time from `tools.forkPages`. */
+  text: { heading: string; intro: string; listHeading: string };
+  /** The featured pitches by id: the select switches between them on the page. */
   pitches: Record<string, PitchText>;
+  /** Every reference pitch, lowest first, each linking to its page. */
+  list: PitchLinkText[];
   /** The labels the tone components read: `tuningFork`. */
   messages: { tuningFork: Record<string, any> };
 }
 
-/** `/tools/tuning-fork/`: the tuning fork with all five reference pitches to choose from. */
-export function TuningForkPageIsland({ locale, decimalSeparator, text, pitches, messages }: TuningForkPageIslandProps) {
-  const [selectedFrequency, setSelectedFrequency] = useState<ReferenceFrequency>(
-    referenceFrequencies[0]
-  );
+/** The quick links under the fork: the featured pitches, lowest first. */
+const quickLinks = [...featuredFrequencies].sort((a, b) => a.frequency - b.frequency);
+
+/**
+ * `/tools/tuning-fork/`: the tuning fork with the featured pitches to choose
+ * from, then the list of every pitch page.
+ */
+export function TuningForkPageIsland({ locale, decimalSeparator, text, pitches, list, messages }: TuningForkPageIslandProps) {
+  const [selectedFrequency, setSelectedFrequency] = useState<ReferenceFrequency>(getDefaultFrequency);
   const [selectedInstrument] = useState(instruments[0]);
   const selectedTuning = getDefaultTuning(selectedInstrument);
 
@@ -80,7 +96,7 @@ export function TuningForkPageIsland({ locale, decimalSeparator, text, pitches, 
 
         <div className="card mb-8">
           <h2 className="text-lg font-semibold text-white mb-2">{selectedPitch?.name ?? selectedFrequency.name}</h2>
-          <p className="text-text-secondary text-sm">{selectedPitch?.info ?? selectedFrequency.description}</p>
+          <p className="text-text-secondary text-sm">{selectedPitch?.info}</p>
         </div>
 
         <div className="card mb-8">
@@ -94,8 +110,8 @@ export function TuningForkPageIsland({ locale, decimalSeparator, text, pitches, 
           />
         </div>
 
-        <div className="grid grid-cols-3 gap-2">
-          {referenceFrequencies.slice(0, 3).map((freq) => (
+        <div className="grid grid-cols-5 gap-2">
+          {quickLinks.map((freq) => (
             <a
               key={freq.id}
               href={getLocalizedPath(`/tools/tuning-fork/${freq.slug}`, locale)}
@@ -110,6 +126,26 @@ export function TuningForkPageIsland({ locale, decimalSeparator, text, pitches, 
             </a>
           ))}
         </div>
+
+        <section className="card mt-8" aria-labelledby="all-pitches">
+          <h2 id="all-pitches" className="text-lg font-semibold text-white mb-2">{text.listHeading}</h2>
+          <ul className="divide-y divide-tuner-faded/50">
+            {list.map((pitch) => (
+              <li key={pitch.slug}>
+                <a
+                  href={getLocalizedPath(`/tools/tuning-fork/${pitch.slug}`, locale)}
+                  className="group flex items-baseline justify-between gap-4 py-3 min-h-touch"
+                >
+                  <span>
+                    <span className="font-bold text-white group-hover:text-primary-500 transition-colors">{`${pitch.frequency} Hz`}</span>{' '}
+                    <span className="text-sm text-text-secondary">{pitch.name}</span>
+                  </span>
+                  {pitch.offset && <span className="text-xs text-text-secondary text-right">{pitch.offset}</span>}
+                </a>
+              </li>
+            ))}
+          </ul>
+        </section>
       </div>
     </div>
   );

@@ -255,7 +255,16 @@
       "a432": "A=432 Verdi Pitch",
       "a415": "A=415 Baroque Pitch",
       "a442": "A442",
-      "a444": "A444"
+      "a444": "A444",
+      "a392": "A=392 French Baroque",
+      "a430": "A=430 Classical Pitch",
+      "a435": "A=435 Diapason Normal",
+      "a439": "A=439 New Philharmonic",
+      "a441": "A441",
+      "a443": "A443",
+      "a445": "A445",
+      "a452": "A=452 Old Philharmonic",
+      "a466": "A=466 Chorton Pitch"
     },
     "tuningForkTitle": "{frequency} Hz Tuning Fork Online – Play {label} Reference Tone",
     "tuningForkDescription": [
@@ -437,15 +446,55 @@
         "a432": "A432 (Verdi)",
         "a415": "A415 (Baroque)",
         "a442": "A442",
-        "a444": "A444"
+        "a444": "A444",
+        "a392": "A392 (French Baroque)",
+        "a430": "A430 (Classical)",
+        "a435": "A435 (diapason normal)",
+        "a439": "A439 (New Philharmonic)",
+        "a441": "A441",
+        "a443": "A443",
+        "a445": "A445",
+        "a452": "A452 (Old Philharmonic)",
+        "a466": "A466 (Chorton)"
       },
       "pitchInfo": {
         "a440": "The international standard pitch (ISO 16), and the default on electronic tuners.",
-        "a432": "About 32 cents below 440, often called Verdi pitch.",
+        "a432": "About {cents} cents below 440, often called Verdi pitch.",
         "a415": "The usual Baroque pitch, almost exactly a semitone below 440. Period-instrument ensembles tune here.",
-        "a442": "About 8 cents above 440. Many orchestras in continental Europe tune to it.",
-        "a444": "About 16 cents above 440, higher than most orchestras tune today."
-      }
+        "a442": "About {cents} cents above 440. Many orchestras in continental Europe tune to it.",
+        "a444": "About {cents} cents above 440, the top of the usual orchestral range in continental Europe.",
+        "a392": "About {cents} cents below 440, a whole tone down. Period players use it for 17th-century French music.",
+        "a430": "About {cents} cents below 440. Period orchestras use it for Mozart and other music of the Classical era.",
+        "a435": "About {cents} cents below 440. France made it law in 1859, and much of Europe followed.",
+        "a439": "About {cents} cents below 440. London's Philharmonic Society adopted it in 1896.",
+        "a441": "About {cents} cents above 440. In 1964 some leading American orchestras tuned to 441 or 442.",
+        "a443": "About {cents} cents above 440, the usual pitch of German and Austrian orchestras.",
+        "a445": "About {cents} cents above 440. The Berlin and Vienna Philharmonic orchestras once tuned this high.",
+        "a452": "About {cents} cents above 440, close to the high pitch of London orchestras before 1896.",
+        "a466": "About {cents} cents above 440, almost a semitone up. Used as Chorton for German Baroque church music."
+      },
+      "pitchHistory": {
+        "a440": "An international conference in London recommended 440 Hz in 1939. ISO adopted it as a standard in 1955 and reaffirmed it in 1975 as ISO 16. It is the most common standard in the world, though orchestras in continental Europe commonly tune anywhere from 440 to 444 Hz.",
+        "a432": "Verdi asked for 435 Hz, the French standard, for his Requiem in 1874. He later said he slightly preferred 432 Hz as more comfortable for singers, and in 1881 sent Arrigo Boito to argue for it at a congress of Italian musicians in Milan. Italy's War Ministry prescribed 432 Hz for army bands in 1884, but the Vienna conference of 1885 chose 435 Hz. There is no robust scientific evidence that music tuned to 432 Hz has healing or other special benefits.",
+        "a415": "Many ensembles that specialise in Baroque music have agreed on 415 Hz as their standard. It sits a semitone ({cents} cents) below 440 so that period and modern instruments can play together when the music is transposed.",
+        "a442": "It is the prevailing pitch in Switzerland and Italy. Leonard Bernstein often tuned the New York Philharmonic to 442 Hz.",
+        "a444": "The Vienna Philharmonic lowered its pitch from 445 to 444 Hz around 1983, when the concertmaster took over giving the A from the oboe. Around 1950 Arthur Mendel found that New York orchestra musicians drifted back to about 444 Hz even after tuning to 440.",
+        "a392": "It is known as French chamber pitch. The Centre de musique baroque de Versailles names 392 Hz and 400 Hz as the pitches commonly used for 17th-century repertoire on instruments built after French models.",
+        "a430": "The Handel and Haydn Society usually plays Mozart at 430 Hz, and The Mozartists use it as their standard Classical pitch, with 415 Hz for Baroque music. Fortepianos for music of the Classical period are tuned to 430 Hz or, less often, 427 Hz.",
+        "a435": "A French law of 16 February 1859 set A at 435 Hz, the diapason normal. A conference in Vienna in 1885 made it the standard in Italy, Austria, Hungary, Russia, Sweden and several German states. Ensembles that play Romantic music on period instruments tune to 435 or 432 Hz.",
+        "a439": "The Philharmonic Society arrived at it by recalculating the French 435 Hz for a hall at 68 °F, on the mistaken belief that the French figure applied at 59 °F. British piano tuners adopted it in 1899. The 1939 conference in London chose 440 Hz after James Swinburne, for the British side, argued that 439 is a prime number and harder to generate electronically than 440.",
+        "a441": "In a 1964 survey of 31 leading American orchestras, 19 tuned to 440 Hz and the others to 441 or 442 Hz. Tuners that can be recalibrated usually go from about 435 to 445 Hz in steps of 1 Hz.",
+        "a443": "The Berlin Philharmonic tunes to 443 Hz, a little lower than the 445 Hz it used before. The Vienna Philharmonic was tuning to 443 Hz in 2016.",
+        "a445": "The Berlin Philharmonic now tunes to 443 Hz, below its earlier 445 Hz. The Vienna Philharmonic went from 445 to 444 Hz around 1983. Most tuners that can be recalibrated go up to about 445 Hz.",
+        "a452": "Sources give it as about 452 Hz, with slightly different figures; in Britain it was called high pitch. The Philharmonic Society gave it up in 1896, but provincial orchestras kept it until at least the 1920s and most brass bands into the mid-1960s.",
+        "a466": "Chorton, literally choir tone, was the pitch for voices and organ, separate from the chamber pitch of instrumental ensembles. Performers commonly use it for some German Baroque works, among them Bach's cantatas from before his Leipzig years. The Vienna Philharmonic tuned to 466 Hz until it adopted 435 Hz in 1861."
+      },
+      "hubListHeading": "All reference pitches",
+      "centsBelow": "{cents} cents below 440",
+      "centsAbove": "{cents} cents above 440",
+      "sourcesHeading": "Sources",
+      "sourceLanguage": "in {language}",
+      "allPitches": "All {count} reference pitches"
     }
   },
   "browse": {

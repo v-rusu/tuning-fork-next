@@ -255,7 +255,16 @@
       "a432": "La 432 (diapason de Verdi)",
       "a415": "La 415 baroque",
       "a442": "La 442",
-      "a444": "La 444"
+      "a444": "La 444",
+      "a392": "La 392 baroque français",
+      "a430": "La 430 classique",
+      "a435": "La 435 (diapason normal)",
+      "a439": "La 439 (New Philharmonic)",
+      "a441": "La 441",
+      "a443": "La 443",
+      "a445": "La 445",
+      "a452": "La 452 (Old Philharmonic)",
+      "a466": "La 466 (Chorton)"
     },
     "tuningForkTitle": [
       "Diapason {frequency} Hz en ligne – son de référence {label}",
@@ -469,15 +478,55 @@
         "a432": "La 432 (Verdi)",
         "a415": "La 415 (baroque)",
         "a442": "La 442",
-        "a444": "La 444"
+        "a444": "La 444",
+        "a392": "La 392 (baroque français)",
+        "a430": "La 430 (classique)",
+        "a435": "La 435 (diapason normal)",
+        "a439": "La 439 (New Philharmonic)",
+        "a441": "La 441",
+        "a443": "La 443",
+        "a445": "La 445",
+        "a452": "La 452 (Old Philharmonic)",
+        "a466": "La 466 (Chorton)"
       },
       "pitchInfo": {
         "a440": "Le diapason standard international (ISO 16), réglé par défaut sur les accordeurs électroniques.",
-        "a432": "Environ 32 cents plus bas que le 440, souvent appelé diapason de Verdi.",
+        "a432": "Environ {cents} cents plus bas que le 440, souvent appelé diapason de Verdi.",
         "a415": "Le diapason baroque habituel, presque un demi-ton exact sous le 440, celui des ensembles sur instruments anciens.",
-        "a442": "Environ 8 cents plus haut que le 440. Beaucoup d'orchestres d'Europe continentale s'accordent ainsi.",
-        "a444": "Environ 16 cents plus haut que le 440, plus haut que la plupart des orchestres aujourd'hui."
-      }
+        "a442": "Environ {cents} cents plus haut que le 440. Beaucoup d'orchestres d'Europe continentale s'accordent ainsi.",
+        "a444": "Environ {cents} cents plus haut que le 440, le haut de la fourchette habituelle des orchestres d'Europe continentale.",
+        "a392": "Environ {cents} cents plus bas que le 440, un ton entier. On le prend sur instruments anciens pour la musique française du XVIIe.",
+        "a430": "Environ {cents} cents plus bas que le 440. Les orchestres sur instruments anciens le prennent pour Mozart et le répertoire classique.",
+        "a435": "Environ {cents} cents plus bas que le 440. La France l'a fixé par la loi en 1859, et une grande partie de l'Europe a suivi.",
+        "a439": "Environ {cents} cents plus bas que le 440. La Philharmonic Society de Londres l'a adopté en 1896.",
+        "a441": "Environ {cents} cents plus haut que le 440. En 1964, plusieurs grands orchestres américains s'accordaient à 441 ou 442.",
+        "a443": "Environ {cents} cents plus haut que le 440, le diapason habituel des orchestres allemands et autrichiens.",
+        "a445": "Environ {cents} cents plus haut que le 440. Les orchestres philharmoniques de Berlin et de Vienne sont déjà montés jusque-là.",
+        "a452": "Environ {cents} cents plus haut que le 440, proche du diapason élevé des orchestres londoniens avant 1896.",
+        "a466": "Environ {cents} cents plus haut que le 440, presque un demi-ton au-dessus. C'est le Chorton de la musique d'église allemande baroque."
+      },
+      "pitchHistory": {
+        "a440": "Une conférence internationale réunie à Londres a recommandé le 440 Hz en 1939. L'ISO l'a adopté comme norme en 1955 et confirmé en 1975 sous le nom ISO 16. C'est le diapason le plus répandu au monde, même si les orchestres d'Europe continentale s'accordent couramment entre 440 et 444 Hz.",
+        "a432": "Verdi a demandé le 435 Hz, le diapason officiel français, pour son Requiem en 1874. Il a ensuite exprimé une légère préférence pour le 432 Hz, plus confortable pour les chanteurs, et a envoyé Arrigo Boito le défendre en 1881 à un congrès de musiciens italiens à Milan. Le ministère italien de la Guerre a imposé le 432 Hz aux musiques militaires en 1884, mais la conférence de Vienne de 1885 a retenu le 435 Hz. Aucune preuve scientifique solide n'indique que la musique accordée à 432 Hz ait des vertus curatives ou d'autres effets particuliers.",
+        "a415": "Beaucoup d'ensembles spécialisés dans la musique baroque ont adopté le 415 Hz comme référence. Il se situe un demi-ton ({cents} cents) sous le 440, ce qui permet aux instruments anciens et modernes de jouer ensemble en transposant.",
+        "a442": "C'est le diapason dominant en Suisse et en Italie. Leonard Bernstein faisait souvent accorder le New York Philharmonic à 442 Hz.",
+        "a444": "L'Orchestre philharmonique de Vienne est descendu de 445 à 444 Hz vers 1983, quand le la a cessé d'être donné par le hautbois pour l'être par le violon solo. Vers 1950, Arthur Mendel a constaté que les musiciens d'orchestre new-yorkais revenaient à environ 444 Hz même après s'être accordés à 440.",
+        "a392": "On l'appelle diapason de chambre français. Le Centre de musique baroque de Versailles cite le 392 Hz et le 400 Hz comme les diapasons couramment employés pour le répertoire du XVIIe siècle sur des instruments copiés de modèles français.",
+        "a430": "La Handel and Haydn Society joue habituellement Mozart à 430 Hz, et The Mozartists en font leur diapason classique de référence, avec le 415 Hz pour la musique baroque. Les pianoforte destinés à la musique classique s'accordent à 430 Hz ou, plus rarement, à 427 Hz.",
+        "a435": "Une loi française du 16 février 1859 a fixé le la à 435 Hz : c'est le diapason normal. En 1885, une conférence réunie à Vienne l'a établi en Italie, en Autriche, en Hongrie, en Russie, en Suède et dans plusieurs États allemands. Les ensembles qui jouent la musique romantique sur instruments d'époque s'accordent à 435 ou à 432 Hz.",
+        "a439": "La Philharmonic Society l'a obtenu en recalculant le 435 Hz français pour une salle à 68 °F, croyant à tort que la valeur française s'entendait à 59 °F. Les accordeurs de pianos britanniques l'ont adopté en 1899. La conférence de Londres de 1939 a retenu le 440 Hz, après que le Britannique James Swinburne eut fait valoir que 439, nombre premier, était plus difficile à produire électroniquement que 440.",
+        "a441": "Selon une enquête de 1964 auprès de 31 grands orchestres américains, 19 s'accordaient à 440 Hz et les autres à 441 ou 442 Hz. Les accordeurs dont on peut changer la référence vont en général d'environ 435 à 445 Hz par pas de 1 Hz.",
+        "a443": "L'Orchestre philharmonique de Berlin s'accorde à 443 Hz, un peu plus bas que les 445 Hz d'autrefois. L'Orchestre philharmonique de Vienne s'accordait à 443 Hz en 2016.",
+        "a445": "L'Orchestre philharmonique de Berlin s'accorde aujourd'hui à 443 Hz, sous ses 445 Hz d'autrefois. Celui de Vienne est passé de 445 à 444 Hz vers 1983. La plupart des accordeurs dont on peut changer la référence montent jusqu'à environ 445 Hz.",
+        "a452": "Les sources le donnent autour de 452 Hz, avec de légers écarts ; en Grande-Bretagne, on l'appelait high pitch. La Philharmonic Society l'a abandonné en 1896, mais les orchestres de province l'ont gardé au moins jusqu'aux années 1920, et la plupart des brass bands jusqu'au milieu des années 1960.",
+        "a466": "Le Chorton (ton du chœur) était le diapason des voix et de l'orgue, distinct du diapason de chambre des ensembles instrumentaux. On l'emploie couramment pour certaines œuvres du baroque allemand, dont les cantates de Bach antérieures à sa période de Leipzig. L'Orchestre philharmonique de Vienne s'accordait à 466 Hz jusqu'à son passage au 435 Hz en 1861."
+      },
+      "hubListHeading": "Tous les diapasons",
+      "centsBelow": "{cents} cents sous le 440",
+      "centsAbove": "{cents} cents au-dessus du 440",
+      "sourcesHeading": "Sources",
+      "sourceLanguage": "en {language}",
+      "allPitches": "Les {count} diapasons"
     }
   },
   "browse": {

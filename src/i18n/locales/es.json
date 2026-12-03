@@ -255,7 +255,16 @@
       "a432": "La 432 de Verdi",
       "a415": "La 415 barroco",
       "a442": "La 442",
-      "a444": "La 444"
+      "a444": "La 444",
+      "a392": "La 392 barroco francés",
+      "a430": "La 430 clásico",
+      "a435": "La 435 francés",
+      "a439": "La 439 New Philharmonic",
+      "a441": "La 441",
+      "a443": "La 443",
+      "a445": "La 445",
+      "a452": "La 452 Old Philharmonic",
+      "a466": "La 466 Chorton"
     },
     "tuningForkTitle": [
       "Diapasón {frequency} Hz online – tono de referencia {label}",
@@ -469,15 +478,55 @@
         "a432": "La 432 (Verdi)",
         "a415": "La 415 (barroco)",
         "a442": "La 442",
-        "a444": "La 444"
+        "a444": "La 444",
+        "a392": "La 392 (barroco francés)",
+        "a430": "La 430 (clásico)",
+        "a435": "La 435 (diapasón normal)",
+        "a439": "La 439 (New Philharmonic)",
+        "a441": "La 441",
+        "a443": "La 443",
+        "a445": "La 445",
+        "a452": "La 452 (Old Philharmonic)",
+        "a466": "La 466 (Chorton)"
       },
       "pitchInfo": {
         "a440": "El diapasón estándar internacional (ISO 16) y el que traen de serie los afinadores electrónicos.",
-        "a432": "Unos 32 cents por debajo de 440; se le suele llamar diapasón de Verdi.",
+        "a432": "Unos {cents} cents por debajo de 440; se le suele llamar diapasón de Verdi.",
         "a415": "El diapasón barroco habitual, casi un semitono exacto por debajo de 440. Lo usan los grupos con instrumentos de época.",
-        "a442": "Unos 8 cents por encima de 440. Muchas orquestas de la Europa continental afinan así.",
-        "a444": "Unos 16 cents por encima de 440, más alto de lo que afinan hoy casi todas las orquestas."
-      }
+        "a442": "Unos {cents} cents por encima de 440. Muchas orquestas de la Europa continental afinan así.",
+        "a444": "Unos {cents} cents por encima de 440, el límite alto de lo habitual en las orquestas de la Europa continental.",
+        "a392": "Unos {cents} cents por debajo de 440, un tono entero más grave. Con instrumentos de época se usa para la música francesa del siglo XVII.",
+        "a430": "Unos {cents} cents por debajo de 440. Las orquestas con instrumentos de época lo usan para Mozart y el resto del repertorio clásico.",
+        "a435": "Unos {cents} cents por debajo de 440. Francia lo fijó por ley en 1859 y buena parte de Europa lo adoptó después.",
+        "a439": "Unos {cents} cents por debajo de 440. La Philharmonic Society de Londres lo adoptó en 1896.",
+        "a441": "Unos {cents} cents por encima de 440. En 1964 varias de las grandes orquestas de Estados Unidos afinaban a 441 o 442.",
+        "a443": "Unos {cents} cents por encima de 440, lo habitual en las orquestas alemanas y austriacas.",
+        "a445": "Unos {cents} cents por encima de 440. Las filarmónicas de Berlín y Viena llegaron a afinar así de alto.",
+        "a452": "Unos {cents} cents por encima de 440, cerca del diapasón alto de las orquestas de Londres antes de 1896.",
+        "a466": "Unos {cents} cents por encima de 440, casi un semitono más agudo. Es el Chorton de la música sacra alemana del Barroco."
+      },
+      "pitchHistory": {
+        "a440": "Una conferencia internacional celebrada en Londres recomendó los 440 Hz en 1939. La ISO lo adoptó como norma en 1955 y lo ratificó en 1975 como ISO 16. Es el diapasón más extendido del mundo, aunque las orquestas de la Europa continental suelen afinar entre 440 y 444 Hz.",
+        "a432": "Verdi pidió 435 Hz, el diapasón oficial francés, para su Réquiem en 1874. Más tarde mostró una ligera preferencia por 432 Hz, más cómodo para los cantantes, y en 1881 envió a Arrigo Boito a defenderlo en un congreso de músicos italianos en Milán. El Ministerio de la Guerra italiano impuso los 432 Hz a las bandas del ejército en 1884, pero la conferencia de Viena de 1885 se decidió por 435 Hz. No hay pruebas científicas sólidas de que la música afinada a 432 Hz tenga efectos curativos ni otros beneficios especiales.",
+        "a415": "Muchos grupos especializados en música barroca han adoptado los 415 Hz como estándar. Está un semitono ({cents} cents) por debajo de 440, de modo que los instrumentos de época y los modernos pueden tocar juntos transportando la música.",
+        "a442": "Es el diapasón que predomina en Suiza e Italia. Leonard Bernstein solía afinar la Filarmónica de Nueva York a 442 Hz.",
+        "a444": "La Filarmónica de Viena bajó de 445 a 444 Hz hacia 1983, cuando el concertino pasó a dar el La en lugar del oboe. Hacia 1950, Arthur Mendel observó que los músicos de las orquestas de Nueva York volvían a tocar a unos 444 Hz aunque hubieran afinado a 440.",
+        "a392": "Se le conoce como diapasón de cámara francés. El Centre de musique baroque de Versailles cita los 392 Hz y los 400 Hz como las alturas habituales para el repertorio del siglo XVII con instrumentos construidos según modelos franceses.",
+        "a430": "La Handel and Haydn Society suele tocar Mozart a 430 Hz, y The Mozartists lo usan como su diapasón clásico de referencia, con 415 Hz para la música barroca. Los fortepianos para música del Clasicismo se afinan a 430 Hz o, con menos frecuencia, a 427 Hz.",
+        "a435": "Una ley francesa del 16 de febrero de 1859 fijó el La en 435 Hz, el llamado diapasón normal. Una conferencia celebrada en Viena en 1885 lo estableció en Italia, Austria, Hungría, Rusia, Suecia y varios estados alemanes. Los grupos que tocan música romántica con instrumentos de época afinan a 435 o a 432 Hz.",
+        "a439": "La Philharmonic Society llegó a esta cifra recalculando los 435 Hz franceses para una sala a 68 °F, porque creía, por error, que la cifra francesa se refería a 59 °F. Los afinadores de piano británicos lo adoptaron en 1899. La conferencia de Londres de 1939 eligió 440 Hz después de que el británico James Swinburne argumentara que 439, por ser un número primo, era más difícil de generar electrónicamente que 440.",
+        "a441": "En una encuesta de 1964 entre 31 grandes orquestas de Estados Unidos, 19 afinaban a 440 Hz y las demás a 441 o 442 Hz. Los afinadores que permiten cambiar la referencia suelen ir de unos 435 a 445 Hz en pasos de 1 Hz.",
+        "a443": "La Filarmónica de Berlín afina a 443 Hz, algo por debajo de los 445 Hz que usó antes. La Filarmónica de Viena afinaba a 443 Hz en 2016.",
+        "a445": "La Filarmónica de Berlín afina hoy a 443 Hz, por debajo de sus 445 Hz de antes. La Filarmónica de Viena pasó de 445 a 444 Hz hacia 1983. La mayoría de los afinadores que permiten cambiar la referencia llegan hasta unos 445 Hz.",
+        "a452": "Las fuentes lo sitúan en torno a 452 Hz, con pequeñas diferencias entre ellas; en Gran Bretaña se le llamaba high pitch. La Philharmonic Society lo abandonó en 1896, pero las orquestas de provincias lo mantuvieron al menos hasta los años veinte y la mayoría de las brass bands hasta mediados de los sesenta.",
+        "a466": "El Chorton, literalmente tono de coro, era el diapasón de las voces y el órgano, distinto del diapasón de cámara de los conjuntos instrumentales. Hoy se usa a menudo para ciertas obras del Barroco alemán, entre ellas las cantatas de Bach anteriores a su etapa de Leipzig. La Filarmónica de Viena afinaba a 466 Hz hasta que adoptó los 435 Hz en 1861."
+      },
+      "hubListHeading": "Todas las frecuencias de referencia",
+      "centsBelow": "{cents} cents por debajo de 440",
+      "centsAbove": "{cents} cents por encima de 440",
+      "sourcesHeading": "Fuentes",
+      "sourceLanguage": "en {language}",
+      "allPitches": "Las {count} frecuencias de referencia"
     }
   },
   "browse": {

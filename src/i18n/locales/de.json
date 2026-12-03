@@ -255,7 +255,16 @@
       "a432": "A=432 (Verdi-Stimmung)",
       "a415": "A=415 (Barockstimmung)",
       "a442": "A442",
-      "a444": "A444"
+      "a444": "A444",
+      "a392": "A=392 (französischer Barock)",
+      "a430": "A=430 (Klassik)",
+      "a435": "A=435 (Pariser Kammerton)",
+      "a439": "A=439 (New Philharmonic Pitch)",
+      "a441": "A441",
+      "a443": "A443",
+      "a445": "A445",
+      "a452": "A=452 (Old Philharmonic Pitch)",
+      "a466": "A=466 (Chorton)"
     },
     "tuningForkTitle": [
       "Stimmgabel {frequency} Hz online – Referenzton {label}",
@@ -469,15 +478,55 @@
         "a432": "A432 (Verdi-Stimmung)",
         "a415": "A415 (Barockstimmung)",
         "a442": "A442",
-        "a444": "A444"
+        "a444": "A444",
+        "a392": "A392 (französischer Barock)",
+        "a430": "A430 (Klassik)",
+        "a435": "A435 (Pariser Kammerton)",
+        "a439": "A439 (New Philharmonic Pitch)",
+        "a441": "A441",
+        "a443": "A443",
+        "a445": "A445",
+        "a452": "A452 (Old Philharmonic Pitch)",
+        "a466": "A466 (Chorton)"
       },
       "pitchInfo": {
         "a440": "Der internationale Normstimmton (ISO 16) und die Grundeinstellung elektronischer Stimmgeräte.",
-        "a432": "Etwa 32 Cent unter 440, oft Verdi-Stimmung genannt.",
+        "a432": "Etwa {cents} Cent unter 440, oft Verdi-Stimmung genannt.",
         "a415": "Die übliche Barockstimmung, fast genau einen Halbton unter 440. Darauf stimmen Ensembles mit historischen Instrumenten.",
-        "a442": "Etwa 8 Cent über 440. Viele Orchester in Kontinentaleuropa stimmen so.",
-        "a444": "Etwa 16 Cent über 440, höher, als die meisten Orchester heute stimmen."
-      }
+        "a442": "Etwa {cents} Cent über 440. Viele Orchester in Kontinentaleuropa stimmen so.",
+        "a444": "Etwa {cents} Cent über 440, die Obergrenze des in Kontinentaleuropa üblichen Orchesterstimmtons.",
+        "a392": "Etwa {cents} Cent unter 440, einen Ganzton tiefer. Auf historischen Instrumenten wird so französische Musik des 17. Jahrhunderts gespielt.",
+        "a430": "Etwa {cents} Cent unter 440. Darauf stimmen Orchester mit historischen Instrumenten für Mozart und die übrige Musik der Klassik.",
+        "a435": "Etwa {cents} Cent unter 440. Frankreich schrieb ihn 1859 gesetzlich vor, und ein großer Teil Europas folgte.",
+        "a439": "Etwa {cents} Cent unter 440. Die Londoner Philharmonic Society führte ihn 1896 ein.",
+        "a441": "Etwa {cents} Cent über 440. 1964 stimmten mehrere führende US-Orchester auf 441 oder 442.",
+        "a443": "Etwa {cents} Cent über 440, der übliche Stimmton deutscher und österreichischer Orchester.",
+        "a445": "Etwa {cents} Cent über 440. Die Berliner und die Wiener Philharmoniker stimmten früher so hoch.",
+        "a452": "Etwa {cents} Cent über 440, nahe am hohen Stimmton der Londoner Orchester vor 1896.",
+        "a466": "Etwa {cents} Cent über 440, fast einen Halbton höher. Der Chorton der deutschen Kirchenmusik des Barock."
+      },
+      "pitchHistory": {
+        "a440": "Eine internationale Konferenz in London empfahl 1939 den Stimmton 440 Hz. Die ISO übernahm ihn 1955 als Norm und bestätigte ihn 1975 als ISO 16. Er ist weltweit am weitesten verbreitet, Orchester in Kontinentaleuropa stimmen aber meist irgendwo zwischen 440 und 444 Hz.",
+        "a432": "Verdi verlangte für sein Requiem 1874 den französischen Normalstimmton von 435 Hz. Später äußerte er eine leichte Vorliebe für 432 Hz, weil das für Sänger noch bequemer sei, und schickte 1881 Arrigo Boito zu einem Kongress italienischer Musiker in Mailand, um dafür einzutreten. Das italienische Kriegsministerium schrieb den Militärkapellen 1884 432 Hz vor, die Wiener Konferenz von 1885 entschied sich jedoch für 435 Hz. Für heilende oder andere besondere Wirkungen von Musik in 432 Hz gibt es keine belastbaren wissenschaftlichen Belege.",
+        "a415": "Viele auf Barockmusik spezialisierte Ensembles haben sich auf 415 Hz als Standard geeinigt. Er liegt einen Halbton ({cents} Cent) unter 440, sodass historische und moderne Instrumente zusammenspielen können, wenn die Musik transponiert wird.",
+        "a442": "In der Schweiz und in Italien ist er der vorherrschende Stimmton. Leonard Bernstein ließ die New Yorker Philharmoniker oft auf 442 Hz stimmen.",
+        "a444": "Die Wiener Philharmoniker senkten ihren Stimmton um 1983 von 445 auf 444 Hz, als das A nicht mehr von der Oboe, sondern vom Konzertmeister angegeben wurde. Um 1950 stellte Arthur Mendel fest, dass New Yorker Orchestermusiker auf etwa 444 Hz zurückkehrten, auch wenn sie auf 440 eingestimmt hatten.",
+        "a392": "Er gilt als französischer Kammerton. Das Centre de musique baroque de Versailles nennt 392 Hz und 400 Hz als die Stimmtöne, die für das Repertoire des 17. Jahrhunderts auf Instrumenten nach französischen Vorbildern üblich sind.",
+        "a430": "Die Handel and Haydn Society spielt Mozart meist mit 430 Hz, und The Mozartists verwenden ihn als klassischen Standardstimmton, für Barockmusik 415 Hz. Hammerflügel für Musik der Klassik werden auf 430 Hz oder seltener auf 427 Hz gestimmt.",
+        "a435": "Ein französisches Gesetz vom 16. Februar 1859 legte das A auf 435 Hz fest, den sogenannten Diapason normal. Eine Konferenz in Wien machte ihn 1885 zum Standard in Italien, Österreich, Ungarn, Russland, Schweden und mehreren deutschen Staaten. Ensembles, die Musik der Romantik auf historischen Instrumenten spielen, stimmen auf 435 oder 432 Hz.",
+        "a439": "Die Philharmonic Society kam auf diesen Wert, indem sie die französischen 435 Hz auf einen Saal mit 68 °F umrechnete, in der irrigen Annahme, der französische Wert gelte bei 59 °F. Britische Klavierstimmer übernahmen ihn 1899. Die Londoner Konferenz von 1939 entschied sich für 440 Hz, nachdem der Brite James Swinburne angeführt hatte, dass 439 als Primzahl elektronisch schwerer zu erzeugen sei als 440.",
+        "a441": "Bei einer Umfrage von 1964 unter 31 führenden US-Orchestern stimmten 19 auf 440 Hz und die übrigen auf 441 oder 442 Hz. Stimmgeräte mit verstellbarem Bezugston reichen meist von etwa 435 bis 445 Hz in Schritten von 1 Hz.",
+        "a443": "Die Berliner Philharmoniker stimmen auf 443 Hz, etwas tiefer als die 445 Hz von früher. Bei den Wiener Philharmonikern wurde 2016 auf 443 Hz eingestimmt.",
+        "a445": "Die Berliner Philharmoniker stimmen heute auf 443 Hz, tiefer als ihre früheren 445 Hz. Die Wiener Philharmoniker gingen um 1983 von 445 auf 444 Hz herunter. Die meisten Stimmgeräte mit verstellbarem Bezugston reichen bis etwa 445 Hz.",
+        "a452": "Die Quellen nennen etwa 452 Hz, mit leicht abweichenden Werten; in Großbritannien hieß er high pitch. Die Philharmonic Society gab ihn 1896 auf, Orchester in der Provinz blieben aber mindestens bis in die 1920er Jahre dabei und die meisten Brass Bands bis Mitte der 1960er Jahre.",
+        "a466": "Der Chorton war der Stimmton von Chor und Orgel, getrennt vom Kammerton der Instrumentalensembles. Heute werden manche Werke des deutschen Barock im Chorton aufgeführt, darunter Bachs Kantaten aus der Zeit vor Leipzig. Die Wiener Philharmoniker stimmten auf 466 Hz, bis sie 1861 die 435 Hz übernahmen."
+      },
+      "hubListHeading": "Alle Stimmtöne",
+      "centsBelow": "{cents} Cent unter 440",
+      "centsAbove": "{cents} Cent über 440",
+      "sourcesHeading": "Quellen",
+      "sourceLanguage": "auf {language}",
+      "allPitches": "Alle {count} Stimmtöne"
     }
   },
   "browse": {
