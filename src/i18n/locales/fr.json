@@ -20,25 +20,64 @@
     "chords": "Accords"
   },
   "home": {
-    "title": "Accordeur d'Instruments Gratuit",
-    "description": "Accordez votre guitare, basse, ukulélé, violon et plus avec notre accordeur gratuit. Utilisez votre microphone pour une détection instantanée ou jouez des tons de référence.",
-    "startTuning": "Commencer l'Accordage",
-    "playTone": "Jouer le Ton de Référence",
-    "viewChords": "Bibliothèque d'Accords",
-    "chooseInstrument": "Choisissez Votre Instrument",
-    "tuningsCount": "{count} accordages",
-    "features": "Fonctionnalités",
-    "microphoneTuningTitle": "Accordage au Microphone",
-    "microphoneTuningDesc": "Utilisez le microphone de votre appareil pour une détection de tonalité instantanée et précise. Aucun téléchargement d'application requis.",
-    "referenceTonesTitle": "Tons de Référence",
-    "referenceTonesDesc": "Jouez des tons de référence à 440Hz, 432Hz ou des fréquences personnalisées. Accordez à l'oreille avec précision.",
-    "mobileFriendlyTitle": "Compatible Mobile",
-    "mobileFriendlyDesc": "Optimisé pour les appareils mobiles. Accordez n'importe où avec une interface tactile et responsive.",
-    "quickLinks": "Liens Rapides",
-    "dropDTuning": "Accordage Drop D",
-    "a440TuningFork": "Diapason A440",
-    "hz432Tuning": "Accordage 432Hz",
-    "guitarChords": "Accords de Guitare"
+    "heading": "Accordeur et diapason en ligne",
+    "intro": "Faites sonner le La 440 ou quatre autres diapasons, ou accordez votre instrument corde par corde avec le micro.",
+    "fork": {
+      "heading": "Diapason",
+      "text": "Un son sinusoïdal qui tient jusqu'à ce que vous l'arrêtiez. Accordez dessus la corde de La, puis les autres à partir de celle-ci.",
+      "pitchLabel": "La de référence",
+      "pages": "Chaque fréquence a aussi sa propre page :"
+    },
+    "tuner": {
+      "heading": "Accordeur",
+      "text": "Appuyez sur le micro et jouez les cordes une par une. Quand le point s'arrête au centre et passe au vert, la corde est juste."
+    },
+    "instruments": {
+      "heading": "Accorder un instrument",
+      "text": "Chaque page d'accordeur reprend les cordes et les accordages d'un instrument. Si le vôtre n'y est pas, l'{link} affiche toute note qu'il entend.",
+      "link": "accordeur chromatique",
+      "title": "Accordeur {instrumentLower}",
+      "count": {
+        "one": "1 accordage",
+        "other": "{count} accordages"
+      },
+      "notes": "{tuning} : {notes}"
+    },
+    "tones": {
+      "heading": "Sons de référence",
+      "name": "La = {frequency} Hz",
+      "items": {
+        "a415": "Diapason baroque, presque exactement un demi-ton plus bas que le 440. C'est celui des ensembles sur instruments anciens.",
+        "a432": "On l'appelle souvent diapason de Verdi. Il est environ 32 cents plus bas que le 440.",
+        "a440": "Le diapason de concert standard, réglé par défaut sur presque tous les accordeurs électroniques.",
+        "a442": "Environ 8 cents plus haut que le 440. Beaucoup d'orchestres européens s'accordent ainsi.",
+        "a444": "Le plus haut de la liste, environ 16 cents au-dessus du 440."
+      },
+      "text": "La page du {link} propose les mêmes fréquences, avec le choix de la forme d'onde et un bouton par corde de guitare.",
+      "link": "diapason en ligne"
+    },
+    "artists": {
+      "heading": "Comment s'accordent les guitaristes",
+      "text": "L'accordage et le tirant de cordes de chaque guitariste, avec ses morceaux classés par accordage.",
+      "songs": {
+        "one": "1 morceau",
+        "other": "{count} morceaux"
+      },
+      "byTuning": "Par accordage",
+      "byGenre": "Par genre",
+      "all": "Les {count} guitaristes"
+    },
+    "chords": {
+      "heading": "Accords",
+      "text": "Des diagrammes qui montrent la case et le doigt pour chaque corde.",
+      "guitar": "Accords de guitare",
+      "ukulele": "Accords d'ukulélé",
+      "count": "{count} diagrammes"
+    },
+    "howItWorks": {
+      "heading": "Comment ça marche",
+      "text": "Appuyez sur le micro et autorisez l'accès quand le navigateur le demande. L'accordeur écoute alors la note jouée et affiche la plus proche, avec l'écart en cents ; à moins de 5 cents, la corde est considérée comme juste. Le son est analysé dans votre navigateur et ne quitte pas votre appareil. Il reconnaît les notes d'environ 50 à 1200 Hz, avec le La à 440 Hz pour référence. Un appui sur Arrêter coupe le micro. Rien à installer, et c'est gratuit."
+    }
   },
   "tuner": {
     "title": "Accordeur de {instrument} en Ligne",
@@ -204,8 +243,8 @@
     }
   },
   "seo": {
-    "homeTitle": "Accordeur d'Instruments Gratuit | Guitare, Basse, Ukulélé et Plus",
-    "homeDescription": "Accordeur en ligne gratuit pour guitare, basse, ukulélé, violon et plus. Utilisez votre microphone pour la détection instantanée. Compatible mobile.",
+    "homeTitle": "Accordeur et diapason en ligne gratuits",
+    "homeDescription": "Faites sonner le La 440 ou passez à 415, 432, 442 ou 444 Hz. L'accordeur vous écoute par le micro et indique si chaque corde est trop haute ou trop basse.",
     "toolsDescription": "Accordeur, diapason et diagrammes d'accords, gratuits dans le navigateur. L'accordeur écoute par le micro, le diapason donne le La 440 et d'autres diapasons.",
     "tuningForkHubTitle": "Diapason en ligne gratuit – son de référence La 440 Hz",
     "tuningForkHubDescription": "Un diapason en ligne gratuit. Il donne le {default} par défaut et propose aussi {others}. Fonctionne sur mobile comme sur ordinateur.",

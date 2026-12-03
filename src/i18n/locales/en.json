@@ -20,25 +20,64 @@
     "chords": "Chords"
   },
   "home": {
-    "title": "Free Online Instrument Tuner",
-    "description": "Tune your guitar, bass, ukulele, violin, and more with our free online tuner. Use your microphone for instant pitch detection or play reference tones.",
-    "startTuning": "Start Tuning",
-    "playTone": "Play Reference Tone",
-    "viewChords": "Chord Library",
-    "chooseInstrument": "Choose Your Instrument",
-    "tuningsCount": "{count} tunings",
-    "features": "Features",
-    "microphoneTuningTitle": "Microphone Tuning",
-    "microphoneTuningDesc": "Use your device's microphone for instant, accurate pitch detection. No app download needed.",
-    "referenceTonesTitle": "Reference Tones",
-    "referenceTonesDesc": "Play reference tones at 440Hz, 432Hz, or custom frequencies. Tune by ear with precision.",
-    "mobileFriendlyTitle": "Mobile Friendly",
-    "mobileFriendlyDesc": "Optimized for mobile devices. Tune anywhere with a responsive, touch-friendly interface.",
-    "quickLinks": "Quick Links",
-    "dropDTuning": "Drop D Tuning",
-    "a440TuningFork": "A440 Tuning Fork",
-    "hz432Tuning": "432Hz Tuning",
-    "guitarChords": "Guitar Chords"
+    "heading": "Online tuner and tuning fork",
+    "intro": "Play A440 and four other reference pitches, or tune your instrument string by string through the microphone.",
+    "fork": {
+      "heading": "Tuning fork",
+      "text": "A sine tone that keeps sounding until you stop it. Match your A string to it, then tune the rest from there.",
+      "pitchLabel": "Reference A",
+      "pages": "Each pitch also has its own page:"
+    },
+    "tuner": {
+      "heading": "Tuner",
+      "text": "Press the microphone button and play one string at a time. When the dot stops in the middle and turns green, the string is in tune."
+    },
+    "instruments": {
+      "heading": "Tune an instrument",
+      "text": "Each tuner page has the strings and tunings of one instrument. For anything not listed here, the {link} shows whatever note it hears.",
+      "link": "chromatic tuner",
+      "title": "{instrumentLower} tuner",
+      "count": {
+        "one": "1 tuning",
+        "other": "{count} tunings"
+      },
+      "notes": "{tuning}: {notes}"
+    },
+    "tones": {
+      "heading": "Reference tones",
+      "name": "A = {frequency} Hz",
+      "items": {
+        "a415": "Baroque pitch, almost exactly a semitone below 440. Ensembles on period instruments tune here.",
+        "a432": "Often called Verdi pitch. It sits about 32 cents below 440.",
+        "a440": "Standard concert pitch, and the default on nearly every electronic tuner.",
+        "a442": "About 8 cents above 440. Many European orchestras tune to it.",
+        "a444": "The highest pitch here, about 16 cents above 440."
+      },
+      "text": "The {link} page plays the same pitches with a choice of waveform, plus a button for each guitar string.",
+      "link": "online tuning fork"
+    },
+    "artists": {
+      "heading": "How guitarists tune",
+      "text": "The tuning and string gauge each player used, with their songs sorted by tuning.",
+      "songs": {
+        "one": "1 song",
+        "other": "{count} songs"
+      },
+      "byTuning": "By tuning",
+      "byGenre": "By genre",
+      "all": "All {count} guitarists"
+    },
+    "chords": {
+      "heading": "Chords",
+      "text": "Chord charts that show the fret and the finger for every string.",
+      "guitar": "Guitar chords",
+      "ukulele": "Ukulele chords",
+      "count": "{count} charts"
+    },
+    "howItWorks": {
+      "heading": "How it works",
+      "text": "Press the microphone button and allow access when your browser asks. From then on the tuner listens to the note you play and shows the nearest note, with how many cents sharp or flat you are; within 5 cents counts as in tune. The sound is analysed in your browser and never leaves your device. It hears notes from about 50 to 1200 Hz and measures them against A = 440 Hz. Press stop and the microphone is switched off. There is nothing to install, and it costs nothing."
+    }
   },
   "tuner": {
     "title": "Online {instrument} Tuner",
@@ -204,8 +243,8 @@
     }
   },
   "seo": {
-    "homeTitle": "Free Online Instrument Tuner | Guitar, Bass, Ukulele & More",
-    "homeDescription": "Free online tuner for guitar, bass, ukulele, violin, and more. Use your microphone for instant pitch detection or play reference tones. Mobile-friendly.",
+    "homeTitle": "Free Online Tuner and Tuning Fork",
+    "homeDescription": "Play A440 or switch to 415, 432, 442 or 444 Hz. The tuner listens through your microphone and shows how far each string is from the note.",
     "toolsDescription": "A tuner, a tuning fork and chord charts, free in the browser. The tuner listens through your microphone; the fork plays A440 and a few other reference pitches.",
     "tuningForkHubTitle": "Online Tuning Fork – Free A440 Reference Tone",
     "tuningForkHubDescription": "A free online tuning fork. It plays {default} by default and also offers {others}. Works the same on a phone or a computer.",
