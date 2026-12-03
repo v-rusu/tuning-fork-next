@@ -271,7 +271,7 @@ const guitarTunings: Tuning[] = [
   {
     // Standard with every string three half steps lower.
     id: 'cSharpStandard',
-    name: 'C# standard',
+    name: 'C# Standard',
     slug: 'c-sharp-standard',
     strings: [
       createString('C#', 4),
@@ -303,7 +303,7 @@ const guitarTunings: Tuning[] = [
   {
     // Drop D with string 1 a whole step lower.
     id: 'doubleDropD',
-    name: 'Double drop D',
+    name: 'Double Drop D',
     slug: 'double-drop-d',
     strings: [
       createString('D', 4),
