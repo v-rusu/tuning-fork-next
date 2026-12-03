@@ -387,5 +387,15 @@
     "byTuning": "Artistes par Accordage",
     "genreDescription": "Explorez les guitaristes de {genre} et leurs configurations",
     "tuningDescription": "Guitaristes qui utilisent l'accordage {tuning}"
+  },
+  "legal": {
+    "privacy": {
+      "title": "Politique de confidentialité",
+      "description": "Ce que TuningFork fait de vos données : aucun cookie, le son de l'accordeur reste sur votre appareil, statistiques sans cookies, hébergement GitHub Pages."
+    },
+    "terms": {
+      "title": "Conditions d'utilisation",
+      "description": "Conditions d'utilisation de TuningFork, l'accordeur en ligne gratuit de VAR TIM SOFTWARE SRL : précision, artistes, liens et responsabilité."
+    }
   }
 }

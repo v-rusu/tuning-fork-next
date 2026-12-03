@@ -387,5 +387,15 @@
     "byTuning": "Artistas por Afinación",
     "genreDescription": "Explora guitarristas de {genre} y sus configuraciones",
     "tuningDescription": "Guitarristas que usan afinación {tuning}"
+  },
+  "legal": {
+    "privacy": {
+      "title": "Política de privacidad",
+      "description": "Qué hace TuningFork con tus datos: sin cookies, el sonido del afinador no sale de tu dispositivo, estadísticas sin cookies y alojamiento en GitHub Pages."
+    },
+    "terms": {
+      "title": "Condiciones de uso",
+      "description": "Las condiciones de uso de TuningFork, afinador online gratuito de VAR TIM SOFTWARE SRL: precisión, información sobre artistas, enlaces y responsabilidad."
+    }
   }
 }
