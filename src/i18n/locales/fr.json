@@ -57,7 +57,7 @@
       },
       "text": "La page du {link} propose les mêmes fréquences, avec le choix de la forme d'onde et un bouton par corde de guitare.",
       "link": "diapason en ligne",
-      "more": "Pour toute autre fréquence, il y a le {generator}, et les {notes} donnent la fréquence d'une note précise.",
+      "more": "Pour toute autre fréquence, il y a le {generator}, et les {notes} donnent celle d'une note précise.",
       "generatorLink": "générateur de fréquence",
       "notesLink": "pages des notes"
     },
@@ -534,7 +534,7 @@
       "sourcesHeading": "Sources",
       "sourceLanguage": "en {language}",
       "allPitches": "Les {count} diapasons",
-      "otherFrequencies": "Pour toute autre fréquence, utilisez le {generator} ; pour la fréquence d'une note précise, les {notes}.",
+      "otherFrequencies": "Pour toute autre fréquence, utilisez le {generator} ; pour celle d'une note précise, les {notes}.",
       "generatorLink": "générateur de fréquence",
       "notesLink": "pages des notes",
       "notListed": "Pour une fréquence qui ne figure pas parmi ces diapasons, utilisez le {link}.",
