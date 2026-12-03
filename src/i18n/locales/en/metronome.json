@@ -35,6 +35,6 @@
     "marks": "The click sounds at the end of each swing, when the pendulum reaches one of the two marks at the top. The mark it is heading for is lit. Watch that one and you can see the next click coming before you hear it. A wind-up metronome ticks shortly after the pendulum passes the middle; here the click is at the turning point, which is easier to follow by eye.",
     "silentHeading": "Practice with the sound off",
     "silent": "Set Sound to Off and only the pendulum runs. Play along while you watch it, look away for a few bars, then check whether you and the pendulum still reach the mark together. If your device is set to reduce motion, the pendulum stays still and only the dots under it show the beat; Swing the pendulum turns the swing back on.",
-    "practical": "While the metronome runs, the screen stays on in browsers that allow it. On an iPhone set to silent the clicks are silent too, but the pendulum keeps going."
+    "practical": "While the metronome runs, the screen stays on in browsers that allow it."
   }
 }

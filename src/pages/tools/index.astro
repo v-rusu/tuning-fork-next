@@ -60,6 +60,26 @@ const jsonLd = toolsHubJsonLd(Astro.site, locale);
         </div>
       </a>
 
+      <!-- Metronome -->
+      <a
+        href={getLocalizedPath('/tools/metronome', locale)}
+        class="block bg-tuner-card rounded-lg p-6 hover:bg-tuner-faded transition-colors"
+      >
+        <div class="flex items-start gap-4">
+          <div class="w-12 h-12 rounded-lg bg-primary-500/20 flex items-center justify-center flex-shrink-0">
+            <svg class="w-6 h-6 text-primary-500" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M9.5 3h5L19 21H5z" />
+              <path d="M7 16h10" />
+              <path d="M12 16l4-9" />
+            </svg>
+          </div>
+          <div>
+            <h2 class="text-lg font-semibold text-white">{t('metronome')}</h2>
+            <p class="text-sm text-text-secondary mt-1">{t('metronomeDesc')}</p>
+          </div>
+        </div>
+      </a>
+
       <!-- Tone generator -->
       <a
         href={getLocalizedPath(TONE_GENERATOR_PATH, locale)}

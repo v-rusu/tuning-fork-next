@@ -2,8 +2,10 @@
 /**
  * The body of the home page, shared by `src/pages/index.astro` (en) and
  * `src/pages/[locale]/index.astro` (es, de, fr): the tuning fork and the tuner
- * first, then links to the instrument tuners, the reference tones, the artists
- * and the chord libraries, and how the tuner works.
+ * first, then links to the instrument tuners, the reference tones (ending with
+ * a sentence on the tuning fork and one on the tone generator and the note
+ * pages), the artists, the chord libraries and the metronome, and how the tuner
+ * works.
  *
  * The wording is the `home` namespace of the locale files, read here at build
  * time; a missing key or placeholder value fails the build. `getClientMessages`
@@ -125,6 +127,7 @@ const tonesMore = withLinks('tones.more', {
   generator: { href: getLocalizedPath(TONE_GENERATOR_PATH, locale), text: t('tones.generatorLink') },
   notes: { href: getLocalizedPath('/notes', locale), text: t('tones.notesLink') },
 });
+const metronomeText = aroundLink('metronome.text');
 
 const sectionHeading = 'text-2xl font-semibold text-white mb-3';
 const toolHeading = 'text-xl font-semibold text-white';
@@ -251,6 +254,13 @@ const chip = 'px-4 py-2 bg-tuner-card rounded-lg hover:bg-tuner-faded transition
         </a>
       ))}
     </div>
+  </section>
+
+  <section class="mb-12">
+    <h2 class={sectionHeading}>{t('metronome.heading')}</h2>
+    <p class="text-text-secondary max-w-3xl">
+      {metronomeText.before}<a href={getLocalizedPath('/tools/metronome', locale)} class={textLink}>{t('metronome.link')}</a>{metronomeText.after}
+    </p>
   </section>
 
   <section class="mb-4 max-w-3xl">

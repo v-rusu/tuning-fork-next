@@ -17,8 +17,9 @@
     "tools": "Outils",
     "tuner": "Accordeur",
     "tuningFork": "Diapason",
-    "chords": "Accords",
+    "metronome": "Métronome",
     "toneGenerator": "Générateur de fréquence",
+    "chords": "Accords",
     "notes": "Fréquence des notes"
   },
   "home": {
@@ -29,6 +30,11 @@
       "text": "Un son sinusoïdal qui tient jusqu'à ce que vous l'arrêtiez. Accordez dessus la corde de La, puis les autres à partir de celle-ci. Sur une guitare, le La à vide sonne deux octaves plus bas : jouez plutôt l'harmonique à la 5e case de cette corde, qui sonne comme le diapason quand la corde est juste.",
       "pitchLabel": "La de référence",
       "pages": "Chaque fréquence a aussi sa propre page :"
+    },
+    "metronome": {
+      "heading": "Métronome",
+      "text": "Sur le {link}, le balancier montre quand tombe le prochain clic : il sonne au moment où le balancier atteint le repère allumé.",
+      "link": "métronome en ligne"
     },
     "tuner": {
       "heading": "Accordeur",
@@ -251,7 +257,7 @@
   "seo": {
     "homeTitle": "Accordeur et diapason en ligne gratuits",
     "homeDescription": "Faites sonner le La 440 ou passez à 415, 432, 442 ou 444 Hz. L'accordeur vous écoute par le micro et indique si chaque corde est trop haute ou trop basse.",
-    "toolsDescription": "Accordeur par le micro, diapason, générateur de fréquence, diagrammes d'accords et fréquence des notes, le tout gratuit dans le navigateur.",
+    "toolsDescription": "Accordeur par le micro, diapason, métronome, générateur de fréquence, diagrammes d'accords et fréquence des notes, le tout gratuit dans le navigateur.",
     "tuningForkHubTitle": "Diapason en ligne gratuit – son de référence La 440 Hz",
     "tuningForkHubDescription": "Un diapason en ligne gratuit. Il donne le {default} par défaut et propose aussi {others}. Fonctionne sur mobile comme sur ordinateur.",
     "pitchShort": "La {frequency}",
@@ -428,12 +434,14 @@
     "similarArtists": "Guitaristes similaires"
   },
   "tools": {
-    "title": "Accordeur, diapason, générateur de fréquence, accords et notes",
+    "title": "Accordeur, métronome, sons de référence et accords",
     "description": "Tout fonctionne dans le navigateur, sans rien installer.",
     "tuner": "Accordeur chromatique",
     "tunerDesc": "Affiche la note que vous jouez devant le micro et de combien de cents elle est trop haute ou trop basse.",
     "tuningFork": "Diapason",
     "tuningForkDesc": "Donne le La à 440 Hz ou un autre diapason, jusqu'à ce que vous l'arrêtiez.",
+    "metronome": "Métronome",
+    "metronomeDesc": "Donne le tempo de 30 à 250 battements par minute, avec un balancier qui montre quand tombe le prochain clic.",
     "chords": "Diagrammes d'accords",
     "chordsDesc": "Doigtés d'accords pour guitare et ukulélé.",
     "toneGenerator": "Générateur de fréquence",
