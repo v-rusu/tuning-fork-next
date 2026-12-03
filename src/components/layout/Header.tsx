@@ -3,14 +3,16 @@ import { getLocalizedPath, getPathnameWithoutLocale, type Locale } from '@/i18n/
 import { LocaleSwitcher } from './LocaleSwitcher';
 
 /**
- * The pages under "Tools" in the mobile menu, in the order of the tools page:
- * English path and `nav` key. Islands must not import `src/lib/seo/*` (it
- * reads every locale file), so the tone generator's path is written here
- * rather than taken from `TONE_GENERATOR_PATH`.
+ * The pages under "Tools" in the mobile menu, in the order of the cards on the
+ * tools page and of `toolsHubJsonLd`: English path and `nav` key. Islands must
+ * not import `src/lib/seo/*` (it reads every locale file), so every path is
+ * written out here, the tone generator's too rather than taken from
+ * `TONE_GENERATOR_PATH`.
  */
 const toolLinks = [
   { path: '/tools/tuner', key: 'tuner' },
   { path: '/tools/tuning-fork', key: 'tuningFork' },
+  { path: '/tools/metronome', key: 'metronome' },
   { path: '/tools/tone-generator', key: 'toneGenerator' },
   { path: '/tools/chords', key: 'chords' },
   { path: '/notes', key: 'notes' },

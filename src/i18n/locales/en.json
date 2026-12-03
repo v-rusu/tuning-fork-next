@@ -17,8 +17,9 @@
     "tools": "Tools",
     "tuner": "Tuner",
     "tuningFork": "Tuning Fork",
-    "chords": "Chords",
+    "metronome": "Metronome",
     "toneGenerator": "Tone Generator",
+    "chords": "Chords",
     "notes": "Note Frequencies"
   },
   "home": {
@@ -29,6 +30,11 @@
       "text": "A sine tone that keeps sounding until you stop it. Tune your A string to it, then the other strings from that one. A guitar's open A is two octaves lower, so play the harmonic at the 5th fret of that string: when the string is in tune, the harmonic matches the fork.",
       "pitchLabel": "Reference A",
       "pages": "Each pitch also has its own page:"
+    },
+    "metronome": {
+      "heading": "Metronome",
+      "text": "The {link} has a pendulum that shows when the next click lands: the click sounds as the pendulum reaches the lit mark.",
+      "link": "online metronome"
     },
     "tuner": {
       "heading": "Tuner",
@@ -251,7 +257,7 @@
   "seo": {
     "homeTitle": "Free Online Tuner and Tuning Fork",
     "homeDescription": "Play A440 or switch to 415, 432, 442 or 444 Hz. The tuner listens through your microphone and shows how far each string is from the note.",
-    "toolsDescription": "A tuner that listens through your microphone, a tuning fork, a tone generator for any frequency, chord charts and note frequencies, free in your browser.",
+    "toolsDescription": "A tuner that listens through your microphone, a tuning fork, a metronome, a tone generator, chord charts and note frequencies, free in your browser.",
     "tuningForkHubTitle": "Online Tuning Fork – Free A440 Reference Tone",
     "tuningForkHubDescription": "A free online tuning fork. It plays {default} by default and also offers {others}. Works the same on a phone or a computer.",
     "pitchShort": "A{frequency}",
@@ -353,6 +359,7 @@
     "bassTuner": "Bass Tuner",
     "ukuleleTuner": "Ukulele Tuner",
     "a440TuningFork": "A440 Tuning Fork",
+    "metronome": "Metronome",
     "guitarChords": "Guitar Chords",
     "ukuleleChords": "Ukulele Chords",
     "toneGenerator": "Tone Generator",
@@ -396,12 +403,14 @@
     "similarArtists": "Similar guitarists"
   },
   "tools": {
-    "title": "Tuner, tuning fork, tone generator, chords and note frequencies",
+    "title": "Tuner, metronome, reference tones and chord charts",
     "description": "Everything here works in your browser, with nothing to install.",
     "tuner": "Chromatic tuner",
     "tunerDesc": "Shows the note you play into the microphone and how many cents sharp or flat it is.",
     "tuningFork": "Tuning fork",
     "tuningForkDesc": "Plays A at 440 Hz or another reference pitch until you stop it.",
+    "metronome": "Metronome",
+    "metronomeDesc": "Keeps time from {min} to {max} beats per minute, with a pendulum that shows when the next click lands.",
     "chords": "Chord charts",
     "chordsDesc": "Fingering charts for guitar and ukulele chords.",
     "toneGenerator": "Tone generator",

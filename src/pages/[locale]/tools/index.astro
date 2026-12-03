@@ -5,6 +5,7 @@ import { type Locale, getLocalizedPath } from '@/i18n/utils';
 import { fill, required, toolsHubMeta } from '@/lib/seo/meta';
 import { toolsHubJsonLd } from '@/lib/seo/structured-data';
 import { generatorParams, TONE_GENERATOR_PATH } from '@/lib/seo/toneGenerator';
+import { MAX_BPM, MIN_BPM } from '@/lib/metronome/scale';
 
 export const getStaticPaths: GetStaticPaths = () => {
   return [
@@ -65,6 +66,26 @@ const jsonLd = toolsHubJsonLd(Astro.site, locale);
           <div>
             <h2 class="text-lg font-semibold text-white">{t('tuningFork')}</h2>
             <p class="text-sm text-text-secondary mt-1">{t('tuningForkDesc')}</p>
+          </div>
+        </div>
+      </a>
+
+      <!-- Metronome -->
+      <a
+        href={getLocalizedPath('/tools/metronome', locale)}
+        class="block bg-tuner-card rounded-lg p-6 hover:bg-tuner-faded transition-colors"
+      >
+        <div class="flex items-start gap-4">
+          <div class="w-12 h-12 rounded-lg bg-primary-500/20 flex items-center justify-center flex-shrink-0">
+            <svg class="w-6 h-6 text-primary-500" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M9.5 3h5L19 21H5z" />
+              <path d="M7 16h10" />
+              <path d="M12 16l4-9" />
+            </svg>
+          </div>
+          <div>
+            <h2 class="text-lg font-semibold text-white">{t('metronome')}</h2>
+            <p class="text-sm text-text-secondary mt-1">{t('metronomeDesc', { min: MIN_BPM, max: MAX_BPM })}</p>
           </div>
         </div>
       </a>

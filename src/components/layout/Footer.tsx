@@ -81,6 +81,14 @@ export function Footer({ locale, messages }: FooterProps) {
               </li>
               <li>
                 <a
+                  href={getLocalizedPath('/tools/metronome', locale)}
+                  className="text-text-secondary hover:text-white text-sm"
+                >
+                  {t('metronome')}
+                </a>
+              </li>
+              <li>
+                <a
                   href={getLocalizedPath('/tools/tone-generator', locale)}
                   className="text-text-secondary hover:text-white text-sm"
                 >
