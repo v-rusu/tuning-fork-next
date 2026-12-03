@@ -24,13 +24,13 @@
     "intro": "Spielen Sie den Kammerton A440 oder vier weitere Referenztöne, oder stimmen Sie Ihr Instrument Saite für Saite über das Mikrofon.",
     "fork": {
       "heading": "Stimmgabel",
-      "text": "Ein Sinuston, der klingt, bis Sie ihn stoppen. Stimmen Sie die A-Saite danach und die übrigen Saiten von dort aus.",
+      "text": "Ein Sinuston, der klingt, bis Sie ihn stoppen. Stimmen Sie die A-Saite danach und die übrigen Saiten nach dieser. Die leere A-Saite der Gitarre klingt zwei Oktaven tiefer. Spielen Sie deshalb das Flageolett am 5. Bund dieser Saite: Ist sie gestimmt, klingt es genau wie die Stimmgabel.",
       "pitchLabel": "Kammerton",
       "pages": "Jeder Ton hat auch eine eigene Seite:"
     },
     "tuner": {
       "heading": "Stimmgerät",
-      "text": "Tippen Sie auf das Mikrofon und spielen Sie eine Saite nach der anderen. Bleibt der Punkt in der Mitte stehen und wird grün, ist die Saite gestimmt."
+      "text": "Starten Sie das Stimmgerät mit dem Mikrofonsymbol und spielen Sie eine Saite nach der anderen. Bleibt der Punkt in der Mitte stehen und wird grün, ist die Saite gestimmt."
     },
     "instruments": {
       "heading": "Instrument stimmen",
@@ -76,7 +76,7 @@
     },
     "howItWorks": {
       "heading": "So funktioniert es",
-      "text": "Tippen Sie auf das Mikrofon und erlauben Sie den Zugriff, wenn der Browser fragt. Das Stimmgerät hört dann den gespielten Ton und zeigt die nächstliegende Note mit der Abweichung in Cent; bis 5 Cent gilt die Saite als gestimmt. Der Klang wird in Ihrem Browser ausgewertet und verlässt Ihr Gerät nicht. Erkannt werden Töne von etwa 50 bis 1200 Hz, gemessen am Kammerton 440 Hz. Mit Stopp schalten Sie das Mikrofon wieder aus. Es gibt nichts zu installieren, und es kostet nichts."
+      "text": "Starten Sie das Stimmgerät mit dem Mikrofonsymbol und erlauben Sie den Zugriff, wenn der Browser fragt. Das Stimmgerät hört dann den gespielten Ton und zeigt die nächstliegende Note mit der Abweichung in Cent; bis 5 Cent gilt die Saite als gestimmt. Der Klang wird in Ihrem Browser ausgewertet und verlässt Ihr Gerät nicht. Erkannt werden Töne von etwa 50 bis 1200 Hz, gemessen am Kammerton 440 Hz. Mit Stopp schalten Sie das Mikrofon wieder aus. Es gibt nichts zu installieren, und es kostet nichts."
     }
   },
   "tuner": {

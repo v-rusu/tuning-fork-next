@@ -24,7 +24,7 @@
     "intro": "Play A440 and four other reference pitches, or tune your instrument string by string through the microphone.",
     "fork": {
       "heading": "Tuning fork",
-      "text": "A sine tone that keeps sounding until you stop it. Match your A string to it, then tune the rest from there.",
+      "text": "A sine tone that keeps sounding until you stop it. Tune your A string to it, then the other strings from that one. A guitar's open A is two octaves lower, so play the harmonic at the 5th fret of that string: when the string is in tune, the harmonic matches the fork.",
       "pitchLabel": "Reference A",
       "pages": "Each pitch also has its own page:"
     },

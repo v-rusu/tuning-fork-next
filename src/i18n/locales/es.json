@@ -24,7 +24,7 @@
     "intro": "Haz sonar el La 440 u otras cuatro frecuencias de referencia, o afina tu instrumento cuerda a cuerda con el micrófono.",
     "fork": {
       "heading": "Diapasón",
-      "text": "Un tono senoidal que suena hasta que lo paras. Afina con él la cuerda de La y luego las demás a partir de ella.",
+      "text": "Un tono senoidal que suena hasta que lo paras. Afina con él la cuerda de La y luego las demás a partir de ella. En la guitarra, el La al aire suena dos octavas más grave, así que toca el armónico del quinto traste de esa cuerda: cuando está afinada, el armónico suena igual que el diapasón.",
       "pitchLabel": "La de referencia",
       "pages": "Cada frecuencia tiene también su propia página:"
     },
