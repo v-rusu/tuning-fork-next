@@ -32,7 +32,12 @@
     ],
     "descriptionNickname": [
       "{Nickname} ({spoken}, {scientific}): {frequency} Hz, MIDI-Nummer {midi}. Frequenz bei 415, 432 und 442 Hz, Wellenlänge, Lagen auf Gitarre, Bass und Ukulele."
-    ]
+    ],
+    "descriptionFor": {
+      "A4": [
+        "Kammerton a′ (eingestrichenes a, A4): 440 Hz, MIDI-Nummer 69. Wellenlänge, Lagen auf Gitarre, Bass und Ukulele und die Stimmgabel bei anderen Stimmtönen."
+      ]
+    }
   },
   "nicknames": {
     "A4": "Kammerton a′"
@@ -65,7 +70,9 @@
     "heading": "Frequenz bei anderen Stimmtönen",
     "intro": "Die Frequenz dieses Tons, wenn a′ auf einen dieser Werte gestimmt ist.",
     "pitch": "{a4} = {frequency} Hz",
-    "value": "{frequency} Hz"
+    "value": "{frequency} Hz",
+    "forkHeading": "Stimmgabel für jeden Stimmton",
+    "forkIntro": "Jeder Link öffnet die Stimmgabel dieser Website, die a′ mit dieser Frequenz abspielt."
   },
   "fretboard": {
     "heading": "Auf Gitarre, Bass und Ukulele",

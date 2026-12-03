@@ -35,8 +35,7 @@
     ],
     "descriptionFor": {
       "A4": [
-        "A4 is 440 Hz, the international standard pitch, MIDI note 69. Its frequency at A = 415, 432 and 442 Hz, its wavelength and where to play it on guitar, bass and ukulele.",
-        "A4 is 440 Hz, the international standard pitch, MIDI note 69: other reference pitches, wavelength and where to play it on guitar, bass and ukulele."
+        "A4 is 440 Hz, the international standard pitch, MIDI note 69: wavelength, where to play it on guitar, bass and ukulele, and the tuning fork at other pitches."
       ]
     }
   },
@@ -64,7 +63,9 @@
     "heading": "Frequency at other reference pitches",
     "intro": "This note's frequency when A4 is tuned to each of these values.",
     "pitch": "{a4} = {frequency} Hz",
-    "value": "{frequency} Hz"
+    "value": "{frequency} Hz",
+    "forkHeading": "Tuning fork at each reference pitch",
+    "forkIntro": "Each link opens the site's tuning fork with A4 at that frequency, and a button that plays it."
   },
   "fretboard": {
     "heading": "On guitar, bass and ukulele",

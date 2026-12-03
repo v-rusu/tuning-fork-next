@@ -25,7 +25,6 @@ const page = notePageModel(locale, note);
 const { title, description } = noteMeta(locale, note);
 const jsonLd = noteJsonLd(Astro.site, locale, note);
 const host = (url: string) => new URL(url).host;
-const notes = page.numbers.filter((row) => row.note).map((row) => row.note);
 ---
 <BaseLayout title={title} description={description} locale={locale} jsonLd={jsonLd}>
   <div class="container mx-auto px-4 py-6 sm:py-10">
@@ -62,26 +61,36 @@ const notes = page.numbers.filter((row) => row.note).map((row) => row.note);
       <section class="mt-8" id="numbers">
         <dl>
           {page.numbers.map((row) => (
-            <div class="flex justify-between gap-4 py-2 border-b border-tuner-faded/30">
+            <div class="flex flex-wrap justify-between gap-2 py-2 border-b border-tuner-faded/30">
               <dt class="text-text-secondary">{row.label}</dt>
               <dd class="text-white font-medium whitespace-nowrap">{row.value}</dd>
+              {row.note && <dd class="w-full text-xs text-text-secondary">{row.note}</dd>}
             </div>
           ))}
         </dl>
-        {notes.map((text) => <p class="mt-2 text-xs text-text-secondary">{text}</p>)}
       </section>
 
       <section class="mt-10" id="reference-pitches">
         <h2 class="text-xl font-semibold text-white mb-2">{page.reference.heading}</h2>
         <p class="text-sm text-text-secondary mb-3">{page.reference.intro}</p>
-        <dl>
-          {page.reference.rows.map((row) => (
-            <div class="flex justify-between gap-4 py-2 border-b border-tuner-faded/30">
-              <dt class={row.standard ? 'text-white font-semibold' : 'text-text-secondary'}>{row.pitch}</dt>
-              <dd class={row.standard ? 'text-white font-semibold whitespace-nowrap' : 'text-white whitespace-nowrap'}>{row.value}</dd>
-            </div>
-          ))}
-        </dl>
+        {page.reference.links ? (
+          <ul class="grid grid-cols-2 sm:grid-cols-3 gap-2">
+            {page.reference.links.map((link) => (
+              <li>
+                <a href={link.href} class="block p-3 text-center rounded-lg bg-tuner-card border border-tuner-faded/30 text-white hover:border-primary-500 transition-colors">{link.text}</a>
+              </li>
+            ))}
+          </ul>
+        ) : (
+          <dl>
+            {page.reference.rows.map((row) => (
+              <div class="flex justify-between gap-4 py-2 border-b border-tuner-faded/30">
+                <dt class={row.standard ? 'text-white font-semibold' : 'text-text-secondary'}>{row.pitch}</dt>
+                <dd class={row.standard ? 'text-white font-semibold whitespace-nowrap' : 'text-white whitespace-nowrap'}>{row.value}</dd>
+              </div>
+            ))}
+          </dl>
+        )}
       </section>
 
       <section class="mt-10" id="fretboard">

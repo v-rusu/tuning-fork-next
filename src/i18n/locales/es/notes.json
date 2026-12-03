@@ -34,7 +34,7 @@
     ],
     "descriptionFor": {
       "A4": [
-        "La4 (A4): 440 Hz, el la de referencia para afinar, nota MIDI 69. Frecuencia con el la a 415, 432 y 442 Hz, longitud de onda y posiciones en el mástil."
+        "La4 (A4): 440 Hz, el la de referencia para afinar, nota MIDI 69. Longitud de onda, posiciones en el mástil y el diapasón a otras frecuencias."
       ]
     }
   },
@@ -70,7 +70,9 @@
     "heading": "Frecuencia según el la de referencia",
     "intro": "La frecuencia de esta nota con el La4 afinado a cada uno de estos valores.",
     "pitch": "{a4} = {frequency} Hz",
-    "value": "{frequency} Hz"
+    "value": "{frequency} Hz",
+    "forkHeading": "Diapasón a cada frecuencia de referencia",
+    "forkIntro": "Cada enlace abre el diapasón del sitio con el La4 a esa frecuencia y un botón para escucharlo."
   },
   "fretboard": {
     "heading": "En la guitarra, el bajo y el ukelele",

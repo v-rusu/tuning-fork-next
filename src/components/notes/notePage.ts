@@ -19,10 +19,11 @@ import {
   NOTES,
   spellingLabel,
 } from '@/lib/seo/notes';
+import { referenceFrequencies } from '@/lib/data/frequencies';
+import { isReferenceNote, shownEnharmonics, tuningForkOrder } from '@/lib/notes/display';
 import { factsFor, sourcesFor, type Source } from '@/lib/notes/facts';
 import { findTuning, fretPositions, openStrings, tunerPagePath } from '@/lib/notes/fretboard';
 import {
-  enharmonicSpellings,
   noteFrequency,
   noteFromName,
   octaveAbove,
@@ -86,7 +87,10 @@ export interface NotePageModel {
   facts: string[];
   player: { frequency: number; text: NotePlayerText };
   numbers: { label: string; value: string; note?: string }[];
-  reference: { heading: string; intro: string; rows: { pitch: string; value: string; standard: boolean }[] };
+  /** Every note but A4: the note's frequency at each reference pitch. A4: links to the tuning-fork pages. */
+  reference:
+    | { heading: string; intro: string; rows: { pitch: string; value: string; standard: boolean }[]; links?: undefined }
+    | { heading: string; intro: string; links: { text: string; href: string }[]; rows?: undefined };
   fretboard: {
     heading: string;
     intro: string;
@@ -111,7 +115,7 @@ export function notePageModel(locale: Locale, note: Note): NotePageModel {
   const frequency = noteFrequency(note);
   const key = pianoKey(note);
   const length = formatWavelength(locale, wavelength(frequency));
-  const enharmonics = enharmonicSpellings(note).map((spelling) => spellingLabel(locale, spelling));
+  const enharmonics = shownEnharmonics(note).map((spelling) => spellingLabel(locale, spelling));
   const above = octaveAbove(note);
   const below = octaveBelow(note);
 
@@ -164,15 +168,24 @@ export function notePageModel(locale: Locale, note: Note): NotePageModel {
       },
       ...(enharmonics.length > 0 ? [{ label: t('numbers.enharmonic'), value: enharmonics.join(', ') }] : []),
     ],
-    reference: {
-      heading: t('reference.heading'),
-      intro: t('reference.intro'),
-      rows: REFERENCE_PITCHES.map((a4, index) => ({
-        pitch: t('reference.pitch', { frequency: formatHz(locale, a4) }),
-        value: t('reference.value', { frequency: formatHz(locale, noteFrequency(note, a4)) }),
-        standard: index === 0,
-      })),
-    },
+    reference: isReferenceNote(note)
+      ? {
+          heading: t('reference.forkHeading'),
+          intro: t('reference.forkIntro'),
+          links: tuningForkOrder(referenceFrequencies).map((pitch) => ({
+            text: t('reference.pitch', { frequency: formatHz(locale, pitch.frequency) }),
+            href: getLocalizedPath(`/tools/tuning-fork/${pitch.slug}`, locale),
+          })),
+        }
+      : {
+          heading: t('reference.heading'),
+          intro: t('reference.intro'),
+          rows: REFERENCE_PITCHES.map((a4, index) => ({
+            pitch: t('reference.pitch', { frequency: formatHz(locale, a4) }),
+            value: t('reference.value', { frequency: formatHz(locale, noteFrequency(note, a4)) }),
+            standard: index === 0,
+          })),
+        },
     fretboard: {
       heading: t('fretboard.heading'),
       intro: t('fretboard.intro'),
