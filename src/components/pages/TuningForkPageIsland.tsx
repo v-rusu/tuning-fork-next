@@ -129,18 +129,18 @@ export function TuningForkPageIsland({ locale, decimalSeparator, text, pitches, 
 
         <section className="card mt-8" aria-labelledby="all-pitches">
           <h2 id="all-pitches" className="text-lg font-semibold text-white mb-2">{text.listHeading}</h2>
-          <ul className="divide-y divide-tuner-faded/50">
+          <ul>
             {list.map((pitch) => (
-              <li key={pitch.slug}>
+              <li key={pitch.slug} className="border-t border-tuner-faded/30">
                 <a
                   href={getLocalizedPath(`/tools/tuning-fork/${pitch.slug}`, locale)}
-                  className="group flex items-baseline justify-between gap-4 py-3 min-h-touch"
+                  className="group flex items-center justify-between gap-4 py-3 min-h-touch"
                 >
                   <span>
-                    <span className="font-bold text-white group-hover:text-primary-500 transition-colors">{`${pitch.frequency} Hz`}</span>{' '}
-                    <span className="text-sm text-text-secondary">{pitch.name}</span>
+                    <span className="block font-bold text-white group-hover:text-primary-500 transition-colors">{`${pitch.frequency} Hz`}</span>
+                    <span className="block text-sm text-text-secondary">{pitch.name}</span>
                   </span>
-                  {pitch.offset && <span className="text-xs text-text-secondary text-right">{pitch.offset}</span>}
+                  {pitch.offset && <span className="text-xs text-text-secondary whitespace-nowrap">{pitch.offset}</span>}
                 </a>
               </li>
             ))}
