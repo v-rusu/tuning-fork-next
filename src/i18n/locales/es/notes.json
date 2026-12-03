@@ -9,7 +9,7 @@
       "Frecuencia en hercios de las cuerdas al aire de la guitarra en afinación estándar, del do central y del La4, con número MIDI y tecla del piano."
     ],
     "heading": "Frecuencia de las notas",
-    "intro": "La página de cada nota da su frecuencia con el La4 a 440 Hz y con otros la de referencia, su número MIDI y su tecla en el piano, dónde está en la guitarra, el bajo y el ukelele, y un botón para escucharla.",
+    "intro": "La página de cada nota da su frecuencia con el La4 a 440 Hz y a otras frecuencias de referencia, su número MIDI y su tecla en el piano, dónde está en la guitarra, el bajo y el ukelele, y un botón para escucharla.",
     "frequency": "{frequency} Hz",
     "guitarString": "Guitarra: cuerda {string} al aire"
   },
@@ -27,15 +27,14 @@
     ],
     "description": [
       "{name} ({scientific}): {frequency} Hz con el La4 a 440 Hz, nota MIDI {midi}. Frecuencia con el la a 415, 432 y 442 Hz, longitud de onda y posiciones en guitarra, bajo y ukelele.",
-      "{name} ({scientific}): {frequency} Hz con el La4 a 440 Hz, nota MIDI {midi}. Frecuencia con otros la de referencia, longitud de onda y posiciones en guitarra, bajo y ukelele."
+      "{name} ({scientific}): {frequency} Hz con el La4 a 440 Hz, nota MIDI {midi}. Frecuencia con el la a 415, 432 y 442 Hz, longitud de onda y posiciones en el mástil."
     ],
     "descriptionNickname": [
       "{Nickname} ({name}): {frequency} Hz con el La4 a 440 Hz, nota MIDI {midi}. Frecuencia con el la a 415, 432 y 442 Hz, longitud de onda y posiciones en el mástil."
     ],
     "descriptionFor": {
       "A4": [
-        "La4 (A4): 440 Hz, el la de referencia para afinar, nota MIDI 69. Frecuencia con el la a 415, 432 y 442 Hz, longitud de onda y posiciones en guitarra, bajo y ukelele.",
-        "La4 (A4): 440 Hz, el la de referencia para afinar, nota MIDI 69. Frecuencia con otros la de referencia, longitud de onda y posiciones en el mástil."
+        "La4 (A4): 440 Hz, el la de referencia para afinar, nota MIDI 69. Frecuencia con el la a 415, 432 y 442 Hz, longitud de onda y posiciones en el mástil."
       ]
     }
   },
