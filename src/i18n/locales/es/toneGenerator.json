@@ -74,7 +74,7 @@
         "Escucha {hz} Hz, la frecuencia de la red eléctrica en gran parte del mundo, que se oye como zumbido si se cuela en el audio. Su nota más cercana es {note}."
       ],
       "heading": "Tono de {hz} Hz, la frecuencia de red en gran parte del mundo",
-      "intro": "Pulsa Reproducir y sonará un tono continuo de {hz} Hz, la altura del zumbido que la red eléctrica puede dejar en un equipo de sonido.",
+      "intro": "Pulsa Reproducir y sonará un tono continuo de {hz} Hz, la frecuencia de la red eléctrica en gran parte del mundo.",
       "facts": {
         "grid": "La corriente de la red alterna a 50 Hz en gran parte del mundo. En América y en unos pocos países de Asia lo habitual son 60 Hz.",
         "history": "La empresa alemana AEG subió su frecuencia estándar a 50 Hz en 1891, y su estándar se extendió al resto de Europa.",
@@ -90,7 +90,7 @@
         "Escucha {hz} Hz, la frecuencia de red habitual en América y la altura del zumbido que deja en los equipos de audio. Su nota más cercana es {note}."
       ],
       "heading": "Tono de {hz} Hz, la frecuencia de red habitual en América",
-      "intro": "Pulsa Reproducir y sonará un tono continuo de {hz} Hz, la altura del zumbido de red en los países cuya red funciona a 60 Hz.",
+      "intro": "Pulsa Reproducir y sonará un tono continuo de {hz} Hz. Donde la red funciona a 60 Hz, el ruido eléctrico de esta frecuencia puede colarse en los equipos de sonido y se oye como zumbido.",
       "facts": {
         "grid": "En América y en unos pocos países de Asia, la corriente de la red alterna normalmente a 60 Hz. En gran parte del mundo se usan 50 Hz.",
         "history": "Westinghouse eligió 60 Hz en 1890, porque consideró que las lámparas de arco de la época funcionaban algo mejor así que a 50 Hz.",

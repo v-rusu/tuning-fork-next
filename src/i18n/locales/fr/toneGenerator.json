@@ -73,7 +73,7 @@
         "Écoutez {hz} Hz, la fréquence du secteur dans une grande partie du monde, qu'on entend en ronflement quand elle passe dans l'audio. Note la plus proche : {note}."
       ],
       "heading": "Son de {hz} Hz, la fréquence du secteur dans une grande partie du monde",
-      "intro": "Appuyez sur Écouter pour un son continu de {hz} Hz, la hauteur du ronflement que le secteur peut laisser dans une installation audio.",
+      "intro": "Appuyez sur Écouter pour un son continu de {hz} Hz, la fréquence du secteur dans une grande partie du monde.",
       "facts": {
         "grid": "Dans une grande partie du monde, le courant du secteur alterne à 50 Hz. Les Amériques et quelques pays d'Asie utilisent en général 60 Hz.",
         "history": "La société allemande AEG a porté sa fréquence standard à 50 Hz en 1891, et son standard s'est répandu dans le reste de l'Europe.",
@@ -89,7 +89,7 @@
         "Écoutez {hz} Hz, la fréquence du secteur habituelle dans les Amériques et la hauteur du ronflement qu'elle laisse dans l'audio. Note la plus proche : {note}."
       ],
       "heading": "Son de {hz} Hz, la fréquence du secteur habituelle dans les Amériques",
-      "intro": "Appuyez sur Écouter pour un son continu de {hz} Hz, la hauteur du ronflement secteur dans les pays dont le réseau fonctionne à 60 Hz.",
+      "intro": "Appuyez sur Écouter pour un son continu de {hz} Hz. Là où le réseau est à 60 Hz, un parasite électrique à cette fréquence peut entrer dans une installation audio et s'entend comme un ronflement.",
       "facts": {
         "grid": "Dans les Amériques et quelques pays d'Asie, le courant du secteur alterne en général à 60 Hz. Une grande partie du monde utilise 50 Hz.",
         "history": "Westinghouse a choisi 60 Hz en 1890, jugeant que les lampes à arc de l'époque fonctionnaient un peu mieux ainsi qu'à 50 Hz.",

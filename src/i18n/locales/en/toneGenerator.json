@@ -74,7 +74,7 @@
         "Play {hz} Hz, the mains frequency in large parts of the world, heard as hum when it leaks into audio. Its nearest note is {note}."
       ],
       "heading": "{hz} Hz tone, the mains frequency in large parts of the world",
-      "intro": "Press play for a steady {hz} Hz tone, the pitch of the hum that mains electricity can leave in an audio system.",
+      "intro": "Press play for a steady {hz} Hz tone, the frequency of mains electricity in large parts of the world.",
       "facts": {
         "grid": "Mains electricity alternates at 50 Hz in large parts of the world. The Americas and a handful of countries in Asia typically use 60 Hz.",
         "history": "The German company AEG raised its standard frequency to 50 Hz in 1891, and its standard spread to the rest of Europe.",
@@ -90,7 +90,7 @@
         "Play {hz} Hz, the typical mains frequency in the Americas and the pitch of the hum it leaves in audio gear. Its nearest note is {note}."
       ],
       "heading": "{hz} Hz tone, the usual mains frequency in the Americas",
-      "intro": "Press play for a steady {hz} Hz tone, the pitch of mains hum in countries whose grid runs at 60 Hz.",
+      "intro": "Press play for a steady {hz} Hz tone. Where the grid runs at 60 Hz, electrical noise at this frequency can get into audio systems and is heard as hum.",
       "facts": {
         "grid": "Mains electricity in the Americas and in a handful of countries in Asia typically alternates at 60 Hz. Large parts of the world use 50 Hz instead.",
         "history": "Westinghouse chose 60 Hz in 1890, judging that the arc lamps of the time worked slightly better on it than on 50 Hz.",

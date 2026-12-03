@@ -88,8 +88,8 @@ export const cautionSources: Record<ToneCaution, ToneSourceId[]> = {
 /** The source of the wavelength every tone page computes (the speed of sound at 20 °C). */
 export const wavelengthSource: ToneSourceId = 'speedOfSound';
 
-/** The sources of the generator page's own statements (hearing range, cents, small speakers). */
-export const generatorSources: ToneSourceId[] = ['hearingRange', 'missingFundamental', 'cent'];
+/** The sources of the generator page's own statements, in the order the page cites them (cents, small speakers, hearing). */
+export const generatorSources: ToneSourceId[] = ['cent', 'missingFundamental', 'hearingRange'];
 
 export interface TestTone {
   /** Key of the tone in the strings: `tones.<id>`. */
@@ -216,10 +216,12 @@ export function getTestToneBySlug(slug: string | undefined): TestTone | undefine
   return testTones.find((tone) => tone.slug === slug);
 }
 
-/** The documents a tone page lists, in the order its statements first cite them, then the wavelength's. */
+/**
+ * The documents a tone page lists, numbered in the order the page cites them:
+ * the caution (shown under the player), the wavelength, then the facts.
+ */
 export function testToneSources(tone: TestTone): ToneSourceId[] {
-  const ids: ToneSourceId[] = tone.facts.flatMap((fact) => fact.sources);
-  if (tone.caution) ids.push(...cautionSources[tone.caution]);
-  ids.push(wavelengthSource);
+  const ids: ToneSourceId[] = tone.caution ? [...cautionSources[tone.caution]] : [];
+  ids.push(wavelengthSource, ...tone.facts.flatMap((fact) => fact.sources));
   return [...new Set(ids)];
 }

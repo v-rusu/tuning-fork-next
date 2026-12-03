@@ -181,6 +181,22 @@ Then build, read the built pages' `<title>`, description and JSON-LD in at least
 - `tone-generator.ts` is not part of the tuner: it plays the reference tones (`src/hooks/useToneGenerator.ts`).
 - The home page's `home.howItWorks` text states the range ("about 30 to 1300 Hz"). If `MIN_FREQUENCY` or `MAX_FREQUENCY` changes, change that sentence in the four locale files.
 
+## Tone generator and test tones: `/tools/tone-generator/`
+
+- Pages: `/tools/tone-generator/` (the generator) and `/tools/tone-generator/{n}-hz/` (one test tone each). The templates in both trees (`src/pages/tools/tone-generator/{index,[tone]}.astro` and the `[locale]` copies) only pick the locale and the tone and render `FreeToneGeneratorPage.astro` or `FreeToneTestTonePage.astro` from `src/components/tone-generator/`. No other page links to them yet. 440 Hz and the other tuning pitches stay under `/tools/tuning-fork/`.
+- Strings: the `toneGenerator` namespace. `FreeToneCopy.ts` fills the page wording at build time; `src/lib/seo/toneGenerator.ts` builds the titles, descriptions and JSON-LD (Home › Tools › Tone generator › 1000 Hz, and a `WebApplication`). Numbers that follow from the frequency are placeholders filled by code, never typed: `{hz}`, `{note}`, `{cents}`, `{ratio}`, `{justCents}`, `{temperedCents}`, and on the generator `{min}`, `{max}`, `{a4}`, `{small}`, `{large}`. Sourced numbers in prose are typed in each language's notation: four digits ungrouped (`4000`), five grouped (`15,000`, `15.000` in es and de, `15 000` in fr).
+- Pure logic in `src/lib/tones/`, tested in `tests/tones/`: `pitch.ts` (nearest equal-tempered note with A4 = 440 Hz and scientific octave numbers; a quarter-tone goes to the lower note, +50 cents), `wavelength.ts` (343 m/s at 20 °C), `format.ts` (numbers with explicit separators per language instead of `Intl.NumberFormat`, so the build and the browser write the same text) and `range.ts` (20 to 20,000 Hz, the logarithmic slider, the step buttons, the parser of a typed frequency).
+- The island `FreeToneGenerator.tsx` is the generator when it gets `text.controls` and a player fixed on `initialFrequency` without them. It reuses `WaveformSelector` and `VolumeSlider` (so it gets `messages.tuningFork`) and takes the play button's labels from `tuningFork.playTone` and `stopTone`. Sound is `FreeToneEngine.ts`: the AudioContext is created on the first click on play; volume and frequency change through `setTargetAtTime`, so starts and stops fade over a few milliseconds and a new frequency glides there without a click; a new waveform cross-fades to a new oscillator. The gain never exceeds `MAX_GAIN` (1, the ceiling of `ToneGenerator`) and starts at 25 %.
+- Note names are `noteNames` in the namespace (H, Cis in German; Do, Re in Spanish and French) with scientific octave numbers, and every label that shows a note says "A4 = 440 Hz" in the language's names.
+- These pages are not hearing tests. Every statement on them comes from a document in `toneSources` (`src/lib/data/testTones.ts`) and is cited by its number in the page's Sources list; where hearing is mentioned, write what the source says and nothing more.
+- The island and the page components use only Tailwind classes that the site already uses, so the stylesheet of every other page stays byte for byte the same. After a change, compare `dist/_astro/*.css` with a build of `main`: a word such as `static` or `visible`, even in a comment, adds a rule.
+
+To add a test tone:
+
+1. Add it to `testTones` in `src/lib/data/testTones.ts`, keeping the list in ascending order (the pages link to their neighbours): `id` (`hz2000`), `frequency`, `slug` (`2000-hz`), `facts` (a key and the source ids of each statement), and if it applies a `caution` (`low`, `high` or `sensitive`) and a `justRatioToA4`. A new document goes in `toneSources` with its URL, title and publisher; add only what you have read in it.
+2. Add `tones.<id>` to the four `toneGenerator.json` files: `title` and `description` (template lists under the length rules), `heading`, `intro` and `facts.<key>`, written in each language rather than translated from English.
+3. Build. The page joins the sitemap and the generator's list of test tones. Check that its title, description and `<h1>` differ from the other pages in each language, and that it carries at least one statement no other tone page has.
+
 ## Verify a change
 
 ```bash

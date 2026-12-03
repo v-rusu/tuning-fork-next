@@ -74,7 +74,7 @@
         "Hören Sie {hz} Hz, die Netzfrequenz in weiten Teilen der Welt, die als Brummen in Audioanlagen gelangen kann. Die nächstliegende Note ist {note}."
       ],
       "heading": "{hz}-Hz-Ton, die Netzfrequenz in weiten Teilen der Welt",
-      "intro": "„Ton abspielen“ startet einen gleichmäßigen {hz}-Hz-Ton, die Tonhöhe des Brummens, das das Stromnetz in einer Audioanlage hinterlassen kann.",
+      "intro": "„Ton abspielen“ startet einen gleichmäßigen {hz}-Hz-Ton. Mit dieser Frequenz wechselt der Netzstrom in weiten Teilen der Welt.",
       "facts": {
         "grid": "In weiten Teilen der Welt wechselt der Netzstrom mit 50 Hz. In Amerika und einigen Ländern Asiens sind 60 Hz üblich.",
         "history": "Die deutsche AEG hob ihre Standardfrequenz 1891 auf 50 Hz an, und ihr Standard verbreitete sich im übrigen Europa.",
@@ -90,7 +90,7 @@
         "Hören Sie {hz} Hz, die in Amerika übliche Netzfrequenz und die Tonhöhe des Brummens, das sie in Audiogeräten hinterlässt. Die nächstliegende Note ist {note}."
       ],
       "heading": "{hz}-Hz-Ton, die in Amerika übliche Netzfrequenz",
-      "intro": "„Ton abspielen“ startet einen gleichmäßigen {hz}-Hz-Ton, die Tonhöhe des Netzbrummens in Ländern, deren Stromnetz mit 60 Hz arbeitet.",
+      "intro": "„Ton abspielen“ startet einen gleichmäßigen {hz}-Hz-Ton. Wo das Netz mit 60 Hz arbeitet, können elektrische Störungen dieser Frequenz in Audioanlagen gelangen und sind dann als Brummen zu hören.",
       "facts": {
         "grid": "In Amerika und einigen Ländern Asiens wechselt der Netzstrom in der Regel mit 60 Hz. Weite Teile der Welt nutzen dagegen 50 Hz.",
         "history": "Westinghouse entschied sich 1890 für 60 Hz, weil die damaligen Bogenlampen damit etwas besser liefen als mit 50 Hz.",
