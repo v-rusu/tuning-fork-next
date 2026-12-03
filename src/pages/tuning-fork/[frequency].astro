@@ -6,5 +6,5 @@ export function getStaticPaths() {
 }
 
 const { frequency } = Astro.params;
-return Astro.redirect(`/tools/tuning-fork/${frequency}`, 301);
+return Astro.redirect(`/tools/tuning-fork/${frequency}/`, 301);
 ---
