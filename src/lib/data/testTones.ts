@@ -9,7 +9,8 @@
  * A document a statement on the pages comes from: the primary source itself
  * (standard, regulation, journal article, university or broadcaster page),
  * not an encyclopedia that repeats it. `title` is its own title, in its own
- * language; `lang` is that language when it is not English.
+ * language; `lang` is that language when it is not English, and needs a
+ * `sources.language.<lang>` string in every locale ("in French").
  */
 export interface ToneSource {
   url: string;
@@ -258,7 +259,7 @@ export const testTones: TestTone[] = [
     facts: [
       { key: 'lineUp', sources: ['ebuTech3304'] },
       { key: 'alignment', sources: ['ebuR68'] },
-      { key: 'threshold', sources: ['dancer1991'] },
+      { key: 'threshold', sources: ['dancer1991', 'unswDecibel'] },
       { key: 'phon', sources: ['unswDecibel'] },
     ],
   },

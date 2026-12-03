@@ -50,6 +50,12 @@
     "generatorLink": "Cualquier otra frecuencia en el generador de tonos",
     "sourcesHeading": "Fuentes (en inglés)"
   },
+  "sources": {
+    "headingNoted": "Fuentes (en inglés salvo indicación contraria)",
+    "language": {
+      "fr": "en francés"
+    }
+  },
   "tones": {
     "hz20": {
       "title": [
@@ -110,7 +116,7 @@
       "facts": {
         "transformer": "La fundamental del ruido de un transformador está al doble de la frecuencia de red, así que en una red de 50 Hz zumba a 100 Hz.",
         "cause": "La causa es la magnetostricción: el núcleo de hierro se dilata y se contrae con el campo magnético alterno, y su cambio de longitud llega al máximo dos veces en cada ciclo.",
-        "smallSpeakers": "Los altavoces pequeños a menudo no reproducen las notas graves, pero se siguen oyendo porque están presentes los armónicos superiores y el oído completa la fundamental ausente. La onda senoidal es un tono puro sin armónicos, así que en un altavoz pequeño puede desaparecer; las demás formas de onda repiten una forma que no es senoidal y contienen armónicos en múltiplos enteros de 100 Hz, que llevan la altura."
+        "smallSpeakers": "El oído y el cerebro pueden reconstruir la fundamental de una nota grave a partir de sus armónicos superiores, de modo que la nota se sigue oyendo en un altavoz pequeño que no reproduce esa fundamental. La onda senoidal es un tono puro sin armónicos, así que en un altavoz pequeño puede desaparecer; las demás formas de onda repiten una forma que no es senoidal y contienen armónicos en múltiplos enteros de 100 Hz, que llevan la altura."
       }
     },
     "hz528": {
@@ -140,7 +146,7 @@
       "facts": {
         "lineUp": "El tono de alineación estéreo de la UER es un tono de 1 kHz al nivel de alineación, con el canal izquierdo cortado 250 ms cada 3 segundos para distinguir el izquierdo del derecho.",
         "alignment": "En los equipos digitales, la UER recomienda un nivel de alineación 18 dB por debajo del nivel máximo de codificación, es decir, −18 dBFS.",
-        "threshold": "La referencia de 0 dB del nivel de presión sonora, 20 µPa, es el umbral de audición a 1000 Hz.",
+        "threshold": "La referencia de 0 dB del nivel de presión sonora, 20 µPa, corresponde aproximadamente al umbral de audición a 1000 Hz.",
         "phon": "A 1 kHz, el nivel en fonios y el nivel en decibelios coinciden por definición. En las demás frecuencias, el valor en fonios sale de oyentes que igualan la sonoridad del sonido con la de un tono de 1 kHz."
       }
     },

@@ -49,6 +49,12 @@
     "generatorLink": "Toute autre fréquence dans le générateur",
     "sourcesHeading": "Sources (en anglais)"
   },
+  "sources": {
+    "headingNoted": "Sources (en anglais sauf mention contraire)",
+    "language": {
+      "fr": "en français"
+    }
+  },
   "tones": {
     "hz20": {
       "title": [
@@ -109,7 +115,7 @@
       "facts": {
         "transformer": "La fondamentale du bruit d'un transformateur est au double de la fréquence du secteur : sur un réseau à 50 Hz, il ronfle à 100 Hz.",
         "cause": "La cause est la magnétostriction : le noyau de fer s'allonge et se raccourcit avec le champ magnétique alternatif, et sa variation de longueur atteint son maximum deux fois par cycle.",
-        "smallSpeakers": "Les petits haut-parleurs ne restituent souvent pas les notes graves, mais on les entend quand même parce que les harmoniques supérieurs sont présents et que l'oreille reconstitue la fondamentale absente. L'onde sinusoïdale est un son pur sans harmoniques et peut disparaître sur un petit haut-parleur ; les autres formes d'onde répètent un motif qui n'est pas une sinusoïde et contiennent des harmoniques à des multiples entiers de 100 Hz, qui portent la hauteur."
+        "smallSpeakers": "L'oreille et le cerveau peuvent reconstituer la fondamentale d'une note grave à partir de ses seuls harmoniques supérieurs : la note reste donc audible sur un petit haut-parleur qui ne restitue pas la fondamentale elle-même. L'onde sinusoïdale est un son pur sans harmoniques et peut disparaître sur un petit haut-parleur ; les autres formes d'onde répètent un motif qui n'est pas une sinusoïde et contiennent des harmoniques à des multiples entiers de 100 Hz, qui portent la hauteur."
       }
     },
     "hz528": {
@@ -139,7 +145,7 @@
       "facts": {
         "lineUp": "Le signal d'alignement stéréo de l'UER est un son de 1 kHz au niveau d'alignement, dont la voie gauche est coupée 250 ms toutes les 3 secondes pour distinguer la gauche de la droite.",
         "alignment": "Pour le matériel numérique, l'UER recommande un niveau d'alignement 18 dB sous le niveau de codage maximal, soit −18 dBFS.",
-        "threshold": "La référence de 0 dB du niveau de pression acoustique, 20 µPa, correspond au seuil d'audition à 1000 Hz.",
+        "threshold": "La référence de 0 dB du niveau de pression acoustique, 20 µPa, correspond à peu près au seuil d'audition à 1000 Hz.",
         "phon": "À 1 kHz, le niveau en phones et le niveau en décibels sont égaux par définition. Aux autres fréquences, la valeur en phones vient d'auditeurs qui égalisent la sonie du son avec celle d'un son à 1 kHz."
       }
     },

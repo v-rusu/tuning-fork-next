@@ -50,6 +50,12 @@
     "generatorLink": "Jede andere Frequenz im Tongenerator",
     "sourcesHeading": "Quellen (auf Englisch)"
   },
+  "sources": {
+    "headingNoted": "Quellen (auf Englisch, sofern nicht anders angegeben)",
+    "language": {
+      "fr": "auf Französisch"
+    }
+  },
   "tones": {
     "hz20": {
       "title": [
@@ -110,7 +116,7 @@
       "facts": {
         "transformer": "Der Grundton des Transformatorgeräuschs liegt bei der doppelten Netzfrequenz, an einem 50-Hz-Netz also bei 100 Hz.",
         "cause": "Die Ursache ist die Magnetostriktion: Der Eisenkern dehnt sich im magnetischen Wechselfeld aus und zieht sich zusammen, und seine Längenänderung erreicht in jeder Periode zweimal ihr Maximum.",
-        "smallSpeakers": "Kleine Lautsprecher geben tiefe Töne oft nicht wieder, trotzdem hört man sie, weil die höheren Obertöne da sind und das Gehör den fehlenden Grundton ergänzt. Eine Sinuswelle ist ein reiner Ton ohne Obertöne und kann auf einem kleinen Lautsprecher verschwinden; die anderen Wellenformen wiederholen eine Form, die kein Sinus ist, und enthalten Obertöne bei ganzzahligen Vielfachen von 100 Hz, die die Tonhöhe tragen."
+        "smallSpeakers": "Ohr und Gehirn können den Grundton eines tiefen Tons allein aus seinen Obertönen erschließen, deshalb ist der Ton auch auf einem kleinen Lautsprecher zu hören, der den Grundton selbst nicht wiedergibt. Eine Sinuswelle ist ein reiner Ton ohne Obertöne und kann auf einem kleinen Lautsprecher verschwinden; die anderen Wellenformen wiederholen eine Form, die kein Sinus ist, und enthalten Obertöne bei ganzzahligen Vielfachen von 100 Hz, die die Tonhöhe tragen."
       }
     },
     "hz528": {
@@ -141,7 +147,7 @@
       "facts": {
         "lineUp": "Der Stereo-Pegelton der EBU ist ein 1-kHz-Ton auf Bezugspegel, dessen linker Kanal alle 3 Sekunden für 250 ms unterbrochen wird, damit sich links und rechts unterscheiden lassen.",
         "alignment": "Für digitale Geräte empfiehlt die EBU einen Bezugspegel 18 dB unter dem maximalen Aussteuerungspegel, also −18 dBFS.",
-        "threshold": "Der Bezugswert von 0 dB für den Schalldruckpegel, 20 µPa, ist die Hörschwelle bei 1000 Hz.",
+        "threshold": "Der Bezugswert von 0 dB für den Schalldruckpegel, 20 µPa, entspricht ungefähr der Hörschwelle bei 1000 Hz.",
         "phon": "Bei 1 kHz sind Pegel in Phon und in Dezibel per Definition gleich. Bei anderen Frequenzen ergibt sich der Wert in Phon daraus, dass Versuchspersonen die Lautstärke des Schalls an die eines 1-kHz-Tons angleichen."
       }
     },

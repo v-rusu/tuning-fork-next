@@ -50,6 +50,12 @@
     "generatorLink": "Any other frequency in the tone generator",
     "sourcesHeading": "Sources"
   },
+  "sources": {
+    "headingNoted": "Sources",
+    "language": {
+      "fr": "in French"
+    }
+  },
   "tones": {
     "hz20": {
       "title": [
@@ -110,7 +116,7 @@
       "facts": {
         "transformer": "The fundamental of transformer noise is twice the line frequency, so a transformer on a 50 Hz grid hums at 100 Hz.",
         "cause": "The cause is magnetostriction: the iron core expands and contracts with the alternating magnetic field, and its change in length peaks twice in every cycle.",
-        "smallSpeakers": "Small speakers often do not reproduce low notes, but you still hear them because the higher harmonics are present and the ear fills in the missing fundamental. A sine wave is a pure tone with no harmonics, so it can vanish on a small speaker; the other waveforms repeat a shape that is not a sine and contain harmonics at whole multiples of 100 Hz, which carry the pitch."
+        "smallSpeakers": "The ear and brain can reconstruct the fundamental of a low note from its higher harmonics alone, so the note is still heard on a small speaker that does not reproduce the fundamental itself. A sine wave is a pure tone with no harmonics, so it can vanish on a small speaker; the other waveforms repeat a shape that is not a sine and contain harmonics at whole multiples of 100 Hz, which carry the pitch."
       }
     },
     "hz528": {
@@ -141,7 +147,7 @@
       "facts": {
         "lineUp": "The EBU stereo line-up tone is 1 kHz at alignment level, with the left channel interrupted for 250 ms every 3 seconds so that left and right can be told apart.",
         "alignment": "In digital equipment the EBU recommends an alignment level 18 dB below the maximum coding level, that is −18 dBFS.",
-        "threshold": "The 0 dB reference of sound pressure level, 20 µPa, is the threshold of hearing at 1000 Hz.",
+        "threshold": "The 0 dB reference of sound pressure level, 20 µPa, is roughly the threshold of hearing at 1000 Hz.",
         "phon": "At 1 kHz, levels in phon and in decibels are the same by definition. At other frequencies, the phon value comes from listeners matching the loudness of the sound to that of a 1 kHz tone."
       }
     },

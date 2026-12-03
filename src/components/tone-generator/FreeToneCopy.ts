@@ -47,6 +47,8 @@ export interface SourceItem {
   publisher: string;
   /** The document's language when it is not English. */
   lang?: string;
+  /** That language as the page names it in the item: "in French", "auf Französisch". */
+  languageNote?: string;
 }
 
 /** A paragraph and the numbers of the sources (1-based, as listed) it rests on. */
@@ -61,12 +63,24 @@ export interface Breadcrumb {
   current: string;
 }
 
-/** Numbers each cited source by its position in `ids`. */
-function citer(ids: ToneSourceId[]) {
+/** Numbers each cited source by its position in `ids`; a document not in English names its language. */
+function citer(locale: Locale, ids: ToneSourceId[]) {
   return {
-    sources: ids.map((id): SourceItem => ({ ...toneSources[id] })),
+    sources: ids.map((id): SourceItem => {
+      const source = toneSources[id];
+      return source.lang ? { ...source, languageNote: toneText(locale, `sources.language.${source.lang}`) } : { ...source };
+    }),
     refs: (cited: readonly ToneSourceId[]) => cited.map((id) => ids.indexOf(id) + 1),
   };
+}
+
+/**
+ * The heading of the Sources list: `heading` ("Fuentes (en inglés)") when every
+ * document is in English, otherwise `sources.headingNoted` ("Fuentes (en inglés
+ * salvo indicación contraria)"), as the item of the other document names its language.
+ */
+function sourcesHeading(locale: Locale, heading: string, sources: SourceItem[]): string {
+  return sources.some((source) => source.languageNote) ? toneText(locale, 'sources.headingNoted') : heading;
 }
 
 /** Cents with their sign and unit, in the language's plural form: "+21 cents", "−49 Cent". */
@@ -114,7 +128,7 @@ export interface ToneLink extends LinkItem {
 export function generatorPageCopy(locale: Locale) {
   const params = generatorParams(locale);
   const t = (key: string) => fill(toneText(locale, `generator.${key}`), params);
-  const { sources, refs } = citer(generatorSources);
+  const { sources, refs } = citer(locale, generatorSources);
   const tones: ToneLink[] = testTones.map((tone) => {
     const note = nearestNote(tone.frequency);
     return {
@@ -137,7 +151,7 @@ export function generatorPageCopy(locale: Locale) {
     testTonesHeading: t('testTonesHeading'),
     testTonesIntro: t('testTonesIntro'),
     tones,
-    sourcesHeading: t('sourcesHeading'),
+    sourcesHeading: sourcesHeading(locale, t('sourcesHeading'), sources),
     sources,
   };
 }
@@ -154,7 +168,7 @@ export interface PitchRow {
 export function testTonePageCopy(locale: Locale, tone: TestTone) {
   const params = testToneParams(locale, tone);
   const t = (key: string) => fill(toneText(locale, key), params);
-  const { sources, refs } = citer(testToneSources(tone));
+  const { sources, refs } = citer(locale, testToneSources(tone));
   const note = nearestNote(tone.frequency);
   const index = testTones.indexOf(tone);
   const neighbour = (other: TestTone | undefined, key: 'lower' | 'higher') =>
@@ -189,7 +203,7 @@ export function testTonePageCopy(locale: Locale, tone: TestTone) {
       (link): link is LinkItem & { label: string } => link !== undefined,
     ),
     generatorLink: { href: getLocalizedPath(TONE_GENERATOR_PATH, locale), text: t('page.generatorLink') } satisfies LinkItem,
-    sourcesHeading: t('page.sourcesHeading'),
+    sourcesHeading: sourcesHeading(locale, t('page.sourcesHeading'), sources),
     sources,
   };
 }
