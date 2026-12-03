@@ -32,6 +32,14 @@ Notes for coding agents and developers. Everything here was checked against the 
 - Change the four languages together and update the date on the last line of each changed file. Each text says that the English version applies where a translation differs.
 - The privacy policy describes the analytics (below). Code and policy must match.
 
+## Artist and browse pages
+
+- `src/pages/artists/**`, `src/pages/browse/**` and their `[locale]` copies only set `locale`, find the artist, genre or tuning (else `Astro.redirect('/404')`) and render one component of `src/components/artists/`: `ArtistsIndexPage`, `ArtistPage`, `BrowseTuningPage` or `BrowseGenrePage`. Each renders `BaseLayout` with the title and description from `meta.ts` and the JSON-LD from `structured-data.ts`; the listings use `ArtistCard`. The pairs differ only in `getStaticPaths` and how they get `locale`.
+- Chrome (headings, labels, link texts, sentences) is the `artists` and `browse` namespaces, read at build time through `src/components/artists/copy.ts`: a missing key or placeholder value fails the build. A text with a count has one template per plural form (`one`, `other`), picked with `Intl.PluralRules`. A sentence with a link (the corrections line) is one template with a placeholder, split around it. No possessives or verb tenses about the artist: some are dead, and "Stone Gossard & Mike McCready" is one entry.
+- Genre names (`seo.genreNames`), app tuning names (`tunings`) and tuning descriptions (`tuningDescriptions.guitar`) come from `src/lib/i18n/names.ts`, so the body, the title and the breadcrumb use the same name. `artists.title` is the `<h1>` of `/artists/`. The `<h1>` of the browse pages is still the English data name ("Drop D Tuning", "Classic Rock").
+- Artist data is English: bios, gear notes, string brand and gauge, the artists' own tuning labels, song titles, band names and source links. It is rendered only through `src/components/artists/artistText.ts`, where a translation would go. "Last updated" is the month of `metadata.generated_date` in `artists_guitar_data.json`.
+- The artist page footer asks for corrections with a `mailto:vtsoftware@vladr.com` link (the address of the privacy and terms pages). An artist's other app tunings are links to the tuner, next to the button for the main one.
+
 ## Links
 
 - Build every internal `href` with `getLocalizedPath(path, locale)`, in `.astro` pages and React components alike. Pass the English path; it adds the locale prefix and a trailing `/`: `getLocalizedPath('/artists', 'es')` returns `/es/artists/`. GitHub Pages answers a path without the trailing `/` with a 301, so links must end in `/`.
