@@ -5,9 +5,11 @@
  *
  * URLs are absolute on `site` and end in '/', built the way BaseLayout builds
  * the canonical URL, so a page's own URL equals its canonical. Names are in
- * the page's language and come from the locale files (nav labels, instrument
- * and tuning names) or from the name helpers in `meta.ts`, the same strings
- * the page shows; a missing string fails the build.
+ * the page's language and come from the locale files (nav labels, headings,
+ * instrument and tuning names) or from the name helpers in `meta.ts`, which
+ * also build the page titles. A missing label or template fails the build;
+ * translated names (instruments, tunings, chords, genres) fall back to the
+ * English data, as in `meta.ts`.
  *
  * Breadcrumbs follow the URL hierarchy: Home › Tools › Tuner › Guitar › Drop D.
  * `/browse/` and `/browse/{tuning,genre}/` have no page of their own, so the
