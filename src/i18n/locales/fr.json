@@ -31,7 +31,7 @@
     },
     "metronome": {
       "heading": "Métronome",
-      "text": "Sur le {link}, le balancier montre quand tombe le prochain clic : il sonne quand le balancier atteint le repère allumé.",
+      "text": "Sur le {link}, le balancier montre quand tombe le prochain clic : il sonne au moment où le balancier atteint le repère allumé.",
       "link": "métronome en ligne"
     },
     "tuner": {
