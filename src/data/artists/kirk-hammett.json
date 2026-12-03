@@ -1,0 +1,84 @@
+{
+  "name": "Kirk Hammett",
+  "bands": ["Metallica"],
+  "genre": "metal",
+  "checked": "2026-01-21",
+  "status": "legacy",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.ernieball.com/stringtheory/kirk-hammett"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.guitarworld.com/gear/kirk-hammett-five-things-we-learned-his-ernie-ball-string-theory-clip"
+    },
+    {
+      "id": "s3",
+      "url": "https://www.stringsdirect.co.uk/blogs/blog/player-spotlight-kirk-hammett"
+    }
+  ],
+  "tunings": [
+    {
+      "tuning": "standard",
+      "asWritten": "E Standard"
+    },
+    {
+      "tuning": "halfStepDown",
+      "asWritten": "Eb Standard"
+    },
+    {
+      "tuning": "fullStepDown",
+      "asWritten": "D Standard"
+    }
+  ],
+  "songs": [
+    {
+      "title": "One (Solo)",
+      "tuning": "standard",
+      "asWritten": "E Standard"
+    },
+    {
+      "title": "Enter Sandman (Solo)",
+      "tuning": "standard",
+      "asWritten": "E Standard"
+    },
+    {
+      "title": "Fade to Black (Solo)",
+      "tuning": "standard",
+      "asWritten": "E Standard"
+    },
+    {
+      "title": "Master of Puppets (Solo)",
+      "tuning": "standard",
+      "asWritten": "E Standard"
+    },
+    {
+      "title": "The Unforgiven (Solo)",
+      "tuning": "standard",
+      "asWritten": "E Standard"
+    },
+    {
+      "title": "Nothing Else Matters (Solo)",
+      "tuning": "standard",
+      "asWritten": "E Standard"
+    },
+    {
+      "title": "Creeping Death (Solo)",
+      "tuning": "standard",
+      "asWritten": "E Standard"
+    },
+    {
+      "title": "Seek & Destroy (Solo)",
+      "tuning": "standard",
+      "asWritten": "E Standard"
+    }
+  ],
+  "strings": [],
+  "legacy": {
+    "bio": "Kirk Lee Hammett (born 1962) joined Metallica in 1983, replacing Dave Mustaine. A student of Joe Satriani, Hammett brought technical proficiency and blues influence to thrash metal soloing. His wah-drenched leads became a Metallica signature. Hammett's playing bridges the gap between pentatonic blues-rock and neoclassical shred. Beyond Metallica, he's an avid horror memorabilia collector and authored a book on his collection. His signature ESP and Gibson guitars feature his characteristic design elements. Hammett continues to evolve, incorporating more classical and jazz influences in recent work.",
+    "gearNotes": "Hammett uses a hybrid string set - light (.009) on top for easy bending during solos, heavier bottom strings (.048) to match Hetfield's rhythm attack. The top three strings come from a Super Slinky set, bottom three from a heavier set. As a lead player, Hammett needs flexibility for bends while maintaining enough tension for aggressive picking. His wah pedal is always on during solos - it's essentially part of his tone. The EMG pickups in his guitars provide consistent output regardless of string gauge. When Metallica tunes to C#, Hammett uses slightly heavier 9-42 sets.",
+    "stringBrand": "Ernie Ball (Hybrid custom set)",
+    "stringGauge": ".009, .011, .016, .026, .036, .048 (Hybrid: light top, heavy bottom)"
+  }
+}

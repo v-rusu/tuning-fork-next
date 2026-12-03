@@ -1,0 +1,84 @@
+{
+  "name": "Dave Mustaine",
+  "bands": ["Megadeth"],
+  "genre": "metal",
+  "checked": "2026-01-21",
+  "status": "legacy",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.stringsandbeyond.com/blog/the-secret-behind-legends-tones-iconic-guitarists-and-their-string-choices/"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.gibson.com/products/gibson-dave-mustaine-electric-guitar-string-set-signature-gauge"
+    },
+    {
+      "id": "s3",
+      "url": "https://www.groundguitar.com/dave-mustaine-guitars-and-gear/"
+    }
+  ],
+  "tunings": [
+    {
+      "tuning": "standard",
+      "asWritten": "E Standard"
+    },
+    {
+      "tuning": "halfStepDown",
+      "asWritten": "Eb Standard"
+    },
+    {
+      "tuning": "fullStepDown",
+      "asWritten": "D Standard"
+    }
+  ],
+  "songs": [
+    {
+      "title": "Holy Wars...The Punishment Due",
+      "tuning": "standard",
+      "asWritten": "E Standard"
+    },
+    {
+      "title": "Symphony of Destruction",
+      "tuning": "halfStepDown",
+      "asWritten": "Eb Standard"
+    },
+    {
+      "title": "Hangar 18",
+      "tuning": "standard",
+      "asWritten": "E Standard"
+    },
+    {
+      "title": "Peace Sells",
+      "tuning": "standard",
+      "asWritten": "E Standard"
+    },
+    {
+      "title": "Tornado of Souls",
+      "tuning": "standard",
+      "asWritten": "E Standard"
+    },
+    {
+      "title": "Sweating Bullets",
+      "tuning": "halfStepDown",
+      "asWritten": "Eb Standard"
+    },
+    {
+      "title": "A Tout le Monde",
+      "tuning": "halfStepDown",
+      "asWritten": "Eb Standard"
+    },
+    {
+      "title": "Trust",
+      "tuning": "halfStepDown",
+      "asWritten": "Eb Standard"
+    }
+  ],
+  "strings": [],
+  "legacy": {
+    "bio": "David Scott Mustaine (born 1961) co-founded Metallica before being fired for substance abuse in 1983. He channeled his anger into Megadeth, arguably thrash metal's most technically proficient band. His intricate riffing and complex arrangements pushed metal's boundaries. Despite hand injuries that nearly ended his career in 2002, Mustaine returned to form. Megadeth has sold over 50 million albums. His rivalry with Metallica fueled both bands' competitive excellence. Mustaine's playing combines speed, complexity, and aggression. He became a born-again Christian in 2002, though Megadeth's music remained heavy.",
+    "gearNotes": "Mustaine uses a .010-.052 gauge set - heavier than typical for his predominantly standard tuning work. His signature strings emphasize the heavier bottom end for tight rhythm playing while maintaining bendability on top. He's worked with multiple string companies (GHS, Cleartone, Gibson) on signature sets. His Jackson and Dean signature guitars feature his preferred specifications. Mustaine's downpicking is nearly as legendary as Hetfield's, requiring durable strings. The heavier gauges contribute to Megadeth's precise, articulate tone that contrasts with thrashier, sloppier approaches.",
+    "stringBrand": "Gibson (Signature), GHS Progressives, Cleartone",
+    "stringGauge": ".010-.052 (Signature set)"
+  }
+}

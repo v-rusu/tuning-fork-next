@@ -1,0 +1,35 @@
+---
+/**
+ * The citation after a statement on a sourced artist page: the numbers of its
+ * sources in the page's Sources list, each a link to the entry
+ * (`#source-<number>`). The loader guarantees that a sourced statement has at
+ * least one source, so this never renders empty there. The numbers are shown
+ * in ascending order, each once, whatever the order of the ids in the file.
+ */
+import type { Locale } from '@/i18n/utils';
+import type { Artist } from '@/lib/data/artists';
+import { pageCopy } from './copy';
+
+interface Props {
+  locale: Locale;
+  artist: Artist;
+  sources: string[];
+}
+
+const { locale, artist, sources } = Astro.props;
+const { t } = pageCopy(locale, 'artists');
+const numbers = [
+  ...new Set(
+    sources.map((id) => {
+      const source = artist.sources.find((s) => s.id === id);
+      if (!source) throw new Error(`artist pages: ${artist.file} cites "${id}", which is not one of its sources`);
+      return source.number;
+    }),
+  ),
+].sort((a, b) => a - b);
+---
+{numbers.length > 0 && (
+  <sup class="ml-0.5 text-xs text-text-secondary whitespace-nowrap">[{numbers.map((number, index) => (
+    <>{index > 0 && ', '}<a href={`#source-${number}`} class="text-primary-500 hover:text-primary-400" aria-label={t('sourceRef', { number })}>{number}</a></>
+  ))}]</sup>
+)}

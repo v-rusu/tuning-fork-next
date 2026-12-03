@@ -1,0 +1,82 @@
+{
+  "name": "David Gilmour",
+  "bands": ["Pink Floyd"],
+  "genre": "classic_rock",
+  "checked": "2026-01-21",
+  "status": "legacy",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://stringjoy.com/david-gilmours-guitar-string-gauges/"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.ghsstrings.com/products/11344-david-gilmour-signature"
+    },
+    {
+      "id": "s3",
+      "url": "https://www.kitrae.net/music/David_Gilmour_Strat%20Setup.html"
+    }
+  ],
+  "tunings": [
+    {
+      "tuning": "standard",
+      "asWritten": "E Standard"
+    },
+    {
+      "tuning": "dropD",
+      "asWritten": "Drop D"
+    }
+  ],
+  "songs": [
+    {
+      "title": "Comfortably Numb",
+      "tuning": "standard",
+      "asWritten": "E Standard"
+    },
+    {
+      "title": "Time",
+      "tuning": "standard",
+      "asWritten": "E Standard"
+    },
+    {
+      "title": "Shine On You Crazy Diamond",
+      "tuning": "standard",
+      "asWritten": "E Standard"
+    },
+    {
+      "title": "Money",
+      "tuning": "standard",
+      "asWritten": "E Standard"
+    },
+    {
+      "title": "Another Brick in the Wall",
+      "tuning": "dropD",
+      "asWritten": "Drop D"
+    },
+    {
+      "title": "Hey You",
+      "tuning": {
+        "unresolved": "E Standard (with Nashville tuning overdub)"
+      },
+      "asWritten": "E Standard (with Nashville tuning overdub)"
+    },
+    {
+      "title": "Wish You Were Here",
+      "tuning": "standard",
+      "asWritten": "E Standard"
+    },
+    {
+      "title": "High Hopes",
+      "tuning": "standard",
+      "asWritten": "E Standard"
+    }
+  ],
+  "strings": [],
+  "legacy": {
+    "bio": "David Jon Gilmour (born 1946) joined Pink Floyd in 1968 and became the band's primary guitarist and co-lead vocalist. His playing is characterized by melodic, sustained solos with extensive use of bending, vibrato, and effects. Gilmour's tone is often described as 'singing' - each note carefully chosen for maximum emotional impact. After Roger Waters left in 1985, Gilmour led Pink Floyd through commercially successful albums. His solo career has also produced critically acclaimed work. He's known for his philanthropic efforts, donating significant portions of his wealth to charity.",
+    "gearNotes": "Gilmour uses custom gauge sets that differ from standard packages - notably a heavier wound G string (.028 instead of typical .024-.026) for better intonation during his extensive bending. His connection with GHS strings began during The Wall sessions in 1979. The heavier gauges on his Les Paul accommodate his Gibson's shorter scale length. Gilmour is meticulous about his setup, using floating tremolo systems that require careful string tension balancing. His use of Nashville tuning (high strings tuned an octave up) on 'Hey You' created the distinctive doubled effect.",
+    "stringBrand": "GHS Boomers (Signature Series)",
+    "stringGauge": ".010, .012, .016, .028, .038, .048 (Stratocaster), .0105, .013, .017, .030, .040, .050 (Les Paul)"
+  }
+}

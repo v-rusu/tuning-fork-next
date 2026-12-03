@@ -347,6 +347,33 @@
         "Chez {name}, accordage principal : {tuning}. Cordes : {gauge}. Les morceaux classés par accordage."
       ]
     },
+    "artistTuningsLead": {
+      "one": "Accordage de {name} : {tunings}",
+      "other": "Accordages de {name} : {tunings}"
+    },
+    "artistTuningsMore": {
+      "one": "un autre",
+      "other": "{count} autres"
+    },
+    "artistSourcedDescription": {
+      "preset": [
+        "{lead}. Cordes : {gauge}. Les morceaux classés par accordage, chacun avec sa source, et un accordeur déjà réglé.",
+        "{lead}. Cordes : {gauge}. Morceaux par accordage, sources et accordeur réglé.",
+        "{lead}. Cordes : {gauge}. Morceaux par accordage, avec leurs sources."
+      ],
+      "noPreset": [
+        "{lead}. Cordes : {gauge}. Les morceaux classés par accordage, chacun avec sa source.",
+        "{lead}. Cordes : {gauge}. Morceaux par accordage, avec leurs sources."
+      ],
+      "presetNoStrings": [
+        "{lead}. Les morceaux classés par accordage, chacun avec sa source, et un accordeur déjà réglé.",
+        "{lead}. Morceaux par accordage, sources et accordeur réglé."
+      ],
+      "noPresetNoStrings": [
+        "{lead}. Les morceaux classés par accordage, chacun avec la source dont il vient.",
+        "{lead}. Morceaux par accordage, avec leurs sources."
+      ]
+    },
     "artistHeading": "{name} : accordage, cordes et setup guitare",
     "browseTuningTitle": "{tuning} : morceaux et guitaristes",
     "browseTuningDescription": {
@@ -418,7 +445,14 @@
     "tunerHeading": "Accordage principal : {tuning}",
     "openTuner": "Ouvrir l'accordeur",
     "otherTunings": "Autres accordages",
-    "similarArtists": "Guitaristes similaires"
+    "similarArtists": "Guitaristes similaires",
+    "tuningsAndSongs": "Accordages et morceaux",
+    "notesFromLow": "Du grave à l'aigu : {notes}",
+    "lastChecked": "Dernière vérification : {date}",
+    "sourceLanguage": "(en {language})",
+    "sourceRef": "Source {number}",
+    "gauges": "Tirants, du plus fin au plus gros : {gauges}",
+    "gaugeRange": "Tirants : de {thinnest} à {thickest} (la source ne donne que ces deux-là)"
   },
   "tools": {
     "title": "Accordeur, diapason et accords",

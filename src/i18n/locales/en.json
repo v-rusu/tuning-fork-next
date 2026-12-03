@@ -323,6 +323,33 @@
         "{name}'s main tuning: {tuning}. Strings: {gauge}. Songs sorted by tuning."
       ]
     },
+    "artistTuningsLead": {
+      "one": "{name}'s tuning: {tunings}",
+      "other": "{name}'s tunings: {tunings}"
+    },
+    "artistTuningsMore": {
+      "one": "1 more",
+      "other": "{count} more"
+    },
+    "artistSourcedDescription": {
+      "preset": [
+        "{lead}. Strings: {gauge}. Songs sorted by tuning, each with its source, and a tuner set up to match.",
+        "{lead}. Strings: {gauge}. Songs by tuning, with sources and a matching tuner.",
+        "{lead}. Strings: {gauge}. Songs by tuning, with sources."
+      ],
+      "noPreset": [
+        "{lead}. Strings: {gauge}. Songs sorted by tuning, each with its source.",
+        "{lead}. Strings: {gauge}. Songs by tuning, with sources."
+      ],
+      "presetNoStrings": [
+        "{lead}. Songs sorted by tuning, each with its source, and a tuner set up to match.",
+        "{lead}. Songs by tuning, with sources and a matching tuner."
+      ],
+      "noPresetNoStrings": [
+        "{lead}. Songs sorted by tuning, each with the source it comes from.",
+        "{lead}. Songs by tuning, with sources."
+      ]
+    },
     "artistHeading": "{name} Tuning, Strings & Guitar Setup",
     "browseTuningTitle": "Songs and Guitarists in {tuning} Tuning",
     "browseTuningDescription": {
@@ -386,7 +413,14 @@
     "tunerHeading": "Main tuning: {tuning}",
     "openTuner": "Open the tuner",
     "otherTunings": "Other tunings",
-    "similarArtists": "Similar guitarists"
+    "similarArtists": "Similar guitarists",
+    "tuningsAndSongs": "Tunings and songs",
+    "notesFromLow": "Low to high: {notes}",
+    "lastChecked": "Last checked: {date}",
+    "sourceLanguage": "(in {language})",
+    "sourceRef": "Source {number}",
+    "gauges": "Gauges, thinnest first: {gauges}",
+    "gaugeRange": "Gauges: {thinnest} to {thickest} (the source gives only these two)"
   },
   "tools": {
     "title": "Tuner, tuning fork and chords",

@@ -1,0 +1,106 @@
+{
+  "name": "John Petrucci",
+  "bands": ["Dream Theater"],
+  "genre": "metal",
+  "checked": "2026-01-21",
+  "status": "legacy",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.reddit.com/r/Dreamtheater/comments/1jt6x1o/jps_strings/"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.premierguitar.com/gear/rig-rundown-dream-theaters-john-petrucci"
+    },
+    {
+      "id": "s3",
+      "url": "https://johnpetrucci.com/gear/picks-strings/"
+    }
+  ],
+  "tunings": [
+    {
+      "tuning": "standard",
+      "note": {
+        "en": "6-string"
+      },
+      "asWritten": "E Standard (6-string)"
+    },
+    {
+      "tuning": {
+        "label": "B Standard (7-string)",
+        "notes": ["B", "E", "A", "D", "G", "B", "E"]
+      },
+      "asWritten": "B Standard (7-string)"
+    },
+    {
+      "tuning": {
+        "unresolved": "Various extended range"
+      },
+      "asWritten": "Various extended range"
+    }
+  ],
+  "songs": [
+    {
+      "title": "Pull Me Under",
+      "tuning": "standard",
+      "asWritten": "E Standard"
+    },
+    {
+      "title": "Metropolis Pt. 1",
+      "tuning": "standard",
+      "asWritten": "E Standard"
+    },
+    {
+      "title": "The Spirit Carries On",
+      "tuning": "standard",
+      "asWritten": "E Standard"
+    },
+    {
+      "title": "Panic Attack",
+      "tuning": "dropD",
+      "note": {
+        "en": "6-string"
+      },
+      "asWritten": "Drop D (6-string)"
+    },
+    {
+      "title": "The Glass Prison",
+      "tuning": {
+        "label": "B Standard (7-string)",
+        "notes": ["B", "E", "A", "D", "G", "B", "E"]
+      },
+      "asWritten": "B Standard (7-string)"
+    },
+    {
+      "title": "Stream of Consciousness",
+      "tuning": "standard",
+      "asWritten": "E Standard"
+    },
+    {
+      "title": "In the Name of God",
+      "tuning": {
+        "label": "Drop A (7-string)",
+        "notes": ["A", "E", "A", "D", "G", "B", "E"]
+      },
+      "asWritten": "Drop A (7-string)"
+    },
+    {
+      "title": "The Dance of Eternity",
+      "tuning": "standard",
+      "asWritten": "E Standard"
+    },
+    {
+      "title": "Fatal Tragedy",
+      "tuning": "standard",
+      "asWritten": "E Standard"
+    }
+  ],
+  "strings": [],
+  "legacy": {
+    "bio": "John Peter Petrucci (born 1967) is Dream Theater's founder and guitarist, widely considered one of the most technically accomplished rock guitarists ever. His playing spans metal, progressive rock, and jazz fusion with equal facility. Petrucci co-founded the Berklee-spawned Dream Theater in 1985, and the band has led progressive metal ever since. His signature Music Man guitars and Mesa Boogie amplifiers became industry standards. Beyond Dream Theater, Petrucci has released solo albums, collaborated with Joe Satriani, and teaches through instructional materials. His work ethic and continuous improvement are legendary in guitar circles.",
+    "gearNotes": "Petrucci's custom string gauges vary depending on the guitar - his 6-strings use .010-.046 with a heavier wound G (.024), while his 7-strings use .009-.056. The heavier wound G string improves intonation for his precise playing. He changes string gauges throughout tours as his fingers toughen. His Music Man Majesty guitars feature floating tremolos requiring careful string tension balance. Petrucci's technique demands consistent response - he practices scales and exercises for hours daily even after decades of professional playing. His signature Ernie Ball strings are available in his exact specifications.",
+    "stringBrand": "Ernie Ball (Custom gauges)",
+    "stringGauge": ".010, .012, .016, .024, .036, .046 (6-string), .009-.056 (7-string)"
+  }
+}

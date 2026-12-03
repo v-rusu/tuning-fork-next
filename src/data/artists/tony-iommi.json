@@ -1,0 +1,97 @@
+{
+  "name": "Tony Iommi",
+  "bands": ["Black Sabbath"],
+  "genre": "metal",
+  "checked": "2026-01-21",
+  "status": "legacy",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://stringjoy.com/tony-iommis-guitar-string-gauges/"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.labella.com/artists/tony-iommi/"
+    },
+    {
+      "id": "s3",
+      "url": "https://www.guitarguitar.co.uk/news/142375/"
+    }
+  ],
+  "tunings": [
+    {
+      "tuning": "standard",
+      "note": {
+        "en": "early"
+      },
+      "asWritten": "E Standard (early)"
+    },
+    {
+      "tuning": "halfStepDown",
+      "asWritten": "D# Standard"
+    },
+    {
+      "tuning": "cSharpStandard",
+      "asWritten": "C# Standard"
+    }
+  ],
+  "songs": [
+    {
+      "title": "Iron Man",
+      "tuning": {
+        "unresolved": "E Standard (early), later C#"
+      },
+      "asWritten": "E Standard (early), later C#"
+    },
+    {
+      "title": "Paranoid",
+      "tuning": "standard",
+      "asWritten": "E Standard"
+    },
+    {
+      "title": "War Pigs",
+      "tuning": "standard",
+      "asWritten": "E Standard"
+    },
+    {
+      "title": "Black Sabbath",
+      "tuning": "standard",
+      "note": {
+        "en": "tritone riff"
+      },
+      "asWritten": "E Standard (tritone riff)"
+    },
+    {
+      "title": "N.I.B.",
+      "tuning": "standard",
+      "asWritten": "E Standard"
+    },
+    {
+      "title": "Sweet Leaf",
+      "tuning": "cSharpStandard",
+      "asWritten": "C# Standard"
+    },
+    {
+      "title": "Children of the Grave",
+      "tuning": "cSharpStandard",
+      "asWritten": "C# Standard"
+    },
+    {
+      "title": "Into the Void",
+      "tuning": "cSharpStandard",
+      "asWritten": "C# Standard"
+    },
+    {
+      "title": "Symptom of the Universe",
+      "tuning": "cSharpStandard",
+      "asWritten": "C# Standard"
+    }
+  ],
+  "strings": [],
+  "legacy": {
+    "bio": "Anthony Frank Iommi (born 1948) is the godfather of heavy metal guitar. After losing the tips of two fingers in an industrial accident at age 17, he nearly quit guitar. Instead, he created thimble-like prosthetics and adjusted his technique, inadvertently developing the heavy, detuned sound that became metal. Black Sabbath's first albums invented the heavy metal genre. Iommi's tritone-laden riffs on songs like 'Black Sabbath' and 'Symptom of the Universe' influenced every metal guitarist who followed. Despite numerous lineup changes, Iommi remained Sabbath's constant. He was knighted in 2025.",
+    "gearNotes": "Iommi's fingertip injury forced two innovations: light gauge strings (to reduce fingertip pressure) and down-tuning (to lower tension further). His banjo-light string gauges (.008-.032 for D# tuning) would be impossibly floppy for most players, but combined with his detuning, they feel playable. The lighter touch required by his injury contributed to Sabbath's dark, sustained tone. His Gibson SG became synonymous with doom metal. Iommi's La Bella signature strings replicate his exact unusual gauges. His technique compensates for the light strings through precise picking and amp saturation.",
+    "stringBrand": "La Bella (Signature Series)",
+    "stringGauge": ".008, .008, .011, .018w, .024, .032 (D# tuning), .009, .010, .012, .020w, .032, .042 (C# tuning)"
+  }
+}

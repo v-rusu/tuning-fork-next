@@ -244,11 +244,12 @@ export function artistsIndexJsonLd(site: URL | undefined, locale: Locale, artist
   return [breadcrumbList(site, locale, artistsTrail(locale)), itemList(site, locale, artistPages(artists))];
 }
 
-/** `/artists/{artist}/`: a page about the artist (and the band, if the data names one). */
+/** `/artists/{artist}/`: a page about the artist (and the bands, if the data names any). */
 export function artistJsonLd(site: URL | undefined, locale: Locale, artist: Artist): JsonLdNode[] {
   const path = `/artists/${artist.slug}`;
   const person: JsonLdNode = { '@type': 'Person', name: artist.name };
-  if (artist.band) person.memberOf = { '@type': 'MusicGroup', name: artist.band };
+  const groups = artist.bands.map((name) => ({ '@type': 'MusicGroup', name }));
+  if (groups.length > 0) person.memberOf = groups.length === 1 ? groups[0] : groups;
   return [
     breadcrumbList(site, locale, [...artistsTrail(locale), { name: artist.name, path }]),
     {

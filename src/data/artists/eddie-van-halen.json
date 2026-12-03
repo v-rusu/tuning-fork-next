@@ -1,0 +1,82 @@
+{
+  "name": "Eddie Van Halen",
+  "bands": [],
+  "genre": "classic_rock",
+  "checked": "2026-01-21",
+  "status": "legacy",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.reddit.com/r/vanhalen/comments/sqsdxa/eddies_string_gaugesanyone_know/"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.guitarguitar.co.uk/news/142212/"
+    },
+    {
+      "id": "s3",
+      "url": "https://equipboard.com/items/evh-premium-electric-guitar-strings"
+    }
+  ],
+  "tunings": [
+    {
+      "tuning": "halfStepDown",
+      "asWritten": "Eb Standard (Half-step down)"
+    },
+    {
+      "tuning": {
+        "unresolved": "Drop D (tuned down)"
+      },
+      "asWritten": "Drop D (tuned down)"
+    }
+  ],
+  "songs": [
+    {
+      "title": "Eruption",
+      "tuning": "halfStepDown",
+      "asWritten": "Eb Standard"
+    },
+    {
+      "title": "Jump",
+      "tuning": "halfStepDown",
+      "asWritten": "Eb Standard"
+    },
+    {
+      "title": "Panama",
+      "tuning": "halfStepDown",
+      "asWritten": "Eb Standard"
+    },
+    {
+      "title": "Hot for Teacher",
+      "tuning": "halfStepDown",
+      "asWritten": "Eb Standard"
+    },
+    {
+      "title": "Ain't Talkin' 'Bout Love",
+      "tuning": "halfStepDown",
+      "asWritten": "Eb Standard"
+    },
+    {
+      "title": "Running with the Devil",
+      "tuning": "halfStepDown",
+      "asWritten": "Eb Standard"
+    },
+    {
+      "title": "Unchained",
+      "tuning": "dropCSharp",
+      "asWritten": "Drop Db (Drop D down half step)"
+    },
+    {
+      "title": "Mean Street",
+      "tuning": "halfStepDown",
+      "asWritten": "Eb Standard"
+    }
+  ],
+  "strings": [],
+  "legacy": {
+    "bio": "Edward Lodewijk Van Halen (1955-2020) single-handedly changed rock guitar in 1978 with Van Halen's debut album. His two-handed tapping technique, dive bombs, and aggressive picking revolutionized guitar playing. A classically trained pianist, Eddie brought a musical sophistication to hard rock that influenced generations. He designed his own guitars, invented the 'Frankenstein' guitar, and developed the EVH brand with innovative amplifier and guitar designs. Van Halen sold over 80 million albums worldwide. Eddie died of cancer in 2020, leaving an irreplaceable legacy.",
+    "gearNotes": "Eddie tuned down to Eb standard for most of Van Halen's catalog - he famously said E standard felt like 'rubber band city' and preferred the feel of half-step down tuning. His early string gauges (.009-.040) were exceptionally light for rock, enabling his fluid legato and tapping. He modified everything about his guitars, from routing bodies for different pickups to creating his own bridges. His 'brown sound' came from modified Marshall amplifiers, Variac voltage reducers, and his precise picking technique. The Floyd Rose tremolo system became essential to his style.",
+    "stringBrand": "Fender 150XL (early), Ernie Ball (later), EVH Premium Strings",
+    "stringGauge": ".009-.040 (early career), .009-.042 or .009-.046 (later)"
+  }
+}

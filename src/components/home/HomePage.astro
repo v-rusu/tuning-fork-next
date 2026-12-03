@@ -15,6 +15,7 @@ import { getClientMessages, getLocalizedPath, type Locale } from '@/i18n/utils';
 import { instruments, getDefaultTuning } from '@/lib/data/instruments';
 import { referenceFrequencies } from '@/lib/data/frequencies';
 import { getAllArtists, getAllUsedTunings, getArtistsByGenre, getFeaturedArtists } from '@/lib/data/artists';
+import { bandsText, cardStringsText, firstTuningName } from '@/components/artists/artistText';
 import { genres, type Genre } from '@/lib/data/genres';
 import { getChordsByInstrument } from '@/lib/data/chords';
 import { fill, instrumentParams, optional, required, tuningName } from '@/lib/seo/meta';
@@ -79,10 +80,10 @@ const instrumentCards = instruments.map((instrument) => {
 const featuredArtists = getFeaturedArtists(6).map((artist) => ({
   href: getLocalizedPath(`/artists/${artist.slug}`, locale),
   name: artist.name,
-  band: artist.band,
-  tuning: artist.primaryAppTuning ? tuningName(locale, artist.primaryAppTuning) : artist.primaryTunings[0],
+  band: bandsText(artist),
+  tuning: firstTuningName(locale, artist),
   genre: genreName(artist.genre),
-  gauge: artist.stringGauge,
+  gauge: cardStringsText(artist),
   songs: countOf('artists.songs', artist.songs.length),
 }));
 const tuningLinks = getAllUsedTunings().map((tuning) => ({

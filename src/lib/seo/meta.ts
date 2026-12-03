@@ -22,6 +22,8 @@ import { getDefaultFrequency, referenceFrequencies, type ReferenceFrequency } fr
 import type { Instrument, Tuning } from '@/lib/data/instruments';
 import { getChordsByInstrument, type Chord, type ChordQuality, type InstrumentChords } from '@/lib/data/chords';
 import type { Artist } from '@/lib/data/artists';
+import { gaugeSpan } from '@/lib/data/artistModel';
+import { sourcedDescriptionCandidates } from '@/components/artists/sourcedDescription';
 import type { Genre } from '@/lib/data/genres';
 import {
   descriptionFrom,
@@ -275,23 +277,45 @@ function gaugeVariants(gauge: string): string[] {
   return [...new Set([gauge, asRanges, firstSet, bare].filter(Boolean))];
 }
 
-/** `/artists/{artist}/`: tuning names, gauges and band names stay as in the (English) artist data. */
+/**
+ * `/artists/{artist}/`, from the artist model. The title is the name and the
+ * first band. The description:
+ * - a sourced artist: the list of its tunings (names in the page's language),
+ *   never a "main" one, and the outer gauges of its first strings entry
+ *   (`src/components/artists/sourcedDescription.ts` has the wording and the
+ *   rule that cuts a long list);
+ * - a legacy artist: its first tuning as the old data's "main tuning", the old
+ *   label and the old gauge text as written, so its description stays what it
+ *   was.
+ * The templates that promise a tuner set up to match are used only when the
+ * first tuning is a site tuning.
+ */
 export function artistMeta(locale: Locale, artist: Artist): PageMeta {
-  const tuning = artist.primaryTunings[0] ?? artist.primaryAppTuning?.name;
-  if (!tuning) throw new Error(`seo meta: artist "${artist.name}" has no tuning`);
+  const first = artist.firstTuning;
+  const preset = first.ref.kind === 'site';
   const titleParams: Params = artist.band ? { name: artist.name, band: artist.band } : { name: artist.name };
-  const descriptionTemplates = templates(
-    locale,
-    'seo',
-    artist.primaryAppTuning ? 'artistDescription.preset' : 'artistDescription.noPreset',
-  );
-  const gauges = gaugeVariants(artist.stringGauge);
+  const title = titleFrom(locale, 'seo', artist.band ? 'artistTitle.band' : 'artistTitle.noBand', titleParams);
+  if (artist.status === 'sourced') {
+    const candidates = sourcedDescriptionCandidates(
+      locale,
+      {
+        name: artist.name,
+        tunings: artist.tunings.map((tuning) => (tuning.ref.kind === 'site' ? tuningName(locale, tuning.ref.tuning) : tuning.ref.label)),
+        gauge: artist.strings.length > 0 ? gaugeSpan(artist.strings[0]) : undefined,
+        preset,
+      },
+      { templates: (key) => templates(locale, 'seo', key), fill },
+    );
+    return { title, description: pickDescription(candidates) };
+  }
+  if (!artist.legacy || first.asWritten === undefined) throw new Error(`seo meta: ${artist.file} is legacy without its old texts or tunings[0].asWritten`);
+  const gauges = gaugeVariants(artist.legacy.stringGauge);
+  if (gauges.length === 0) throw new Error(`seo meta: ${artist.file} has no legacy.stringGauge text`);
+  const descriptionTemplates = templates(locale, 'seo', `artistDescription.${preset ? 'preset' : 'noPreset'}`);
   return {
-    title: titleFrom(locale, 'seo', artist.band ? 'artistTitle.band' : 'artistTitle.noBand', titleParams),
+    title,
     description: pickDescription(
-      descriptionTemplates.flatMap((template) =>
-        gauges.map((gauge) => fill(template, { name: artist.name, tuning, gauge })),
-      ),
+      descriptionTemplates.flatMap((template) => gauges.map((gauge) => fill(template, { name: artist.name, tuning: first.asWritten!, gauge }))),
     ),
   };
 }
@@ -301,15 +325,14 @@ export function artistHeading(locale: Locale, artist: Artist): string {
   return fill(templates(locale, 'seo', 'artistHeading')[0], { name: artist.name });
 }
 
-/** `/browse/tuning/{tuning}/`: artists whose main tuning this is are named first. */
+/** `/browse/tuning/{tuning}/`: artists who list this tuning first (`tunings[0]`) are named first. */
 export function browseTuningMeta(locale: Locale, tuning: Tuning, artists: Artist[]): PageMeta {
-  const mainTuningFirst = [...artists].sort(
-    (a, b) => Number(b.primaryAppTuning?.slug === tuning.slug) - Number(a.primaryAppTuning?.slug === tuning.slug),
-  );
+  const listsFirst = (artist: Artist) => artist.firstTuning.ref.kind === 'site' && artist.firstTuning.ref.tuning.id === tuning.id;
+  const firstTuningFirst = [...artists].sort((a, b) => Number(listsFirst(b)) - Number(listsFirst(a)));
   const params = { tuning: tuningName(locale, tuning) };
   return {
     title: titleFrom(locale, 'seo', 'browseTuningTitle', params),
-    description: pickDescription(exampleArtistCandidates(locale, 'browseTuningDescription', mainTuningFirst, params)),
+    description: pickDescription(exampleArtistCandidates(locale, 'browseTuningDescription', firstTuningFirst, params)),
   };
 }
 

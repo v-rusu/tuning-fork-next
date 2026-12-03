@@ -1,0 +1,280 @@
+{
+  "name": "Thurston Moore",
+  "bands": ["Sonic Youth"],
+  "genre": "grunge_alt_rock",
+  "checked": "2026-12-03",
+  "status": "sourced",
+  "sources": [
+    {
+      "id": "sy-tunings",
+      "url": "https://web.archive.org/web/20241214190231/http://www.sonicyouth.com/mustang/tab/tunings.html",
+      "title": "Sonic Youth Tuning Tutorial: tunings by album",
+      "publisher": "sonicyouth.com (Internet Archive copy)",
+      "read": "2026-12-03"
+    },
+    {
+      "id": "sy-notes",
+      "url": "https://web.archive.org/web/20260305115017/http://www.sonicyouth.com/mustang/tab/notes.html",
+      "title": "Sonic Youth Tuning Tutorial: notes",
+      "publisher": "sonicyouth.com (Internet Archive copy)",
+      "read": "2026-12-03"
+    },
+    {
+      "id": "sy-tuninglist",
+      "url": "https://web.archive.org/web/20250108182935/http://www.sonicyouth.com/mustang/tab/tuninglist.html",
+      "title": "Sonic Youth Tuning Tutorial: list of tunings",
+      "publisher": "sonicyouth.com (Internet Archive copy)",
+      "read": "2026-12-03"
+    },
+    {
+      "id": "pg-moore",
+      "url": "https://www.premierguitar.com/features/artist-features/thurston-moore-stays-radical",
+      "title": "Noise-Rocker Thurston Moore Stays Radical on His New Solo Release",
+      "publisher": "Premier Guitar",
+      "read": "2026-12-03"
+    },
+    {
+      "id": "gw-moore-tunings",
+      "url": "https://www.guitarworld.com/artists/guitarists/how-and-why-thurston-moore-started-using-alternative-tunings",
+      "title": "Why Sonic Youth used alternate tunings out of necessity",
+      "publisher": "Guitar World",
+      "read": "2026-12-03"
+    },
+    {
+      "id": "mr-moore-jazzmaster",
+      "url": "https://www.musicradar.com/reviews/guitars/fender-thurston-moore-jazzmaster-288325",
+      "title": "Fender Thurston Moore Jazzmaster review",
+      "publisher": "MusicRadar",
+      "read": "2026-12-03"
+    }
+  ],
+  "tunings": [
+    {
+      "tuning": {
+        "label": "CGDGCD",
+        "notes": ["C2", "G2", "D3", "G3", "C4", "D4"]
+      },
+      "note": {
+        "en": "His usual tuning for about the last six years, by his own account in 2024.",
+        "es": "Su afinación habitual desde hace unos seis años, según contó él mismo en 2024.",
+        "de": "Nach eigener Aussage von 2024 seit etwa sechs Jahren seine übliche Stimmung.",
+        "fr": "Son accordage habituel depuis environ six ans, selon ce qu'il disait lui-même en 2024."
+      },
+      "sources": ["pg-moore", "sy-tuninglist"]
+    },
+    {
+      "tuning": {
+        "label": "F#F#F#F#EB",
+        "notes": ["F#2", "F#2", "F#3", "F#3", "E3", "B3"]
+      },
+      "sources": ["sy-notes", "sy-tuninglist"]
+    },
+    {
+      "tuning": {
+        "label": "GABDEG",
+        "notes": ["G2", "A2", "B2", "D3", "E3", "G3"]
+      },
+      "sources": ["sy-notes", "sy-tuninglist"]
+    },
+    {
+      "tuning": {
+        "label": "ACCGG#C",
+        "notes": ["A2", "C3", "C3", "G3", "G#3", "C4"]
+      },
+      "sources": ["sy-notes", "sy-tuninglist", "gw-moore-tunings"]
+    },
+    {
+      "tuning": {
+        "label": "F#F#GGAA",
+        "notes": ["F#2", "F#2", "G3", "G3", "A3", "A3"]
+      },
+      "sources": ["sy-notes", "sy-tuninglist"]
+    },
+    {
+      "tuning": {
+        "label": "GGDDD#D#",
+        "notes": ["G2", "G2", "D3", "D3", "D#3", "D#3"]
+      },
+      "sources": ["sy-notes", "sy-tuninglist"]
+    },
+    {
+      "tuning": {
+        "label": "CGDGBB",
+        "notes": ["C2", "G2", "D3", "G3", "B3", "B3"]
+      },
+      "note": {
+        "en": "His 1995 solo album Psychic Hearts is almost all in this tuning.",
+        "es": "Su disco en solitario de 1995, Psychic Hearts, está casi entero en esta afinación.",
+        "de": "Sein Soloalbum Psychic Hearts von 1995 ist fast ganz in dieser Stimmung geschrieben.",
+        "fr": "Son album solo de 1995, Psychic Hearts, est presque entièrement dans cet accordage."
+      },
+      "sources": ["sy-tuninglist", "gw-moore-tunings"]
+    },
+    {
+      "tuning": {
+        "label": "DD#A#D#GG",
+        "notes": ["D2", "D#2", "A#2", "D#3", "G3", "G3"]
+      },
+      "sources": ["sy-tunings", "sy-notes", "sy-tuninglist"]
+    }
+  ],
+  "songs": [
+    {
+      "title": "The Diver",
+      "tuning": {
+        "label": "CGDGCD",
+        "notes": ["C2", "G2", "D3", "G3", "C4", "D4"]
+      },
+      "note": {
+        "en": "From Flow Critical Lucidity (2024). Moore said he believed the whole album was in this tuning.",
+        "es": "Del disco Flow Critical Lucidity (2024). Moore dijo que, hasta donde recordaba, todo el disco estaba en esta afinación.",
+        "de": "Aus Flow Critical Lucidity (2024). Moore glaubte, das ganze Album sei in dieser Stimmung.",
+        "fr": "Extrait de Flow Critical Lucidity (2024). Moore pensait que tout l'album était dans cet accordage."
+      },
+      "sources": ["pg-moore"]
+    },
+    {
+      "title": "Hypnogram",
+      "tuning": {
+        "label": "CGDGCD",
+        "notes": ["C2", "G2", "D3", "G3", "C4", "D4"]
+      },
+      "note": {
+        "en": "From Flow Critical Lucidity (2024). Moore said he believed the whole album was in this tuning.",
+        "es": "Del disco Flow Critical Lucidity (2024). Moore dijo que, hasta donde recordaba, todo el disco estaba en esta afinación.",
+        "de": "Aus Flow Critical Lucidity (2024). Moore glaubte, das ganze Album sei in dieser Stimmung.",
+        "fr": "Extrait de Flow Critical Lucidity (2024). Moore pensait que tout l'album était dans cet accordage."
+      },
+      "sources": ["pg-moore"]
+    },
+    {
+      "title": "Kool Thing",
+      "tuning": {
+        "label": "F#F#F#F#EB",
+        "notes": ["F#2", "F#2", "F#3", "F#3", "E3", "B3"]
+      },
+      "sources": ["sy-notes"]
+    },
+    {
+      "title": "100%",
+      "tuning": {
+        "label": "F#F#F#F#EB",
+        "notes": ["F#2", "F#2", "F#3", "F#3", "E3", "B3"]
+      },
+      "note": {
+        "en": "He plays it with a slide and has said the tuning does not really matter for it.",
+        "es": "La toca con slide y ha dicho que en esta canción la afinación no importa demasiado.",
+        "de": "Er spielt den Song mit Slide und meint, die Stimmung sei dabei eigentlich egal.",
+        "fr": "Il le joue au bottleneck et dit que l'accordage n'a pas vraiment d'importance sur ce morceau."
+      },
+      "sources": ["sy-notes"]
+    },
+    {
+      "title": "Teenage Riot",
+      "tuning": {
+        "label": "GABDEG",
+        "notes": ["G2", "A2", "B2", "D3", "E3", "G3"]
+      },
+      "sources": ["sy-notes"]
+    },
+    {
+      "title": "Silver Rocket",
+      "tuning": {
+        "label": "ACCGG#C",
+        "notes": ["A2", "C3", "C3", "G3", "G#3", "C4"]
+      },
+      "sources": ["sy-notes", "gw-moore-tunings"]
+    },
+    {
+      "title": "Schizophrenia",
+      "tuning": {
+        "label": "F#F#GGAA",
+        "notes": ["F#2", "F#2", "G3", "G3", "A3", "A3"]
+      },
+      "sources": ["sy-notes"]
+    },
+    {
+      "title": "Bull in the Heather",
+      "tuning": {
+        "label": "GGDDD#D#",
+        "notes": ["G2", "G2", "D3", "D3", "D#3", "D#3"]
+      },
+      "sources": ["sy-notes"]
+    },
+    {
+      "title": "Sunday",
+      "tuning": {
+        "label": "CGDGBB",
+        "notes": ["C2", "G2", "D3", "G3", "B3", "B3"]
+      },
+      "note": {
+        "en": "By 2006 he was playing it in CGDGCD, since he did not use the high strings on it anyway.",
+        "es": "En 2006 ya la tocaba en CGDGCD, porque de todos modos no usaba las cuerdas agudas en ella.",
+        "de": "2006 spielte er den Song schon in CGDGCD, weil er die hohen Saiten dabei ohnehin nicht brauchte.",
+        "fr": "En 2006, il le jouait déjà en CGDGCD, puisqu'il n'utilisait de toute façon pas les cordes aiguës sur ce morceau."
+      },
+      "sources": ["sy-notes"]
+    },
+    {
+      "title": "Incinerate",
+      "tuning": {
+        "label": "DD#A#D#GG",
+        "notes": ["D2", "D#2", "A#2", "D#3", "G3", "G3"]
+      },
+      "note": {
+        "en": "sonicyouth.com says the tunings of Rather Ripped were confirmed by guitar techs.",
+        "es": "Según sonicyouth.com, las afinaciones de Rather Ripped las confirmaron los técnicos de guitarra.",
+        "de": "Laut sonicyouth.com haben Gitarrentechniker die Stimmungen von Rather Ripped bestätigt.",
+        "fr": "D'après sonicyouth.com, les accordages de Rather Ripped ont été confirmés par les techniciens guitare."
+      },
+      "sources": ["sy-tunings", "sy-notes"]
+    }
+  ],
+  "strings": [
+    {
+      "brand": "D'Addario",
+      "set": "NYXL",
+      "gauges": [0.012, 0.054],
+      "range": true,
+      "note": {
+        "en": "As listed in Premier Guitar's rundown of his gear in 2024.",
+        "es": "Según la lista de su equipo que publicó Premier Guitar en 2024.",
+        "de": "So steht es in der Übersicht seiner Ausrüstung, die Premier Guitar 2024 veröffentlicht hat.",
+        "fr": "D'après la liste de son matériel publiée par Premier Guitar en 2024."
+      },
+      "sources": ["pg-moore"]
+    }
+  ],
+  "text": {
+    "summary": {
+      "en": "Thurston Moore used many alternate tunings in Sonic Youth, and the tuning list on sonicyouth.com gives his tuning song by song, where it is known. On his recent solo albums he has mostly used CGDGCD, which is C G D G C D from low to high.",
+      "es": "Thurston Moore usó muchas afinaciones alternativas en Sonic Youth, y la lista de afinaciones de sonicyouth.com recoge la suya canción por canción, cuando se conoce. En sus últimos discos en solitario ha usado sobre todo CGDGCD, es decir, Do Sol Re Sol Do Re de grave a agudo.",
+      "de": "Thurston Moore spielte bei Sonic Youth in vielen alternativen Stimmungen. Die Stimmungsliste auf sonicyouth.com nennt seine Stimmung Song für Song, soweit sie bekannt ist. Auf seinen jüngsten Soloalben spielt er meist in CGDGCD, also von tief nach hoch C G D G C D.",
+      "fr": "Thurston Moore a joué dans de nombreux accordages alternatifs avec Sonic Youth, et la liste des accordages de sonicyouth.com donne le sien morceau par morceau, quand il est connu. Sur ses derniers albums solo, il joue surtout en CGDGCD, soit Do Sol Ré Sol Do Ré du grave à l'aigu.",
+      "sources": ["sy-tunings", "pg-moore"]
+    },
+    "setup": [
+      {
+        "en": "Moore has said the idea came from the downtown New York art-rock scene around Glenn Branca, who had a guitar strung with six .010 strings all tuned to E. Moore would strum the open strings, adjust them until he liked the sound and then write down what the strings were tuned to.",
+        "es": "Moore ha contado que la idea vino de la escena art rock del downtown de Nueva York, alrededor de Glenn Branca, que tenía una guitarra con seis cuerdas del .010 afinadas todas en Mi. Moore rasgueaba las cuerdas al aire, las ajustaba hasta que le gustaba cómo sonaban y luego apuntaba la afinación.",
+        "de": "Laut Moore kam die Idee aus der Art-Rock-Szene in Downtown New York um Glenn Branca, der eine Gitarre mit sechs .010er-Saiten hatte, alle auf E gestimmt. Moore schlug die leeren Saiten an, stimmte sie, bis ihm der Klang gefiel, und notierte dann die Stimmung.",
+        "fr": "Moore raconte que l'idée vient de la scène art rock du downtown new-yorkais, autour de Glenn Branca, qui avait une guitare montée de six cordes en .010 toutes accordées en Mi. Moore grattait les cordes à vide, les réglait jusqu'à ce que le son lui plaise, puis notait l'accordage.",
+        "sources": ["gw-moore-tunings"]
+      },
+      {
+        "en": "Sonic Youth moved to Jazzmasters early on. The longer scale coped better with the string tension of their tunings, and Moore liked that the neck was a little longer than a Jaguar's.",
+        "es": "Sonic Youth empezó pronto a usar Jazzmaster. Su escala más larga aguantaba mejor la tensión de las cuerdas con esas afinaciones, y a Moore le gustaba que el mástil fuera algo más largo que el de una Jaguar.",
+        "de": "Sonic Youth kamen früh zur Jazzmaster. Die längere Mensur verkraftete die Saitenspannung ihrer Stimmungen besser, und Moore mochte, dass der Hals etwas länger ist als bei einer Jaguar.",
+        "fr": "Sonic Youth est passé tôt à la Jazzmaster. Son diapason plus long supportait mieux la tension des cordes dans ces accordages, et Moore appréciait que le manche soit un peu plus long que celui d'une Jaguar.",
+        "sources": ["mr-moore-jazzmaster", "pg-moore"]
+      },
+      {
+        "en": "In 2024 he said he did not think he owned a single guitar in standard tuning.",
+        "es": "En 2024 dijo que no creía tener ni una sola guitarra en afinación estándar.",
+        "de": "2024 sagte er, er glaube nicht, dass er überhaupt eine Gitarre in Standardstimmung habe.",
+        "fr": "En 2024, il disait ne pas penser avoir une seule guitare en accordage standard.",
+        "sources": ["pg-moore"]
+      }
+    ]
+  }
+}

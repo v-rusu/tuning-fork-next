@@ -1,0 +1,81 @@
+{
+  "name": "Eric Clapton",
+  "bands": [],
+  "genre": "classic_rock",
+  "checked": "2026-01-21",
+  "status": "legacy",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://whereseric.com/faq/guitar-strings-what-kind-strings-does-eric-clapton-use/"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.ernieball.com/guitar-strings"
+    },
+    {
+      "id": "s3",
+      "url": "https://www.martinguitar.com/strings/acoustic/eric-clapton-guitar-strings.html"
+    }
+  ],
+  "tunings": [
+    {
+      "tuning": "standard",
+      "asWritten": "E Standard"
+    }
+  ],
+  "songs": [
+    {
+      "title": "Layla",
+      "tuning": {
+        "unresolved": "E Standard (D Standard for Derek and the Dominos version)"
+      },
+      "asWritten": "E Standard (D Standard for Derek and the Dominos version)"
+    },
+    {
+      "title": "Wonderful Tonight",
+      "tuning": "standard",
+      "asWritten": "E Standard"
+    },
+    {
+      "title": "Cocaine",
+      "tuning": "standard",
+      "asWritten": "E Standard"
+    },
+    {
+      "title": "Crossroads",
+      "tuning": "standard",
+      "asWritten": "E Standard"
+    },
+    {
+      "title": "Tears in Heaven",
+      "tuning": "standard",
+      "asWritten": "E Standard"
+    },
+    {
+      "title": "Bell Bottom Blues",
+      "tuning": "standard",
+      "asWritten": "E Standard"
+    },
+    {
+      "title": "Badge",
+      "tuning": "standard",
+      "asWritten": "E Standard"
+    },
+    {
+      "title": "White Room",
+      "tuning": "standard",
+      "note": {
+        "en": "Cream"
+      },
+      "asWritten": "E Standard (Cream)"
+    }
+  ],
+  "strings": [],
+  "legacy": {
+    "bio": "Eric Patrick Clapton (born 1945) is a British guitarist who has been a dominant force in blues-rock for over six decades. Starting with the Yardbirds, then John Mayall's Bluesbreakers, Cream, Blind Faith, Derek and the Dominos, and a successful solo career, Clapton earned the nickname 'Slowhand' for his fluid, economical playing style. He's the only three-time inductee into the Rock and Roll Hall of Fame. His playing evolved from fiery blues-rock in the 1960s to a more refined, melodic approach. Clapton has sold over 280 million records worldwide and won 18 Grammy Awards.",
+    "gearNotes": "Clapton prefers a straightforward setup with low action for easy playability. His signature Stratocaster features active mid-boost circuitry developed with Fender. He switched from heavy Gibson-style guitars to Stratocasters in the 1970s, citing the lighter weight and comfort. His acoustic work, particularly on the MTV Unplugged album, showcased his fingerpicking abilities. Clapton has maintained consistent string gauges throughout his career, valuing reliability and consistency.",
+    "stringBrand": "Ernie Ball Regular Slinky (Electric), Martin Clapton's Choice (Acoustic)",
+    "stringGauge": ".010-.046 (Electric), .012-.054 Phosphor Bronze (Acoustic)"
+  }
+}

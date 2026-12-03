@@ -347,6 +347,33 @@
         "Hauptstimmung von {name}: {tuning}. Saiten: {gauge}. Dazu die Songs nach Stimmung."
       ]
     },
+    "artistTuningsLead": {
+      "one": "Stimmung von {name}: {tunings}",
+      "other": "Stimmungen von {name}: {tunings}"
+    },
+    "artistTuningsMore": {
+      "one": "eine weitere",
+      "other": "{count} weitere"
+    },
+    "artistSourcedDescription": {
+      "preset": [
+        "{lead}. Saiten: {gauge}. Dazu die Songs nach Stimmung, jeweils mit Quelle, und ein fertig eingestelltes Stimmgerät.",
+        "{lead}. Saiten: {gauge}. Songs nach Stimmung, mit Quellen und Stimmgerät.",
+        "{lead}. Saiten: {gauge}. Songs nach Stimmung, mit Quellen."
+      ],
+      "noPreset": [
+        "{lead}. Saiten: {gauge}. Dazu die Songs nach Stimmung, jeweils mit Quelle.",
+        "{lead}. Saiten: {gauge}. Songs nach Stimmung, mit Quellen."
+      ],
+      "presetNoStrings": [
+        "{lead}. Dazu die Songs nach Stimmung, jeweils mit Quelle, und ein fertig eingestelltes Stimmgerät.",
+        "{lead}. Songs nach Stimmung, mit Quellen und Stimmgerät."
+      ],
+      "noPresetNoStrings": [
+        "{lead}. Dazu die Songs nach Stimmung, jeweils mit der Quelle, aus der sie stammen.",
+        "{lead}. Songs nach Stimmung, mit Quellen."
+      ]
+    },
     "artistHeading": "{name}: Stimmung, Saiten & Gitarren-Setup",
     "browseTuningTitle": "{tuning}: Songs und Gitarristen",
     "browseTuningDescription": {
@@ -418,7 +445,14 @@
     "tunerHeading": "Hauptstimmung: {tuning}",
     "openTuner": "Stimmgerät öffnen",
     "otherTunings": "Weitere Stimmungen",
-    "similarArtists": "Ähnliche Gitarristen"
+    "similarArtists": "Ähnliche Gitarristen",
+    "tuningsAndSongs": "Stimmungen und Songs",
+    "notesFromLow": "Von tief nach hoch: {notes}",
+    "lastChecked": "Zuletzt geprüft: {date}",
+    "sourceLanguage": "(auf {language})",
+    "sourceRef": "Quelle {number}",
+    "gauges": "Saitenstärken, dünnste zuerst: {gauges}",
+    "gaugeRange": "Saitenstärken: {thinnest} bis {thickest} (die Quelle nennt nur diese beiden)"
   },
   "tools": {
     "title": "Stimmgerät, Stimmgabel und Akkorde",

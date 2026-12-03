@@ -1,0 +1,80 @@
+{
+  "name": "Dave Grohl",
+  "bands": ["Foo Fighters"],
+  "genre": "grunge_alt_rock",
+  "checked": "2026-01-21",
+  "status": "legacy",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.stringsdirect.co.uk/blogs/blog/dave-grohl"
+    },
+    {
+      "id": "s2",
+      "url": "https://equipboard.com/pros/dave-grohl"
+    },
+    {
+      "id": "s3",
+      "url": "https://sonicscoop.com/get-that-guitar-tone-foo-fighters-edition/"
+    }
+  ],
+  "tunings": [
+    {
+      "tuning": "dropD",
+      "asWritten": "Drop D"
+    },
+    {
+      "tuning": "standard",
+      "asWritten": "E Standard"
+    }
+  ],
+  "songs": [
+    {
+      "title": "Everlong",
+      "tuning": "dropD",
+      "asWritten": "Drop D"
+    },
+    {
+      "title": "Learn to Fly",
+      "tuning": "standard",
+      "asWritten": "E Standard"
+    },
+    {
+      "title": "The Pretender",
+      "tuning": "dropD",
+      "asWritten": "Drop D"
+    },
+    {
+      "title": "Best of You",
+      "tuning": "dropD",
+      "asWritten": "Drop D"
+    },
+    {
+      "title": "My Hero",
+      "tuning": "dropD",
+      "asWritten": "Drop D"
+    },
+    {
+      "title": "Monkey Wrench",
+      "tuning": "dropD",
+      "asWritten": "Drop D"
+    },
+    {
+      "title": "Times Like These",
+      "tuning": "dropD",
+      "asWritten": "Drop D"
+    },
+    {
+      "title": "All My Life",
+      "tuning": "dropD",
+      "asWritten": "Drop D"
+    }
+  ],
+  "strings": [],
+  "legacy": {
+    "bio": "David Eric Grohl (born 1969) emerged as Nirvana's drummer before founding Foo Fighters in 1994. Initially a one-man project (Grohl played all instruments on the debut), Foo Fighters became one of rock's most successful bands. His songwriting blends punk energy with classic rock melody. Beyond Foo Fighters, Grohl has played drums on countless albums (Queens of the Stone Age, Them Crooked Vultures, Nine Inch Nails) and directed the documentary Sound City. The band has won 15 Grammy Awards. His enthusiasm and work ethic make him one of rock's most beloved figures.",
+    "gearNotes": "Grohl's unusual string setup (.011-.060 hybrid) uses very heavy bottom strings while keeping the top strings standard. His tech replaces the bottom two strings from an EXL 115 pack with a .042 A and .060 E. This allows massive low-end power chords in Drop D while maintaining playability for lead lines. His aggressive strumming style requires durable strings. Grohl primarily uses Gibson guitars (ES-335, Explorer, Les Paul) through Mesa Boogie amplifiers. The heavy low E string is essential for the thick rhythm tone that defines Foo Fighters.",
+    "stringBrand": "D'Addario EXL 115 (modified)",
+    "stringGauge": ".011, .014, .018, .028, .042, .060 (Custom hybrid set)"
+  }
+}

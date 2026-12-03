@@ -10,6 +10,9 @@ import { fill, optional, required } from '@/lib/seo/meta';
 
 type Params = Record<string, string | number>;
 
+/** The address the artist pages give for corrections; it is also on the privacy and terms pages. */
+export const CORRECTIONS_EMAIL = 'vtsoftware@vladr.com';
+
 export function pageCopy(locale: Locale, namespace: 'artists' | 'browse') {
   const pluralRules = new Intl.PluralRules(locale);
 

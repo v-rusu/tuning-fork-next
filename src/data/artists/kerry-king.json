@@ -1,0 +1,84 @@
+{
+  "name": "Kerry King",
+  "bands": ["Slayer"],
+  "genre": "metal",
+  "checked": "2026-01-21",
+  "status": "legacy",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.jimdunlop.com/kerry-king-artist-selected-guitar-strings-10-52/"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.stringsdirect.co.uk/blogs/blog/kerry-king"
+    },
+    {
+      "id": "s3",
+      "url": "https://equipboard.com/pros/kerry-king"
+    }
+  ],
+  "tunings": [
+    {
+      "tuning": "halfStepDown",
+      "asWritten": "Eb Standard"
+    },
+    {
+      "tuning": "cSharpStandard",
+      "asWritten": "C# Standard"
+    },
+    {
+      "tuning": "dropD",
+      "asWritten": "Drop D"
+    }
+  ],
+  "songs": [
+    {
+      "title": "Raining Blood",
+      "tuning": "halfStepDown",
+      "asWritten": "Eb Standard"
+    },
+    {
+      "title": "Angel of Death",
+      "tuning": "standard",
+      "asWritten": "E Standard"
+    },
+    {
+      "title": "South of Heaven",
+      "tuning": "halfStepDown",
+      "asWritten": "Eb Standard"
+    },
+    {
+      "title": "Seasons in the Abyss",
+      "tuning": "halfStepDown",
+      "asWritten": "Eb Standard"
+    },
+    {
+      "title": "War Ensemble",
+      "tuning": "halfStepDown",
+      "asWritten": "Eb Standard"
+    },
+    {
+      "title": "Dead Skin Mask",
+      "tuning": "halfStepDown",
+      "asWritten": "Eb Standard"
+    },
+    {
+      "title": "Mandatory Suicide",
+      "tuning": "halfStepDown",
+      "asWritten": "Eb Standard"
+    },
+    {
+      "title": "Postmortem",
+      "tuning": "standard",
+      "asWritten": "E Standard"
+    }
+  ],
+  "strings": [],
+  "legacy": {
+    "bio": "Kerry Ray King (born 1964) is Slayer's co-lead guitarist, known for his aggressive rhythm playing and chaotic, atonal solos. Slayer's extreme speed and dark themes made them one of thrash's 'Big Four' alongside Metallica, Megadeth, and Anthrax. King's playing prioritizes intensity over technical precision - his solos are intentionally dissonant and violent-sounding. His tribal tattoos and imposing stage presence made him a metal icon. Slayer disbanded in 2019 after a farewell tour. King has launched a solo project continuing his extreme metal vision. His influence on death metal and extreme music is significant.",
+    "gearNotes": "King uses lighter gauge strings than his heavy sound might suggest - .009-.042 for D# standard, .010-.046 for C# - relying on amplification and technique for heaviness. His signature Dunlop sets include an additional .052 string for drop tuning situations. The lighter gauges allow for the extremely fast picking that defines Slayer's sound. His B.C. Rich signature guitars feature EMG pickups. King's setup prioritizes playability and speed over string tension. His Marshall amplifiers provide the classic thrash distortion. Slayer's guitar tone comes from doubled rhythm tracks panned hard left and right.",
+    "stringBrand": "Dunlop (Icon Series)",
+    "stringGauge": ".009-.042 (D#), .010-.046 (C#), + .052 for drop tuning"
+  }
+}
