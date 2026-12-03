@@ -272,5 +272,15 @@
     "byTuning": "Artists by Tuning",
     "genreDescription": "Explore {genre} guitarists and their setups",
     "tuningDescription": "Guitarists who use {tuning} tuning"
+  },
+  "legal": {
+    "privacy": {
+      "title": "Privacy Policy",
+      "description": "What TuningFork does with your data: no cookies, tuner sound that never leaves your device, cookieless visit statistics and GitHub Pages hosting."
+    },
+    "terms": {
+      "title": "Terms of Use",
+      "description": "The terms for using TuningFork, a free online tuner run by VAR TIM SOFTWARE SRL: tuner accuracy, artist information, links and liability."
+    }
   }
 }
