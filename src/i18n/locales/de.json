@@ -376,34 +376,41 @@
     "ukuleleChords": "Ukulele-Akkorde"
   },
   "artists": {
-    "title": "Gitarren-Setups von Künstlern",
-    "description": "Entdecken Sie die Stimmungen, Saitenstärken und Ausrüstung legendärer Gitarristen",
-    "allArtists": "Alle Künstler",
-    "artistsCount": "{count} Künstler",
-    "viewAll": "Alle Anzeigen",
-    "quickFacts": "Schnelle Fakten",
+    "title": "Stimmungen und Saiten der Gitarristen",
+    "description": "Zu jedem Gitarristen die Hauptstimmung und die Saitenstärke, dazu die Songs nach Stimmung sortiert.",
+    "artistsCount": {
+      "one": "1 Gitarrist",
+      "other": "{count} Gitarristen"
+    },
+    "browseByGenre": "Nach Genre",
+    "genrePage": "Zur Genre-Seite",
+    "allArtists": "Alle Gitarristen",
+    "songs": {
+      "one": "1 Song",
+      "other": "{count} Songs"
+    },
+    "quickFacts": "Auf einen Blick",
     "primaryTuning": "Hauptstimmung",
     "stringGauge": "Saitenstärke",
     "stringBrand": "Saitenmarke",
     "genre": "Genre",
-    "band": "Band",
+    "about": "Über {name}",
     "songsByTuning": "Songs nach Stimmung",
-    "stringSetup": "Saiten-Setup",
-    "gearNotes": "Ausrüstungsnotizen",
-    "similarArtists": "Ähnliche Künstler",
+    "tuningGroup": {
+      "one": "{tuning}: 1 Song",
+      "other": "{tuning}: {count} Songs"
+    },
+    "tunerLink": "Stimmgerät für {tuning}",
+    "stringSetup": "Saiten und Setup",
+    "brandAndGauge": "Marke und Saitenstärke",
+    "gearNotes": "Anmerkungen zum Setup",
     "sources": "Quellen",
-    "tunelike": "Stimmen wie {name}",
-    "presetToTuning": "Stimmgerät voreingestellt auf {tuning} Stimmung",
-    "openTuner": "Stimmgerät Öffnen",
-    "biography": "Biografie",
-    "browseByGenre": "Nach Genre Durchsuchen",
-    "browseByTuning": "Nach Stimmung Durchsuchen",
-    "featuredArtists": "Ausgewählte Künstler",
-    "searchPlaceholder": "Künstler suchen...",
-    "noResults": "Keine Künstler gefunden",
-    "classicRock": "Classic Rock",
-    "grungeAlt": "Grunge / Alternative",
-    "metal": "Metal"
+    "lastUpdated": "Stand: {date}",
+    "corrections": "Falls auf dieser Seite etwas nicht stimmt, schreiben Sie uns an {email}.",
+    "tunerHeading": "Hauptstimmung: {tuning}",
+    "openTuner": "Stimmgerät öffnen",
+    "otherTunings": "Weitere Stimmungen",
+    "similarArtists": "Ähnliche Gitarristen"
   },
   "tools": {
     "title": "Stimmgerät, Stimmgabel und Akkorde",
@@ -474,10 +481,16 @@
     }
   },
   "browse": {
-    "byGenre": "Künstler nach Genre",
-    "byTuning": "Künstler nach Stimmung",
-    "genreDescription": "Entdecken Sie {genre} Gitarristen und ihre Setups",
-    "tuningDescription": "Gitarristen, die {tuning} Stimmung verwenden"
+    "tuningHeading": "Stimmung {tuning}",
+    "genreHeading": "{genre}-Gitarristen",
+    "openTuner": "Stimmgerät für {tuning} öffnen",
+    "tuningArtists": "Gitarristen mit Songs in der Stimmung {tuning}",
+    "empty": "Keine Gitarristen eingetragen.",
+    "genreDescriptions": {
+      "classic_rock": "Rock der 60er- bis 80er-Jahre, oft mit Wurzeln im Blues.",
+      "grunge_alt_rock": "Grunge aus Seattle und Alternative Rock der 80er- und 90er-Jahre.",
+      "metal": "Heavy Metal von Black Sabbath bis zu Thrash und Progressive Metal."
+    }
   },
   "legal": {
     "privacy": {

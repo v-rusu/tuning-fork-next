@@ -15,15 +15,24 @@ export function getMessages(locale: Locale): Record<string, any> {
 
 /**
  * Messages to pass to client components (React islands): every namespace
- * except `seo` and `home`. Island props are serialised into the page HTML,
- * so every string passed here is shipped in every page that passes it.
- * Only build-time code reads `seo` (src/lib/seo/meta.ts). `home` is the copy
- * of the home page, which `src/components/home/HomePage.astro` reads at build
- * time; no island reads it, and the tool pages that pass all client messages
- * would otherwise carry it.
+ * except `seo`, `home`, `artists`, `browse` and `legal`. Island props are
+ * serialised into the page HTML, so every string passed here is shipped in
+ * every page that passes it. Only build-time code reads the namespaces left
+ * out, and no island reads them: `seo` is read by src/lib/seo/meta.ts, `home`
+ * by `src/components/home/HomePage.astro`, `artists` and `browse` by the
+ * artist and browse pages (`src/components/artists/`), `legal` by the privacy
+ * and terms pages. The tool pages that pass all client messages would
+ * otherwise carry them.
  */
 export function getClientMessages(locale: Locale): Record<string, any> {
-  const { seo: _seo, home: _home, ...clientMessages } = getMessages(locale);
+  const {
+    seo: _seo,
+    home: _home,
+    artists: _artists,
+    browse: _browse,
+    legal: _legal,
+    ...clientMessages
+  } = getMessages(locale);
   return clientMessages;
 }
 

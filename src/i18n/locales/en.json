@@ -344,34 +344,41 @@
     "ukuleleChords": "Ukulele Chords"
   },
   "artists": {
-    "title": "Artist Guitar Setups",
-    "description": "Discover the guitar tunings, string gauges, and gear used by legendary guitarists",
-    "allArtists": "All Artists",
-    "artistsCount": "{count} artists",
-    "viewAll": "View All",
-    "quickFacts": "Quick Facts",
-    "primaryTuning": "Primary Tuning",
-    "stringGauge": "String Gauge",
-    "stringBrand": "String Brand",
+    "title": "Guitarists' tunings and strings",
+    "description": "Each guitarist's main tuning and string gauge, with their songs sorted by tuning.",
+    "artistsCount": {
+      "one": "1 guitarist",
+      "other": "{count} guitarists"
+    },
+    "browseByGenre": "By genre",
+    "genrePage": "Genre page",
+    "allArtists": "All guitarists",
+    "songs": {
+      "one": "1 song",
+      "other": "{count} songs"
+    },
+    "quickFacts": "At a glance",
+    "primaryTuning": "Main tuning",
+    "stringGauge": "String gauge",
+    "stringBrand": "String brand",
     "genre": "Genre",
-    "band": "Band",
-    "songsByTuning": "Songs by Tuning",
-    "stringSetup": "String Setup",
-    "gearNotes": "Gear Notes",
-    "similarArtists": "Similar Artists",
+    "about": "About {name}",
+    "songsByTuning": "Songs by tuning",
+    "tuningGroup": {
+      "one": "{tuning}: 1 song",
+      "other": "{tuning}: {count} songs"
+    },
+    "tunerLink": "{tuning} tuner",
+    "stringSetup": "Strings and setup",
+    "brandAndGauge": "Brand and gauge",
+    "gearNotes": "Setup notes",
     "sources": "Sources",
-    "tunelike": "Tune Like {name}",
-    "presetToTuning": "Tuner preset to {tuning} tuning",
-    "openTuner": "Open Tuner",
-    "biography": "Biography",
-    "browseByGenre": "Browse by Genre",
-    "browseByTuning": "Browse by Tuning",
-    "featuredArtists": "Featured Artists",
-    "searchPlaceholder": "Search artists...",
-    "noResults": "No artists found",
-    "classicRock": "Classic Rock",
-    "grungeAlt": "Grunge / Alternative",
-    "metal": "Metal"
+    "lastUpdated": "Last updated: {date}",
+    "corrections": "If you spot a mistake on this page, email us at {email}.",
+    "tunerHeading": "Main tuning: {tuning}",
+    "openTuner": "Open the tuner",
+    "otherTunings": "Other tunings",
+    "similarArtists": "Similar guitarists"
   },
   "tools": {
     "title": "Tuner, tuning fork and chords",
@@ -442,10 +449,16 @@
     }
   },
   "browse": {
-    "byGenre": "Artists by Genre",
-    "byTuning": "Artists by Tuning",
-    "genreDescription": "Explore {genre} guitarists and their setups",
-    "tuningDescription": "Guitarists who use {tuning} tuning"
+    "tuningHeading": "{tuning} tuning",
+    "genreHeading": "{genre} guitarists",
+    "openTuner": "Open the {tuning} tuner",
+    "tuningArtists": "Guitarists with songs in {tuning} tuning",
+    "empty": "No guitarists listed.",
+    "genreDescriptions": {
+      "classic_rock": "Rock guitar from the 1960s to the 1980s, much of it rooted in the blues.",
+      "grunge_alt_rock": "Seattle grunge and the alternative rock of the 1980s and 1990s.",
+      "metal": "Heavy metal from Black Sabbath to thrash and progressive metal."
+    }
   },
   "legal": {
     "privacy": {
