@@ -1,7 +1,7 @@
 ---
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import type { GetStaticPaths } from 'astro';
-import { getMessages } from '@/i18n/utils';
+import { getClientMessages } from '@/i18n/utils';
 import { referenceFrequencies, getFrequencyBySlug } from '@/lib/data/frequencies';
 import { FrequencyPageIsland } from '@/components/pages/FrequencyPageIsland';
 import { tuningForkFrequencyMeta } from '@/lib/seo/meta';
@@ -11,7 +11,7 @@ export const getStaticPaths: GetStaticPaths = () => {
 };
 
 const locale = 'en' as const;
-const messages = getMessages(locale);
+const messages = getClientMessages(locale);
 const { frequency: frequencySlug } = Astro.params;
 const freq = getFrequencyBySlug(frequencySlug);
 if (!freq) throw new Error(`No reference frequency "${frequencySlug}"`);

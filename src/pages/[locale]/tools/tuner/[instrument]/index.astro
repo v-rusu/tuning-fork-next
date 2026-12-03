@@ -1,7 +1,7 @@
 ---
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import type { GetStaticPaths } from 'astro';
-import { type Locale, getMessages } from '@/i18n/utils';
+import { type Locale, getClientMessages } from '@/i18n/utils';
 import { instruments, getInstrumentBySlug } from '@/lib/data/instruments';
 import { InstrumentTunerPageIsland } from '@/components/pages/InstrumentTunerPageIsland';
 import { instrumentTunerMeta } from '@/lib/seo/meta';
@@ -14,7 +14,7 @@ export const getStaticPaths: GetStaticPaths = () => {
 };
 
 const locale = Astro.params.locale as Locale;
-const messages = getMessages(locale);
+const messages = getClientMessages(locale);
 const { instrument: instrumentSlug } = Astro.params;
 const instrument = getInstrumentBySlug(instrumentSlug);
 if (!instrument) throw new Error(`No instrument "${instrumentSlug}"`);

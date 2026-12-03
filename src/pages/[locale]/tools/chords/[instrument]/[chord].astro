@@ -1,7 +1,7 @@
 ---
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import type { GetStaticPaths } from 'astro';
-import { type Locale, getMessages } from '@/i18n/utils';
+import { type Locale, getClientMessages } from '@/i18n/utils';
 import { guitarChords, ukuleleChords, getChordBySlug } from '@/lib/data/chords';
 import { ChordDetailPageIsland } from '@/components/pages/ChordDetailPageIsland';
 import { chordMeta } from '@/lib/seo/meta';
@@ -18,7 +18,7 @@ export const getStaticPaths: GetStaticPaths = () => {
 };
 
 const locale = Astro.params.locale as Locale;
-const messages = getMessages(locale);
+const messages = getClientMessages(locale);
 const { instrument: instrumentSlug, chord: chordSlug } = Astro.params;
 const chord = getChordBySlug(instrumentSlug as 'guitar' | 'ukulele', chordSlug);
 if (!chord) throw new Error(`No ${instrumentSlug} chord "${chordSlug}"`);
