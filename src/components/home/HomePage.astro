@@ -5,9 +5,11 @@
  * first, then links to the instrument tuners, the reference tones, the artists
  * and the chord libraries, and how the tuner works.
  *
- * The wording is the `home` namespace of the locale files; a missing key or
- * placeholder value fails the build. The two islands get only the namespaces
- * their components read.
+ * The wording is the `home` namespace of the locale files, read here at build
+ * time; a missing key or placeholder value fails the build. `getClientMessages`
+ * leaves `home` out, so the one `home` string an island shows (the fork's pitch
+ * label) is read here and passed on its own. The two islands get only the
+ * namespaces their components read.
  */
 import { getClientMessages, getLocalizedPath, type Locale } from '@/i18n/utils';
 import { instruments, getDefaultTuning } from '@/lib/data/instruments';
