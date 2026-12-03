@@ -115,7 +115,12 @@ const tuningName = (locale: Locale, tuning: Tuning) => optional(locale, 'tunings
 
 const noteName = (locale: Locale, note: string) => optional(locale, 'seo', `noteNames.${note}`) ?? note;
 
-/** `instruments.ts` lists strings from string 1 (highest) down; titles name them low string to high. */
+/**
+ * `instruments.ts` lists strings from string 1 to the last; pages name them the
+ * conventional way, from the last string to string 1. That is not a pitch order:
+ * re-entrant ukulele tunings and the banjo's short 5th string are higher than
+ * their neighbours, so no text may present this list as a pitch order.
+ */
 const tuningNotes = (locale: Locale, tuning: Tuning) =>
   [...tuning.strings]
     .reverse()

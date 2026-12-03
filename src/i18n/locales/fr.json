@@ -236,15 +236,15 @@
     "tunerHubDescription": "Accordeur chromatique en ligne gratuit pour guitare, basse, ukulélé, violon ou tout autre instrument. Il utilise votre micro, sans rien installer.",
     "tunerTitle": "Accordeur {instrumentLower} en ligne gratuit avec micro",
     "tunerDescription": {
-      "one": "Accordeur {instrumentLower} en ligne et gratuit, qui écoute via votre micro. Accordage : {tuning}, {notes} du grave à l'aigu.",
-      "other": "Accordeur {instrumentLower} en ligne et gratuit, qui écoute via votre micro. Par défaut : {tuning}, {notes} du grave à l'aigu ; {count} accordages au choix."
+      "one": "Accordeur {instrumentLower} en ligne et gratuit, qui écoute via votre micro. Accordage : {tuning} ({notes}).",
+      "other": "Accordeur {instrumentLower} en ligne et gratuit, qui écoute via votre micro. Par défaut : {tuning} ({notes}) ; {count} accordages au choix."
     },
     "tuningTunerTitle": [
       "Accordeur {instrumentLower} : {tuning} ({notes}) – gratuit en ligne",
       "Accordeur {instrumentLower} : {tuning} ({notes})",
       "Accordeur {instrumentLower} : {tuning}"
     ],
-    "tuningTunerDescription": "Accordez votre {instrumentLower} gratuitement avec le micro, sans rien installer. {tuning}, du grave à l'aigu : {notes}.",
+    "tuningTunerDescription": "Accordez votre {instrumentLower} gratuitement avec le micro, sans rien installer. {tuning}, corde par corde : {notes}.",
     "chordsHubDescription": "Diagrammes d'accords gratuits pour guitare et ukulélé, avec le doigté. Accords majeurs, mineurs et de septième, avec les notes de chacun.",
     "chordsTitle": "Accords pour {instrumentLower} – diagrammes gratuits",
     "chordsDescription": "{count} diagrammes d'accords gratuits pour {instrumentLower}, avec le doigté : {families}. Chaque accord indique ses notes.",

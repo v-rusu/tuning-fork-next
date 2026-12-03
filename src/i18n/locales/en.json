@@ -226,15 +226,15 @@
     "tunerHubDescription": "Free online chromatic tuner for guitar, bass, ukulele, violin or any other instrument. It uses your microphone, with nothing to install.",
     "tunerTitle": "Free Online {instrument} Tuner with Microphone",
     "tunerDescription": {
-      "one": "Free online {instrumentLower} tuner that listens through your microphone. Tuning: {tuning}, {notes} from low to high.",
-      "other": "Free online {instrumentLower} tuner that listens through your microphone. Default tuning: {tuning}, {notes} from low to high; {count} tunings available."
+      "one": "Free online {instrumentLower} tuner that listens through your microphone. Tuning: {tuning} ({notes}).",
+      "other": "Free online {instrumentLower} tuner that listens through your microphone. Default tuning: {tuning} ({notes}); {count} tunings available."
     },
     "tuningTunerTitle": [
       "{tuning} {instrument} Tuner – Free Online ({notes})",
       "{tuning} {instrument} Tuner ({notes})",
       "{tuning} {instrument} Tuner – Free Online"
     ],
-    "tuningTunerDescription": "Tune your {instrumentLower} for free with your microphone, nothing to install. Strings in {tuning}, low to high: {notes}.",
+    "tuningTunerDescription": "Tune your {instrumentLower} for free with your microphone, nothing to install. {tuning}, string by string: {notes}.",
     "chordsHubDescription": "Free guitar and ukulele chord diagrams with finger positions. Major, minor and 7th chords, each with the notes it contains.",
     "chordsTitle": "{instrument} Chords – Free Chord Diagrams",
     "chordsDescription": "{count} free {instrumentLower} chord diagrams with finger positions for {families}. Each chord page lists the notes of the chord.",

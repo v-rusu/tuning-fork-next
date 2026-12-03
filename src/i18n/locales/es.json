@@ -236,15 +236,15 @@
     "tunerHubDescription": "Afinador cromático online y gratis para guitarra, bajo, ukelele, violín o cualquier otro instrumento. Usa el micrófono y no hay que instalar nada.",
     "tunerTitle": "Afinador de {instrumentLower} online gratis con micrófono",
     "tunerDescription": {
-      "one": "Afinador de {instrumentLower} online y gratis que usa tu micrófono. Afinación: {tuning}, {notes} de grave a agudo.",
-      "other": "Afinador de {instrumentLower} online y gratis que usa tu micrófono. Por defecto, {tuning}: {notes} de grave a agudo; {count} afinaciones disponibles."
+      "one": "Afinador de {instrumentLower} online y gratis que usa tu micrófono. Afinación: {tuning} ({notes}).",
+      "other": "Afinador de {instrumentLower} online y gratis que usa tu micrófono. Por defecto, {tuning} ({notes}); {count} afinaciones disponibles."
     },
     "tuningTunerTitle": [
       "Afinador de {instrumentLower}: {tuning} ({notes}) – online y gratis",
       "Afinador de {instrumentLower}: {tuning} ({notes})",
       "Afinador de {instrumentLower}: {tuning}"
     ],
-    "tuningTunerDescription": "Afina tu {instrumentLower} gratis con el micrófono, sin instalar nada. {tuning}, de grave a agudo: {notes}.",
+    "tuningTunerDescription": "Afina tu {instrumentLower} gratis con el micrófono, sin instalar nada. {tuning}, cuerda por cuerda: {notes}.",
     "chordsHubDescription": "Diagramas de acordes gratis para guitarra y ukelele, con la posición de los dedos. Acordes mayores, menores y de séptima, cada uno con sus notas.",
     "chordsTitle": "Acordes de {instrumentLower} – diagramas gratis",
     "chordsDescription": "{count} diagramas de acordes de {instrumentLower} gratis, con la posición de los dedos: {families}. Cada acorde indica sus notas.",

@@ -236,15 +236,15 @@
     "tunerHubDescription": "Kostenloses chromatisches Stimmgerät online für Gitarre, Bass, Ukulele, Geige und jedes andere Instrument. Nutzt Ihr Mikrofon, ohne Installation.",
     "tunerTitle": "{instrument} stimmen – kostenloses Online-Stimmgerät mit Mikrofon",
     "tunerDescription": {
-      "one": "Kostenloses Online-Stimmgerät für {instrument}, das über Ihr Mikrofon hört. Stimmung: {tuning}, {notes} von tief nach hoch.",
-      "other": "Kostenloses Online-Stimmgerät für {instrument}, das über Ihr Mikrofon hört. Voreingestellt: {tuning}, {notes} von tief nach hoch; {count} Stimmungen verfügbar."
+      "one": "Kostenloses Online-Stimmgerät für {instrument}, das über Ihr Mikrofon hört. Stimmung: {tuning} ({notes}).",
+      "other": "Kostenloses Online-Stimmgerät für {instrument}, das über Ihr Mikrofon hört. Voreingestellt: {tuning} ({notes}); {count} Stimmungen verfügbar."
     },
     "tuningTunerTitle": [
       "Stimmgerät für {instrument}: {tuning} ({notes}) – kostenlos online",
       "Stimmgerät für {instrument}: {tuning} ({notes})",
       "Stimmgerät für {instrument}: {tuning}"
     ],
-    "tuningTunerDescription": "{instrument} kostenlos online stimmen, mit Mikrofon und ohne Installation. {tuning}, von tief nach hoch: {notes}.",
+    "tuningTunerDescription": "{instrument} kostenlos online stimmen, mit Mikrofon und ohne Installation. {tuning}, Saite für Saite: {notes}.",
     "chordsHubDescription": "Kostenlose Griffbilder für Gitarre und Ukulele mit Fingersatz. Dur-, Moll- und Septakkorde, jeweils mit den Tönen des Akkords.",
     "chordsTitle": "Akkorde für {instrument} – kostenlose Griffbilder",
     "chordsDescription": "{count} kostenlose Griffbilder für {instrument} mit Fingersatz: {families}. Zu jedem Akkord sind die Töne angegeben.",
