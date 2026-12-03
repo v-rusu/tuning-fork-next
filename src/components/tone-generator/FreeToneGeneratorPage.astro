@@ -1,0 +1,91 @@
+---
+/**
+ * `/tools/tone-generator/` in one language: the generator with its frequency
+ * controls, the cautions about very low and very high tones, links to the
+ * test tones, to the note pages and to the tuning fork, and the sources. Both
+ * page trees render this component.
+ */
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import { getClientMessages, type Locale } from '@/i18n/utils';
+import { notePagePaths, toneGeneratorJsonLd, toneGeneratorMeta } from '@/lib/seo/toneGenerator';
+import { STANDARD_A4 } from '@/lib/notes/pitch';
+import { FreeToneGenerator } from '@/components/tone-generator/FreeToneGenerator';
+import FreeToneBreadcrumb from '@/components/tone-generator/FreeToneBreadcrumb.astro';
+import FreeToneSources from '@/components/tone-generator/FreeToneSources.astro';
+import FreeToneRefs from '@/components/tone-generator/FreeToneRefs.astro';
+import { generatorPageCopy, islandText } from '@/components/tone-generator/FreeToneCopy';
+
+interface Props {
+  locale: Locale;
+}
+
+const { locale } = Astro.props;
+const { title, description } = toneGeneratorMeta(locale);
+const copy = generatorPageCopy(locale);
+// The island gets the namespace its reused components read, plus exactly the strings it shows.
+const { tuningFork } = getClientMessages(locale);
+/** The generator opens on A4. */
+const START_FREQUENCY = STANDARD_A4;
+---
+<BaseLayout title={title} description={description} locale={locale} jsonLd={toneGeneratorJsonLd(Astro.site, locale)}>
+  <div class="container mx-auto px-4 py-8">
+    <div class="max-w-lg mx-auto">
+      <FreeToneBreadcrumb breadcrumb={copy.breadcrumb} />
+      <h1 class="text-2xl sm:text-3xl font-bold text-white text-center mb-2">{copy.heading}</h1>
+      <p class="text-text-secondary text-center mb-8">{copy.intro}</p>
+
+      <div class="mb-8">
+        <FreeToneGenerator
+          client:load
+          locale={locale}
+          initialFrequency={START_FREQUENCY}
+          text={islandText(locale, true)}
+          messages={{ tuningFork }}
+          notePages={notePagePaths(locale)}
+        />
+      </div>
+
+      <div class="card mb-8 space-y-4 text-sm text-text-secondary leading-relaxed">
+        <p>{copy.slider}</p>
+        <p>{copy.cents.text}<FreeToneRefs refs={copy.cents.refs} /></p>
+      </div>
+
+      <section class="card mb-8 border-primary-500/50">
+        <h2 class="text-lg font-semibold text-white mb-4">{copy.cautionHeading}</h2>
+        <div class="space-y-4 text-sm text-text-secondary leading-relaxed">
+          {copy.cautions.map((caution) => <p>{caution.text}<FreeToneRefs refs={caution.refs} /></p>)}
+        </div>
+      </section>
+
+      <section class="card mb-8">
+        <h2 class="text-lg font-semibold text-white mb-2">{copy.testTonesHeading}</h2>
+        <p class="text-sm text-text-secondary mb-4">{copy.testTonesIntro}</p>
+        <ul class="grid grid-cols-2 sm:grid-cols-3 gap-2">
+          {copy.tones.map((tone) => (
+            <li>
+              {tone.noteHref ? (
+                <div class="block h-full p-3 text-center rounded-lg bg-tuner-background text-text-secondary">
+                  <a href={tone.href} class="block text-base font-bold text-white hover:text-primary-400">{tone.text}</a>
+                  <span class="block text-xs"><a href={tone.noteHref} class="text-primary-500 hover:text-primary-400 underline underline-offset-2">{tone.note}</a>, {tone.cents}</span>
+                </div>
+              ) : (
+                <a href={tone.href} class="block h-full p-3 text-center rounded-lg bg-tuner-background text-text-secondary hover:bg-tuner-faded transition-colors">
+                  <span class="block text-base font-bold text-white">{tone.text}</span>
+                  <span class="block text-xs">{tone.note}, {tone.cents}</span>
+                </a>
+              )}
+            </li>
+          ))}
+        </ul>
+      </section>
+
+      <p class="text-sm text-text-secondary leading-relaxed mb-8">
+        {copy.related.map((part) =>
+          part.href ? <a href={part.href} class="text-primary-500 hover:text-primary-400 underline underline-offset-2">{part.text}</a> : part.text,
+        )}
+      </p>
+
+      <FreeToneSources heading={copy.sourcesHeading} sources={copy.sources} />
+    </div>
+  </div>
+</BaseLayout>

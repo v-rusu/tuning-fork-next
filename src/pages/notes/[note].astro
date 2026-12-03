@@ -1,0 +1,14 @@
+---
+import NotePage from '@/components/notes/NotePage.astro';
+import { publishedNotes } from '@/lib/notes/published';
+import { noteFromSlug, noteSlug } from '@/lib/notes/slugs';
+
+export function getStaticPaths() {
+  return publishedNotes().map((note) => ({ params: { note: noteSlug(note) } }));
+}
+
+const locale = 'en' as const;
+const note = noteFromSlug(Astro.params.note!);
+if (!note) throw new Error(`notes: no note for the slug "${Astro.params.note}"`);
+---
+<NotePage locale={locale} note={note} />

@@ -18,7 +18,9 @@
     "tuner": "Tuner",
     "tuningFork": "Tuning Fork",
     "metronome": "Metronome",
-    "chords": "Chords"
+    "toneGenerator": "Tone Generator",
+    "chords": "Chords",
+    "notes": "Note Frequencies"
   },
   "home": {
     "heading": "Online tuner and tuning fork",
@@ -60,7 +62,10 @@
         "a444": "The highest pitch here, about 16 cents above 440."
       },
       "text": "The {link} page plays the same pitches with a choice of waveform, plus a button for each guitar string.",
-      "link": "online tuning fork"
+      "link": "online tuning fork",
+      "more": "For any other frequency there is the {generator}, and the {notes} give the frequency of a single note.",
+      "generatorLink": "tone generator",
+      "notesLink": "note pages"
     },
     "artists": {
       "heading": "How guitarists tune",
@@ -252,7 +257,7 @@
   "seo": {
     "homeTitle": "Free Online Tuner and Tuning Fork",
     "homeDescription": "Play A440 or switch to 415, 432, 442 or 444 Hz. The tuner listens through your microphone and shows how far each string is from the note.",
-    "toolsDescription": "A tuner, a tuning fork, a metronome and chord charts, free in the browser. The tuner listens through your microphone; the metronome goes from 30 to 250 BPM.",
+    "toolsDescription": "A tuner that listens through your microphone, a tuning fork, a metronome, a tone generator, chord charts and note frequencies, free in your browser.",
     "tuningForkHubTitle": "Online Tuning Fork – Free A440 Reference Tone",
     "tuningForkHubDescription": "A free online tuning fork. It plays {default} by default and also offers {others}. Works the same on a phone or a computer.",
     "pitchShort": "A{frequency}",
@@ -261,7 +266,15 @@
       "a432": "A=432 Verdi Pitch",
       "a415": "A=415 Baroque Pitch",
       "a442": "A442",
-      "a444": "A444"
+      "a444": "A444",
+      "a392": "A=392 French Baroque",
+      "a430": "A=430 Classical Pitch",
+      "a435": "A=435 Diapason Normal",
+      "a439": "A=439 New Philharmonic",
+      "a441": "A441",
+      "a443": "A443",
+      "a452": "A=452 Old Philharmonic",
+      "a466": "A=466 Chorton Pitch"
     },
     "tuningForkTitle": "{frequency} Hz Tuning Fork Online – Play {label} Reference Tone",
     "tuningForkDescription": [
@@ -346,8 +359,11 @@
     "bassTuner": "Bass Tuner",
     "ukuleleTuner": "Ukulele Tuner",
     "a440TuningFork": "A440 Tuning Fork",
+    "metronome": "Metronome",
     "guitarChords": "Guitar Chords",
-    "ukuleleChords": "Ukulele Chords"
+    "ukuleleChords": "Ukulele Chords",
+    "toneGenerator": "Tone Generator",
+    "notes": "Note Frequencies"
   },
   "artists": {
     "title": "Guitarists' tunings and strings",
@@ -387,16 +403,20 @@
     "similarArtists": "Similar guitarists"
   },
   "tools": {
-    "title": "Tuner, tuning fork, metronome and chords",
-    "description": "All four run in your browser, with nothing to install.",
+    "title": "Tuner, metronome, reference tones and chord charts",
+    "description": "Everything here works in your browser, with nothing to install.",
     "tuner": "Chromatic tuner",
     "tunerDesc": "Shows the note you play into the microphone and how many cents sharp or flat it is.",
     "tuningFork": "Tuning fork",
     "tuningForkDesc": "Plays A at 440 Hz or another reference pitch until you stop it.",
     "metronome": "Metronome",
-    "metronomeDesc": "Keeps time from 30 to 250 beats per minute, with a pendulum that shows when the next click lands.",
+    "metronomeDesc": "Keeps time from {min} to {max} beats per minute, with a pendulum that shows when the next click lands.",
     "chords": "Chord charts",
     "chordsDesc": "Fingering charts for guitar and ukulele chords.",
+    "toneGenerator": "Tone generator",
+    "toneGeneratorDesc": "Plays any frequency from {min} to {max} Hz. Type it in or set it with the slider.",
+    "notes": "Note frequencies",
+    "notesDesc": "The frequency of single notes in hertz, and where to play each one on guitar, bass and ukulele.",
     "decimalSeparator": ".",
     "tunerPages": {
       "hubHeading": "Chromatic tuner",
@@ -445,15 +465,57 @@
         "a432": "A432 (Verdi)",
         "a415": "A415 (Baroque)",
         "a442": "A442",
-        "a444": "A444"
+        "a444": "A444",
+        "a392": "A392 (French Baroque)",
+        "a430": "A430 (Classical)",
+        "a435": "A435 (diapason normal)",
+        "a439": "A439 (New Philharmonic)",
+        "a441": "A441",
+        "a443": "A443",
+        "a452": "A452 (Old Philharmonic)",
+        "a466": "A466 (Chorton)"
       },
       "pitchInfo": {
         "a440": "The international standard pitch (ISO 16), and the default on electronic tuners.",
-        "a432": "About 32 cents below 440, often called Verdi pitch.",
+        "a432": "About {cents} cents below 440, often called Verdi pitch.",
         "a415": "The usual Baroque pitch, almost exactly a semitone below 440. Period-instrument ensembles tune here.",
-        "a442": "About 8 cents above 440. Many orchestras in continental Europe tune to it.",
-        "a444": "About 16 cents above 440, higher than most orchestras tune today."
-      }
+        "a442": "About {cents} cents above 440. Many orchestras in continental Europe tune to it.",
+        "a444": "About {cents} cents above 440, the top of the usual orchestral range in continental Europe.",
+        "a392": "About {cents} cents below 440, a whole tone down. Period players use it for 17th-century French music.",
+        "a430": "About {cents} cents below 440. Period orchestras use it for Mozart and other music of the Classical era.",
+        "a435": "About {cents} cents below 440. France made it law in 1859, and much of Europe followed.",
+        "a439": "About {cents} cents below 440. London's Philharmonic Society adopted it in 1896.",
+        "a441": "About {cents} cents above 440. A list of orchestra pitches gives it for some British orchestras.",
+        "a443": "About {cents} cents above 440. Many German and Austrian orchestras tune to it.",
+        "a452": "About {cents} cents above 440, close to the high pitch of London orchestras before 1896.",
+        "a466": "About {cents} cents above 440, almost a semitone up. Period ensembles use it as Chorton for German Baroque church music."
+      },
+      "pitchHistory": {
+        "a440": "An international conference in London recommended 440 Hz in 1939. ISO reaffirmed it in 1955 and again in 1975, when it published ISO 16, which sets the A at 440 Hz. It is widely used as concert pitch in Britain and the United States, while in continental Europe the A commonly varies between 440 and 444 Hz.",
+        "a432": "Verdi asked for 435 Hz, the French standard, for his Requiem in 1874. He later said he slightly preferred 432 Hz as more comfortable for singers, and in 1881 sent Arrigo Boito to argue for it at a congress of Italian musicians in Milan. Italy's War Ministry prescribed 432 Hz for army bands in 1884, but the Vienna conference of 1885 chose 435 Hz. There is no robust scientific evidence that music tuned to 432 Hz has healing or other special benefits.",
+        "a415": "Many ensembles that specialise in Baroque music have agreed on 415 Hz as their standard. It was chosen because it lies almost exactly a semitone ({cents} cents) below 440, so keyboard players could transpose down a semitone on instruments at 440, and harpsichord makers could build instruments whose action shifts by a semitone.",
+        "a442": "A list of orchestra pitches compiled by the piano maker Franz Nistl gives 442 Hz for most Swiss orchestras, and for the Concertgebouw Orchestra and the Filarmonica della Scala as well.",
+        "a444": "A list of orchestra pitches compiled by the piano maker Franz Nistl gives 444 Hz for several German orchestras, among them the Bamberg Symphony and the Bayreuth Festival orchestra. Around 1950 Arthur Mendel found that New York orchestra musicians drifted back to about 444 Hz even after tuning to 440.",
+        "a392": "It is known as French chamber pitch. The Centre de musique baroque de Versailles names 392 Hz and 400 Hz as the pitches commonly used for 17th-century repertoire on instruments built after French models.",
+        "a430": "The Handel and Haydn Society usually plays Mozart at 430 Hz, and The Mozartists use it as their standard Classical pitch, with 415 Hz for Baroque music.",
+        "a435": "A French law of 16 February 1859 set A at 435 Hz, the diapason normal. A conference in Vienna in 1885 made it the standard in Italy, Austria, Hungary, Russia, Sweden and several German states. It is the same pitch as the British 439 Hz of 1896: the two figures were stated for different room temperatures.",
+        "a439": "The Philharmonic Society arrived at it by recalculating the French 435 Hz for a hall at 68 °F, believing, wrongly, that the French figure applied at 59 °F; measured at their own temperatures, the two are the same pitch. Henry Wood moved the Proms to it from the old high pitch when Dr Cathcart offered to sponsor the concerts on that condition. The 1939 conference in London chose 440 Hz; the BBC made its tuning note with electronic dividers that could produce 440 Hz but not 439, a prime number.",
+        "a441": "A list of orchestra pitches compiled by the piano maker Franz Nistl gives 441 Hz for the London Symphony Orchestra and the Scottish Chamber Orchestra. In a 1964 survey of 31 leading American orchestras, 19 tuned to 440 Hz and the others to 441 or 442 Hz. Tuners that can be recalibrated usually go from about 435 to 445 Hz in steps of 1 Hz.",
+        "a443": "A list of orchestra pitches compiled by the piano maker Franz Nistl gives 443 Hz for most of the German and Austrian orchestras in it, the Vienna Philharmonic among them. In 2003 Die Zeit reported that the Berlin Philharmonic had come down to 443 Hz from a higher pitch under Karajan.",
+        "a452": "Sources give it as about 452 Hz, with slightly different figures; in Britain it was called high pitch. The Philharmonic Society gave it up in 1896, but provincial orchestras kept it until at least the 1920s and most brass bands into the mid-1960s.",
+        "a466": "Chorton was the pitch of some German church organs. Performers commonly tune some German Baroque works to it, among them Bach's cantatas from before his Leipzig years. 466 Hz is one of the pitches of Silbermann's organs."
+      },
+      "hubListHeading": "All reference pitches",
+      "centsBelow": "{cents} cents below 440",
+      "centsAbove": "{cents} cents above 440",
+      "sourcesHeading": "Sources",
+      "sourceLanguage": "in {language}",
+      "allPitches": "All {count} reference pitches",
+      "otherFrequencies": "For any other frequency, use the {generator}, and for the frequency of a single note, the {notes}.",
+      "generatorLink": "tone generator",
+      "notesLink": "note pages",
+      "notListed": "For a frequency that is not a reference pitch, use the {link}.",
+      "a4Note": "This A is the note {link}; its page shows where to play it on guitar, bass and ukulele."
     }
   },
   "browse": {

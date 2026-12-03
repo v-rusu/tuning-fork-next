@@ -2,8 +2,10 @@
 /**
  * The body of the home page, shared by `src/pages/index.astro` (en) and
  * `src/pages/[locale]/index.astro` (es, de, fr): the tuning fork and the tuner
- * first, then links to the instrument tuners, the reference tones, the artists,
- * the chord libraries and the metronome, and how the tuner works.
+ * first, then links to the instrument tuners, the reference tones (ending with
+ * a sentence on the tuning fork and one on the tone generator and the note
+ * pages), the artists, the chord libraries and the metronome, and how the tuner
+ * works.
  *
  * The wording is the `home` namespace of the locale files, read here at build
  * time; a missing key or placeholder value fails the build. `getClientMessages`
@@ -13,13 +15,14 @@
  */
 import { getClientMessages, getLocalizedPath, type Locale } from '@/i18n/utils';
 import { instruments, getDefaultTuning } from '@/lib/data/instruments';
-import { referenceFrequencies } from '@/lib/data/frequencies';
+import { featuredFrequencies } from '@/lib/data/frequencies';
 import { getAllArtists, getAllUsedTunings, getArtistsByGenre, getFeaturedArtists } from '@/lib/data/artists';
 import { genres, type Genre } from '@/lib/data/genres';
 import { getChordsByInstrument } from '@/lib/data/chords';
 import { fill, instrumentParams, optional, required, tuningName } from '@/lib/seo/meta';
 import { HomeTuningFork } from './HomeTuningFork';
 import { HomeTuner } from '@/components/tuner/HomeTuner';
+import { TONE_GENERATOR_PATH } from '@/lib/seo/toneGenerator';
 
 interface Props {
   locale: Locale;
@@ -36,6 +39,20 @@ function aroundLink(key: string) {
   const [before, after = ''] = required(locale, 'home', key).split('{link}');
   return { before, after };
 }
+/**
+ * A `home` sentence with several links: its text cut at each `{name}`, which
+ * becomes the link `links[name]`. The build fails unless each name of `links`
+ * is there exactly once and no other placeholder is left.
+ */
+function withLinks(key: string, links: Record<string, { href: string; text: string }>) {
+  const parts = required(locale, 'home', key).split(/\{(\w+)\}/);
+  const names = parts.filter((_, index) => index % 2 === 1);
+  if (names.length !== Object.keys(links).length || names.some((name, index) => !(name in links) || names.indexOf(name) !== index)) {
+    const expected = Object.keys(links).map((name) => `{${name}}`).join(' and ');
+    throw new Error(`home.${key} in the ${locale} locale file must contain ${expected} once each and no other placeholder`);
+  }
+  return parts.map((part, index) => (index % 2 === 0 ? part : links[part]));
+}
 const capitalize = (text: string) => text.charAt(0).toLocaleUpperCase(locale) + text.slice(1);
 const noteName = (note: string) => optional(locale, 'seo', `noteNames.${note}`) ?? note;
 const genreName = (genre: Genre) => capitalize(optional(locale, 'seo', `genreNames.${genre.id}`) ?? genre.name);
@@ -51,7 +68,8 @@ const tunerMessages = {
   instruments: clientMessages.instruments,
 };
 
-const pitches = [...referenceFrequencies]
+/** The featured pitches only, lowest first: the full list is on the tuning fork page, linked below them. */
+const pitches = [...featuredFrequencies]
   .sort((a, b) => a.frequency - b.frequency)
   .map((frequency) => ({
     href: getLocalizedPath(`/tools/tuning-fork/${frequency.slug}`, locale),
@@ -104,6 +122,11 @@ const chordLinks = (['guitar', 'ukulele'] as const).map((instrument) => ({
 
 const instrumentsText = aroundLink('instruments.text');
 const tonesText = aroundLink('tones.text');
+/** After the tuning fork: the tone generator for any other frequency, the note pages for a single note. */
+const tonesMore = withLinks('tones.more', {
+  generator: { href: getLocalizedPath(TONE_GENERATOR_PATH, locale), text: t('tones.generatorLink') },
+  notes: { href: getLocalizedPath('/notes', locale), text: t('tones.notesLink') },
+});
 const metronomeText = aroundLink('metronome.text');
 
 const sectionHeading = 'text-2xl font-semibold text-white mb-3';
@@ -167,6 +190,7 @@ const chip = 'px-4 py-2 bg-tuner-card rounded-lg hover:bg-tuner-faded transition
     </div>
     <p class="text-text-secondary max-w-3xl">
       {tonesText.before}<a href={getLocalizedPath('/tools/tuning-fork', locale)} class={textLink}>{t('tones.link')}</a>{tonesText.after}
+      {tonesMore.map((part) => (typeof part === 'string' ? part : <a href={part.href} class={textLink}>{part.text}</a>))}
     </p>
   </section>
 

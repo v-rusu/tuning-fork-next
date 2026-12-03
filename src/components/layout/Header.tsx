@@ -2,13 +2,36 @@ import { useState, useEffect } from 'react';
 import { getLocalizedPath, getPathnameWithoutLocale, type Locale } from '@/i18n/utils';
 import { LocaleSwitcher } from './LocaleSwitcher';
 
+/**
+ * The pages under "Tools" in the mobile menu, in the order of the cards on the
+ * tools page and of `toolsHubJsonLd`: English path and `nav` key. Islands must
+ * not import `src/lib/seo/*` (it reads every locale file), so every path is
+ * written out here, the tone generator's too rather than taken from
+ * `TONE_GENERATOR_PATH`.
+ */
+const toolLinks = [
+  { path: '/tools/tuner', key: 'tuner' },
+  { path: '/tools/tuning-fork', key: 'tuningFork' },
+  { path: '/tools/metronome', key: 'metronome' },
+  { path: '/tools/tone-generator', key: 'toneGenerator' },
+  { path: '/tools/chords', key: 'chords' },
+  { path: '/notes', key: 'notes' },
+];
+
 interface HeaderProps {
   locale: Locale;
   messages: { nav: Record<string, string> };
 }
 
 export function Header({ locale, messages }: HeaderProps) {
-  const t = (key: string) => messages.nav[key] ?? key;
+  /** A `nav` label; a key missing from the locale file fails the build, which renders this component. */
+  const t = (key: string) => {
+    const label = messages.nav[key];
+    if (label === undefined) throw new Error(`Header: missing "nav.${key}" in the ${locale} locale file`);
+    return label;
+  };
+  // Read on every render, the server one included, so a missing label fails the build even though the menu starts closed.
+  const toolItems = toolLinks.map((link) => ({ href: getLocalizedPath(link.path, locale), label: t(link.key) }));
   const [pathname, setPathname] = useState('/');
   const [isMenuOpen, setIsMenuOpen] = useState(false);
 
@@ -147,34 +170,16 @@ export function Header({ locale, messages }: HeaderProps) {
                 {t('tools')}
               </a>
               <div className="border-t border-tuner-faded/30 my-2"></div>
-              <a
-                href={getLocalizedPath('/tools/tuner', locale)}
-                onClick={() => setIsMenuOpen(false)}
-                className="px-2 py-2 text-sm text-text-secondary hover:text-white hover:bg-tuner-card rounded transition-colors"
-              >
-                {t('tuner')}
-              </a>
-              <a
-                href={getLocalizedPath('/tools/tuning-fork', locale)}
-                onClick={() => setIsMenuOpen(false)}
-                className="px-2 py-2 text-sm text-text-secondary hover:text-white hover:bg-tuner-card rounded transition-colors"
-              >
-                {t('tuningFork')}
-              </a>
-              <a
-                href={getLocalizedPath('/tools/metronome', locale)}
-                onClick={() => setIsMenuOpen(false)}
-                className="px-2 py-2 text-sm text-text-secondary hover:text-white hover:bg-tuner-card rounded transition-colors"
-              >
-                {t('metronome')}
-              </a>
-              <a
-                href={getLocalizedPath('/tools/chords', locale)}
-                onClick={() => setIsMenuOpen(false)}
-                className="px-2 py-2 text-sm text-text-secondary hover:text-white hover:bg-tuner-card rounded transition-colors"
-              >
-                {t('chords')}
-              </a>
+              {toolItems.map((item) => (
+                <a
+                  key={item.href}
+                  href={item.href}
+                  onClick={() => setIsMenuOpen(false)}
+                  className="px-2 py-2 text-sm text-text-secondary hover:text-white hover:bg-tuner-card rounded transition-colors"
+                >
+                  {item.label}
+                </a>
+              ))}
             </div>
           </nav>
         )}

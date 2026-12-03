@@ -1,0 +1,9 @@
+---
+/** The numbers of the sources a statement rests on, after it: [1], [2, 3]. They match the numbered Sources list. */
+interface Props {
+  refs: number[];
+}
+
+const { refs } = Astro.props;
+---
+{refs.length > 0 && <sup class="text-text-muted ml-1">[{refs.join(', ')}]</sup>}

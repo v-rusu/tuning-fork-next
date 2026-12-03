@@ -18,7 +18,9 @@
     "tuner": "Stimmgerät",
     "tuningFork": "Stimmgabel",
     "metronome": "Metronom",
-    "chords": "Akkorde"
+    "toneGenerator": "Tongenerator",
+    "chords": "Akkorde",
+    "notes": "Tonfrequenzen"
   },
   "home": {
     "heading": "Stimmgerät und Stimmgabel online",
@@ -60,7 +62,10 @@
         "a444": "Der höchste Ton hier, etwa 16 Cent über 440."
       },
       "text": "Die {link} spielt dieselben Töne, mit wählbarer Wellenform und einer Taste für jede Gitarrensaite.",
-      "link": "Online-Stimmgabel"
+      "link": "Online-Stimmgabel",
+      "more": "Jede andere Frequenz spielt der {generator} ab, und unter {notes} steht die Frequenz einzelner Töne.",
+      "generatorLink": "Tongenerator",
+      "notesLink": "Tonfrequenzen"
     },
     "artists": {
       "heading": "So stimmen Gitarristen",
@@ -252,7 +257,7 @@
   "seo": {
     "homeTitle": "Stimmgerät und Stimmgabel online, kostenlos",
     "homeDescription": "Kammerton A440 spielen oder auf 415, 432, 442 oder 444 Hz wechseln. Das Stimmgerät hört über das Mikrofon und zeigt, ob eine Saite zu hoch oder zu tief ist.",
-    "toolsDescription": "Stimmgerät, Stimmgabel, Metronom und Griffbilder im Browser, kostenlos. Das Stimmgerät hört über das Mikrofon, das Metronom reicht von 30 bis 250 BPM.",
+    "toolsDescription": "Stimmgerät über das Mikrofon, Stimmgabel, Metronom, Tongenerator, Griffbilder und Tonfrequenzen, kostenlos im Browser.",
     "tuningForkHubTitle": "Stimmgabel online – kostenloser Referenzton A 440 Hz",
     "tuningForkHubDescription": "Kostenlose Stimmgabel online. Sie spielt den Kammerton {default}, auf Wunsch auch {others}, und läuft auf Smartphone und Computer.",
     "pitchShort": "A{frequency}",
@@ -261,7 +266,15 @@
       "a432": "A=432 (Verdi-Stimmung)",
       "a415": "A=415 (Barockstimmung)",
       "a442": "A442",
-      "a444": "A444"
+      "a444": "A444",
+      "a392": "A=392 (französischer Barock)",
+      "a430": "A=430 (Klassik)",
+      "a435": "A=435 (Pariser Kammerton)",
+      "a439": "A=439 (New Philharmonic Pitch)",
+      "a441": "A441",
+      "a443": "A443",
+      "a452": "A=452 (Old Philharmonic Pitch)",
+      "a466": "A=466 (Chorton)"
     },
     "tuningForkTitle": [
       "Stimmgabel {frequency} Hz online – Referenzton {label}",
@@ -378,8 +391,11 @@
     "bassTuner": "Bass-Stimmgerät",
     "ukuleleTuner": "Ukulele-Stimmgerät",
     "a440TuningFork": "A440 Stimmgabel",
+    "metronome": "Metronom",
     "guitarChords": "Gitarrenakkorde",
-    "ukuleleChords": "Ukulele-Akkorde"
+    "ukuleleChords": "Ukulele-Akkorde",
+    "toneGenerator": "Tongenerator",
+    "notes": "Tonfrequenzen"
   },
   "artists": {
     "title": "Stimmungen und Saiten der Gitarristen",
@@ -419,16 +435,20 @@
     "similarArtists": "Ähnliche Gitarristen"
   },
   "tools": {
-    "title": "Stimmgerät, Stimmgabel, Metronom und Akkorde",
-    "description": "Alle vier laufen im Browser, ohne Installation.",
+    "title": "Stimmgerät, Metronom, Referenztöne und Griffbilder",
+    "description": "Alles läuft im Browser, ohne Installation.",
     "tuner": "Chromatisches Stimmgerät",
     "tunerDesc": "Zeigt den Ton, den Sie ins Mikrofon spielen, und wie viele Cent er zu hoch oder zu tief ist.",
     "tuningFork": "Stimmgabel",
     "tuningForkDesc": "Spielt A mit 440 Hz oder einen anderen Stimmton, bis Sie ihn stoppen.",
     "metronome": "Metronom",
-    "metronomeDesc": "Gibt das Tempo von 30 bis 250 Schlägen pro Minute vor, mit einem Pendel, das zeigt, wann der nächste Klick kommt.",
+    "metronomeDesc": "Gibt das Tempo von {min} bis {max} Schlägen pro Minute vor, mit einem Pendel, das zeigt, wann der nächste Klick kommt.",
     "chords": "Griffbilder",
     "chordsDesc": "Gitarren- und Ukulele-Akkorde mit Fingersatz.",
+    "toneGenerator": "Tongenerator",
+    "toneGeneratorDesc": "Spielt jede Frequenz von {min} bis {max} Hz, eingetippt oder am Schieberegler eingestellt.",
+    "notes": "Tonfrequenzen",
+    "notesDesc": "Die Frequenz einzelner Töne in Hertz und ihre Lagen auf Gitarre, Bass und Ukulele.",
     "decimalSeparator": ",",
     "tunerPages": {
       "hubHeading": "Chromatisches Stimmgerät",
@@ -477,15 +497,57 @@
         "a432": "A432 (Verdi-Stimmung)",
         "a415": "A415 (Barockstimmung)",
         "a442": "A442",
-        "a444": "A444"
+        "a444": "A444",
+        "a392": "A392 (französischer Barock)",
+        "a430": "A430 (Klassik)",
+        "a435": "A435 (Pariser Kammerton)",
+        "a439": "A439 (New Philharmonic Pitch)",
+        "a441": "A441",
+        "a443": "A443",
+        "a452": "A452 (Old Philharmonic Pitch)",
+        "a466": "A466 (Chorton)"
       },
       "pitchInfo": {
         "a440": "Der internationale Normstimmton (ISO 16) und die Grundeinstellung elektronischer Stimmgeräte.",
-        "a432": "Etwa 32 Cent unter 440, oft Verdi-Stimmung genannt.",
+        "a432": "Etwa {cents} Cent unter 440, oft Verdi-Stimmung genannt.",
         "a415": "Die übliche Barockstimmung, fast genau einen Halbton unter 440. Darauf stimmen Ensembles mit historischen Instrumenten.",
-        "a442": "Etwa 8 Cent über 440. Viele Orchester in Kontinentaleuropa stimmen so.",
-        "a444": "Etwa 16 Cent über 440, höher, als die meisten Orchester heute stimmen."
-      }
+        "a442": "Etwa {cents} Cent über 440. Viele Orchester in Kontinentaleuropa stimmen so.",
+        "a444": "Etwa {cents} Cent über 440, die Obergrenze des in Kontinentaleuropa üblichen Orchesterstimmtons.",
+        "a392": "Etwa {cents} Cent unter 440, einen Ganzton tiefer. Auf historischen Instrumenten wird so französische Musik des 17. Jahrhunderts gespielt.",
+        "a430": "Etwa {cents} Cent unter 440. Darauf stimmen Orchester mit historischen Instrumenten für Mozart und die übrige Musik der Klassik.",
+        "a435": "Etwa {cents} Cent unter 440. Frankreich schrieb ihn 1859 gesetzlich vor, und ein großer Teil Europas folgte.",
+        "a439": "Etwa {cents} Cent unter 440. Die Londoner Philharmonic Society führte ihn 1896 ein.",
+        "a441": "Etwa {cents} Cent über 440. Eine Liste von Orchesterstimmtönen nennt ihn für einige britische Orchester.",
+        "a443": "Etwa {cents} Cent über 440. Viele deutsche und österreichische Orchester stimmen so.",
+        "a452": "Etwa {cents} Cent über 440, nahe am hohen Stimmton der Londoner Orchester vor 1896.",
+        "a466": "Etwa {cents} Cent über 440, fast einen Halbton höher. Für deutsche Kirchenmusik des Barock dient er als Chorton."
+      },
+      "pitchHistory": {
+        "a440": "Eine internationale Konferenz in London empfahl 1939 den Stimmton 440 Hz. Die ISO bestätigte ihn 1955 und erneut 1975 mit der Norm ISO 16, die das A auf 440 Hz festlegt. In Großbritannien und den USA ist er als Kammerton weit verbreitet, in Kontinentaleuropa liegt das A meist zwischen 440 und 444 Hz.",
+        "a432": "Verdi verlangte für sein Requiem 1874 den französischen Normalstimmton von 435 Hz. Später äußerte er eine leichte Vorliebe für 432 Hz, weil das für Sänger noch bequemer sei, und schickte 1881 Arrigo Boito zu einem Kongress italienischer Musiker in Mailand, um dafür einzutreten. Das italienische Kriegsministerium schrieb den Militärkapellen 1884 432 Hz vor, die Wiener Konferenz von 1885 entschied sich jedoch für 435 Hz. Für heilende oder andere besondere Wirkungen von Musik in 432 Hz gibt es keine belastbaren wissenschaftlichen Belege.",
+        "a415": "Viele auf Barockmusik spezialisierte Ensembles haben sich auf 415 Hz als Standard geeinigt. Gewählt wurde er, weil er fast genau einen Halbton ({cents} Cent) unter 440 liegt: Tastenspieler konnten auf Instrumenten in 440 einen Halbton tiefer transponieren, und Cembalobauer konnten Instrumente bauen, deren Mechanik sich um einen Halbton verschieben lässt.",
+        "a442": "Eine Liste von Orchesterstimmtönen, die der Klaviermachermeister Franz Nistl zusammengestellt hat, nennt 442 Hz für die meisten Schweizer Orchester und ebenso für das Concertgebouw-Orchester und die Filarmonica della Scala.",
+        "a444": "Eine Liste von Orchesterstimmtönen, die der Klaviermachermeister Franz Nistl zusammengestellt hat, nennt 444 Hz für mehrere deutsche Orchester, darunter die Bamberger Symphoniker und das Orchester der Bayreuther Festspiele. Um 1950 stellte Arthur Mendel fest, dass New Yorker Orchestermusiker auf etwa 444 Hz zurückkehrten, auch wenn sie auf 440 eingestimmt hatten.",
+        "a392": "Er gilt als französischer Kammerton. Das Centre de musique baroque de Versailles nennt 392 Hz und 400 Hz als die Stimmtöne, die für das Repertoire des 17. Jahrhunderts auf Instrumenten nach französischen Vorbildern üblich sind.",
+        "a430": "Die Handel and Haydn Society spielt Mozart meist mit 430 Hz, und The Mozartists verwenden ihn als klassischen Standardstimmton, für Barockmusik 415 Hz.",
+        "a435": "Ein französisches Gesetz vom 16. Februar 1859 legte das A auf 435 Hz fest, den sogenannten Diapason normal. Eine Konferenz in Wien machte ihn 1885 zum Standard in Italien, Österreich, Ungarn, Russland, Schweden und mehreren deutschen Staaten. Er entspricht den britischen 439 Hz von 1896; die beiden Werte beziehen sich auf unterschiedliche Raumtemperaturen.",
+        "a439": "Die Philharmonic Society kam auf diesen Wert, indem sie die französischen 435 Hz auf einen Saal mit 68 °F umrechnete, in der irrigen Annahme, der französische Wert gelte bei 59 °F; jeweils bei ihrer Temperatur gemessen sind beide dieselbe Tonhöhe. Henry Wood stellte die Proms vom alten high pitch auf diesen Ton um, als Dr. Cathcart anbot, die Konzerte unter dieser Bedingung zu finanzieren. Die Londoner Konferenz von 1939 entschied sich für 440 Hz; die BBC erzeugte ihren Stimmton mit elektronischen Teilern, die 440 Hz liefern konnten, aber nicht 439, eine Primzahl.",
+        "a441": "Eine Liste von Orchesterstimmtönen, die der Klaviermachermeister Franz Nistl zusammengestellt hat, nennt 441 Hz für das London Symphony Orchestra und das Scottish Chamber Orchestra. Bei einer Umfrage von 1964 unter 31 führenden US-Orchestern stimmten 19 auf 440 Hz und die übrigen auf 441 oder 442 Hz. Stimmgeräte mit verstellbarem Bezugston reichen meist von etwa 435 bis 445 Hz in Schritten von 1 Hz.",
+        "a443": "Eine Liste von Orchesterstimmtönen, die der Klaviermachermeister Franz Nistl zusammengestellt hat, nennt 443 Hz für die meisten der darin aufgeführten deutschen und österreichischen Orchester, darunter die Wiener Philharmoniker. 2003 berichtete Die Zeit, die Berliner Philharmoniker seien von einem höheren Stimmton unter Karajan auf 443 Hz heruntergegangen.",
+        "a452": "Die Quellen nennen etwa 452 Hz, mit leicht abweichenden Werten; in Großbritannien hieß er high pitch. Die Philharmonic Society gab ihn 1896 auf, Orchester in der Provinz blieben aber mindestens bis in die 1920er Jahre dabei und die meisten Brass Bands bis Mitte der 1960er Jahre.",
+        "a466": "Der Chorton war der Stimmton mancher deutscher Kirchenorgeln. Heute werden einige Werke des deutschen Barock im Chorton aufgeführt, darunter Bachs Kantaten aus der Zeit vor Leipzig. 466 Hz ist einer der Stimmtöne der Orgeln Silbermanns."
+      },
+      "hubListHeading": "Alle Stimmtöne",
+      "centsBelow": "{cents} Cent unter 440",
+      "centsAbove": "{cents} Cent über 440",
+      "sourcesHeading": "Quellen",
+      "sourceLanguage": "auf {language}",
+      "allPitches": "Alle {count} Stimmtöne",
+      "otherFrequencies": "Jede andere Frequenz spielt der {generator} ab; die Frequenz eines einzelnen Tons finden Sie unter {notes}.",
+      "generatorLink": "Tongenerator",
+      "notesLink": "Tonfrequenzen",
+      "notListed": "Eine Frequenz, die kein Stimmton ist, spielt der {link} ab.",
+      "a4Note": "Dieses A ist der {link}; seine Seite zeigt die Lagen auf Gitarre, Bass und Ukulele."
     }
   },
   "browse": {
