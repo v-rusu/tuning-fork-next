@@ -109,13 +109,13 @@ export function Footer({ locale, messages }: FooterProps) {
           </p>
           <div className="flex gap-6">
             <a
-              href={getLocalizedPath('/', locale)}
+              href={getLocalizedPath('/privacy', locale)}
               className="text-text-secondary hover:text-white text-sm"
             >
               {t('privacy')}
             </a>
             <a
-              href={getLocalizedPath('/', locale)}
+              href={getLocalizedPath('/terms', locale)}
               className="text-text-secondary hover:text-white text-sm"
             >
               {t('terms')}

@@ -24,6 +24,13 @@ Notes for coding agents and developers. Everything here was checked against the 
 - Apart from `getStaticPaths` and `locale`, the copies differ today only in unused imports and one HTML comment. Keep it that way: diff the pair after editing.
 - Only `src/pages/404.astro` (English, `noindex`) and `src/pages/robots.txt.ts` have a single copy.
 
+## Legal pages
+
+- Privacy policy and terms of use, linked from the footer: `src/pages/privacy/index.astro` + `src/pages/[locale]/privacy/index.astro` (`/privacy/`, `/es/privacy/`, ...) and `src/pages/terms/index.astro` + `src/pages/[locale]/terms/index.astro` (`/terms/`, ...).
+- The text is Markdown in `src/legal/{en,es,de,fr}/{privacy,terms}.md`. Each template loads its locale's file with `import.meta.glob` and fails the build if it is missing. The `<h1>`, title, description and breadcrumb name are `legal.privacy.*` and `legal.terms.*` in the locale files.
+- Change the four languages together and update the date on the last line of each changed file. Each text says that the English version applies where a translation differs.
+- The privacy policy describes the analytics (below). Code and policy must match.
+
 ## Links
 
 - Build every internal `href` with `getLocalizedPath(path, locale)`, in `.astro` pages and React components alike. Pass the English path; it adds the locale prefix and a trailing `/`: `getLocalizedPath('/artists', 'es')` returns `/es/artists/`. GitHub Pages answers a path without the trailing `/` with a 301, so links must end in `/`.
@@ -37,7 +44,8 @@ Every page renders inside `BaseLayout`. Props: `title` and `locale` (required), 
 - `rel="canonical"`: absolute URL on `site`, always ending in `/`, taken from `Astro.url.pathname` unless `canonicalPath` is given;
 - `rel="alternate" hreflang` for each locale plus `x-default` (the English URL), from `getAlternateLinks` in `src/lib/seo/alternates.ts`;
 - Open Graph tags (`og:title`, `og:description`, `og:url`, `og:locale`, `og:locale:alternate`, `og:site_name`, `og:type`) and `twitter:card`;
-- icon links to the files in `public/`: `favicon.ico` (16, 32 and 48 px), `favicon.svg` (a copy of `icons/icon.svg`, the source artwork), `apple-touch-icon.png` (180 px), and `manifest.json`, which lists `icons/icon-192.png`, `icons/icon-512.png` and `icons/icon-maskable.png`.
+- icon links to the files in `public/`: `favicon.ico` (16, 32 and 48 px), `favicon.svg` (a copy of `icons/icon.svg`, the source artwork), `apple-touch-icon.png` (180 px), and `manifest.json`, which lists `icons/icon-192.png`, `icons/icon-512.png` and `icons/icon-maskable.png`;
+- the two analytics scripts, last in `<head>` (see Analytics), on every page including `noindex` ones.
 
 `noindex` adds `<meta name="robots" content="noindex">` and omits canonical, hreflang, `og:url` and the JSON-LD script. The build fails if `site` is not set, or if the page's own-locale hreflang URL differs from its canonical (for example, a `canonicalPath` whose locale prefix does not match `locale`).
 
@@ -50,8 +58,18 @@ Every page renders inside `BaseLayout`. Props: `title` and `locale` (required), 
 
 - Pages pass `jsonLd={...JsonLd(Astro.site, locale, ...)}` to `BaseLayout`, one builder per page type (`homeJsonLd`, `tuningTunerJsonLd`, `artistJsonLd`, ...), called by both trees. Unless the page is `noindex`, `BaseLayout` emits one `<script type="application/ld+json">` with `{"@context":"https://schema.org","@graph":[...]}`; `serializeJsonLd` writes every `<` as `\u003c` so no value can close the script. The 404 page and the stubs have none.
 - Every page except the home pages has a `BreadcrumbList` that follows the URL hierarchy (Home › Tools › Tuner › Guitar › Drop D). `/browse/` and `/browse/{tuning,genre}/` have no page, so the browse pages hang under `/artists/`.
-- Also: home pages `WebSite`; `/tools/tuner/**` and `/tools/tuning-fork/**` `WebApplication` (free, `MusicApplication`); artist pages `WebPage` about a `Person`, `memberOf` a `MusicGroup` when the data names a band; `/tools/`, `/artists/`, `/browse/**` and `/tools/chords/{instrument}/` an `ItemList` of the pages they link to. `/tools/chords/` and chord pages have breadcrumbs only.
+- Also: home pages `WebSite`; `/tools/tuner/**` and `/tools/tuning-fork/**` `WebApplication` (free, `MusicApplication`); artist pages `WebPage` about a `Person`, `memberOf` a `MusicGroup` when the data names a band; `/tools/`, `/artists/`, `/browse/**` and `/tools/chords/{instrument}/` an `ItemList` of the pages they link to. `/tools/chords/`, chord pages, `/privacy/` and `/terms/` have breadcrumbs only (`legalPageJsonLd`: Home › Privacy Policy, Home › Terms of Use).
 - URLs are absolute on `site` and end in `/`, built like the canonical. Names are in the page's language, from the locale files and the name helpers exported by `meta.ts`; a missing label or template fails the build, translated names fall back to the English data as in `meta.ts`. Mark up only what the page shows: no ratings, reviews or FAQ.
+
+## Analytics: Umami Cloud
+
+- **Rule: analytics may record only what the privacy policy says.** Adding an event, event data, a `data-umami-*` attribute, a call to `umami.track()` or `umami.identify()`, or a tracker option that sends more (`data-performance`, `data-errors`, `data-distinct-id`, `data-tag`, ...) means updating `src/legal/*/privacy.md` in all four languages first. Never set cookies or write to browser storage: the policy says the site does neither.
+- What is recorded: a page view on every page that uses `BaseLayout` (the sitemap pages and `404.html`; the redirect stubs have no tracker), and one `outbound-link-click` event, with the link's address as `url`, when a visitor clicks an `http(s)` link to another host (artist source links, links in the legal texts). Internal links and `mailto:` links record nothing. With Do Not Track on, the script loads but sends nothing. No tuner events, no microphone data, no identifiers of our own.
+- Where: the last two tags of `<head>` in `src/layouts/BaseLayout.astro`, both `is:inline` so that Astro emits them as written:
+  - the tracking code from the Umami dashboard (`https://cloud.umami.is/script.js`, `data-website-id`), plus `data-domains="tuningfork.co"`, so only the live site records (`npm run dev`, `npm run preview` and copies on other hosts send nothing), and `data-do-not-track="true"`;
+  - a click listener (window, capture phase) that gives a clicked outbound link the `data-umami-event` and `data-umami-event-url` attributes of Umami's "Track outbound links" guide just before Umami's own click listener on `document` reads them. Islands render no external links today; the listener covers them anyway, because it acts at click time.
+- Apart from Umami (`cloud.umami.is` serves the script, which sends its data to `https://gateway.umami.is/api/send`), the built pages request nothing from other hosts. Keep it that way unless the privacy policy is updated first.
+- Visitors can also opt out with `localStorage.setItem('umami.disabled', 1)`, as the policy explains; the tracker reads that key, and no code of ours writes it.
 
 ## Legacy redirect stubs and the sitemap
 
@@ -76,10 +94,11 @@ npm run build    # astro build, writes dist/
 
 Then inspect `dist/`, for example:
 - page and head: `grep -o '<link rel="canonical"[^>]*>' dist/es/tools/tuner/index.html`
-- sitemap size: `grep -o '<loc>' dist/sitemap-0.xml | wc -l` (468 at the time of writing: 117 paths in 4 locales)
+- sitemap size: `grep -o '<loc>' dist/sitemap-0.xml | wc -l` (476 at the time of writing: 119 paths in 4 locales)
 - no stub in the sitemap: `grep -oE 'tuningfork.co/((es|de|fr)/)?(tuner|chords|tuning-fork)/' dist/sitemap-0.xml` prints nothing
 - stubs: `grep -rl 'http-equiv="refresh"' dist | wc -l` (288 at the time of writing)
-- JSON-LD: `grep -o '<script type="application/ld+json">.*</script>' dist/es/tools/tuner/guitar/drop-d/index.html`; `grep -rla 'application/ld+json' dist | wc -l` gives 468, one per sitemap page (`-a`: see Known issues)
+- JSON-LD: `grep -o '<script type="application/ld+json">.*</script>' dist/es/tools/tuner/guitar/drop-d/index.html`; `grep -rla 'application/ld+json' dist | wc -l` gives 476, one per sitemap page (`-a`: see Known issues)
+- analytics: `grep -rlaF 'https://cloud.umami.is/script.js' dist | wc -l` gives 477, the sitemap pages plus `404.html`
 
 `npm run dev` starts the dev server; `npm run preview` serves the built `dist/`.
 
