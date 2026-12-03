@@ -1,0 +1,44 @@
+---
+/** One guitarist in the lists of `/artists/` and the browse pages: a link to the artist page. */
+import { getLocalizedPath, type Locale } from '@/i18n/utils';
+import type { Artist } from '@/lib/data/artists';
+import { genreName } from '@/lib/i18n/names';
+import { artistText } from './artistText';
+import { pageCopy } from './copy';
+
+interface Props {
+  locale: Locale;
+  artist: Artist;
+}
+
+const { locale, artist } = Astro.props;
+const { count } = pageCopy(locale, 'artists');
+const data = artistText(locale, artist);
+---
+<a
+  href={getLocalizedPath(`/artists/${artist.slug}`, locale)}
+  class="group block bg-tuner-card rounded-lg p-4 hover:bg-tuner-faded transition-colors"
+>
+  <div class="flex flex-col h-full">
+    <h3 class="text-lg font-semibold text-white group-hover:text-primary-500 transition-colors">
+      {artist.name}
+    </h3>
+    {data.band && (
+      <p class="text-sm text-text-secondary mt-0.5">{data.band}</p>
+    )}
+    <div class="mt-3 flex flex-wrap gap-2">
+      <span class="inline-flex items-center px-2 py-0.5 rounded text-xs bg-primary-500/20 text-primary-400">
+        {data.mainTuning}
+      </span>
+      <span class="inline-flex items-center px-2 py-0.5 rounded text-xs bg-tuner-faded text-text-secondary">
+        {genreName(locale, artist.genre)}
+      </span>
+    </div>
+    <p class="mt-3 text-sm text-text-secondary line-clamp-2 flex-grow">
+      {data.stringGauge}
+    </p>
+    <div class="mt-3 text-xs text-text-secondary">
+      {count('songs', artist.songs.length)}
+    </div>
+  </div>
+</a>

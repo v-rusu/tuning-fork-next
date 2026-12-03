@@ -1,0 +1,73 @@
+---
+/**
+ * `/browse/genre/{genre}/` in every language, rendered by
+ * `src/pages/browse/genre/[genre].astro` (en) and
+ * `src/pages/[locale]/browse/genre/[genre].astro` (es, de, fr), which only set
+ * `locale` and find the genre.
+ *
+ * Chrome, including the `<h1>` and what the genre is: `browse` and `artists`
+ * namespaces (`./copy.ts`). The genre's name: `src/lib/i18n/names.ts`, the same
+ * name as in the title and the JSON-LD breadcrumb.
+ */
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import { getLocalizedPath, type Locale } from '@/i18n/utils';
+import { getArtistsByGenre } from '@/lib/data/artists';
+import type { Genre } from '@/lib/data/genres';
+import { browseGenreMeta } from '@/lib/seo/meta';
+import { browseGenreJsonLd } from '@/lib/seo/structured-data';
+import { capitalize, genreName, genreNameInSentence } from '@/lib/i18n/names';
+import ArtistCard from './ArtistCard.astro';
+import { pageCopy } from './copy';
+
+interface Props {
+  locale: Locale;
+  genre: Genre;
+}
+
+const { locale, genre } = Astro.props;
+const browse = pageCopy(locale, 'browse');
+const artistsCopy = pageCopy(locale, 'artists');
+
+const artists = getArtistsByGenre(genre.id);
+const heading = capitalize(browse.t('genreHeading', { genre: genreNameInSentence(locale, genre) }), locale);
+const { title, description } = browseGenreMeta(locale, genre, artists);
+const jsonLd = browseGenreJsonLd(Astro.site, locale, genre, artists);
+---
+<BaseLayout title={title} description={description} locale={locale} jsonLd={jsonLd}>
+  <div class="container mx-auto px-4 py-6 sm:py-10">
+    <!-- Breadcrumb -->
+    <nav class="mb-6 text-sm">
+      <a href={getLocalizedPath('/artists', locale)} class="text-text-secondary hover:text-white">
+        {artistsCopy.t('allArtists')}
+      </a>
+      <span class="text-text-secondary mx-2">/</span>
+      <span class="text-white">{genreName(locale, genre)}</span>
+    </nav>
+
+    <!-- Header -->
+    <header class="mb-8">
+      <h1 class="text-3xl sm:text-4xl font-bold text-white mb-3">
+        {heading}
+      </h1>
+      <p class="text-text-secondary max-w-xl">
+        {browse.t(`genreDescriptions.${genre.id}`)}
+      </p>
+      <p class="text-sm text-primary-500 mt-2">
+        {artistsCopy.count('artistsCount', artists.length)}
+      </p>
+    </header>
+
+    <!-- Artists Grid -->
+    {artists.length === 0 ? (
+      <div class="text-center py-12">
+        <p class="text-text-secondary">{browse.t('empty')}</p>
+      </div>
+    ) : (
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+        {artists.map((artist) => (
+          <ArtistCard locale={locale} artist={artist} />
+        ))}
+      </div>
+    )}
+  </div>
+</BaseLayout>

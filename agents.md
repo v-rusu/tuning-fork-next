@@ -14,7 +14,7 @@ Notes for coding agents and developers. Everything here was checked against the 
 - Locales: `en` (default, no URL prefix), `es`, `de`, `fr` (prefixed: `/es/...`). Every locale uses the English slugs: `/es/tools/tuner/guitar/drop-d/`.
 - UI strings live in `src/i18n/locales/{en,es,de,fr}.json`. Add a new key to all four files.
 - Helpers in `src/i18n/utils.ts`: `getMessages(locale)`, `getClientMessages(locale)`, `useTranslations(locale, namespace)` (a plain function, not a React hook; its `t(key, params)` returns the key itself when the key is missing), `getLocaleFromUrl`, `getPathnameWithoutLocale`, `getLocalizedPath`.
-- React islands do not load strings themselves; they get them as a prop, which is serialised into the page HTML. Page islands get `messages={getClientMessages(locale)}`: every namespace except `seo` and `home`. `BaseLayout` gives `Header` only `nav` and `Footer` only `footer`. Never pass `seo` (or the whole of `getMessages(locale)`) to an island; only build-time code reads it.
+- React islands do not load strings themselves; they get them as a prop, which is serialised into the page HTML. Page islands get `messages={getClientMessages(locale)}`: every namespace except `seo`, `home`, `artists`, `browse` and `legal`, which only build-time code reads (`meta.ts`, the home page, the artist and browse pages, the privacy and terms pages). `BaseLayout` gives `Header` only `nav` and `Footer` only `footer`. Never pass `seo` (or the whole of `getMessages(locale)`) to an island.
 - `src/lib/data/slugs.ts` and `genreSlugs` in `src/lib/data/genres.ts` contain translated slugs, but no page uses them. Do not build URLs from them.
 - The locale list is repeated in `astro.config.mjs`, `src/i18n/utils.ts`, `ogLocales` in `src/lib/seo/alternates.ts`, `localeNames` in `src/components/layout/LocaleSwitcher.tsx`, and the `getStaticPaths` of every page under `src/pages/[locale]/`.
 
@@ -31,6 +31,14 @@ Notes for coding agents and developers. Everything here was checked against the 
 - The text is Markdown in `src/legal/{en,es,de,fr}/{privacy,terms}.md`. Each template loads its locale's file with `import.meta.glob` and fails the build if it is missing. The `<h1>`, title, description and breadcrumb name are `legal.privacy.*` and `legal.terms.*` in the locale files.
 - Change the four languages together and update the date on the last line of each changed file. Each text says that the English version applies where a translation differs.
 - The privacy policy describes the analytics (below). Code and policy must match.
+
+## Artist and browse pages
+
+- `src/pages/artists/**`, `src/pages/browse/**` and their `[locale]` copies only set `locale`, find the artist, genre or tuning (else `Astro.redirect('/404')`) and render one component of `src/components/artists/`: `ArtistsIndexPage`, `ArtistPage`, `BrowseTuningPage` or `BrowseGenrePage`. Each renders `BaseLayout` with the title and description from `meta.ts` and the JSON-LD from `structured-data.ts`; the listings use `ArtistCard`. The pairs differ only in `getStaticPaths` and how they get `locale`.
+- Chrome (headings, labels, link texts, sentences) is the `artists` and `browse` namespaces, read at build time through `src/components/artists/copy.ts`: a missing key or placeholder value fails the build. A text with a count has one template per plural form (`one`, `other`), picked with `Intl.PluralRules`. A sentence with a link (the corrections line) is one template with a placeholder, split around it. No possessives or verb tenses about the artist: some are dead, and "Stone Gossard & Mike McCready" is one entry.
+- Genre names (`seo.genreNames`), app tuning names (`tunings`) and tuning descriptions (`tuningDescriptions.guitar`) come from `src/lib/i18n/names.ts`, so the `<h1>`, the body, the title and the breadcrumb use the same name. The `<h1>` of `/artists/` is `artists.title`; those of the browse pages are `browse.tuningHeading` and `browse.genreHeading`. Only the artist page's `<h1>` comes from `meta.ts` (`artistHeading`).
+- Artist data is English: bios, gear notes, string brand and gauge, the artists' own tuning labels, song titles, band names and source links. It is rendered only through `src/components/artists/artistText.ts`, where a translation would go. "Last updated" is the month of `metadata.generated_date` in `artists_guitar_data.json`.
+- The artist page footer asks for corrections with a `mailto:vtsoftware@vladr.com` link (the address of the privacy and terms pages). An artist's other app tunings are links to the tuner, next to the button for the main one.
 
 ## Links
 

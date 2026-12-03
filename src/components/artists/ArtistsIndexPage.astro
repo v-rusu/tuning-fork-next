@@ -1,0 +1,92 @@
+---
+/**
+ * `/artists/` in every language, rendered by `src/pages/artists/index.astro`
+ * (en) and `src/pages/[locale]/artists/index.astro` (es, de, fr), which only
+ * set `locale`. Chrome: `artists` namespace (`./copy.ts`); genre names:
+ * `src/lib/i18n/names.ts`; artist data: `./artistText.ts`.
+ */
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import { getLocalizedPath, type Locale } from '@/i18n/utils';
+import { getAllArtists, getArtistsByGenre } from '@/lib/data/artists';
+import { genres } from '@/lib/data/genres';
+import { artistsIndexMeta } from '@/lib/seo/meta';
+import { artistsIndexJsonLd } from '@/lib/seo/structured-data';
+import { genreName } from '@/lib/i18n/names';
+import ArtistCard from './ArtistCard.astro';
+import { pageCopy } from './copy';
+
+interface Props {
+  locale: Locale;
+}
+
+const { locale } = Astro.props;
+const { t, count } = pageCopy(locale, 'artists');
+const artists = getAllArtists();
+const sections = genres.map((genre) => ({
+  name: genreName(locale, genre),
+  href: getLocalizedPath(`/browse/genre/${genre.slug}`, locale),
+  artists: getArtistsByGenre(genre.id),
+}));
+
+const { title, description } = artistsIndexMeta(locale, artists);
+// The ItemList lists the artist links in the order the sections show them.
+const jsonLd = artistsIndexJsonLd(
+  Astro.site,
+  locale,
+  sections.flatMap((section) => section.artists),
+);
+---
+<BaseLayout title={title} description={description} locale={locale} jsonLd={jsonLd}>
+  <div class="container mx-auto px-4 py-6 sm:py-10">
+    <!-- Header -->
+    <header class="text-center mb-10">
+      <h1 class="text-3xl sm:text-4xl font-bold text-white mb-3">
+        {t('title')}
+      </h1>
+      <p class="text-text-secondary max-w-xl mx-auto">
+        {t('description')}
+      </p>
+      <p class="text-sm text-primary-500 mt-2">
+        {count('artistsCount', artists.length)}
+      </p>
+    </header>
+
+    <!-- Browse by Genre -->
+    <section class="mb-10">
+      <h2 class="text-xl font-semibold text-white mb-4">{t('browseByGenre')}</h2>
+      <div class="flex flex-wrap gap-3">
+        {sections.map((section) => (
+          <a
+            href={section.href}
+            class="px-4 py-2 bg-tuner-card rounded-lg hover:bg-tuner-faded transition-colors"
+          >
+            <span class="text-white">{section.name}</span>
+            <span class="text-text-secondary ml-2 text-sm">
+              ({section.artists.length})
+            </span>
+          </a>
+        ))}
+      </div>
+    </section>
+
+    <!-- All Artists by Genre -->
+    {sections.map((section) => (
+      <section class="mb-10">
+        <div class="flex items-center justify-between mb-4">
+          <h2 class="text-xl font-semibold text-white">{section.name}</h2>
+          <a
+            href={section.href}
+            class="text-sm text-primary-500 hover:text-primary-400"
+          >
+            {t('genrePage')}
+          </a>
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+          {section.artists.map((artist) => (
+            <ArtistCard locale={locale} artist={artist} />
+          ))}
+        </div>
+      </section>
+    ))}
+  </div>
+</BaseLayout>
