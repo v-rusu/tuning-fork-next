@@ -17,7 +17,7 @@
     "cautionHigh": "Mit dem Alter lässt die Empfindlichkeit für hohe Frequenzen nach, und gemessene Hörschwellen steigen zwischen 16.000 und 20.000 Hz sprunghaft an. Ein sehr hoher Ton kann daher unhörbar sein. Drehen Sie die Lautstärke nicht hoch, um das auszugleichen.",
     "testTonesHeading": "Testtöne",
     "testTonesIntro": "Seiten zu einzelnen Frequenzen, jeweils mit dem, was über sie bekannt ist, und den Quellen dazu.",
-    "related": "Einige Töne haben {notes}, und die Stimmtöne stehen auf der Seite der {fork}.",
+    "related": "Einige Töne haben {notes}, und die {fork} spielt die Stimmtöne ab.",
     "relatedNotes": "eine eigene Seite",
     "relatedFork": "Stimmgabel",
     "sourcesHeading": "Quellen (auf Englisch)"

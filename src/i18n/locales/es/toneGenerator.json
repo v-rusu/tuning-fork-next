@@ -17,7 +17,7 @@
     "cautionHigh": "Con la edad, el oído pierde sensibilidad en los agudos, y los umbrales de audición medidos suben de golpe entre 16.000 y 20.000 Hz, así que un tono muy agudo puede no oírse. No subas el volumen para compensarlo.",
     "testTonesHeading": "Tonos de prueba",
     "testTonesIntro": "Páginas dedicadas a una sola frecuencia, con lo que se sabe de ella y de dónde sale.",
-    "related": "Algunas notas tienen {notes}, y las frecuencias de referencia para afinar están en la página del {fork}.",
+    "related": "Algunas notas tienen {notes}, y el {fork} reproduce las frecuencias de referencia para afinar.",
     "relatedNotes": "página propia",
     "relatedFork": "diapasón",
     "sourcesHeading": "Fuentes (en inglés)"

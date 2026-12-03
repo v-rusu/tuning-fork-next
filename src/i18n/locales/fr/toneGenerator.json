@@ -16,7 +16,7 @@
     "cautionHigh": "Avec l'âge, l'oreille perd de sa sensibilité aux aigus, et les seuils d'audition mesurés montent brusquement entre 16\u202f000 et 20\u202f000 Hz : un son très aigu peut donc être inaudible. N'augmentez pas le volume pour compenser.",
     "testTonesHeading": "Fréquences de test",
     "testTonesIntro": "Des pages consacrées à une seule fréquence, avec ce que l'on en sait et d'où cela vient.",
-    "related": "Certaines notes ont {notes}, et les fréquences de référence pour s'accorder se trouvent sur la page du {fork}.",
+    "related": "Certaines notes ont {notes}, et le {fork} joue les fréquences de référence pour s'accorder.",
     "relatedNotes": "leur propre page",
     "relatedFork": "diapason",
     "sourcesHeading": "Sources (en anglais)"

@@ -17,7 +17,7 @@
     "cautionHigh": "Hearing loses sensitivity to high frequencies with age, and measured thresholds climb abruptly between 16,000 and 20,000 Hz, so a very high tone may be inaudible. Do not turn the volume up to make up for it.",
     "testTonesHeading": "Test tones",
     "testTonesIntro": "Pages for single frequencies, each with what is known about it and where that comes from.",
-    "related": "Some notes have {notes}, and the reference pitches for tuning are on the {fork} page.",
+    "related": "Some notes have {notes}, and the {fork} plays the reference pitches used for tuning.",
     "relatedNotes": "a page of their own",
     "relatedFork": "tuning fork",
     "sourcesHeading": "Sources"

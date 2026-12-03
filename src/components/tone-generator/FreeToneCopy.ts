@@ -14,6 +14,7 @@ import {
   toneSources,
   type TestTone,
   type ToneCaution,
+  type ToneSource,
   type ToneSourceId,
   wavelengthSource,
 } from '@/lib/data/testTones';
@@ -70,7 +71,7 @@ export interface Breadcrumb {
 function citer(locale: Locale, ids: ToneSourceId[]) {
   return {
     sources: ids.map((id): SourceItem => {
-      const source = toneSources[id];
+      const source: ToneSource = toneSources[id];
       return source.lang ? { ...source, languageNote: toneText(locale, `sources.language.${source.lang}`) } : { ...source };
     }),
     refs: (cited: readonly ToneSourceId[]) => cited.map((id) => ids.indexOf(id) + 1),
