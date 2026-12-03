@@ -400,7 +400,7 @@
       "one": "{tuning}: 1 Song",
       "other": "{tuning}: {count} Songs"
     },
-    "tunerLink": "Stimmgerät für {tuning}",
+    "tunerLink": "Stimmgerät: {tuning}",
     "stringSetup": "Saiten und Setup",
     "brandAndGauge": "Marke und Saitenstärke",
     "gearNotes": "Anmerkungen zum Setup",
@@ -481,10 +481,10 @@
     }
   },
   "browse": {
-    "tuningHeading": "Stimmung {tuning}",
+    "tuningHeading": "{tuning}: Gitarrenstimmung",
     "genreHeading": "{genre}-Gitarristen",
-    "openTuner": "Stimmgerät für {tuning} öffnen",
-    "tuningArtists": "Gitarristen mit Songs in der Stimmung {tuning}",
+    "openTuner": "Stimmgerät mit dieser Stimmung öffnen",
+    "tuningArtists": "Gitarristen mit Songs in dieser Stimmung",
     "empty": "Keine Gitarristen eingetragen.",
     "genreDescriptions": {
       "classic_rock": "Rock der 60er- bis 80er-Jahre, oft mit Wurzeln im Blues.",

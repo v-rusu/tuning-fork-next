@@ -400,7 +400,7 @@
       "one": "{tuning}: 1 canción",
       "other": "{tuning}: {count} canciones"
     },
-    "tunerLink": "Afinador en {tuning}",
+    "tunerLink": "Afinador: {tuning}",
     "stringSetup": "Cuerdas y equipo",
     "brandAndGauge": "Marca y calibre",
     "gearNotes": "Notas sobre el equipo",
@@ -481,10 +481,10 @@
     }
   },
   "browse": {
-    "tuningHeading": "Afinación {tuning}",
+    "tuningHeading": "{tuning}: afinación de guitarra",
     "genreHeading": "Guitarristas de {genre}",
-    "openTuner": "Abrir el afinador en {tuning}",
-    "tuningArtists": "Guitarristas con canciones en afinación {tuning}",
+    "openTuner": "Abrir el afinador con esta afinación",
+    "tuningArtists": "Guitarristas con canciones en esta afinación",
     "empty": "No hay guitarristas en la lista.",
     "genreDescriptions": {
       "classic_rock": "Rock de los años 60 a los 80, en buena parte con raíces en el blues.",

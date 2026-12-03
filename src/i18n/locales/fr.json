@@ -400,7 +400,7 @@
       "one": "{tuning} : 1 morceau",
       "other": "{tuning} : {count} morceaux"
     },
-    "tunerLink": "Accordeur en {tuning}",
+    "tunerLink": "Accordeur : {tuning}",
     "stringSetup": "Cordes et matériel",
     "brandAndGauge": "Marque et tirant",
     "gearNotes": "Notes sur le matériel",
@@ -481,10 +481,10 @@
     }
   },
   "browse": {
-    "tuningHeading": "Accordage {tuning}",
+    "tuningHeading": "{tuning} : accordage de guitare",
     "genreHeading": "Guitaristes de {genre}",
-    "openTuner": "Ouvrir l'accordeur réglé sur {tuning}",
-    "tuningArtists": "Guitaristes avec des morceaux en accordage {tuning}",
+    "openTuner": "Ouvrir l'accordeur réglé sur cet accordage",
+    "tuningArtists": "Guitaristes avec des morceaux dans cet accordage",
     "empty": "Aucun guitariste dans la liste.",
     "genreDescriptions": {
       "classic_rock": "Le rock des années 60 aux années 80, souvent ancré dans le blues.",
