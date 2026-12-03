@@ -35,6 +35,9 @@ jobs:
       - name: Install dependencies
         run: npm ci
 
+      - name: Test
+        run: npm test
+
       # IndexNow: the sitemap that is live before this deployment, compared
       # after the deploy with the one built below. A failed download does not
       # fail the build: the files stay missing and scripts/indexnow.mjs reports

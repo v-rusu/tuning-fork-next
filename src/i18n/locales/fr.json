@@ -76,7 +76,7 @@
     },
     "howItWorks": {
       "heading": "Comment ça marche",
-      "text": "Appuyez sur le bouton du micro et autorisez l'accès quand le navigateur le demande. L'accordeur écoute alors la note jouée et affiche la plus proche, avec l'écart en cents ; à moins de 5 cents, la corde est considérée comme juste. Le son est analysé dans votre navigateur et ne quitte pas votre appareil. Il reconnaît les notes d'environ 50 à 1200 Hz, avec le La à 440 Hz pour référence. Le bouton Arrêter coupe le micro. Rien à installer, et c'est gratuit."
+      "text": "Appuyez sur le bouton du micro et autorisez l'accès quand le navigateur le demande. L'accordeur écoute alors la note jouée et affiche la plus proche, avec l'écart en cents ; à moins de 5 cents, la corde est considérée comme juste. Le son est analysé dans votre navigateur et ne quitte pas votre appareil. Il reconnaît les notes d'environ 30 à 1300 Hz, avec le La à 440 Hz pour référence. Le bouton Arrêter coupe le micro. Rien à installer, et c'est gratuit."
     }
   },
   "tuner": {

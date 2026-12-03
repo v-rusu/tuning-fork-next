@@ -1,4 +1,11 @@
 import { useState, useCallback, useRef, useEffect } from 'react';
+import { analysisSize, detectPitch } from '@/lib/tuner/pitch-detector';
+import { frequencyToNote } from '@/lib/tuner/notes';
+import {
+  ANALYSIS_INTERVAL_MS,
+  createPitchTracker,
+  type PitchTracker,
+} from '@/lib/tuner/pitch-tracker';
 
 export interface TunerResult {
   note: string;
@@ -21,30 +28,6 @@ interface UseTunerOptions {
   smoothingTimeConstant?: number;
 }
 
-const NOTE_NAMES = ['C', 'C#', 'D', 'D#', 'E', 'F', 'F#', 'G', 'G#', 'A', 'A#', 'B'];
-
-function frequencyToNote(
-  frequency: number,
-  referenceA4: number = 440
-): { note: string; octave: number; cents: number } {
-  // Calculate semitones from A4
-  const semitonesFromA4 = 12 * Math.log2(frequency / referenceA4);
-  const roundedSemitones = Math.round(semitonesFromA4);
-
-  // Calculate cents (deviation from nearest note)
-  const cents = Math.round((semitonesFromA4 - roundedSemitones) * 100);
-
-  // A4 is the 9th note (index 9) in octave 4
-  const noteIndex = (roundedSemitones + 9 + 120) % 12;
-  const octave = 4 + Math.floor((roundedSemitones + 9) / 12);
-
-  return {
-    note: NOTE_NAMES[noteIndex],
-    octave,
-    cents,
-  };
-}
-
 export function useTuner(options: UseTunerOptions = {}) {
   const {
     minDecibels = -100,
@@ -65,94 +48,43 @@ export function useTuner(options: UseTunerOptions = {}) {
   const animationFrameRef = useRef<number | null>(null);
   const referenceA4Ref = useRef<number>(440);
 
-  const detectPitch = useCallback(() => {
-    if (!analyserRef.current) return;
+  const trackerRef = useRef<PitchTracker | null>(null);
+  const bufferRef = useRef<Float32Array<ArrayBuffer> | null>(null);
+  const lastAnalysisRef = useRef<number>(-Infinity);
 
+  // Runs on every animation frame and analyses every ANALYSIS_INTERVAL_MS
+  // (the slack keeps it at every third frame on a 60 Hz display). The
+  // detection itself lives in src/lib/tuner/pitch-detector.ts.
+  const analyse = useCallback((now: number) => {
     const analyser = analyserRef.current;
-    const bufferLength = analyser.fftSize;
-    const buffer = new Float32Array(bufferLength);
+    const tracker = trackerRef.current;
+    const buffer = bufferRef.current;
+    if (!analyser || !tracker || !buffer) return;
+    animationFrameRef.current = requestAnimationFrame(analyse);
+
+    if (now - lastAnalysisRef.current < ANALYSIS_INTERVAL_MS - 4) return;
+    lastAnalysisRef.current = now;
+
     analyser.getFloatTimeDomainData(buffer);
-
-    // Autocorrelation pitch detection
     const sampleRate = audioContextRef.current?.sampleRate || 44100;
-    const minPeriod = Math.floor(sampleRate / 1200); // Max freq ~1200 Hz
-    const maxPeriod = Math.floor(sampleRate / 50); // Min freq ~50 Hz
+    const detection = detectPitch(buffer, sampleRate);
+    const shown = tracker.update(detection, now);
 
-    let bestCorrelation = 0;
-    let bestPeriod = 0;
-
-    // Check if there's enough signal
-    let rms = 0;
-    for (let i = 0; i < bufferLength; i++) {
-      rms += buffer[i] * buffer[i];
-    }
-    rms = Math.sqrt(rms / bufferLength);
-
-    if (rms < 0.001) {
-      // No significant signal
-      setState((prev) => ({ ...prev, currentPitch: null }));
-      animationFrameRef.current = requestAnimationFrame(detectPitch);
-      return;
-    }
-
-    // Normalized autocorrelation for better pitch detection
-    // First, find the first zero crossing to avoid detecting the DC component
-    let firstZeroCrossing = 0;
-    for (let i = 1; i < bufferLength; i++) {
-      if (buffer[i - 1] < 0 && buffer[i] >= 0) {
-        firstZeroCrossing = i;
-        break;
-      }
-    }
-
-    // Autocorrelation with normalization
-    for (let period = Math.max(minPeriod, firstZeroCrossing); period <= maxPeriod; period++) {
-      let correlation = 0;
-      let norm1 = 0;
-      let norm2 = 0;
-
-      for (let i = 0; i < bufferLength - period; i++) {
-        correlation += buffer[i] * buffer[i + period];
-        norm1 += buffer[i] * buffer[i];
-        norm2 += buffer[i + period] * buffer[i + period];
-      }
-
-      // Normalize the correlation
-      const normFactor = Math.sqrt(norm1 * norm2);
-      if (normFactor > 0) {
-        correlation /= normFactor;
-      }
-
-      if (correlation > bestCorrelation) {
-        bestCorrelation = correlation;
-        bestPeriod = period;
-      }
-    }
-
-    if (bestCorrelation > 0.5 && bestPeriod > 0) {
-      const frequency = sampleRate / bestPeriod;
-
-      // Filter out unrealistic frequencies
-      if (frequency >= 50 && frequency <= 1200) {
-        const { note, octave, cents } = frequencyToNote(
-          frequency,
-          referenceA4Ref.current
-        );
-
-        setState((prev) => ({
-          ...prev,
-          currentPitch: {
-            note,
-            octave,
-            frequency,
-            cents,
-            timestamp: Date.now(),
-          },
-        }));
-      }
-    }
-
-    animationFrameRef.current = requestAnimationFrame(detectPitch);
+    setState((prev) => {
+      if (!shown) return prev.currentPitch === null ? prev : { ...prev, currentPitch: null };
+      if (prev.currentPitch && prev.currentPitch.frequency === shown.frequency) return prev;
+      const { note, octave, cents } = frequencyToNote(shown.frequency, referenceA4Ref.current);
+      return {
+        ...prev,
+        currentPitch: {
+          note,
+          octave,
+          frequency: shown.frequency,
+          cents,
+          timestamp: Date.now(),
+        },
+      };
+    });
   }, []);
 
   const startListening = useCallback(async () => {
@@ -189,13 +121,17 @@ export function useTuner(options: UseTunerOptions = {}) {
         await audioContext.resume();
       }
 
-      // Create analyser
+      // Create analyser: it keeps the most recent fftSize samples, enough for
+      // the detector's window (8192 at 44.1 and 48 kHz).
       const analyser = audioContext.createAnalyser();
-      analyser.fftSize = 4096;
+      analyser.fftSize = analysisSize(audioContext.sampleRate);
       analyser.minDecibels = minDecibels;
       analyser.maxDecibels = maxDecibels;
       analyser.smoothingTimeConstant = smoothingTimeConstant;
       analyserRef.current = analyser;
+      bufferRef.current = new Float32Array(analyser.fftSize);
+      trackerRef.current = createPitchTracker();
+      lastAnalysisRef.current = -Infinity;
 
       // Connect microphone to analyser
       const source = audioContext.createMediaStreamSource(stream);
@@ -208,7 +144,7 @@ export function useTuner(options: UseTunerOptions = {}) {
       }));
 
       // Start pitch detection
-      detectPitch();
+      animationFrameRef.current = requestAnimationFrame(analyse);
     } catch (error) {
       console.error('Microphone error:', error);
 
@@ -235,7 +171,7 @@ export function useTuner(options: UseTunerOptions = {}) {
         hasPermission: false,
       }));
     }
-  }, [minDecibels, maxDecibels, smoothingTimeConstant, detectPitch]);
+  }, [minDecibels, maxDecibels, smoothingTimeConstant, analyse]);
 
   const stopListening = useCallback(() => {
     // Cancel animation frame
@@ -257,6 +193,8 @@ export function useTuner(options: UseTunerOptions = {}) {
     }
 
     analyserRef.current = null;
+    bufferRef.current = null;
+    trackerRef.current = null;
 
     setState((prev) => ({
       ...prev,
