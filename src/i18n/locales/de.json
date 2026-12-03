@@ -206,9 +206,9 @@
   "seo": {
     "homeTitle": "Kostenloses Online-Stimmgerät | Gitarre, Bass, Ukulele & Mehr",
     "homeDescription": "Kostenloses Online-Stimmgerät für Gitarre, Bass, Ukulele, Violine und mehr. Nutzen Sie Ihr Mikrofon für sofortige Tonerkennung. Mobilfreundlich.",
-    "toolsDescription": "Kostenlose Online-Tools für Musiker: chromatisches Stimmgerät mit Mikrofon, Stimmgabel mit A440 und weiteren Tönen sowie Akkorde für Gitarre und Ukulele.",
+    "toolsDescription": "Stimmgerät, Stimmgabel und Griffbilder im Browser, kostenlos. Das Stimmgerät hört über das Mikrofon, die Stimmgabel spielt A440 und weitere Referenztöne.",
     "tuningForkHubTitle": "Stimmgabel online – kostenloser Referenzton A 440 Hz",
-    "tuningForkHubDescription": "Kostenlose Stimmgabel online: spielt standardmäßig den Kammerton {default}, dazu {others}. Funktioniert auf Smartphone und Computer.",
+    "tuningForkHubDescription": "Kostenlose Stimmgabel online. Sie spielt den Kammerton {default}, auf Wunsch auch {others}, und läuft auf Smartphone und Computer.",
     "pitchShort": "A{frequency}",
     "pitchLabels": {
       "a440": "A440 (Kammerton)",
@@ -229,25 +229,25 @@
       "Stimmgabel {frequency} Hz online – {label}"
     ],
     "tuningForkDescription": [
-      "{info} Den {frequency}-Hz-Ton kostenlos online abspielen.",
-      "{info} Kostenlos online abspielen."
+      "{info} Der Ton läuft kostenlos online, bis Sie ihn stoppen.",
+      "{info} Kostenlos online anhören."
     ],
     "tunerHubTitle": "Chromatisches Stimmgerät online – kostenlos, mit Mikrofon",
-    "tunerHubDescription": "Kostenloses chromatisches Stimmgerät online für Gitarre, Bass, Ukulele, Geige und jedes andere Instrument. Nutzt Ihr Mikrofon, ohne Installation.",
+    "tunerHubDescription": "Ton anspielen und ablesen, wie viele Cent er zu hoch oder zu tief ist. Geht mit jedem Instrument über das Mikrofon, kostenlos und ohne Installation.",
     "tunerTitle": "{instrument} stimmen – kostenloses Online-Stimmgerät mit Mikrofon",
     "tunerDescription": {
-      "one": "Kostenloses Online-Stimmgerät für {instrument}, das über Ihr Mikrofon hört. Stimmung: {tuning} ({notes}).",
-      "other": "Kostenloses Online-Stimmgerät für {instrument}, das über Ihr Mikrofon hört. Voreingestellt: {tuning} ({notes}); {count} Stimmungen verfügbar."
+      "one": "Kostenloses Stimmgerät für {instrument}, das über das Mikrofon hört. Stimmung: {tuning} ({notes}).",
+      "other": "Kostenloses Stimmgerät für {instrument}, das über das Mikrofon hört. Voreingestellt ist {tuning} ({notes}), insgesamt gibt es {count} Stimmungen."
     },
     "tuningTunerTitle": [
       "Stimmgerät für {instrument}: {tuning} ({notes}) – kostenlos online",
       "Stimmgerät für {instrument}: {tuning} ({notes})",
       "Stimmgerät für {instrument}: {tuning}"
     ],
-    "tuningTunerDescription": "{instrument} kostenlos online stimmen, mit Mikrofon und ohne Installation. {tuning}, Saite für Saite: {notes}.",
-    "chordsHubDescription": "Kostenlose Griffbilder für Gitarre und Ukulele mit Fingersatz. Dur-, Moll- und Septakkorde, jeweils mit den Tönen des Akkords.",
+    "tuningTunerDescription": "{instrument} auf {tuning} stimmen ({notes}), mit dem Mikrofon von Handy oder Computer. Kostenlos und ohne Installation.",
+    "chordsHubDescription": "Kostenlose Griffbilder für Gitarre und Ukulele, mit Fingersatz für jede Saite und den Tönen jedes Akkords.",
     "chordsTitle": "Akkorde für {instrument} – kostenlose Griffbilder",
-    "chordsDescription": "{count} kostenlose Griffbilder für {instrument} mit Fingersatz: {families}. Zu jedem Akkord sind die Töne angegeben.",
+    "chordsDescription": "{count} Griffbilder für {instrument} mit Fingersatz: {families}. Jeder Akkord hat eine eigene Seite mit seinen Tönen und dem Griff Saite für Saite.",
     "chordFamilies": {
       "major+minor+seventh": "Dur-, Moll- und Septakkorde",
       "major+minor": "Dur- und Mollakkorde"
@@ -285,7 +285,7 @@
       "B": "H"
     },
     "artistsTitle": "Gitarristen: Stimmungen, Saitenstärken und Setups",
-    "artistsDescription": "Stimmungen, Saitenstärken und Gitarren-Setups von {count} Gitarristen. Jede Seite zeigt die Hauptstimmung, die Saiten und die Songs nach Stimmung.",
+    "artistsDescription": "Stimmungen und Saitenstärken von {count} Gitarristen. Auf jeder Seite stehen die Songs nach Stimmung sortiert.",
     "artistTitle": {
       "band": [
         "{name}: Stimmung, Saitenstärke & Gitarren-Setup ({band})",
@@ -299,28 +299,28 @@
     },
     "artistDescription": {
       "preset": [
-        "Hauptstimmung von {name}: {tuning}. Saiten: {gauge}. Songs nach Stimmung, dazu ein passend eingestelltes Stimmgerät.",
-        "Hauptstimmung von {name}: {tuning}. Saiten: {gauge}. Songs nach Stimmung und Stimmgerät."
+        "Hauptstimmung von {name}: {tuning}. Saiten: {gauge}. Dazu die Songs nach Stimmung und ein fertig eingestelltes Stimmgerät.",
+        "Hauptstimmung von {name}: {tuning}. Saiten: {gauge}. Songs nach Stimmung, Stimmgerät inklusive."
       ],
       "noPreset": [
-        "Hauptstimmung von {name}: {tuning}. Saiten: {gauge}. Songs nach Stimmung sortiert."
+        "Hauptstimmung von {name}: {tuning}. Saiten: {gauge}. Dazu die Songs nach Stimmung."
       ]
     },
     "artistHeading": "{name}: Stimmung, Saiten & Gitarren-Setup",
     "browseTuningTitle": "Songs und Gitarristen in der Stimmung {tuning}",
     "browseTuningDescription": {
-      "one": "Gitarrist in der Stimmung {tuning}: {artists}. Saitenstärke und Setup im Überblick, dazu das Stimmgerät für {tuning}.",
-      "all": "{count} Gitarristen in der Stimmung {tuning}: {artists}. Saitenstärken und Setups im Vergleich, dazu das passende Stimmgerät.",
-      "some": "{count} Gitarristen in der Stimmung {tuning}, darunter {artists}. Saiten und Setups im Vergleich, dazu das Stimmgerät."
+      "one": "Die Stimmung {tuning} bei {artists}, mit Saitenstärke und Link zum Stimmgerät.",
+      "all": "Die Stimmung {tuning} bei {count} Gitarristen: {artists}. Mit Saitenstärken und Link zum Stimmgerät.",
+      "some": "Die Stimmung {tuning} bei {count} Gitarristen, darunter {artists}. Mit Saitenstärken und Link zum Stimmgerät."
     },
     "browseGenreTitle": [
       "{genre}-Gitarristen: Stimmungen, Saiten und Setups",
       "{genre}-Gitarristen: Stimmungen und Saiten"
     ],
     "browseGenreDescription": {
-      "one": "Ein {genre}-Gitarrist: {artists}, mit Hauptstimmung, Saitenstärke und Gitarren-Setup.",
-      "all": "{count} {genre}-Gitarristen: {artists}, jeweils mit Hauptstimmung, Saitenstärke und Gitarren-Setup.",
-      "some": "{count} {genre}-Gitarristen, darunter {artists}, jeweils mit Hauptstimmung, Saitenstärke und Gitarren-Setup."
+      "one": "Ein {genre}-Gitarrist: {artists}, mit Hauptstimmung und Saitenstärke.",
+      "all": "{count} {genre}-Gitarristen: {artists}. Zu jedem die Hauptstimmung und die Saitenstärke.",
+      "some": "{count} {genre}-Gitarristen, darunter {artists}. Zu jedem die Hauptstimmung und die Saitenstärke."
     },
     "genreNames": {
       "classic_rock": "Classic-Rock",

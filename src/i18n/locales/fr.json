@@ -206,9 +206,9 @@
   "seo": {
     "homeTitle": "Accordeur d'Instruments Gratuit | Guitare, Basse, Ukulélé et Plus",
     "homeDescription": "Accordeur en ligne gratuit pour guitare, basse, ukulélé, violon et plus. Utilisez votre microphone pour la détection instantanée. Compatible mobile.",
-    "toolsDescription": "Outils en ligne gratuits pour musiciens : accordeur chromatique avec micro, diapason La 440 et autres fréquences, accords pour guitare et ukulélé.",
+    "toolsDescription": "Accordeur, diapason et diagrammes d'accords, gratuits dans le navigateur. L'accordeur écoute par le micro, le diapason donne le La 440 et d'autres diapasons.",
     "tuningForkHubTitle": "Diapason en ligne gratuit – son de référence La 440 Hz",
-    "tuningForkHubDescription": "Diapason en ligne gratuit : {default} par défaut, et aussi {others}. Fonctionne sur mobile comme sur ordinateur.",
+    "tuningForkHubDescription": "Un diapason en ligne gratuit. Il donne le {default} par défaut et propose aussi {others}. Fonctionne sur mobile comme sur ordinateur.",
     "pitchShort": "La {frequency}",
     "pitchLabels": {
       "a440": "La 440",
@@ -229,25 +229,25 @@
       "Diapason {frequency} Hz en ligne – {label}"
     ],
     "tuningForkDescription": [
-      "{info} Écoutez le son à {frequency} Hz en ligne, gratuitement.",
+      "{info} Le son est gratuit, en ligne, et tient jusqu'à ce que vous l'arrêtiez.",
       "{info} Écoute gratuite en ligne."
     ],
     "tunerHubTitle": "Accordeur chromatique en ligne – gratuit, avec micro",
-    "tunerHubDescription": "Accordeur chromatique en ligne gratuit pour guitare, basse, ukulélé, violon ou tout autre instrument. Il utilise votre micro, sans rien installer.",
+    "tunerHubDescription": "Jouez une note : l'accordeur indique de combien de cents vous êtes trop haut ou trop bas. Pour tout instrument, via le micro, gratuit et sans installation.",
     "tunerTitle": "Accordeur {instrumentLower} en ligne gratuit avec micro",
     "tunerDescription": {
-      "one": "Accordeur {instrumentLower} en ligne et gratuit, qui écoute via votre micro. Accordage : {tuning} ({notes}).",
-      "other": "Accordeur {instrumentLower} en ligne et gratuit, qui écoute via votre micro. Par défaut : {tuning} ({notes}) ; {count} accordages au choix."
+      "one": "Accordeur {instrumentLower} gratuit qui vous écoute par le micro. Accordage {tuning} : {notes}.",
+      "other": "Accordeur {instrumentLower} gratuit qui vous écoute par le micro. Il démarre en {tuning} ({notes}) et propose {count} accordages."
     },
     "tuningTunerTitle": [
       "Accordeur {instrumentLower} : {tuning} ({notes}) – gratuit en ligne",
       "Accordeur {instrumentLower} : {tuning} ({notes})",
       "Accordeur {instrumentLower} : {tuning}"
     ],
-    "tuningTunerDescription": "Accordez votre {instrumentLower} gratuitement avec le micro, sans rien installer. {tuning}, corde par corde : {notes}.",
-    "chordsHubDescription": "Diagrammes d'accords gratuits pour guitare et ukulélé, avec le doigté. Accords majeurs, mineurs et de septième, avec les notes de chacun.",
+    "tuningTunerDescription": "Passez votre {instrumentLower} en {tuning} ({notes}) avec le micro du téléphone ou de l'ordinateur. Gratuit, rien à installer.",
+    "chordsHubDescription": "Diagrammes d'accords gratuits pour guitare et ukulélé : la case et le doigt sur chaque corde, avec les notes de chaque accord.",
     "chordsTitle": "Accords pour {instrumentLower} – diagrammes gratuits",
-    "chordsDescription": "{count} diagrammes d'accords gratuits pour {instrumentLower}, avec le doigté : {families}. Chaque accord indique ses notes.",
+    "chordsDescription": "{count} diagrammes d'accords pour {instrumentLower}, avec le doigté : {families}. Chaque accord a sa page, notes comprises.",
     "chordFamilies": {
       "major+minor+seventh": "accords majeurs, mineurs et de septième",
       "major+minor": "accords majeurs et mineurs"
@@ -285,7 +285,7 @@
       "B": "Si"
     },
     "artistsTitle": "Guitaristes : accordages, tirants de cordes et setups",
-    "artistsDescription": "Accordages, tirants de cordes et setups de {count} guitaristes. Chaque fiche donne l'accordage principal, les cordes et les morceaux par accordage.",
+    "artistsDescription": "Accordages et tirants de cordes de {count} guitaristes, avec pour chacun une fiche et ses morceaux classés par accordage.",
     "artistTitle": {
       "band": [
         "{name} : accordage, tirant de cordes et setup ({band})",
@@ -299,28 +299,28 @@
     },
     "artistDescription": {
       "preset": [
-        "{name} – accordage principal : {tuning}. Cordes : {gauge}. Morceaux classés par accordage et accordeur préréglé.",
-        "{name} – accordage : {tuning}. Cordes : {gauge}. Morceaux par accordage et accordeur."
+        "Chez {name}, accordage principal : {tuning}. Cordes : {gauge}. Les morceaux classés par accordage et un accordeur déjà réglé.",
+        "Chez {name}, accordage principal : {tuning}. Cordes : {gauge}. Morceaux par accordage et accordeur réglé."
       ],
       "noPreset": [
-        "{name} – accordage principal : {tuning}. Cordes : {gauge}. Morceaux classés par accordage."
+        "Chez {name}, accordage principal : {tuning}. Cordes : {gauge}. Les morceaux classés par accordage."
       ]
     },
     "artistHeading": "{name} : accordage, cordes et setup guitare",
     "browseTuningTitle": "Morceaux et guitaristes en accordage {tuning}",
     "browseTuningDescription": {
-      "one": "Guitariste en accordage {tuning} : {artists}. Tirant de cordes et setup en détail, avec l'accordeur {tuning}.",
-      "all": "{count} guitaristes en accordage {tuning} : {artists}. Comparez leurs cordes et leurs setups, puis ouvrez l'accordeur.",
-      "some": "{count} guitaristes en accordage {tuning}, dont {artists}. Comparez leurs cordes et leurs setups, puis ouvrez l'accordeur."
+      "one": "L'accordage {tuning} chez {artists}, avec son tirant de cordes et un lien vers l'accordeur.",
+      "all": "L'accordage {tuning} chez {count} guitaristes : {artists}. Avec leurs tirants de cordes et un lien vers l'accordeur.",
+      "some": "L'accordage {tuning} chez {count} guitaristes, dont {artists}. Avec leurs tirants de cordes et un lien vers l'accordeur."
     },
     "browseGenreTitle": [
       "Guitaristes de {genre} : accordages, cordes et setups",
       "Guitaristes de {genre} : accordages et cordes"
     ],
     "browseGenreDescription": {
-      "one": "Un guitariste de {genre} : {artists}, avec son accordage principal, son tirant de cordes et son setup.",
-      "all": "{count} guitaristes de {genre} : {artists}, avec leurs accordages, tirants de cordes et setups.",
-      "some": "{count} guitaristes de {genre}, dont {artists}, avec leurs accordages, tirants de cordes et setups."
+      "one": "Un guitariste de {genre}, {artists}, avec son accordage principal et son tirant de cordes.",
+      "all": "{count} guitaristes de {genre} : {artists}. Pour chacun, l'accordage principal et le tirant de cordes.",
+      "some": "{count} guitaristes de {genre}, dont {artists}. Pour chacun, l'accordage principal et le tirant de cordes."
     },
     "genreNames": {
       "classic_rock": "rock classique",

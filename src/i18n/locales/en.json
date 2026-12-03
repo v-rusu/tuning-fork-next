@@ -206,9 +206,9 @@
   "seo": {
     "homeTitle": "Free Online Instrument Tuner | Guitar, Bass, Ukulele & More",
     "homeDescription": "Free online tuner for guitar, bass, ukulele, violin, and more. Use your microphone for instant pitch detection or play reference tones. Mobile-friendly.",
-    "toolsDescription": "Free online tools for musicians: a chromatic tuner that uses your microphone, a tuning fork with A440 and other pitches, and guitar and ukulele chords.",
+    "toolsDescription": "A tuner, a tuning fork and chord charts, free in the browser. The tuner listens through your microphone; the fork plays A440 and a few other reference pitches.",
     "tuningForkHubTitle": "Online Tuning Fork – Free A440 Reference Tone",
-    "tuningForkHubDescription": "Free online tuning fork that plays an {default} reference tone by default, plus {others}. Works on your phone and computer.",
+    "tuningForkHubDescription": "A free online tuning fork. It plays {default} by default and also offers {others}. Works the same on a phone or a computer.",
     "pitchShort": "A{frequency}",
     "pitchLabels": {
       "a440": "A440",
@@ -219,25 +219,25 @@
     },
     "tuningForkTitle": "{frequency} Hz Tuning Fork Online – Play {label} Reference Tone",
     "tuningForkDescription": [
-      "{info} Play the {frequency} Hz reference tone online for free.",
-      "{info} Play the {frequency} Hz tone online, free."
+      "{info} Play it online, free; the tone holds until you stop it.",
+      "{info} Free to play online."
     ],
     "tunerHubTitle": "Online Chromatic Tuner – Free, with Microphone",
-    "tunerHubDescription": "Free online chromatic tuner for guitar, bass, ukulele, violin or any other instrument. It uses your microphone, with nothing to install.",
+    "tunerHubDescription": "Play a note and it shows the pitch and how many cents sharp or flat you are. Any instrument, through your microphone. Free, nothing to install.",
     "tunerTitle": "Free Online {instrument} Tuner with Microphone",
     "tunerDescription": {
-      "one": "Free online {instrumentLower} tuner that listens through your microphone. Tuning: {tuning} ({notes}).",
-      "other": "Free online {instrumentLower} tuner that listens through your microphone. Default tuning: {tuning} ({notes}); {count} tunings available."
+      "one": "A {instrumentLower} tuner that listens through your microphone, free. Tuning: {tuning} ({notes}).",
+      "other": "A {instrumentLower} tuner that listens through your microphone, free. It opens in {tuning} ({notes}) and has {count} tunings in all."
     },
     "tuningTunerTitle": [
       "{tuning} {instrument} Tuner – Free Online ({notes})",
       "{tuning} {instrument} Tuner ({notes})",
       "{tuning} {instrument} Tuner – Free Online"
     ],
-    "tuningTunerDescription": "Tune your {instrumentLower} for free with your microphone, nothing to install. {tuning}, string by string: {notes}.",
-    "chordsHubDescription": "Free guitar and ukulele chord diagrams with finger positions. Major, minor and 7th chords, each with the notes it contains.",
+    "tuningTunerDescription": "Get your {instrumentLower} into {tuning} ({notes}) using your microphone. Free, and nothing to install.",
+    "chordsHubDescription": "Free chord charts for guitar and ukulele. Each one shows where your fingers go and which notes the chord contains.",
     "chordsTitle": "{instrument} Chords – Free Chord Diagrams",
-    "chordsDescription": "{count} free {instrumentLower} chord diagrams with finger positions for {families}. Each chord page lists the notes of the chord.",
+    "chordsDescription": "{count} {instrumentLower} chord charts covering {families}, all with fingering. Open any chord for its notes and a string-by-string breakdown.",
     "chordFamilies": {
       "major+minor+seventh": "major, minor and 7th chords",
       "major+minor": "major and minor chords"
@@ -250,10 +250,10 @@
       "min7": "{root}m7"
     },
     "chordTitle": "{chord} {instrument} Chord – Diagram and Finger Position",
-    "chordDescription": "How to play {chord} on {instrumentLower}: chord diagram with the fret and finger for each string. Notes: {notes}.",
-    "chordDescriptionNoNotes": "How to play {chord} on {instrumentLower}: a free chord diagram with the fret and finger for each string.",
+    "chordDescription": "How to play {chord} on {instrumentLower}: fret and finger for each string on one chart. Notes: {notes}.",
+    "chordDescriptionNoNotes": "How to play {chord} on {instrumentLower}: fret and finger for each string on one free chart.",
     "artistsTitle": "Guitarists' Tunings, String Gauges and Setups",
-    "artistsDescription": "Look up the tunings, string gauges and guitar setups of {count} guitarists. Each page lists the main tuning, the strings and songs grouped by tuning.",
+    "artistsDescription": "Tunings and string gauges of {count} guitarists. Each one has a page with their songs sorted by tuning.",
     "artistTitle": {
       "band": [
         "{name} Tuning, String Gauge & Guitar Setup ({band})",
@@ -268,25 +268,25 @@
     },
     "artistDescription": {
       "preset": [
-        "{name}'s main tuning: {tuning}. Strings: {gauge}. Songs listed by tuning, with a tuner preset to match.",
-        "{name}'s main tuning: {tuning}. Strings: {gauge}. Songs by tuning and a tuner preset."
+        "{name}'s main tuning: {tuning}. Strings: {gauge}. Songs sorted by tuning, and a tuner set up to match.",
+        "{name}'s main tuning: {tuning}. Strings: {gauge}. Songs by tuning, plus a matching tuner."
       ],
       "noPreset": [
-        "{name}'s main tuning: {tuning}. Strings: {gauge}. Songs listed by tuning."
+        "{name}'s main tuning: {tuning}. Strings: {gauge}. Songs sorted by tuning."
       ]
     },
     "artistHeading": "{name} Tuning, Strings & Guitar Setup",
     "browseTuningTitle": "Songs and Guitarists in {tuning} Tuning",
     "browseTuningDescription": {
-      "one": "Guitarist in {tuning} tuning: {artists}. See the string gauge and setup, then open the {tuning} tuner.",
-      "all": "{count} guitarists in {tuning} tuning: {artists}. Compare their string gauges and setups, then open the tuner.",
-      "some": "{count} guitarists in {tuning} tuning, including {artists}. Compare their string gauges and setups, then open the tuner."
+      "one": "{tuning} tuning as used by {artists}, with the string gauge and a link to the {tuning} tuner.",
+      "all": "{tuning} tuning as used by {count} guitarists: {artists}. See their string gauges or open the tuner.",
+      "some": "{tuning} tuning as used by {count} guitarists, including {artists}. See their string gauges or open the tuner."
     },
     "browseGenreTitle": "{genre} Guitarists: Tunings, Strings and Setups",
     "browseGenreDescription": {
-      "one": "One {genreLower} guitarist: {artists}, with the main tuning, string gauge and guitar setup.",
-      "all": "{count} {genreLower} guitarists: {artists}, with their main tunings, string gauges and guitar setups.",
-      "some": "{count} {genreLower} guitarists, including {artists}, with their main tunings, string gauges and guitar setups."
+      "one": "One {genreLower} guitarist, {artists}, with the main tuning and string gauge.",
+      "all": "{count} {genreLower} guitarists: {artists}. Each card shows the main tuning and string gauge.",
+      "some": "{count} {genreLower} guitarists, among them {artists}. Each card shows the main tuning and string gauge."
     }
   },
   "footer": {
