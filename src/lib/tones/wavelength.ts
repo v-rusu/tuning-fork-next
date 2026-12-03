@@ -1,9 +1,10 @@
 // Wavelength of a tone in air. Pure functions: no browser API.
 
 /**
- * Speed of sound in air at 20 °C, in metres per second. Wikipedia, "Speed of
- * sound": "At 20 °C (68 °F), the speed of sound in air is about 343 m/s".
- * The test-tone pages list that article among their sources.
+ * Speed of sound in air at 20 °C, in metres per second. HyperPhysics (Georgia
+ * State University), "Sound Speed in Gases": "For the specific example of dry
+ * air at 20°C, the speed of sound in air is 343 m/s". The test-tone pages list
+ * that page among their sources.
  */
 export const SPEED_OF_SOUND_20C = 343;
 

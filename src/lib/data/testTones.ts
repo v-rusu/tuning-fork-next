@@ -5,32 +5,95 @@
 // Numbers that follow from the frequency (nearest note, cents, wavelength,
 // period) are computed by src/lib/tones/, never written in the strings.
 
-/** A document a statement on the pages comes from. `title` is its own title, in its own language. */
+/**
+ * A document a statement on the pages comes from: the primary source itself
+ * (standard, regulation, journal article, university or broadcaster page),
+ * not an encyclopedia that repeats it. `title` is its own title, in its own
+ * language; `lang` is that language when it is not English.
+ */
 export interface ToneSource {
   url: string;
   title: string;
   publisher: string;
+  lang?: string;
 }
 
 export const toneSources = {
-  speedOfSound: { url: 'https://en.wikipedia.org/wiki/Speed_of_sound', title: 'Speed of sound', publisher: 'Wikipedia' },
-  cent: { url: 'https://en.wikipedia.org/wiki/Cent_(music)', title: 'Cent (music)', publisher: 'Wikipedia' },
-  hearingRange: { url: 'https://en.wikipedia.org/wiki/Hearing_range', title: 'Hearing range', publisher: 'Wikipedia' },
-  infrasound: { url: 'https://en.wikipedia.org/wiki/Infrasound', title: 'Infrasound', publisher: 'Wikipedia' },
-  missingFundamental: {
-    url: 'https://en.wikipedia.org/wiki/Missing_fundamental',
-    title: 'Missing fundamental',
-    publisher: 'Wikipedia',
+  unswNotes: {
+    url: 'https://newt.phys.unsw.edu.au/jw/notes.html',
+    title: 'Note names, MIDI numbers and frequencies',
+    publisher: 'Joe Wolfe, UNSW Sydney',
   },
-  sineWave: { url: 'https://en.wikipedia.org/wiki/Sine_wave', title: 'Sine wave', publisher: 'Wikipedia' },
-  sawtoothWave: { url: 'https://en.wikipedia.org/wiki/Sawtooth_wave', title: 'Sawtooth wave', publisher: 'Wikipedia' },
-  utilityFrequency: {
-    url: 'https://en.wikipedia.org/wiki/Utility_frequency',
-    title: 'Utility frequency',
-    publisher: 'Wikipedia',
+  unswDecibel: {
+    url: 'https://www.animations.physics.unsw.edu.au/jw/dB.htm',
+    title: 'dB: What is a decibel?',
+    publisher: 'Joe Wolfe, UNSW Sydney',
   },
-  mainsHum: { url: 'https://en.wikipedia.org/wiki/Mains_hum', title: 'Mains hum', publisher: 'Wikipedia' },
-  minorThird: { url: 'https://en.wikipedia.org/wiki/Minor_third', title: 'Minor third', publisher: 'Wikipedia' },
+  hyperphysicsHearing: {
+    url: 'https://hyperphysics.gsu.edu/hbase/Sound/earsens.html',
+    title: 'Sensitivity of Human Ear',
+    publisher: 'HyperPhysics, Georgia State University',
+  },
+  hyperphysicsSoundSpeed: {
+    url: 'https://hyperphysics.gsu.edu/hbase/Sound/souspe3.html',
+    title: 'Sound Speed in Gases',
+    publisher: 'HyperPhysics, Georgia State University',
+  },
+  hyperphysicsMagnetostriction: {
+    url: 'https://hyperphysics.gsu.edu/hbase/Solids/magstrict.html',
+    title: 'Magnetostriction',
+    publisher: 'HyperPhysics, Georgia State University',
+  },
+  hyperphysicsScales: {
+    url: 'https://hyperphysics.gsu.edu/hbase/Music/mussca.html',
+    title: 'Musical Scales and Intervals',
+    publisher: 'HyperPhysics, Georgia State University',
+  },
+  libretextsMissingFundamental: {
+    url: 'https://phys.libretexts.org/Bookshelves/Waves_and_Acoustics/Sound_-_An_Interactive_eBook_(Forinash_and_Christian)/09%3A_The_Ear_and_Perception/9.01%3A_The_Ear_and_Perception/9.1.06%3A_Missing_Fundamental_Simulation',
+    title: 'Missing Fundamental Simulation (Sound: An Interactive eBook)',
+    publisher: 'Kyle Forinash and Wolfgang Christian, Physics LibreTexts',
+  },
+  mtsuTones: {
+    url: 'https://www.mtsu.edu/faculty/wroberts/teaching/purecomp.php',
+    title: 'Pure and Complex Tones',
+    publisher: 'William Robertson, Middle Tennessee State University',
+  },
+  mollerPedersen2004: {
+    url: 'https://pubmed.ncbi.nlm.nih.gov/15273023/',
+    title: 'Hearing at low and infrasonic frequencies (Noise & Health, 2004)',
+    publisher: 'H. Møller and C. S. Pedersen',
+  },
+  entsoePolicy1: {
+    url: 'https://www.entsoe.eu/fileadmin/user_upload/_library/publications/entsoe/Operation_Handbook/Policy_1_final.pdf',
+    title: 'UCTE Operation Handbook, Policy 1: Load-Frequency Control and Performance',
+    publisher: 'ENTSO-E',
+  },
+  bbcMainsHum: {
+    url: 'https://www.bbc.co.uk/news/science-environment-20629671',
+    title: 'The hum that helps to fight crime',
+    publisher: 'BBC News',
+  },
+  ieeeJapanGrid: {
+    url: 'https://spectrum.ieee.org/why-japans-fragmented-grid-cant-cope',
+    title: "Why Japan's Fragmented Grid Can't Cope",
+    publisher: 'IEEE Spectrum',
+  },
+  naesbTimeError: {
+    url: 'https://www.naesb.org/pdf2/weq_bklet_011505_tec_mc.pdf',
+    title: 'Manual Time Error Correction',
+    publisher: 'North American Energy Standards Board',
+  },
+  sfuHum: {
+    url: 'https://www.sfu.ca/~gotfrit/ZAP_Sept.3_99/h/hum_interference.html',
+    title: 'Hum & Interference',
+    publisher: 'Simon Fraser University',
+  },
+  hubbellTransformerNoise: {
+    url: 'https://www.hubbell.com/acmeelectric/en/faq-examples',
+    title: 'Acme Electric transformer FAQ',
+    publisher: 'Hubbell',
+  },
   skeptoid: { url: 'https://skeptoid.com/episodes/474', title: 'Solfeggio Frequencies (Skeptoid #474)', publisher: 'Skeptoid' },
   scienceFeedback: {
     url: 'https://science.feedback.org/review/no-evidence-support-claim-solfeggio-frequencies-remove-toxins-from-body/',
@@ -47,20 +110,37 @@ export const toneSources = {
     title: 'R 68: Alignment level in digital audio production equipment and in digital audio recorders',
     publisher: 'European Broadcasting Union',
   },
-  bleepCensor: { url: 'https://en.wikipedia.org/wiki/Bleep_censor', title: 'Bleep censor', publisher: 'Wikipedia' },
-  phon: { url: 'https://en.wikipedia.org/wiki/Phon', title: 'Phon', publisher: 'Wikipedia' },
-  noiseInducedHearingLoss: {
-    url: 'https://en.wikipedia.org/wiki/Noise-induced_hearing_loss',
-    title: 'Noise-induced hearing loss',
-    publisher: 'Wikipedia',
+  dancer1991: {
+    url: 'https://www.ipubli.inserm.fr/bitstream/handle/10608/4361/MS_1991_4_357.pdf',
+    title: 'Le traumatisme acoustique (médecine/sciences, 1991)',
+    publisher: 'Armand Dancer, Inserm',
+    lang: 'fr',
   },
-  audiometry: {
-    url: 'https://en.wikipedia.org/wiki/Pure-tone_audiometry',
-    title: 'Pure-tone audiometry',
-    publisher: 'Wikipedia',
+  monteiro2006: {
+    url: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC9443560/',
+    title: 'High-frequency audiometry in young and older adults when conventional audiometry is normal (2006)',
+    publisher: 'Brazilian Journal of Otorhinolaryngology',
   },
-  presbycusis: { url: 'https://en.wikipedia.org/wiki/Presbycusis', title: 'Presbycusis', publisher: 'Wikipedia' },
-  fmBroadcasting: { url: 'https://en.wikipedia.org/wiki/FM_broadcasting', title: 'FM broadcasting', publisher: 'Wikipedia' },
+  rodriguezValiente2014: {
+    url: 'https://pubmed.ncbi.nlm.nih.gov/24749665/',
+    title: 'Extended high-frequency (9-20 kHz) audiometry reference thresholds in 645 healthy subjects (2014)',
+    publisher: 'International Journal of Audiology',
+  },
+  ashihara2007: {
+    url: 'https://pubmed.ncbi.nlm.nih.gov/17927307/',
+    title: 'Hearing thresholds for pure tones above 16 kHz (2007)',
+    publisher: 'Journal of the Acoustical Society of America',
+  },
+  fccFmDefinitions: {
+    url: 'https://www.ecfr.gov/current/title-47/chapter-I/subchapter-C/part-73/subpart-B/section-73.310',
+    title: '47 CFR 73.310: FM technical definitions',
+    publisher: 'US Code of Federal Regulations (FCC rules)',
+  },
+  fccFmStereo: {
+    url: 'https://www.ecfr.gov/current/title-47/chapter-I/subchapter-C/part-73/subpart-B/section-73.322',
+    title: '47 CFR 73.322: FM stereophonic sound transmission standards',
+    publisher: 'US Code of Federal Regulations (FCC rules)',
+  },
 } as const satisfies Record<string, ToneSource>;
 
 export type ToneSourceId = keyof typeof toneSources;
@@ -73,23 +153,28 @@ export interface ToneFact {
 
 /**
  * A caution shown on the page, `page.caution.<kind>` in the strings:
- * `low`, small speakers may not play the tone; `high`, hearing of high
- * frequencies declines with age; `sensitive`, hearing is most sensitive here.
+ * `low`, small speakers often do not reproduce the tone; `high`, hearing of
+ * high frequencies declines with age; `sensitive`, hearing is most sensitive here.
  */
 export type ToneCaution = 'low' | 'high' | 'sensitive';
 
 /** The source of each caution's statement. */
 export const cautionSources: Record<ToneCaution, ToneSourceId[]> = {
-  low: ['missingFundamental'],
-  high: ['hearingRange'],
-  sensitive: ['hearingRange'],
+  low: ['libretextsMissingFundamental'],
+  high: ['monteiro2006'],
+  sensitive: ['unswDecibel'],
 };
 
 /** The source of the wavelength every tone page computes (the speed of sound at 20 °C). */
-export const wavelengthSource: ToneSourceId = 'speedOfSound';
+export const wavelengthSource: ToneSourceId = 'hyperphysicsSoundSpeed';
 
 /** The sources of the generator page's own statements, in the order the page cites them (cents, small speakers, hearing). */
-export const generatorSources: ToneSourceId[] = ['cent', 'missingFundamental', 'hearingRange'];
+export const generatorSources: ToneSourceId[] = [
+  'unswNotes',
+  'libretextsMissingFundamental',
+  'monteiro2006',
+  'ashihara2007',
+];
 
 export interface TestTone {
   /** Key of the tone in the strings: `tones.<id>`. */
@@ -116,9 +201,10 @@ export const testTones: TestTone[] = [
     slug: '20-hz',
     caution: 'low',
     facts: [
-      { key: 'range', sources: ['hearingRange', 'infrasound'] },
-      { key: 'pressure', sources: ['infrasound'] },
-      { key: 'laboratory', sources: ['hearingRange'] },
+      { key: 'range', sources: ['hyperphysicsHearing'] },
+      { key: 'infrasound', sources: ['mollerPedersen2004'] },
+      { key: 'tone', sources: ['mollerPedersen2004'] },
+      { key: 'level', sources: ['mollerPedersen2004'] },
     ],
   },
   {
@@ -127,10 +213,9 @@ export const testTones: TestTone[] = [
     slug: '50-hz',
     caution: 'low',
     facts: [
-      { key: 'grid', sources: ['utilityFrequency'] },
-      { key: 'history', sources: ['utilityFrequency'] },
-      { key: 'audio', sources: ['mainsHum'] },
-      { key: 'forensic', sources: ['mainsHum'] },
+      { key: 'grid', sources: ['entsoePolicy1', 'bbcMainsHum'] },
+      { key: 'japan', sources: ['ieeeJapanGrid'] },
+      { key: 'forensic', sources: ['bbcMainsHum'] },
     ],
   },
   {
@@ -139,11 +224,10 @@ export const testTones: TestTone[] = [
     slug: '60-hz',
     caution: 'low',
     facts: [
-      { key: 'grid', sources: ['utilityFrequency'] },
-      { key: 'history', sources: ['utilityFrequency'] },
-      { key: 'japan', sources: ['utilityFrequency'] },
-      { key: 'transformer', sources: ['mainsHum'] },
-      { key: 'lennon', sources: ['mainsHum'] },
+      { key: 'grid', sources: ['naesbTimeError'] },
+      { key: 'japan', sources: ['ieeeJapanGrid'] },
+      { key: 'hum', sources: ['sfuHum'] },
+      { key: 'transformer', sources: ['hyperphysicsMagnetostriction', 'hubbellTransformerNoise'] },
     ],
   },
   {
@@ -151,10 +235,9 @@ export const testTones: TestTone[] = [
     frequency: 100,
     slug: '100-hz',
     facts: [
-      { key: 'transformer', sources: ['mainsHum'] },
-      { key: 'cause', sources: ['mainsHum'] },
-      { key: 'ground', sources: ['mainsHum'] },
-      { key: 'smallSpeakers', sources: ['missingFundamental', 'sineWave', 'sawtoothWave'] },
+      { key: 'transformer', sources: ['hubbellTransformerNoise'] },
+      { key: 'cause', sources: ['hyperphysicsMagnetostriction', 'hubbellTransformerNoise'] },
+      { key: 'smallSpeakers', sources: ['libretextsMissingFundamental', 'mtsuTones'] },
     ],
   },
   {
@@ -163,7 +246,7 @@ export const testTones: TestTone[] = [
     slug: '528-hz',
     justRatioToA4: [6, 5],
     facts: [
-      { key: 'interval', sources: ['minorThird'] },
+      { key: 'interval', sources: ['hyperphysicsScales', 'unswNotes'] },
       { key: 'claims', sources: ['skeptoid'] },
       { key: 'evidence', sources: ['skeptoid', 'scienceFeedback'] },
     ],
@@ -175,8 +258,8 @@ export const testTones: TestTone[] = [
     facts: [
       { key: 'lineUp', sources: ['ebuTech3304'] },
       { key: 'alignment', sources: ['ebuR68'] },
-      { key: 'bleep', sources: ['bleepCensor'] },
-      { key: 'phon', sources: ['phon'] },
+      { key: 'threshold', sources: ['dancer1991'] },
+      { key: 'phon', sources: ['unswDecibel'] },
     ],
   },
   {
@@ -185,8 +268,8 @@ export const testTones: TestTone[] = [
     slug: '4000-hz',
     caution: 'sensitive',
     facts: [
-      { key: 'sensitivity', sources: ['hearingRange'] },
-      { key: 'notch', sources: ['noiseInducedHearingLoss'] },
+      { key: 'sensitivity', sources: ['unswDecibel', 'dancer1991'] },
+      { key: 'notch', sources: ['dancer1991'] },
     ],
   },
   {
@@ -195,9 +278,8 @@ export const testTones: TestTone[] = [
     slug: '10000-hz',
     caution: 'high',
     facts: [
-      { key: 'audiometry', sources: ['audiometry'] },
-      { key: 'age', sources: ['presbycusis'] },
-      { key: 'range', sources: ['hearingRange'] },
+      { key: 'audiometry', sources: ['monteiro2006'] },
+      { key: 'study', sources: ['monteiro2006'] },
     ],
   },
   {
@@ -206,8 +288,9 @@ export const testTones: TestTone[] = [
     slug: '15000-hz',
     caution: 'high',
     facts: [
-      { key: 'threshold', sources: ['hearingRange'] },
-      { key: 'radio', sources: ['fmBroadcasting'] },
+      { key: 'radio', sources: ['fccFmDefinitions', 'fccFmStereo'] },
+      { key: 'thresholds', sources: ['rodriguezValiente2014'] },
+      { key: 'abrupt', sources: ['ashihara2007'] },
     ],
   },
 ];

@@ -45,6 +45,8 @@ export interface SourceItem {
   url: string;
   title: string;
   publisher: string;
+  /** The document's language when it is not English. */
+  lang?: string;
 }
 
 /** A paragraph and the numbers of the sources (1-based, as listed) it rests on. */
@@ -126,11 +128,11 @@ export function generatorPageCopy(locale: Locale) {
     heading: t('heading'),
     intro: t('intro'),
     slider: t('slider'),
-    cents: { text: t('cents'), refs: refs(['cent']) } satisfies CitedText,
+    cents: { text: t('cents'), refs: refs(['unswNotes']) } satisfies CitedText,
     cautionHeading: t('cautionHeading'),
     cautions: [
       { text: t('cautionLow'), refs: refs(cautionSources.low) },
-      { text: t('cautionHigh'), refs: refs(cautionSources.high) },
+      { text: t('cautionHigh'), refs: refs(['monteiro2006', 'ashihara2007']) },
     ] satisfies CitedText[],
     testTonesHeading: t('testTonesHeading'),
     testTonesIntro: t('testTonesIntro'),

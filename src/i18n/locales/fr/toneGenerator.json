@@ -11,10 +11,10 @@
     "heading": "Générateur de fréquence en ligne",
     "intro": "Tapez une fréquence ou réglez-la au curseur, puis appuyez sur Écouter. Le son tient jusqu'à ce que vous l'arrêtiez, et si vous changez de fréquence pendant qu'il joue, la hauteur glisse vers la nouvelle valeur sans clic.",
     "slider": "Le curseur est logarithmique : chaque octave y occupe la même distance. Les boutons déplacent la fréquence de {small} ou {large} Hz.",
-    "cents": "La note la plus proche est calculée en tempérament égal avec La4 = {a4}, et l'écart est donné en cents, des centièmes de demi-ton.",
+    "cents": "La note la plus proche est calculée en tempérament égal avec La4 = {a4}, qui divise l'octave en 12 demi-tons égaux, et l'écart est donné en cents, 100 par demi-ton.",
     "cautionHeading": "Sons très graves et très aigus",
-    "cautionLow": "Les petits haut-parleurs peuvent ne pas restituer les fréquences graves : sur un téléphone ou un ordinateur portable, un son très grave peut rester muet. N'augmentez pas le volume pour compenser.",
-    "cautionHigh": "Avec l'âge, l'oreille perd peu à peu sa sensibilité aux aigus, et chez l'adulte le seuil d'audition monte brusquement vers 15\u202f000 Hz : un son très aigu peut donc être inaudible. N'augmentez pas le volume pour compenser.",
+    "cautionLow": "Les petits haut-parleurs ne restituent souvent pas les notes graves : sur un téléphone ou un ordinateur portable, un son très grave peut rester muet. N'augmentez pas le volume pour compenser.",
+    "cautionHigh": "Avec l'âge, l'oreille perd de sa sensibilité aux aigus, et les seuils d'audition mesurés montent brusquement entre 16\u202f000 et 20\u202f000 Hz : un son très aigu peut donc être inaudible. N'augmentez pas le volume pour compenser.",
     "testTonesHeading": "Fréquences de test",
     "testTonesIntro": "Des pages consacrées à une seule fréquence, avec ce que l'on en sait et d'où cela vient.",
     "sourcesHeading": "Sources (en anglais)"
@@ -39,9 +39,9 @@
     "factsHeading": "À propos de cette fréquence",
     "cautionHeading": "Volume",
     "caution": {
-      "low": "Les petits haut-parleurs peuvent ne pas restituer les fréquences graves : sur un téléphone ou un ordinateur portable, ce son peut être très faible, voire muet. N'augmentez pas le volume pour compenser.",
-      "high": "Avec l'âge, l'oreille perd peu à peu sa sensibilité aux aigus : il se peut que vous n'entendiez pas ce son. N'augmentez pas le volume pour compenser.",
-      "sensitive": "L'oreille est la plus sensible dans cette zone : commencez avec un volume bas."
+      "low": "Les petits haut-parleurs ne restituent souvent pas les notes graves : sur un téléphone ou un ordinateur portable, ce son peut être très faible, voire muet. N'augmentez pas le volume pour compenser.",
+      "high": "Avec l'âge, l'oreille perd de sa sensibilité aux aigus : il se peut que vous n'entendiez pas ce son. N'augmentez pas le volume pour compenser.",
+      "sensitive": "Dans cette zone, l'oreille est bien plus sensible que dans l'extrême grave ou l'extrême aigu : commencez avec un volume bas."
     },
     "neighboursHeading": "Autres fréquences de test",
     "lower": "Plus grave",
@@ -55,47 +55,46 @@
         "Son de {hz} Hz : la limite basse de l'audition humaine"
       ],
       "description": [
-        "Un son continu de {hz} Hz, la fréquence la plus grave de la plage d'audition humaine telle qu'on la cite d'habitude, avec sa note la plus proche."
+        "Un son continu de {hz} Hz, au bas de la plage audible, là où un son pur cesse d'être entendu comme une note. Avec sa note la plus proche et sa longueur d'onde."
       ],
       "heading": "Son de {hz} Hz, à la limite grave de l'audition",
       "intro": "Appuyez sur Écouter pour un son continu de {hz} Hz, qui tient jusqu'à ce que vous l'arrêtiez.",
       "facts": {
-        "range": "On donne couramment pour l'audition humaine une plage de 20 à 20\u202f000 Hz. Les sons en dessous d'environ 20 Hz sont des infrasons.",
-        "pressure": "L'oreille devient peu à peu moins sensible à mesure que la fréquence baisse : un son aussi grave ne s'entend que si la pression acoustique est assez forte.",
-        "laboratory": "Dans des conditions de laboratoire idéales, des sons de 12 Hz seulement ont été entendus."
+        "range": "La plage audible de l'oreille humaine va à peu près de 20 Hz à 20\u202f000 Hz.",
+        "infrasound": "Les sons de 20 à 200 Hz sont dits de basse fréquence, ceux sous 20 Hz sont des infrasons. Le seuil d'audition est normalisé jusqu'à 20 Hz.",
+        "tone": "À mesure que la fréquence baisse, un son pur paraît de moins en moins continu. La sensation de note disparaît vers 20 Hz, et sous 10 Hz on perçoit les cycles un par un.",
+        "level": "L'oreille devient peu à peu moins sensible quand la fréquence baisse, et l'écart entre à peine audible et fort se resserre : à ces fréquences, une petite hausse de niveau peut faire passer un son d'à peine audible à fort."
       }
     },
     "hz50": {
       "title": [
-        "Son de {hz} Hz : la fréquence du secteur dans une grande partie du monde"
+        "Son de {hz} Hz : fréquence du secteur en Europe et dans l'est du Japon"
       ],
       "description": [
-        "Écoutez {hz} Hz, la fréquence du secteur dans une grande partie du monde, qu'on entend en ronflement quand elle passe dans l'audio. Note la plus proche : {note}."
+        "Écoutez {hz} Hz, la fréquence du secteur en Europe et dans l'est du Japon, dont le ronflement dans un enregistrement permet de le dater."
       ],
-      "heading": "Son de {hz} Hz, la fréquence du secteur dans une grande partie du monde",
-      "intro": "Appuyez sur Écouter pour un son continu de {hz} Hz, la fréquence du secteur dans une grande partie du monde.",
+      "heading": "Son de {hz} Hz, la fréquence du secteur en Europe et dans l'est du Japon",
+      "intro": "Appuyez sur Écouter pour un son continu de {hz} Hz, la fréquence du secteur en Europe et dans l'est du Japon.",
       "facts": {
-        "grid": "Dans une grande partie du monde, le courant du secteur alterne à 50 Hz. Les Amériques et quelques pays d'Asie utilisent en général 60 Hz.",
-        "history": "La société allemande AEG a porté sa fréquence standard à 50 Hz en 1891, et son standard s'est répandu dans le reste de l'Europe.",
-        "audio": "Un parasite électrique à 50 Hz peut entrer dans une installation audio par les appareils branchés sur le secteur et le câblage voisin, et s'entend alors comme un ronflement dans les haut-parleurs.",
-        "forensic": "Les experts judiciaires comparent le ronflement du secteur capté par un enregistrement avec les relevés des variations de la fréquence du réseau, pour dater l'enregistrement et voir s'il a été monté."
+        "grid": "Le réseau d'Europe continentale a une fréquence nominale de 50,000 Hz, et le réseau britannique tourne à environ 50 Hz.",
+        "japan": "Tokyo et le reste de l'est du Japon sont à 50 Hz parce que les compagnies d'électricité de Tokyo ont installé au XIXe siècle des alternateurs venus surtout d'Allemagne.",
+        "forensic": "Un enregistrement fait près d'appareils branchés sur le secteur capte leur ronflement. La fréquence du réseau varie de quelques millièmes de hertz selon la demande, et des laboratoires de police scientifique relèvent ces variations jour et nuit : en comparant le ronflement d'un enregistrement à ces relevés, on le date et on voit s'il a été coupé."
       }
     },
     "hz60": {
       "title": [
-        "Son de {hz} Hz : la fréquence du secteur habituelle aux Amériques"
+        "Son de {hz} Hz : la fréquence du secteur en Amérique du Nord"
       ],
       "description": [
-        "Écoutez {hz} Hz, la fréquence du secteur habituelle dans les Amériques et la hauteur du ronflement qu'elle laisse dans l'audio. Note la plus proche : {note}."
+        "Écoutez {hz} Hz, la fréquence du secteur en Amérique du Nord et dans l'ouest du Japon, et la hauteur du ronflement qu'elle laisse dans l'audio."
       ],
-      "heading": "Son de {hz} Hz, la fréquence du secteur habituelle dans les Amériques",
-      "intro": "Appuyez sur Écouter pour un son continu de {hz} Hz. Là où le réseau est à 60 Hz, un parasite électrique à cette fréquence peut entrer dans une installation audio et s'entend comme un ronflement.",
+      "heading": "Son de {hz} Hz, la fréquence du secteur en Amérique du Nord",
+      "intro": "Appuyez sur Écouter pour un son continu de {hz} Hz. En Amérique du Nord, le ronflement venu du secteur se trouve à cette fréquence et sur ses harmoniques.",
       "facts": {
-        "grid": "Dans les Amériques et quelques pays d'Asie, le courant du secteur alterne en général à 60 Hz. Une grande partie du monde utilise 50 Hz.",
-        "history": "Westinghouse a choisi 60 Hz en 1890, jugeant que les lampes à arc de l'époque fonctionnaient un peu mieux ainsi qu'à 50 Hz.",
-        "japan": "Le Japon utilise les deux fréquences : l'ouest du pays, à partir de Nagoya, fonctionne à 60 Hz, et l'est, à partir de Tokyo, à 50 Hz.",
-        "transformer": "Les transformateurs ronflent au double de la fréquence du secteur, soit 120 Hz sur un réseau à 60 Hz.",
-        "lennon": "La maquette de «\u00a0Now and Then\u00a0» enregistrée chez lui par John Lennon à la fin des années 1970 portait un ronflement secteur à 60 Hz très marqué, dû au matériel bon marché utilisé. Il a été supprimé en 2023 par séparation de sources, et le morceau est sorti en novembre de la même année."
+        "grid": "Les réseaux nord-américains sont programmés à 60,00 Hz. La régulation n'est pas parfaite : avec le temps, la fréquence moyenne s'écarte un peu au-dessus ou au-dessous, et les horloges électriques avancent ou retardent. Une procédure normalisée corrige alors cet écart.",
+        "japan": "Les grandes villes au sud-ouest de Tokyo et le reste de l'ouest du Japon sont à 60 Hz parce qu'Osaka a choisi au XIXe siècle du matériel à 60 Hz venu des États-Unis.",
+        "hum": "Le ronflement dans l'audio vient le plus souvent du secteur : en Amérique du Nord, il est donc à 60 Hz, souvent avec des harmoniques à 120, 180 et 240 Hz.",
+        "transformer": "Les transformateurs des circuits américains ronflent à 120 Hz, le double de la fréquence du secteur."
       }
     },
     "hz100": {
@@ -103,15 +102,14 @@
         "Son de {hz} Hz : le ronflement des transformateurs à 50 Hz"
       ],
       "description": [
-        "Écoutez {hz} Hz, deuxième harmonique du secteur à 50 Hz et hauteur habituelle du ronflement des transformateurs sur ces réseaux. Note la plus proche : {note}."
+        "Écoutez {hz} Hz, le double de la fréquence du secteur à 50 Hz et la hauteur à laquelle ronfle un transformateur sur ces réseaux. Note la plus proche : {note}."
       ],
       "heading": "Son de {hz} Hz, le double de la fréquence du secteur",
-      "intro": "Appuyez sur Écouter pour un son continu de {hz} Hz. Là où le réseau est à 50 Hz, c'est la hauteur à laquelle ronflent d'habitude les transformateurs.",
+      "intro": "Appuyez sur Écouter pour un son continu de {hz} Hz. Un transformateur branché sur un réseau à 50 Hz ronfle à cette hauteur.",
       "facts": {
-        "transformer": "Le ronflement des transformateurs se situe en général au double de la fréquence du secteur : 100 Hz là où le réseau est à 50 Hz.",
-        "cause": "La densité de flux magnétique dans le noyau atteint son maximum deux fois par cycle électrique, et le fer du noyau se déforme très légèrement dans un champ magnétique (magnétostriction) : la fondamentale du ronflement est donc au double de la fréquence électrique.",
-        "ground": "Dans le matériel audio, le ronflement dû à de forts courants dans une masse commune est en général sur le deuxième harmonique du secteur, 100 Hz sur un réseau à 50 Hz, parce que les alimentations redressent la tension du secteur.",
-        "smallSpeakers": "Un petit haut-parleur peut ne pas restituer 100 Hz, mais un son dont la hauteur est de 100 Hz s'entend quand même à cette hauteur grâce à ses harmoniques : c'est l'effet de la fondamentale absente. L'onde sinusoïdale n'a pas d'harmoniques et l'onde en dent de scie les a tous : sur un haut-parleur qui ne descend pas à 100 Hz, la dent de scie peut porter la hauteur là où la sinusoïde reste muette."
+        "transformer": "La fondamentale du bruit d'un transformateur est au double de la fréquence du secteur : sur un réseau à 50 Hz, il ronfle à 100 Hz.",
+        "cause": "La cause est la magnétostriction : le noyau de fer s'allonge et se raccourcit avec le champ magnétique alternatif, et sa variation de longueur atteint son maximum deux fois par cycle.",
+        "smallSpeakers": "Les petits haut-parleurs ne restituent souvent pas les notes graves, mais on les entend quand même parce que les harmoniques supérieurs sont présents et que l'oreille reconstitue la fondamentale absente. L'onde sinusoïdale est un son pur sans harmoniques et peut disparaître sur un petit haut-parleur ; les autres formes d'onde répètent un motif qui n'est pas une sinusoïde et contiennent des harmoniques à des multiples entiers de 100 Hz, qui portent la hauteur."
       }
     },
     "hz528": {
@@ -134,29 +132,30 @@
         "Son test de {hz} Hz : le signal de référence à 1 kHz"
       ],
       "description": [
-        "Un son sinusoïdal continu de {hz} Hz, celui du signal d'alignement de l'UER et du bip qui couvre les jurons à l'antenne. Note la plus proche : {note}."
+        "Un son sinusoïdal continu de {hz} Hz, celui du signal d'alignement de l'UER et la fréquence de référence du niveau sonore et de l'isosonie."
       ],
       "heading": "Son test de {hz} Hz",
-      "intro": "Appuyez sur Écouter pour un son continu de 1 kHz : il sert à caler le matériel de diffusion, et c'est à lui qu'on rapporte les niveaux d'isosonie.",
+      "intro": "Appuyez sur Écouter pour un son continu de 1 kHz : il sert à caler le matériel de diffusion, et c'est à lui qu'on rapporte niveaux sonores et isosonie.",
       "facts": {
         "lineUp": "Le signal d'alignement stéréo de l'UER est un son de 1 kHz au niveau d'alignement, dont la voie gauche est coupée 250 ms toutes les 3 secondes pour distinguer la gauche de la droite.",
         "alignment": "Pour le matériel numérique, l'UER recommande un niveau d'alignement 18 dB sous le niveau de codage maximal, soit −18 dBFS.",
-        "bleep": "Le bip qui couvre les jurons à la télévision et à la radio est en général une onde sinusoïdale de 1 kHz.",
-        "phon": "Le phone, unité de niveau d'isosonie, se rapporte à un son de 1 kHz : le niveau d'un son en phones est le niveau en dB SPL d'un son pur de 1 kHz qui paraît aussi fort."
+        "threshold": "La référence de 0 dB du niveau de pression acoustique, 20 µPa, correspond au seuil d'audition à 1000 Hz.",
+        "phon": "À 1 kHz, le niveau en phones et le niveau en décibels sont égaux par définition. Aux autres fréquences, la valeur en phones vient d'auditeurs qui égalisent la sonie du son avec celle d'un son à 1 kHz."
       }
     },
     "hz4000": {
       "title": [
+        "Son de {hz} Hz : dans la zone où l'oreille est la plus sensible",
         "Son de {hz} Hz : là où l'oreille est la plus sensible"
       ],
       "description": [
-        "Un son continu de {hz} Hz, dans la zone de 2000 à 5000 Hz où l'oreille humaine est la plus sensible. Note la plus proche : {note}."
+        "Un son continu de {hz} Hz, dans la zone où l'oreille est la plus sensible, à la fréquence du «\u00a0trou\u00a0» que le bruit laisse sur l'audiogramme."
       ],
       "heading": "Son de {hz} Hz, dans la zone la plus sensible de l'oreille",
       "intro": "Appuyez sur Écouter pour un son continu de {hz} Hz. Commencez doucement : il se trouve là où l'oreille est la plus sensible.",
       "facts": {
-        "sensitivity": "L'oreille humaine est la plus sensible aux fréquences comprises entre 2000 et 5000 Hz.",
-        "notch": "La perte auditive due au bruit réduit en général la sensibilité dans les aigus et se voit sur l'audiogramme comme un creux, l'encoche ou scotome, surtout à 4000 Hz et parfois à 3000 ou 6000 Hz."
+        "sensitivity": "L'oreille est bien plus sensible entre 1 et 7 kHz environ que dans l'extrême grave ou l'extrême aigu, et sa sensibilité est maximale vers 3000 Hz.",
+        "notch": "Le «\u00a0trou à 4000 Hz\u00a0» sur l'audiogramme est la marque bien connue des surdités professionnelles. L'oreille est la plus vulnérable là où elle est la plus sensible, parce que l'oreille externe et l'oreille moyenne transmettent le mieux l'énergie acoustique à l'oreille interne à ces fréquences."
       }
     },
     "hz10000": {
@@ -164,28 +163,28 @@
         "Son de {hz} Hz : au-delà de l'audiométrie classique"
       ],
       "description": [
-        "Un son continu de {hz} Hz, au-delà des 8000 Hz où s'arrête l'audiométrie classique, dans une zone où l'audition baisse avec l'âge."
+        "Un son continu de {hz} Hz, là où commence l'audiométrie haute fréquence et où ne va pas l'audiométrie classique, qui s'arrête à 8000 Hz."
       ],
       "heading": "Son de {hz} Hz, au-delà de l'audiogramme classique",
       "intro": "Appuyez sur Écouter pour un son continu de 10 kHz. Cette page n'est pas un test auditif : elle joue le son et dit ce que l'on sait de cette zone.",
       "facts": {
-        "audiometry": "L'audiométrie classique teste les fréquences de 250 à 8000 Hz. L'audiométrie en hautes fréquences étendues va à peu près de 8000 à 16\u202f000 Hz et sert à repérer les changements de sensibilité liés à l'âge.",
-        "age": "La perte auditive liée à l'âge, la presbyacousie, est la plus marquée dans les fréquences aiguës.",
-        "range": "La plage d'audition se réduit au cours de la vie, en général dès l'âge de huit ans environ, à mesure que sa limite haute s'abaisse."
+        "audiometry": "L'audiométrie classique teste les fréquences de 250 à 8000 Hz, l'audiométrie haute fréquence de 10\u202f000 à 20\u202f000 Hz.",
+        "study": "Dans une étude portant sur des adultes de 25 à 35 ans et de 45 à 55 ans, tous avec un audiogramme classique normal, le groupe le plus âgé avait des seuils significativement plus élevés, surtout entre 8 et 16 kHz."
       }
     },
     "hz15000": {
       "title": [
-        "Son de {hz} Hz : là où le seuil d'audition adulte monte"
+        "Son de {hz} Hz : la limite haute de l'audio de la radio FM"
       ],
       "description": [
-        "Un son continu de {hz} Hz. Vers 15 kHz, le seuil d'audition des adultes monte brusquement, et la radio FM s'arrête à 15 kHz."
+        "Un son continu de {hz} Hz, la limite haute de l'audio transmis par la radio FM, dans une zone où les seuils d'audition montent avec l'âge."
       ],
-      "heading": "Son de {hz} Hz, là où le seuil d'audition des adultes monte",
+      "heading": "Son de {hz} Hz, la limite haute de l'audio de la radio FM",
       "intro": "Appuyez sur Écouter pour un son continu de 15 kHz. Cette page n'est pas un test auditif : elle joue le son et dit ce que l'on sait de cette zone.",
       "facts": {
-        "threshold": "Chez l'adulte, le seuil d'audition monte brusquement vers 15\u202f000 Hz.",
-        "radio": "La radio FM stéréo limite l'audio à 15 kHz pour protéger le signal pilote à 19 kHz."
+        "radio": "Selon les règles américaines de la radiodiffusion FM, le canal principal transporte la bande de 50 à 15\u202f000 Hz, et les émissions stéréo utilisent une sous-porteuse pilote à 19 kHz.",
+        "thresholds": "Dans une étude portant sur 645 personnes de 5 à 90 ans, les seuils d'audition montaient avec la fréquence et avec l'âge dans les aigus jusqu'à 20 kHz.",
+        "abrupt": "Dans une autre étude, les seuils montaient brusquement entre 16 et 20 kHz, puis plus progressivement entre 20 et 28 kHz."
       }
     }
   }

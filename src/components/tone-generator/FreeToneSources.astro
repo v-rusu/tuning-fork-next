@@ -14,7 +14,7 @@ const { heading, sources } = Astro.props;
   <ol class="list-decimal list-inside space-y-2">
     {sources.map((source) => (
       <li>
-        <a href={source.url} hreflang="en" target="_blank" rel="noopener noreferrer" class="text-primary-500 hover:text-primary-400">{source.title}</a>
+        <a href={source.url} hreflang={source.lang ?? 'en'} target="_blank" rel="noopener noreferrer" class="text-primary-500 hover:text-primary-400">{source.title}</a>
         <span>({source.publisher})</span>
       </li>
     ))}
