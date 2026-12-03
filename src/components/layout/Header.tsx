@@ -162,6 +162,13 @@ export function Header({ locale, messages }: HeaderProps) {
                 {t('tuningFork')}
               </a>
               <a
+                href={getLocalizedPath('/tools/metronome', locale)}
+                onClick={() => setIsMenuOpen(false)}
+                className="px-2 py-2 text-sm text-text-secondary hover:text-white hover:bg-tuner-card rounded transition-colors"
+              >
+                {t('metronome')}
+              </a>
+              <a
                 href={getLocalizedPath('/tools/chords', locale)}
                 onClick={() => setIsMenuOpen(false)}
                 className="px-2 py-2 text-sm text-text-secondary hover:text-white hover:bg-tuner-card rounded transition-colors"

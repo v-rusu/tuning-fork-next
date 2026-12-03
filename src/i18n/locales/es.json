@@ -17,6 +17,7 @@
     "tools": "Herramientas",
     "tuner": "Afinador",
     "tuningFork": "Diapasón",
+    "metronome": "Metrónomo",
     "chords": "Acordes"
   },
   "home": {
@@ -27,6 +28,11 @@
       "text": "Un tono senoidal que suena hasta que lo paras. Afina con él la cuerda de La y luego las demás a partir de ella. En la guitarra, el La al aire suena dos octavas más grave, así que toca el armónico del quinto traste de esa cuerda: cuando está afinada, el armónico suena igual que el diapasón.",
       "pitchLabel": "La de referencia",
       "pages": "Cada frecuencia tiene también su propia página:"
+    },
+    "metronome": {
+      "heading": "Metrónomo",
+      "text": "El {link} tiene un péndulo que muestra cuándo cae el siguiente clic: suena cuando el péndulo llega a la marca iluminada.",
+      "link": "metrónomo online"
     },
     "tuner": {
       "heading": "Afinador",
@@ -246,7 +252,7 @@
   "seo": {
     "homeTitle": "Afinador y diapasón online gratis",
     "homeDescription": "Haz sonar el La 440 o cambia a 415, 432, 442 o 444 Hz. El afinador te escucha por el micrófono y te dice si cada cuerda está alta o baja.",
-    "toolsDescription": "Afinador, diapasón y acordes en el navegador, gratis. El afinador te escucha por el micro y el diapasón da el La 440 y otras referencias.",
+    "toolsDescription": "Afinador, diapasón, metrónomo y acordes en el navegador, gratis. El afinador te escucha por el micro y el metrónomo va de 30 a 250 pulsaciones por minuto.",
     "tuningForkHubTitle": "Diapasón online gratis – tono de referencia La 440 Hz",
     "tuningForkHubDescription": "Un diapasón online y gratis. Suena en {default} por defecto y también tiene {others}. Funciona igual en el móvil que en el ordenador.",
     "pitchShort": "La {frequency}",
@@ -413,12 +419,14 @@
     "similarArtists": "Guitarristas parecidos"
   },
   "tools": {
-    "title": "Afinador, diapasón y acordes",
-    "description": "Los tres funcionan en el navegador, sin instalar nada.",
+    "title": "Afinador, diapasón, metrónomo y acordes",
+    "description": "Los cuatro funcionan en el navegador, sin instalar nada.",
     "tuner": "Afinador cromático",
     "tunerDesc": "Te escucha por el micrófono y muestra la nota que tocas y cuántos cents estás alto o bajo.",
     "tuningFork": "Diapasón",
     "tuningForkDesc": "Da el La a 440 Hz u otra frecuencia de referencia hasta que lo paras.",
+    "metronome": "Metrónomo",
+    "metronomeDesc": "Marca el tempo de 30 a 250 pulsaciones por minuto, con un péndulo que muestra cuándo cae el siguiente clic.",
     "chords": "Diagramas de acordes",
     "chordsDesc": "Digitaciones de acordes para guitarra y ukelele.",
     "decimalSeparator": ",",

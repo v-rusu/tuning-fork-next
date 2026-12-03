@@ -134,13 +134,14 @@ export function homeJsonLd(site: URL | undefined, locale: Locale): JsonLdNode[] 
   return [{ '@type': 'WebSite', name: SITE_NAME, url: pageUrl(site, locale, '/'), inLanguage: locale }];
 }
 
-/** `/tools/`: lists the three tools it links to, under their headings on the page. */
+/** `/tools/`: lists the tools it links to, under their headings on the page, in the page's order. */
 export function toolsHubJsonLd(site: URL | undefined, locale: Locale): JsonLdNode[] {
   return [
     breadcrumbList(site, locale, toolsTrail(locale)),
     itemList(site, locale, [
       { name: required(locale, 'tools', 'tuner'), path: '/tools/tuner' },
       { name: required(locale, 'tools', 'tuningFork'), path: '/tools/tuning-fork' },
+      { name: required(locale, 'tools', 'metronome'), path: '/tools/metronome' },
       { name: required(locale, 'tools', 'chords'), path: '/tools/chords' },
     ]),
   ];
