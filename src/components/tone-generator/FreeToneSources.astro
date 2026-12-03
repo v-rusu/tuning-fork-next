@@ -1,0 +1,22 @@
+---
+/** The numbered list of the documents a page's statements come from, as links. */
+import type { SourceItem } from '@/components/tone-generator/FreeToneCopy';
+
+interface Props {
+  heading: string;
+  sources: SourceItem[];
+}
+
+const { heading, sources } = Astro.props;
+---
+<section class="mt-8 text-sm text-text-secondary">
+  <h2 class="text-lg font-semibold text-white mb-4">{heading}</h2>
+  <ol class="list-decimal list-inside space-y-2">
+    {sources.map((source) => (
+      <li>
+        <a href={source.url} hreflang="en" target="_blank" rel="noopener noreferrer" class="text-primary-500 hover:text-primary-400">{source.title}</a>
+        <span>({source.publisher})</span>
+      </li>
+    ))}
+  </ol>
+</section>

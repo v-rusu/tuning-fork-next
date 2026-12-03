@@ -1,0 +1,193 @@
+/**
+ * The wording of the tone generator page and the test-tone pages, filled in
+ * at build time from the `toneGenerator` namespace and the numbers computed by
+ * `src/lib/tones/`. Read only by `FreeToneGeneratorPage.astro` and
+ * `FreeToneTestTonePage.astro`; islands must not import it (it reads every
+ * locale file). A missing key or placeholder value fails the build.
+ */
+import { getLocalizedPath, type Locale } from '@/i18n/utils';
+import {
+  cautionSources,
+  generatorSources,
+  testTones,
+  testToneSources,
+  toneSources,
+  type TestTone,
+  type ToneCaution,
+  type ToneSourceId,
+  wavelengthSource,
+} from '@/lib/data/testTones';
+import { fill } from '@/lib/seo/meta-core';
+import { navLabel } from '@/lib/seo/structured-data-core';
+import {
+  generatorParams,
+  noteNames,
+  testToneHeading,
+  testToneLabel,
+  testToneParams,
+  testTonePath,
+  TONE_GENERATOR_PATH,
+  toneText,
+} from '@/lib/seo/toneGenerator';
+import { formatFrequency, formatPeriod, formatSignedCents, formatWavelength } from '@/lib/tones/format';
+import { nearestNote, wholeCents } from '@/lib/tones/pitch';
+import { wavelengthInAir } from '@/lib/tones/wavelength';
+import type { FreeToneText } from '@/components/tone-generator/FreeToneGenerator';
+
+/** A link with its text. */
+export interface LinkItem {
+  href: string;
+  text: string;
+}
+
+/** A source in the numbered list at the foot of a page. */
+export interface SourceItem {
+  url: string;
+  title: string;
+  publisher: string;
+}
+
+/** A paragraph and the numbers of the sources (1-based, as listed) it rests on. */
+export interface CitedText {
+  text: string;
+  refs: number[];
+}
+
+/** The breadcrumb shown above the `<h1>`: Tools / Tone generator / 1000 Hz. */
+export interface Breadcrumb {
+  links: LinkItem[];
+  current: string;
+}
+
+/** Numbers each cited source by its position in `ids`. */
+function citer(ids: ToneSourceId[]) {
+  return {
+    sources: ids.map((id): SourceItem => ({ ...toneSources[id] })),
+    refs: (cited: readonly ToneSourceId[]) => cited.map((id) => ids.indexOf(id) + 1),
+  };
+}
+
+/** Cents with their sign and unit, in the language's plural form: "+21 cents", "−49 Cent". */
+function signedCents(locale: Locale, cents: number): string {
+  const form = new Intl.PluralRules(locale).select(Math.abs(cents)) === 'one' ? 'one' : 'other';
+  return fill(toneText(locale, `controls.cents.${form}`), { n: formatSignedCents(cents) });
+}
+
+/** "B5" in letters, "Si5" in Spanish and French, "H5" in German. */
+function noteLabel(locale: Locale, frequency: number): string {
+  const note = nearestNote(frequency);
+  return `${noteNames(locale)[note.index]}${note.octave}`;
+}
+
+/** The strings the island shows: with the frequency controls on the generator, without on a test-tone page. */
+export function islandText(locale: Locale, withControls: boolean): FreeToneText {
+  const text: FreeToneText = { noAudio: toneText(locale, 'controls.noAudio') };
+  if (withControls) {
+    const params = generatorParams(locale);
+    const t = (key: string) => fill(toneText(locale, `controls.${key}`), params);
+    text.controls = {
+      field: t('field'),
+      apply: t('apply'),
+      slider: t('slider'),
+      lower: toneText(locale, 'controls.lower'),
+      higher: toneText(locale, 'controls.higher'),
+      nearestNote: t('nearestNote'),
+      centsOne: toneText(locale, 'controls.cents.one'),
+      centsOther: toneText(locale, 'controls.cents.other'),
+      invalid: t('invalid'),
+      noteNames: noteNames(locale),
+    };
+  }
+  return text;
+}
+
+const toolsLink = (locale: Locale): LinkItem => ({ href: getLocalizedPath('/tools', locale), text: navLabel(locale, 'tools') });
+
+/** A test tone as the generator page lists it: frequency, nearest note and cents. */
+export interface ToneLink extends LinkItem {
+  note: string;
+}
+
+/** `/tools/tone-generator/` */
+export function generatorPageCopy(locale: Locale) {
+  const params = generatorParams(locale);
+  const t = (key: string) => fill(toneText(locale, `generator.${key}`), params);
+  const { sources, refs } = citer(generatorSources);
+  const tones: ToneLink[] = testTones.map((tone) => {
+    const note = nearestNote(tone.frequency);
+    return {
+      href: getLocalizedPath(testTonePath(tone), locale),
+      text: formatFrequency(tone.frequency, locale),
+      note: `${noteLabel(locale, tone.frequency)}, ${signedCents(locale, wholeCents(note.cents))}`,
+    };
+  });
+  return {
+    breadcrumb: { links: [toolsLink(locale)], current: toneText(locale, 'breadcrumb') } satisfies Breadcrumb,
+    heading: t('heading'),
+    intro: t('intro'),
+    slider: t('slider'),
+    cents: { text: t('cents'), refs: refs(['cent']) } satisfies CitedText,
+    cautionHeading: t('cautionHeading'),
+    cautions: [
+      { text: t('cautionLow'), refs: refs(cautionSources.low) },
+      { text: t('cautionHigh'), refs: refs(cautionSources.high) },
+    ] satisfies CitedText[],
+    testTonesHeading: t('testTonesHeading'),
+    testTonesIntro: t('testTonesIntro'),
+    tones,
+    sourcesHeading: t('sourcesHeading'),
+    sources,
+  };
+}
+
+/** A computed row of the "Pitch and wavelength" section. */
+export interface PitchRow {
+  label: string;
+  value: string;
+  /** The sources the row rests on, for the wavelength (the speed of sound). */
+  refs: number[];
+}
+
+/** `/tools/tone-generator/{n}-hz/` */
+export function testTonePageCopy(locale: Locale, tone: TestTone) {
+  const params = testToneParams(locale, tone);
+  const t = (key: string) => fill(toneText(locale, key), params);
+  const { sources, refs } = citer(testToneSources(tone));
+  const note = nearestNote(tone.frequency);
+  const index = testTones.indexOf(tone);
+  const neighbour = (other: TestTone | undefined, key: 'lower' | 'higher') =>
+    other && { label: t(`page.${key}`), href: getLocalizedPath(testTonePath(other), locale), text: formatFrequency(other.frequency, locale) };
+  const caution = (kind: ToneCaution | undefined): CitedText | undefined =>
+    kind && { text: t(`page.caution.${kind}`), refs: refs(cautionSources[kind]) };
+  const pitch: PitchRow[] = [
+    { label: t('page.nearestNote'), value: `${params.note} (${params.noteFrequency})`, refs: [] },
+    { label: t('page.offset'), value: signedCents(locale, wholeCents(note.cents)), refs: [] },
+    {
+      label: t('page.wavelength'),
+      value: formatWavelength(wavelengthInAir(tone.frequency), locale),
+      refs: refs([wavelengthSource]),
+    },
+    { label: t('page.period'), value: formatPeriod(1 / tone.frequency, locale), refs: [] },
+  ];
+  return {
+    breadcrumb: {
+      links: [toolsLink(locale), { href: getLocalizedPath(TONE_GENERATOR_PATH, locale), text: toneText(locale, 'breadcrumb') }],
+      current: testToneLabel(locale, tone),
+    } satisfies Breadcrumb,
+    heading: testToneHeading(locale, tone),
+    intro: t(`tones.${tone.id}.intro`),
+    cautionHeading: t('page.cautionHeading'),
+    caution: caution(tone.caution),
+    pitchHeading: t('page.pitchHeading'),
+    pitch,
+    factsHeading: t('page.factsHeading'),
+    facts: tone.facts.map((fact): CitedText => ({ text: t(`tones.${tone.id}.facts.${fact.key}`), refs: refs(fact.sources) })),
+    neighboursHeading: t('page.neighboursHeading'),
+    neighbours: [neighbour(testTones[index - 1], 'lower'), neighbour(testTones[index + 1], 'higher')].filter(
+      (link): link is LinkItem & { label: string } => link !== undefined,
+    ),
+    generatorLink: { href: getLocalizedPath(TONE_GENERATOR_PATH, locale), text: t('page.generatorLink') } satisfies LinkItem,
+    sourcesHeading: t('page.sourcesHeading'),
+    sources,
+  };
+}

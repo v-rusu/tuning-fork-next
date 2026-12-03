@@ -92,6 +92,13 @@ export function formatWavelength(metres: number, locale: Locale): string {
   return `${formatNumber(value, locale, { maxDecimals: 2 })}${UNIT_SPACE}${inCentimetres ? 'cm' : 'm'}`;
 }
 
+/** A duration given in seconds, to three significant figures: in milliseconds from 1 ms up ("16.7 ms"), in microseconds below ("66.7 µs"). */
+export function formatPeriod(seconds: number, locale: Locale): string {
+  const inMicroseconds = roundSignificant(seconds * 1000, 3) < 1;
+  const value = roundSignificant(seconds * (inMicroseconds ? 1e6 : 1e3), 3);
+  return `${formatNumber(value, locale, { maxDecimals: 2 })}${UNIT_SPACE}${inMicroseconds ? 'µs' : 'ms'}`;
+}
+
 /** Whole cents with their sign: "+21", "−49" (minus sign), "0". */
 export function formatSignedCents(wholeCents: number): string {
   if (wholeCents === 0) return '0';

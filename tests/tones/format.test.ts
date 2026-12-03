@@ -2,6 +2,7 @@ import { describe, expect, it } from 'vitest';
 import {
   formatFrequency,
   formatNumber,
+  formatPeriod,
   formatSignedCents,
   formatWavelength,
   roundSignificant,
@@ -109,6 +110,19 @@ describe('formatWavelength', () => {
   it('switches to metres when the rounded value reaches 1 m', () => {
     expect(formatWavelength(0.9996, 'en')).toBe(`1${NBSP}m`);
     expect(formatWavelength(0.994, 'en')).toBe(`99.4${NBSP}cm`);
+  });
+});
+
+describe('formatPeriod', () => {
+  it('gives one cycle in milliseconds from 1 ms up and in microseconds below', () => {
+    const shown = (frequency: number, locale: 'en' | 'fr' = 'en') => formatPeriod(1 / frequency, locale).replace(NBSP, ' ');
+    expect(shown(20)).toBe('50 ms');
+    expect(shown(60)).toBe('16.7 ms');
+    expect(shown(528)).toBe('1.89 ms');
+    expect(shown(1000)).toBe('1 ms');
+    expect(shown(4000)).toBe('250 µs');
+    expect(shown(15000)).toBe('66.7 µs');
+    expect(shown(60, 'fr')).toBe('16,7 ms');
   });
 });
 

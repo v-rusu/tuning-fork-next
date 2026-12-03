@@ -1,0 +1,193 @@
+{
+  "noteNames": ["Do", "Do#", "Re", "Re#", "Mi", "Fa", "Fa#", "Sol", "Sol#", "La", "La#", "Si"],
+  "breadcrumb": "Generador de tonos",
+  "generator": {
+    "title": [
+      "Generador de tonos online: cualquier frecuencia de {min} a {max} Hz",
+      "Generador de tonos online de {min} a {max} Hz"
+    ],
+    "description": [
+      "Generador de frecuencias en el navegador: escribe cualquier frecuencia de {min} a {max} Hz o ajústala con el deslizador logarítmico y pulsa Reproducir."
+    ],
+    "heading": "Generador de tonos online",
+    "intro": "Escribe una frecuencia o ajústala con el deslizador y pulsa Reproducir. El tono suena hasta que lo paras, y si cambias la frecuencia mientras suena, pasa a la nueva sin chasquidos.",
+    "slider": "El deslizador es logarítmico: cada octava ocupa en él la misma distancia. Los botones suben o bajan la frecuencia {small} o {large} Hz.",
+    "cents": "La nota más cercana se calcula en temperamento igual con La4 = {a4}, y la desviación se da en cents, centésimas de semitono.",
+    "cautionHeading": "Tonos muy graves y muy agudos",
+    "cautionLow": "Los altavoces pequeños pueden no reproducir las frecuencias graves, así que en un móvil o un portátil un tono muy grave puede no oírse. No subas el volumen para compensarlo.",
+    "cautionHigh": "Con la edad, el oído pierde poco a poco sensibilidad en los agudos, y en los adultos el umbral de audición sube bruscamente hacia los 15.000 Hz, así que un tono muy agudo puede no oírse. No subas el volumen para compensarlo.",
+    "testTonesHeading": "Tonos de prueba",
+    "testTonesIntro": "Páginas dedicadas a una sola frecuencia, con lo que se sabe de ella y de dónde sale.",
+    "sourcesHeading": "Fuentes (en inglés)"
+  },
+  "controls": {
+    "field": "Frecuencia (Hz)",
+    "apply": "Aplicar",
+    "slider": "Deslizador de frecuencia",
+    "lower": "{step} menos",
+    "higher": "{step} más",
+    "nearestNote": "Nota más cercana (La4 = {a4})",
+    "cents": { "one": "{n} cent", "other": "{n} cents" },
+    "invalid": "Escribe una frecuencia de {min} a {max} Hz.",
+    "noAudio": "Este navegador no puede reproducir sonido con la Web Audio API."
+  },
+  "page": {
+    "pitchHeading": "Altura y longitud de onda",
+    "nearestNote": "Nota más cercana (La4 = {a4})",
+    "offset": "Desviación respecto a esa nota",
+    "wavelength": "Longitud de onda en el aire a 20 °C",
+    "period": "Duración de un ciclo",
+    "factsHeading": "Sobre esta frecuencia",
+    "cautionHeading": "Volumen",
+    "caution": {
+      "low": "Los altavoces pequeños pueden no reproducir las frecuencias graves, así que en un móvil o un portátil este tono puede oírse muy débil o no oírse. No subas el volumen para compensarlo.",
+      "high": "Con la edad, el oído pierde poco a poco sensibilidad en los agudos, así que puede que no oigas este tono. No subas el volumen para compensarlo.",
+      "sensitive": "El oído es más sensible en esta zona, así que empieza con el volumen bajo."
+    },
+    "neighboursHeading": "Otros tonos de prueba",
+    "lower": "Más grave",
+    "higher": "Más agudo",
+    "generatorLink": "Cualquier otra frecuencia en el generador de tonos",
+    "sourcesHeading": "Fuentes (en inglés)"
+  },
+  "tones": {
+    "hz20": {
+      "title": [
+        "Tono de {hz} Hz: el límite inferior del oído humano"
+      ],
+      "description": [
+        "Un tono continuo de {hz} Hz, la frecuencia más grave del rango de audición humana que se suele citar. Con su nota más cercana y su longitud de onda."
+      ],
+      "heading": "Tono de {hz} Hz, en el límite grave de la audición",
+      "intro": "Pulsa Reproducir y sonará un tono continuo de {hz} Hz hasta que lo pares.",
+      "facts": {
+        "range": "El rango de audición humana que se suele dar va de 20 a 20.000 Hz. El sonido por debajo de unos 20 Hz se llama infrasonido.",
+        "pressure": "El oído pierde sensibilidad poco a poco a medida que baja la frecuencia, así que un tono tan grave solo se oye si la presión sonora es lo bastante alta.",
+        "laboratory": "En condiciones ideales de laboratorio se han llegado a oír tonos de solo 12 Hz."
+      }
+    },
+    "hz50": {
+      "title": [
+        "Zumbido de {hz} Hz: la frecuencia de red en gran parte del mundo"
+      ],
+      "description": [
+        "Escucha {hz} Hz, la frecuencia de la red eléctrica en gran parte del mundo, que se oye como zumbido si se cuela en el audio. Su nota más cercana es {note}."
+      ],
+      "heading": "Tono de {hz} Hz, la frecuencia de red en gran parte del mundo",
+      "intro": "Pulsa Reproducir y sonará un tono continuo de {hz} Hz, la altura del zumbido que la red eléctrica puede dejar en un equipo de sonido.",
+      "facts": {
+        "grid": "La corriente de la red alterna a 50 Hz en gran parte del mundo. En América y en unos pocos países de Asia lo habitual son 60 Hz.",
+        "history": "La empresa alemana AEG subió su frecuencia estándar a 50 Hz en 1891, y su estándar se extendió al resto de Europa.",
+        "audio": "El ruido eléctrico de 50 Hz puede colarse en un equipo de sonido desde los aparatos conectados a la red y el cableado cercano, y se oye como un zumbido por los altavoces.",
+        "forensic": "Los peritos forenses comparan el zumbido de red que capta una grabación con los registros de cómo ha ido variando la frecuencia de la red, para saber cuándo se hizo la grabación y si se ha editado."
+      }
+    },
+    "hz60": {
+      "title": [
+        "Zumbido de {hz} Hz: la frecuencia de red habitual en América"
+      ],
+      "description": [
+        "Escucha {hz} Hz, la frecuencia de red habitual en América y la altura del zumbido que deja en los equipos de audio. Su nota más cercana es {note}."
+      ],
+      "heading": "Tono de {hz} Hz, la frecuencia de red habitual en América",
+      "intro": "Pulsa Reproducir y sonará un tono continuo de {hz} Hz, la altura del zumbido de red en los países cuya red funciona a 60 Hz.",
+      "facts": {
+        "grid": "En América y en unos pocos países de Asia, la corriente de la red alterna normalmente a 60 Hz. En gran parte del mundo se usan 50 Hz.",
+        "history": "Westinghouse eligió 60 Hz en 1890, porque consideró que las lámparas de arco de la época funcionaban algo mejor así que a 50 Hz.",
+        "japan": "Japón usa las dos frecuencias: el oeste del país, desde Nagoya, funciona a 60 Hz, y el este, desde Tokio, a 50 Hz.",
+        "transformer": "Los transformadores zumban al doble de la frecuencia de red, es decir, a 120 Hz en una red de 60 Hz.",
+        "lennon": "La maqueta casera de «Now and Then» que John Lennon grabó a finales de los años setenta arrastraba un zumbido de red de 60 ciclos muy marcado, por el equipo barato con el que la grabó. En 2023 se eliminó con separación de fuentes sonoras, y la canción salió en noviembre de ese año."
+      }
+    },
+    "hz100": {
+      "title": [
+        "Tono de {hz} Hz: el zumbido de los transformadores a 50 Hz"
+      ],
+      "description": [
+        "Escucha {hz} Hz, el segundo armónico de la red de 50 Hz y la altura habitual del zumbido de los transformadores en esas redes. Su nota más cercana es {note}."
+      ],
+      "heading": "Tono de {hz} Hz, el doble de la frecuencia de red",
+      "intro": "Pulsa Reproducir y sonará un tono continuo de {hz} Hz. Donde la red funciona a 50 Hz, es la altura a la que suelen zumbar los transformadores.",
+      "facts": {
+        "transformer": "El zumbido de los transformadores suele estar al doble de la frecuencia de red: 100 Hz donde la red es de 50 Hz.",
+        "cause": "El flujo magnético del núcleo llega a su máximo dos veces en cada ciclo eléctrico, y el hierro del núcleo cambia levemente de forma en un campo magnético (magnetostricción), así que la fundamental del zumbido está al doble de la frecuencia eléctrica.",
+        "ground": "En los equipos de audio, el zumbido que causan las corrientes fuertes en una masa compartida suele estar en el segundo armónico de la red, 100 Hz en una red de 50 Hz, porque las fuentes de alimentación rectifican la tensión de red.",
+        "smallSpeakers": "Puede que un altavoz pequeño no reproduzca 100 Hz, pero un sonido cuya altura es de 100 Hz se sigue oyendo a esa altura gracias a sus armónicos: es el efecto de la fundamental ausente. La onda senoidal no tiene armónicos y la de diente de sierra los tiene todos, así que en un altavoz que no da 100 Hz la de diente de sierra puede dejar oír la altura que la senoidal no da."
+      }
+    },
+    "hz528": {
+      "title": [
+        "Tono de {hz} Hz: {cents} por encima de {note}"
+      ],
+      "description": [
+        "Un tono continuo de {hz} Hz, {cents} por encima de {note}. Lo que se atribuye a los 528 Hz, como reparar el ADN, no tiene apoyo científico."
+      ],
+      "heading": "Tono de {hz} Hz, {cents} por encima de {note}",
+      "intro": "Pulsa Reproducir y sonará un tono continuo de {hz} Hz. Aquí tienes dónde cae entre las notas y qué se sabe de lo que se le atribuye.",
+      "facts": {
+        "interval": "528 Hz y 440 Hz están en relación {ratio}, la de una tercera menor justa ({justCents} cents). La tercera menor temperada mide {temperedCents} cents, y por eso 528 Hz queda {cents} por encima de {note}.",
+        "claims": "528 Hz es una de las llamadas frecuencias Solfeggio. Quienes la promueven la llaman «frecuencia del amor» y dicen que repara el ADN.",
+        "evidence": "No hay pruebas de que un tono musical pueda reparar el ADN, y los poderes curativos que se atribuyen a estas frecuencias no tienen apoyo científico."
+      }
+    },
+    "hz1000": {
+      "title": [
+        "Tono de prueba de {hz} Hz: el tono de referencia de 1 kHz"
+      ],
+      "description": [
+        "Una senoidal continua de {hz} Hz, la frecuencia del tono de alineación de la UER y del pitido de censura. Su nota más cercana es {note}."
+      ],
+      "heading": "Tono de prueba de {hz} Hz",
+      "intro": "Pulsa Reproducir y sonará un tono continuo de 1 kHz, el que se usa para alinear los equipos de emisión y como referencia de la sonoridad.",
+      "facts": {
+        "lineUp": "El tono de alineación estéreo de la UER es un tono de 1 kHz al nivel de alineación, con el canal izquierdo cortado 250 ms cada 3 segundos para distinguir el izquierdo del derecho.",
+        "alignment": "En los equipos digitales, la UER recomienda un nivel de alineación 18 dB por debajo del nivel máximo de codificación, es decir, −18 dBFS.",
+        "bleep": "El pitido que tapa las palabrotas en la televisión y la radio suele ser una onda senoidal de 1 kHz.",
+        "phon": "El fonio, la unidad de nivel de sonoridad, toma como referencia un tono de 1 kHz: el nivel de un sonido en fonios es el nivel en dB SPL de un tono puro de 1 kHz que suena igual de fuerte."
+      }
+    },
+    "hz4000": {
+      "title": [
+        "Tono de {hz} Hz: donde el oído es más sensible"
+      ],
+      "description": [
+        "Un tono continuo de {hz} Hz, dentro de la zona de 2000 a 5000 Hz en la que el oído humano es más sensible. Su nota más cercana es {note}."
+      ],
+      "heading": "Tono de {hz} Hz, en la zona más sensible del oído",
+      "intro": "Pulsa Reproducir y sonará un tono continuo de {hz} Hz. Empieza con poco volumen: está donde el oído es más sensible.",
+      "facts": {
+        "sensitivity": "El oído humano es más sensible a las frecuencias entre 2000 y 5000 Hz.",
+        "notch": "La pérdida auditiva causada por el ruido suele bajar la sensibilidad en los agudos y aparece en el audiograma como una caída, llamada muesca, sobre todo en 4000 Hz y a veces en 3000 o 6000 Hz."
+      }
+    },
+    "hz10000": {
+      "title": [
+        "Tono de {hz} Hz: por encima de la audiometría convencional"
+      ],
+      "description": [
+        "Un tono continuo de {hz} Hz, por encima de los 8000 Hz en los que se detiene la audiometría convencional, en una zona en la que la audición baja con la edad."
+      ],
+      "heading": "Tono de {hz} Hz, por encima del audiograma convencional",
+      "intro": "Pulsa Reproducir y sonará un tono continuo de 10 kHz. Esta página no es una prueba de audición: reproduce el tono y cuenta lo que se sabe de esta zona.",
+      "facts": {
+        "audiometry": "La audiometría convencional explora de 250 a 8000 Hz. La audiometría de alta frecuencia extendida cubre aproximadamente de 8000 a 16.000 Hz y sirve para detectar los cambios de sensibilidad que trae la edad.",
+        "age": "La pérdida auditiva asociada a la edad es más acusada en las frecuencias agudas.",
+        "range": "El rango de audición se va estrechando a lo largo de la vida, normalmente a partir de los ocho años, a medida que baja su límite superior."
+      }
+    },
+    "hz15000": {
+      "title": [
+        "Tono de {hz} Hz: donde sube el umbral de audición de los adultos"
+      ],
+      "description": [
+        "Un tono continuo de {hz} Hz. Hacia los 15 kHz el umbral de audición de los adultos sube bruscamente, y la radio FM corta el audio en 15 kHz."
+      ],
+      "heading": "Tono de {hz} Hz, donde sube el umbral de audición adulto",
+      "intro": "Pulsa Reproducir y sonará un tono continuo de 15 kHz. Esta página no es una prueba de audición: reproduce el tono y cuenta lo que se sabe de esta zona.",
+      "facts": {
+        "threshold": "En los adultos, el umbral de audición sube bruscamente hacia los 15.000 Hz.",
+        "radio": "La radio FM estéreo limita el audio a 15 kHz para proteger el tono piloto de 19 kHz."
+      }
+    }
+  }
+}

@@ -1,0 +1,14 @@
+---
+import type { GetStaticPaths } from 'astro';
+import { getTestToneBySlug, testTones } from '@/lib/data/testTones';
+import FreeToneTestTonePage from '@/components/tone-generator/FreeToneTestTonePage.astro';
+
+export const getStaticPaths: GetStaticPaths = () => {
+  return testTones.map((tone) => ({ params: { tone: tone.slug } }));
+};
+
+const locale = 'en' as const;
+const tone = getTestToneBySlug(Astro.params.tone);
+if (!tone) throw new Error(`No test tone "${Astro.params.tone}"`);
+---
+<FreeToneTestTonePage locale={locale} tone={tone} />

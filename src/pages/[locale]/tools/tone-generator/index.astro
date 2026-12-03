@@ -1,0 +1,13 @@
+---
+import type { GetStaticPaths } from 'astro';
+import { type Locale } from '@/i18n/utils';
+import FreeToneGeneratorPage from '@/components/tone-generator/FreeToneGeneratorPage.astro';
+
+export const getStaticPaths: GetStaticPaths = () => {
+  const locales = ['es', 'de', 'fr'] as const;
+  return locales.map((locale) => ({ params: { locale } }));
+};
+
+const locale = Astro.params.locale as Locale;
+---
+<FreeToneGeneratorPage locale={locale} />
