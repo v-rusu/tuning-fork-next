@@ -41,7 +41,7 @@ const genreName = (genre: Genre) => capitalize(optional(locale, 'seo', `genreNam
 const clientMessages = getClientMessages(locale);
 const forkMessages = {
   tuningFork: clientMessages.tuningFork,
-  home: { fork: { pitchLabel: clientMessages.home.fork.pitchLabel } },
+  home: { fork: { pitchLabel: t('fork.pitchLabel') } },
 };
 const tunerMessages = {
   tuner: clientMessages.tuner,

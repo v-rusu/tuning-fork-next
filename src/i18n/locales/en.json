@@ -76,7 +76,7 @@
     },
     "howItWorks": {
       "heading": "How it works",
-      "text": "Press the microphone button and allow access when your browser asks. From then on the tuner listens to the note you play and shows the nearest note, with how many cents sharp or flat you are; within 5 cents counts as in tune. The sound is analysed in your browser and never leaves your device. It hears notes from about 50 to 1200 Hz and measures them against A = 440 Hz. Press stop and the microphone is switched off. There is nothing to install, and it costs nothing."
+      "text": "Press the microphone button and allow access when your browser asks. From then on the tuner listens to what you play and shows the nearest note, with how many cents sharp or flat you are. Within 5 cents counts as in tune. The sound is analysed in your browser and never leaves your device. It hears notes from about 50 to 1200 Hz and measures them against A = 440 Hz. Press stop and the microphone is switched off. There is nothing to install, and it costs nothing."
     }
   },
   "tuner": {
