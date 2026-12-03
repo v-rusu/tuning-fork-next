@@ -14,5 +14,5 @@ export const getStaticPaths: GetStaticPaths = () => {
 };
 
 const { locale, instrument, tuning } = Astro.params;
-return Astro.redirect(`/${locale}/tools/tuner/${instrument}/${tuning}`, 301);
+return Astro.redirect(`/${locale}/tools/tuner/${instrument}/${tuning}/`, 301);
 ---
