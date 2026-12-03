@@ -1,0 +1,97 @@
+{
+  "section": "Notes",
+  "index": {
+    "title": [
+      "Fréquence des notes en Hz : cordes de guitare, do3 et la3",
+      "Fréquence des notes en Hz"
+    ],
+    "description": [
+      "La fréquence en hertz des cordes à vide de la guitare en accordage standard, du do3 et du la3, avec le numéro MIDI et la touche du piano."
+    ],
+    "heading": "Fréquence des notes",
+    "intro": "Pour chaque note, sa page donne la fréquence avec le la3 à 440 Hz et à d'autres diapasons, le numéro MIDI et la touche du piano, sa place sur la guitare, la basse et le ukulélé, et un bouton pour l'écouter.",
+    "frequency": "{frequency} Hz",
+    "guitarString": "Guitare : corde {string} à vide"
+  },
+  "note": {
+    "label": "{name} ({scientific})",
+    "labelNickname": "{Nickname} ({name}, {scientific})",
+    "heading": "{label} : {frequency} Hz",
+    "title": [
+      "Fréquence du {nameLower} ({scientific}) : {frequency} Hz, MIDI {midi}",
+      "Fréquence du {nameLower} ({scientific}) : {frequency} Hz"
+    ],
+    "description": [
+      "Le {nameLower} ({scientific}) vibre à {frequency} Hz avec le la3 à 440 Hz, note MIDI {midi}. Fréquence aux diapasons 415, 432 et 442 Hz, longueur d'onde, place sur le manche.",
+      "Le {nameLower} ({scientific}) vibre à {frequency} Hz avec le la3 à 440 Hz, note MIDI {midi}. Autres diapasons, longueur d'onde, place sur la guitare, la basse et le ukulélé."
+    ],
+    "descriptionFor": {
+      "A4": [
+        "Le la3 (A4) à 440 Hz est la fréquence de référence du diapason, note MIDI 69. Fréquence aux diapasons 415, 432 et 442 Hz, longueur d'onde, place sur le manche."
+      ]
+    }
+  },
+  "nicknames": {},
+  "extraNoteNames": {
+    "Fb": "Fab",
+    "Cb": "Dob",
+    "E#": "Mi#",
+    "B#": "Si#"
+  },
+  "names": {
+    "scientific": "En anglais"
+  },
+  "player": {
+    "play": "Écouter le {nameLower}",
+    "stop": "Arrêter"
+  },
+  "numbers": {
+    "midi": "Numéro de note MIDI",
+    "pianoKey": "Touche du piano",
+    "pianoKeyValue": "{key} sur 88",
+    "offPiano": "Absente d'un piano à 88 touches",
+    "wavelength": "Longueur d'onde dans l'air à 20 °C",
+    "wavelengthValue": "{value} {unit}",
+    "speed": "À cette température, le son se propage à {speed} m/s.",
+    "enharmonic": "Équivalent enharmonique"
+  },
+  "reference": {
+    "heading": "Fréquence selon le diapason",
+    "intro": "La fréquence de cette note quand le la3 est accordé sur chacune de ces valeurs.",
+    "pitch": "{a4} = {frequency} Hz",
+    "value": "{frequency} Hz"
+  },
+  "fretboard": {
+    "heading": "Sur la guitare, la basse et le ukulélé",
+    "intro": "Corde et case, de la corde à vide à la case 15. Les cordes sont numérotées comme sur l'accordeur, avec la note de la corde à vide entre parenthèses.",
+    "tuning": "{instrument} en accordage standard",
+    "position": "Corde {string} ({open}) : {fret}",
+    "fret": "case {fret}",
+    "open": "à vide",
+    "none": "Ne se joue pas entre les cordes à vide et la case 15."
+  },
+  "openStrings": {
+    "heading": "Cordes à vide qui donnent le {nameLower}",
+    "intro": "Les accordages du site dont une corde à vide donne exactement le {nameLower}. Chaque lien ouvre l'accordeur de cet accordage.",
+    "string": "corde {string}",
+    "none": "Aucun accordage du site n'a de corde à vide qui donne exactement le {nameLower}."
+  },
+  "octaves": {
+    "heading": "Octaves",
+    "below": "Une octave plus bas",
+    "above": "Une octave plus haut",
+    "value": "{label}, {frequency} Hz"
+  },
+  "naming": {
+    "heading": "Numérotation des octaves",
+    "note": "En notation française, le la à 440 Hz est le la3 et les cordes à vide de la guitare vont du mi1 au mi3. En anglais, on compte une octave de plus : le la3 s'écrit A4 et le mi1, E2."
+  },
+  "facts": {
+    "iso16": "Le la3 à 440 Hz est la fréquence de référence fixée par la norme internationale ISO 16.",
+    "lowestGuitarString": "C'est la note la plus grave de la guitare en accordage standard : la corde {string} jouée à vide.",
+    "guitarWritten": "La guitare s'écrit en clé de sol à l'octave inférieure : le {nameLower} se note {writtenLower} sur la portée."
+  },
+  "sources": {
+    "heading": "Sources"
+  }
+}

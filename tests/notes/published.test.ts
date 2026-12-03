@@ -5,6 +5,10 @@ import { findTuning, openStrings } from '../../src/lib/notes/fretboard';
 import { noteFromName, noteFromString } from '../../src/lib/notes/pitch';
 import { isPublished, PUBLISHED_NOTES, publishedNotes } from '../../src/lib/notes/published';
 import { noteSlug } from '../../src/lib/notes/slugs';
+import en from '../../src/i18n/locales/en/notes.json';
+import es from '../../src/i18n/locales/es/notes.json';
+import de from '../../src/i18n/locales/de/notes.json';
+import fr from '../../src/i18n/locales/fr/notes.json';
 
 const guitarStandard = findTuning('guitar', 'standard').tuning.strings.map((s) => noteFromString(s).name);
 
@@ -54,6 +58,24 @@ describe('facts', () => {
         const ids = sourcesFor(name, locale).map((s) => s.id);
         expect(new Set(ids).size).toBe(ids.length);
       }
+    }
+  });
+});
+
+describe('strings of the note pages', () => {
+  const files = { en, es, de, fr } as Record<string, Record<string, any>>;
+
+  it('word every fact in exactly the languages it has sources for', () => {
+    for (const [locale, strings] of Object.entries(files)) {
+      const sourced = FACTS.filter((fact) => fact.sources[locale as 'en'] !== undefined).map((fact) => fact.id);
+      expect(Object.keys(strings.facts).sort(), locale).toEqual(sourced.sort());
+      expect(strings.naming.note !== undefined, `${locale} naming.note`).toBe(NAMING_SOURCES[locale as 'en'] !== undefined);
+    }
+  });
+
+  it('give nicknames only to real notes', () => {
+    for (const strings of Object.values(files)) {
+      for (const name of Object.keys(strings.nicknames)) expect(noteFromName(name)?.name).toBe(name);
     }
   });
 });

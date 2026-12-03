@@ -26,6 +26,11 @@ export const SOURCES = {
   enCNote: { url: 'https://en.wikipedia.org/wiki/C_(musical_note)', title: 'C (musical note)', lang: 'en' },
   esDoNota: { url: 'https://es.wikipedia.org/wiki/Do_(nota)', title: 'Do (nota)', lang: 'es' },
   esIndice: { url: 'https://es.wikipedia.org/wiki/%C3%8Dndice_ac%C3%BAstico', title: 'Índice acústico', lang: 'es' },
+  esAnglosajon: {
+    url: 'https://es.wikipedia.org/wiki/Sistema_de_notaci%C3%B3n_musical_anglosaj%C3%B3n',
+    title: 'Sistema de notación musical anglosajón',
+    lang: 'es',
+  },
   deOktave: { url: 'https://de.wikipedia.org/wiki/Oktave', title: 'Oktave', lang: 'de' },
   enGuitarTunings: { url: 'https://en.wikipedia.org/wiki/Guitar_tunings', title: 'Guitar tunings', lang: 'en' },
   esGuitarra: { url: 'https://es.wikipedia.org/wiki/Guitarra', title: 'Guitarra', lang: 'es' },
@@ -87,14 +92,14 @@ export const FACTS: Fact[] = [
     // German H is English B, German B is English B flat.
     id: 'germanH',
     notes: ['B3'],
-    sources: { en: ['enBNote'], de: ['enBNote', 'deGitarre'] },
+    sources: { en: ['enBNote'], de: ['enBNote'] },
   },
 ];
 
 /** Sources of the paragraph on how the language numbers octaves (`naming.note`), shown on every note page. */
 export const NAMING_SOURCES: Partial<Record<Locale, SourceId[]>> = {
-  es: ['esIndice', 'esDoNota'],
-  fr: ['frNote', 'frGuitare'],
+  es: ['esIndice', 'esDoNota', 'esAnglosajon'],
+  fr: ['frNote', 'frGuitare', 'enA440'],
   de: ['deOktave'],
 };
 
