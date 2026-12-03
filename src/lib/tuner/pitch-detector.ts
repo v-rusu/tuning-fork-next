@@ -278,6 +278,8 @@ export function detectPitch(samples: ArrayLike<number>, sampleRate: number): Pit
   let highest = keyMaxima[0];
   for (const p of keyMaxima) if (p.height > highest.height) highest = p;
   const highestFine = search.climb(highest.lag, climbSteps);
+  // Noise: not even the most periodic lag is clear enough.
+  if (Math.max(highestFine.height, highest.height) < MIN_CLARITY) return null;
   const threshold = PEAK_THRESHOLD * Math.max(highestFine.height, highest.height);
   let chosen = highestFine;
   let remeasured = 0;
