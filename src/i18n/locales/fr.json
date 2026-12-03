@@ -1,8 +1,8 @@
 {
   "common": {
     "appName": "TuningFork",
-    "tagline": "Accordeur d'Instruments Gratuit",
-    "loading": "Chargement...",
+    "tagline": "Accordeur d'instruments gratuit",
+    "loading": "Chargement",
     "error": "Une erreur s'est produite",
     "close": "Fermer",
     "back": "Retour",
@@ -80,37 +80,31 @@
     }
   },
   "tuner": {
-    "title": "Accordeur de {instrument} en Ligne",
-    "description": "Accordeur de {instrument} en ligne gratuit avec support microphone. Accordez votre {instrument} en accordage {tuning}.",
-    "selectInstrument": "Choisir l'Instrument",
-    "selectTuning": "Choisir l'Accordage",
-    "startListening": "Commencer",
+    "selectInstrument": "Instrument",
+    "selectTuning": "Accordage",
+    "startListening": "Démarrer l'accordeur",
     "stopListening": "Arrêter",
-    "permissionRequired": "Accès au microphone requis",
-    "permissionDenied": "Permission du microphone refusée. Veuillez l'activer dans les paramètres du navigateur.",
-    "grantPermission": "Autoriser l'Accès",
-    "inTune": "Accordé !",
-    "tooSharp": "Trop Aigu",
-    "tooFlat": "Trop Grave",
-    "flat": "Grave",
-    "sharp": "Aigu",
+    "inTune": "Juste",
+    "tooSharp": "Trop haut",
+    "tooFlat": "Trop bas",
+    "flat": "Trop bas",
+    "sharp": "Trop haut",
     "cents": "cents",
-    "string": "Corde",
-    "frequency": "Hz",
-    "noSignal": "Jouez une note...",
-    "chromatic": "Chromatique",
-    "aboutTuning": "À Propos de l'Accordage {instrument}",
-    "aboutTuningDesc": "Cet accordeur de {instrument} en ligne gratuit utilise le microphone de votre appareil pour détecter la hauteur de votre instrument. Jouez simplement une note et observez l'affichage pour voir si vous êtes trop aigu, trop grave ou accordé.",
-    "availableTunings": "Accordages disponibles",
-    "tuningNotes": "Notes d'Accordage {tuning}",
-    "otherTunings": "Autres Accordages {instrument}"
+    "noSignal": "Jouez une note",
+    "errors": {
+      "denied": "Le navigateur bloque le micro. Autorisez-le dans les paramètres du site, puis appuyez de nouveau sur le bouton.",
+      "notFound": "Aucun micro détecté.",
+      "inUse": "Une autre application utilise le micro.",
+      "unsupported": "Ce navigateur ne permet pas à la page d'utiliser le micro.",
+      "generic": "Impossible de démarrer le micro."
+    }
   },
   "instruments": {
     "guitar": "Guitare",
     "bass": "Basse",
-    "bass5": "Basse 5 Cordes",
+    "bass5": "Basse 5 cordes",
     "ukulele": "Ukulélé",
-    "baritoneUkulele": "Ukulélé Baryton",
+    "baritoneUkulele": "Ukulélé baryton",
     "banjo": "Banjo",
     "violin": "Violon",
     "mandolin": "Mandoline"
@@ -118,128 +112,135 @@
   "tunings": {
     "standard": "Standard",
     "dropD": "Drop D",
-    "openG": "Sol Ouvert",
-    "openD": "Ré Ouvert",
-    "openE": "Mi Ouvert",
-    "openA": "La Ouvert",
+    "openG": "Open G",
+    "openD": "Open D",
+    "openE": "Open E",
+    "openA": "Open A",
     "dadgad": "DADGAD",
-    "halfStepDown": "Demi-Ton Plus Bas",
-    "fullStepDown": "Ton Entier Plus Bas",
+    "halfStepDown": "Un demi-ton plus bas",
+    "fullStepDown": "Un ton plus bas",
     "dropC": "Drop C",
-    "lowG": "Sol Grave",
-    "dTuning": "Accordage en Ré",
+    "lowG": "Sol grave",
+    "dTuning": "Ré",
     "baritone": "Baryton",
     "tenor": "Ténor",
-    "doubleC": "Double Do",
-    "sawmill": "Sawmill (Modal Montagnard)"
+    "doubleC": "Double C",
+    "sawmill": "Sawmill"
   },
   "tuningDescriptions": {
     "guitar": {
-      "standard": "Accordage standard EADGBE pour guitare",
-      "dropD": "Accordage Drop D avec la corde E grave abaissée en D",
-      "openG": "Accordage en Sol ouvert pour guitare slide et blues",
-      "openD": "Accordage en Ré ouvert pour slide et fingerstyle",
-      "dadgad": "Accordage celtique DADGAD",
-      "halfStepDown": "Accordage demi-ton plus bas (Mib standard)",
-      "fullStepDown": "Accordage ton entier plus bas (Ré standard)",
-      "dropC": "Accordage Drop C pour heavy metal",
-      "openE": "Accordage en Mi ouvert pour guitare slide",
-      "openA": "Accordage en La ouvert"
+      "standard": "L'accordage dans lequel sont écrites la plupart des partitions et tablatures de guitare.",
+      "dropD": "L'accordage standard avec la corde de Mi grave descendue d'un ton, en Ré. À vide, les trois cordes graves forment alors un power chord de Ré.",
+      "openG": "À vide, les cordes sonnent comme un accord de Sol majeur. Depuis le standard, descendez d'un ton les cordes 6, 5 et 1. Très utilisé en slide et en blues.",
+      "openD": "À vide, les cordes sonnent comme un accord de Ré majeur. Depuis le standard, descendez d'un ton les cordes 6, 2 et 1, et d'un demi-ton la corde 3.",
+      "dadgad": "Son nom donne ses notes. À vide, il sonne comme un Ré sus4, ni majeur ni mineur ; courant en musique celtique et en folk.",
+      "halfStepDown": "Toutes les cordes un demi-ton sous le standard, aussi appelé accordage en Mib. Les positions ne changent pas et sonnent un demi-ton plus bas.",
+      "fullStepDown": "Toutes les cordes un ton sous le standard, aussi appelé D standard. Les positions ne changent pas et sonnent un ton plus bas.",
+      "dropC": "Un ton plus bas, avec la corde 6 descendue d'un ton de plus, en Do.",
+      "openE": "À vide, les cordes sonnent comme un accord de Mi majeur. Depuis le standard, montez d'un ton les cordes 5 et 4, et d'un demi-ton la corde 3.",
+      "openA": "À vide, les cordes sonnent comme un accord de La majeur. Depuis le standard, montez d'un ton les cordes 4, 3 et 2."
     },
     "bass": {
-      "standard": "Accordage standard de basse 4 cordes",
-      "dropD": "Accordage Drop D pour basse",
-      "halfStepDown": "Accordage basse demi-ton plus bas",
-      "fullStepDown": "Accordage basse ton entier plus bas (Ré standard)"
+      "standard": "L'accordage habituel de la basse 4 cordes, Mi La Ré Sol : les mêmes notes que les quatre cordes graves de la guitare.",
+      "dropD": "L'accordage standard avec la corde de Mi descendue d'un ton, en Ré.",
+      "halfStepDown": "Toutes les cordes un demi-ton sous le standard (accordage en Mib), pour jouer avec des guitares accordées pareil.",
+      "fullStepDown": "Toutes les cordes un ton sous le standard, aussi appelé D standard."
     },
     "bass5": {
-      "standard": "Accordage standard de basse 5 cordes",
-      "tenor": "Accordage ténor de basse 5 cordes"
+      "standard": "Les quatre cordes habituelles, Mi La Ré Sol, plus un Si grave.",
+      "tenor": "Une corde de Do aiguë au-dessus de Mi La Ré Sol, à la place du Si grave."
     },
     "ukulele": {
-      "standard": "Accordage standard de ukulélé soprano/concert/ténor",
-      "lowG": "Accordage de ukulélé avec Sol grave",
-      "dTuning": "Accordage en Ré (ADF#B) pour ukulélé",
-      "baritone": "Accordage de ukulélé baryton (comme les 4 cordes aiguës de guitare)"
+      "standard": "Sol Do Mi La, avec la corde de Sol accordée plus haut que celle de Do, sa voisine. C'est l'accordage des ukulélés soprano, concert et ténor.",
+      "lowG": "Les mêmes notes que le standard, mais avec le Sol une octave plus bas : les cordes montent alors du Sol au La. Il faut une corde de Sol plus grosse.",
+      "dTuning": "Toutes les cordes un ton au-dessus du standard : La Ré Fa# Si. On le trouve dans beaucoup d'anciens recueils de chansons.",
+      "baritone": "Ré Sol Si Mi, comme les quatre cordes aiguës de la guitare. L'accordage habituel du ukulélé baryton."
     },
     "banjo": {
-      "openG": "Accordage standard de banjo 5 cordes en Sol ouvert",
-      "doubleC": "Accordage de banjo Double Do pour old-time",
-      "sawmill": "Accordage de banjo Sawmill/Modal montagnard"
+      "openG": "L'accordage habituel du banjo 5 cordes, Sol Ré Sol Si Ré : la cinquième corde, la courte, est un Sol aigu. À vide, il sonne comme un accord de Sol majeur.",
+      "doubleC": "Depuis l'open G, descendez la corde 4 en Do et montez la corde 2 en Do : Sol Do Sol Do Ré. Courant en old-time, en jeu clawhammer.",
+      "sawmill": "Depuis l'open G, montez la corde 2 de Si à Do : Sol Ré Sol Do Ré. Aussi appelé mountain modal ; il convient aux airs modaux d'old-time."
     },
     "violin": {
-      "standard": "Accordage standard de violon GDAE"
+      "standard": "Sol Ré La Mi, en quintes, de la corde la plus grave à la plus aiguë."
     },
     "mandolin": {
-      "standard": "Accordage standard de mandoline GDAE (comme le violon)"
+      "standard": "Sol Ré La Mi, comme le violon, chaque paire de cordes accordée sur la même note."
     }
   },
   "tuningFork": {
-    "title": "Diapason en Ligne - {frequency}Hz",
-    "description": "Jouez un ton de référence {frequency}Hz en ligne. Parfait pour accorder les instruments à l'oreille.",
-    "playTone": "Jouer le Ton",
+    "playTone": "Écouter",
     "stopTone": "Arrêter",
-    "selectFrequency": "Fréquence de Référence",
-    "frequency440": "La440 (Standard)",
-    "frequency432": "La432 (Verdi)",
-    "frequency415": "La415 (Baroque)",
-    "waveform": "Forme d'Onde",
-    "sine": "Sinusoïdale (Pure)",
-    "triangle": "Triangulaire (Douce)",
-    "sawtooth": "Dent de Scie (Brillante)",
-    "volume": "Volume",
-    "playStringTones": "Jouer les Tons de Référence des Cordes",
-    "aboutFrequency": "À Propos de {frequency} Hz",
-    "otherFrequencies": "Autres Fréquences de Référence",
-    "howToUse": "Comment Utiliser Ce Diapason en Ligne",
-    "howToUseSteps": {
-      "step1": "Cliquez sur le bouton lecture pour entendre le ton de référence {frequency} Hz",
-      "step2": "Jouez la note correspondante sur votre instrument",
-      "step3": "Ajustez votre instrument jusqu'à ce que les tons correspondent",
-      "step4": "Utilisez les boutons de cordes pour jouer les fréquences individuelles"
-    }
+    "selectFrequency": "La de référence",
+    "waveform": "Forme d'onde",
+    "sine": "Sinusoïdale",
+    "triangle": "Triangulaire",
+    "sawtooth": "Dent de scie",
+    "square": "Carrée",
+    "volumeLevel": "Volume : {percent} %",
+    "playStringTones": "Cordes de guitare en accordage standard",
+    "playString": "Écouter {note} ({frequency} Hz)"
   },
   "chords": {
-    "title": "Accords de {instrument}",
-    "description": "Apprenez l'accord {chord} à la {instrument}. Voir les positions des doigts et les variations.",
-    "searchPlaceholder": "Rechercher des accords...",
-    "filterByRoot": "Note Fondamentale",
-    "filterByQuality": "Qualité",
-    "allRoots": "Toutes les Notes",
-    "allQualities": "Tous les Types",
-    "major": "Majeur",
-    "minor": "Mineur",
-    "seventh": "Septième",
-    "majorSeventh": "Septième Majeure",
-    "minorSeventh": "Septième Mineure",
-    "diminished": "Diminué",
-    "augmented": "Augmenté",
-    "suspended": "Suspendu",
-    "fret": "Frette",
-    "finger": "Doigt",
-    "muted": "Étouffée",
-    "open": "À Vide",
-    "chordLibrary": "Bibliothèque d'Accords",
-    "chordLibraryDesc": "Apprenez les accords de guitare et ukulélé avec nos diagrammes gratuits",
-    "viewAllChords": "Voir tous les diagrammes d'accords à {count} cordes",
-    "popularChords": "Accords de Guitare Populaires",
-    "diagramsAvailable": "{count} diagrammes d'accords disponibles",
-    "learningChords": "Apprendre les Accords de {instrument}",
-    "learningChordsDesc": "Notre bibliothèque d'accords de {instrument} comprend des diagrammes pour tous les accords essentiels dont vous avez besoin pour jouer des milliers de chansons. Chaque diagramme montre les positions correctes des doigts sur le manche.",
-    "learningChordsTip": "Commencez par les accords ouverts de base (C, D, E, G, A) et leurs variations mineures, puis progressez vers les accords barrés et les voicings plus complexes.",
-    "aboutChord": "À Propos de {chord}",
-    "rootNote": "Note Fondamentale",
-    "quality": "Qualité",
-    "notesInChord": "Notes de l'Accord",
-    "fingerPositions": "Positions des Doigts",
-    "relatedChords": "Accords Associés",
-    "howToPlay": "Comment Jouer {chord} à la {instrument}",
-    "howToPlaySteps": {
-      "step1": "Positionnez vos doigts selon le diagramme ci-dessus",
-      "step2": "Les cordes marquées d'un × ne doivent pas être jouées (étouffées ou évitées)",
-      "step3": "Les cordes marquées d'un ○ sont jouées à vide (sans doigt)",
-      "step4": "Les numéros à l'intérieur des points indiquent quel doigt utiliser",
-      "step5": "Grattez toutes les cordes non étouffées ensemble pour jouer l'accord"
+    "search": {
+      "label": "Chercher un accord",
+      "placeholder": "par ex. Lam ou Sol7",
+      "root": "Fondamentale",
+      "type": "Type",
+      "allRoots": "Toutes",
+      "allTypes": "Tous",
+      "noResults": "Aucun accord ne correspond à cette recherche."
+    },
+    "qualities": {
+      "major": "Majeur",
+      "minor": "Mineur",
+      "7": "Septième",
+      "maj7": "Septième majeure",
+      "min7": "Mineur septième"
+    },
+    "diagramLabel": "Diagramme de {chord}",
+    "detail": {
+      "root": "Fondamentale",
+      "type": "Type d'accord",
+      "notes": "Notes de l'accord",
+      "stringN": "Corde {number}",
+      "fretN": "Case {fret}",
+      "fingerN": "Doigt {finger}",
+      "muted": "Non jouée",
+      "open": "À vide"
+    },
+    "page": {
+      "library": "Accords de guitare et d'ukulélé",
+      "libraryIntro": "Chaque diagramme montre où placer les doigts. Ouvrez un accord pour voir ses notes et le doigté corde par corde.",
+      "instrumentTitles": {
+        "guitar": "Accords de guitare",
+        "ukulele": "Accords d'ukulélé"
+      },
+      "chordCount": "{count} diagrammes d'accords",
+      "starterChords": "Accords ouverts pour débuter",
+      "instrumentIntro": "{count} diagrammes. Cherchez par nom ou par note, ou filtrez par fondamentale et par type.",
+      "tipsHeading": "Par où commencer",
+      "chartHelp": "Sur chaque diagramme, les lignes verticales sont les cordes, la corde {strings} à gauche, et les lignes horizontales les frettes, avec le sillet en haut. Un point indique où poser un doigt ; la page de chaque accord précise aussi quel doigt.",
+      "tips": {
+        "guitar": "Commencez par les accords ouverts, sans barré : Do, Ré, Mi, Sol et La, les mineurs Lam, Rém et Mim, et les accords de septième. Fa, Si et les mineurs de Do, Fa, Sol et Si demandent un barré : un doigt appuie sur plusieurs cordes à la fois.",
+        "ukulele": "Do et Lam se jouent avec un doigt, Fa et La avec deux : commencez par ceux-là. Sol, Ré, Mim et Dom demandent trois doigts."
+      },
+      "chordHeadings": {
+        "guitar": "Accord de {chord} à la guitare",
+        "ukulele": "Accord de {chord} au ukulélé"
+      },
+      "chordIntro": "Un doigté pour {chord}, avec la case et le doigt sur chaque corde.",
+      "aboutChord": "Composition de l'accord",
+      "fingering": "Corde par corde",
+      "related": "Accords apparentés",
+      "howToRead": "Lire le diagramme",
+      "howToReadSteps": {
+        "step1": "Les lignes verticales sont les cordes : la {strings} à gauche, la 1 à droite. Les lignes horizontales sont les frettes ; la barre épaisse en haut est le sillet.",
+        "step2": "Un point est une note appuyée, et le chiffre indique le doigt : 1 index, 2 majeur, 3 annulaire, 4 auriculaire.",
+        "step3": "Une barre sur plusieurs cordes est un barré : un seul doigt les appuie toutes.",
+        "step4": "Un x au-dessus d'une corde : on ne la joue pas. Un rond : on la joue à vide.",
+        "step5": "Grattez toutes les cordes sans x."
+      }
     }
   },
   "seo": {
@@ -256,13 +257,6 @@
       "a442": "La 442",
       "a444": "La 444"
     },
-    "pitchInfo": {
-      "a440": "Diapason de concert standard, utilisé par la plupart des instruments modernes et des orchestres du monde entier.",
-      "a432": "Accordage alternatif, dit « diapason de Verdi » ou « philosophique ». Certains musiciens préfèrent sa sonorité plus chaude.",
-      "a415": "Diapason baroque, environ un demi-ton plus bas que le diapason moderne. Utilisé pour l'interprétation historiquement informée.",
-      "a442": "Diapason légèrement plus haut, utilisé par certains orchestres européens pour un son plus brillant.",
-      "a444": "Diapason plus haut, parfois utilisé pour un son plus clair et plus brillant."
-    },
     "tuningForkTitle": [
       "Diapason {frequency} Hz en ligne – son de référence {label}",
       "Diapason {frequency} Hz en ligne – {label}"
@@ -275,15 +269,15 @@
     "tunerHubDescription": "Jouez une note : l'accordeur indique de combien de cents vous êtes trop haut ou trop bas. Pour tout instrument, via le micro, gratuit et sans installation.",
     "tunerTitle": "Accordeur {instrumentLower} en ligne gratuit avec micro",
     "tunerDescription": {
-      "one": "Accordeur {instrumentLower} gratuit qui vous écoute par le micro. Accordage {tuning} : {notes}.",
-      "other": "Accordeur {instrumentLower} gratuit qui vous écoute par le micro. Il démarre en {tuning} ({notes}) et propose {count} accordages."
+      "one": "Accordeur {instrumentLower} gratuit qui vous écoute par le micro. Cordes à vide : {notes}.",
+      "other": "Accordeur {instrumentLower} gratuit qui vous écoute par le micro. Il propose {count} accordages. Par défaut : {tuning} ({notes})."
     },
     "tuningTunerTitle": [
       "Accordeur {instrumentLower} : {tuning} ({notes}) – gratuit en ligne",
       "Accordeur {instrumentLower} : {tuning} ({notes})",
       "Accordeur {instrumentLower} : {tuning}"
     ],
-    "tuningTunerDescription": "Passez votre {instrumentLower} en {tuning} ({notes}) avec le micro du téléphone ou de l'ordinateur. Gratuit, rien à installer.",
+    "tuningTunerDescription": "{tuning} ({notes}) : accordez votre {instrumentLower} avec le micro du téléphone ou de l'ordinateur. Gratuit, rien à installer.",
     "chordsHubDescription": "Diagrammes d'accords gratuits pour guitare et ukulélé : la case et le doigt sur chaque corde, avec les notes de chaque accord.",
     "chordsTitle": "Accords pour {instrumentLower} – diagrammes gratuits",
     "chordsDescription": "{count} diagrammes d'accords pour {instrumentLower}, avec le doigté : {families}. Chaque accord a sa page, notes comprises.",
@@ -346,11 +340,11 @@
       ]
     },
     "artistHeading": "{name} : accordage, cordes et setup guitare",
-    "browseTuningTitle": "Morceaux et guitaristes en accordage {tuning}",
+    "browseTuningTitle": "{tuning} : morceaux et guitaristes",
     "browseTuningDescription": {
-      "one": "L'accordage {tuning} chez {artists}, avec son tirant de cordes et un lien vers l'accordeur.",
-      "all": "L'accordage {tuning} chez {count} guitaristes : {artists}. Avec leurs tirants de cordes et un lien vers l'accordeur.",
-      "some": "L'accordage {tuning} chez {count} guitaristes, dont {artists}. Avec leurs tirants de cordes et un lien vers l'accordeur."
+      "one": "{tuning} : l'accordage de {artists} sur une partie de ses morceaux, avec son tirant de cordes et un lien vers l'accordeur.",
+      "all": "{tuning} : l'accordage de {count} guitaristes, {artists}. Avec leurs tirants de cordes et un lien vers l'accordeur.",
+      "some": "{tuning} : l'accordage de {count} guitaristes, dont {artists}. Avec leurs tirants de cordes et un lien vers l'accordeur."
     },
     "browseGenreTitle": [
       "Guitaristes de {genre} : accordages, cordes et setups",
@@ -406,7 +400,7 @@
       "one": "{tuning} : 1 morceau",
       "other": "{tuning} : {count} morceaux"
     },
-    "tunerLink": "Accordeur en {tuning}",
+    "tunerLink": "Accordeur : {tuning}",
     "stringSetup": "Cordes et matériel",
     "brandAndGauge": "Marque et tirant",
     "gearNotes": "Notes sur le matériel",
@@ -419,20 +413,78 @@
     "similarArtists": "Guitaristes similaires"
   },
   "tools": {
-    "title": "Outils Guitare",
-    "description": "Outils guitare gratuits incluant accordeur, diapason et bibliothèque d'accords",
-    "tuner": "Accordeur de Guitare",
-    "tunerDesc": "Accordez votre guitare avec détection de tonalité par microphone",
+    "title": "Accordeur, diapason et accords",
+    "description": "Les trois fonctionnent dans le navigateur, sans rien installer.",
+    "tuner": "Accordeur chromatique",
+    "tunerDesc": "Affiche la note que vous jouez devant le micro et de combien de cents elle est trop haute ou trop basse.",
     "tuningFork": "Diapason",
-    "tuningForkDesc": "Jouez des tons de référence à 440Hz, 432Hz et plus",
-    "chords": "Bibliothèque d'Accords",
-    "chordsDesc": "Apprenez les accords de guitare et ukulélé avec des diagrammes"
+    "tuningForkDesc": "Donne le La à 440 Hz ou un autre diapason, jusqu'à ce que vous l'arrêtiez.",
+    "chords": "Diagrammes d'accords",
+    "chordsDesc": "Doigtés d'accords pour guitare et ukulélé.",
+    "decimalSeparator": ",",
+    "tunerPages": {
+      "hubHeading": "Accordeur chromatique",
+      "instrumentHeading": "Accordeur pour {instrumentLower}",
+      "tuningHeadings": {
+        "standard": "Accordeur pour {instrumentLower} en accordage standard",
+        "dropD": "Accordeur pour {instrumentLower} en Drop D",
+        "openG": "Accordeur pour {instrumentLower} en Open G",
+        "openD": "Accordeur pour {instrumentLower} en Open D",
+        "openE": "Accordeur pour {instrumentLower} en Open E",
+        "openA": "Accordeur pour {instrumentLower} en Open A",
+        "dadgad": "Accordeur pour {instrumentLower} en DADGAD",
+        "halfStepDown": "Accordeur pour {instrumentLower} un demi-ton plus bas",
+        "fullStepDown": "Accordeur pour {instrumentLower} un ton plus bas",
+        "dropC": "Accordeur pour {instrumentLower} en Drop C",
+        "lowG": "Accordeur pour {instrumentLower} avec Sol grave",
+        "dTuning": "Accordeur pour {instrumentLower} en Ré",
+        "baritone": "Accordeur pour {instrumentLower} baryton",
+        "tenor": "Accordeur pour {instrumentLower} en accordage ténor",
+        "doubleC": "Accordeur pour {instrumentLower} en Double C",
+        "sawmill": "Accordeur pour {instrumentLower} en Sawmill"
+      },
+      "howToHeading": "Accorder corde par corde",
+      "howToText": "Appuyez sur le bouton du micro et autorisez l'accès quand le navigateur le demande. Jouez les cordes une par une en les laissant sonner : l'accordeur affiche la note entendue et de combien de cents elle est trop haute ou trop basse. Quand le point s'arrête au centre et passe au vert, la corde est juste. Les boutons au-dessus sont les cordes de l'accordage choisi ; celle que vous jouez s'allume.",
+      "allTunings": "Tous les accordages pour {instrumentLower} :",
+      "stringN": "Corde {number}",
+      "tuningNotes": "Note et fréquence de chaque corde",
+      "otherTunings": "Autres accordages pour {instrumentLower}"
+    },
+    "forkPages": {
+      "hubHeading": "Diapason en ligne : La 440 Hz et d'autres fréquences",
+      "hubIntro": "Choisissez un diapason et une forme d'onde, puis appuyez sur Écouter. Le son tient jusqu'à ce que vous l'arrêtiez.",
+      "toneHeading": "Diapason en ligne à {frequency} Hz",
+      "toneIntro": "Appuyez sur Écouter pour un La continu à {frequency} Hz, en onde sinusoïdale sauf si vous en choisissez une autre. Sur un haut-parleur de téléphone, l'onde triangulaire ou en dent de scie s'entend mieux que la sinusoïde.",
+      "aboutPitch": "Le La à {frequency} Hz",
+      "otherPitches": "Autres diapasons",
+      "howToHeading": "Accorder avec le diapason",
+      "howToSteps": {
+        "step1": "Appuyez sur Écouter. Le son à {frequency} Hz tient jusqu'à ce que vous appuyiez sur Arrêter.",
+        "step2": "Jouez la corde de La et accordez-la jusqu'à ce que le battement entre les deux sons ralentisse puis disparaisse.",
+        "step3": "À la guitare, jouez plutôt l'harmonique de la 5e case sur la corde de La : il sonne deux octaves au-dessus de la corde à vide, à la hauteur du diapason.",
+        "step4": "Accordez les autres cordes à partir de la corde de La. Les boutons de cordes jouent les cordes à vide d'une guitare en accordage standard, avec le La à 440 Hz."
+      },
+      "pitchNames": {
+        "a440": "La 440 (standard)",
+        "a432": "La 432 (Verdi)",
+        "a415": "La 415 (baroque)",
+        "a442": "La 442",
+        "a444": "La 444"
+      },
+      "pitchInfo": {
+        "a440": "Le diapason standard international (ISO 16), réglé par défaut sur les accordeurs électroniques.",
+        "a432": "Environ 32 cents plus bas que le 440, souvent appelé diapason de Verdi.",
+        "a415": "Le diapason baroque habituel, presque un demi-ton exact sous le 440, celui des ensembles sur instruments anciens.",
+        "a442": "Environ 8 cents plus haut que le 440. Beaucoup d'orchestres d'Europe continentale s'accordent ainsi.",
+        "a444": "Environ 16 cents plus haut que le 440, plus haut que la plupart des orchestres aujourd'hui."
+      }
+    }
   },
   "browse": {
-    "tuningHeading": "Accordage {tuning}",
+    "tuningHeading": "{tuning} : accordage de guitare",
     "genreHeading": "Guitaristes de {genre}",
-    "openTuner": "Ouvrir l'accordeur réglé sur {tuning}",
-    "tuningArtists": "Guitaristes avec des morceaux en accordage {tuning}",
+    "openTuner": "Ouvrir l'accordeur réglé sur cet accordage",
+    "tuningArtists": "Guitaristes avec des morceaux dans cet accordage",
     "empty": "Aucun guitariste dans la liste.",
     "genreDescriptions": {
       "classic_rock": "Le rock des années 60 aux années 80, souvent ancré dans le blues.",

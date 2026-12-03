@@ -1,34 +1,50 @@
 ---
 import BaseLayout from '@/layouts/BaseLayout.astro';
-import { useTranslations, getLocalizedPath } from '@/i18n/utils';
-import { chordsHubMeta } from '@/lib/seo/meta';
+import { getLocalizedPath } from '@/i18n/utils';
+import { getChordBySlug, getChordsByInstrument } from '@/lib/data/chords';
+import { chordSymbol } from '@/components/chords/ChordDiagram';
+import { chordName, chordsHubMeta, fill, optional, required } from '@/lib/seo/meta';
 import { chordsHubJsonLd } from '@/lib/seo/structured-data';
 
 const locale = 'en' as const;
-const t = useTranslations(locale, 'chords');
-const tInstruments = useTranslations(locale, 'instruments');
+/** `chords.page`: this page's wording. */
+const t = (key: string, params: Record<string, string | number> = {}) =>
+  fill(required(locale, 'chords', `page.${key}`), params);
+const noteName = (note: string) => optional(locale, 'seo', `noteNames.${note}`) ?? note;
 const { title, description } = chordsHubMeta(locale);
 const jsonLd = chordsHubJsonLd(Astro.site, locale);
 
-const chordInstruments = [
-  { id: 'guitar', slug: 'guitar', stringCount: 6 },
-  { id: 'ukulele', slug: 'ukulele', stringCount: 4 },
-];
+const chordInstruments = (['guitar', 'ukulele'] as const).map((id) => ({
+  href: getLocalizedPath(`/tools/chords/${id}`, locale),
+  title: t(`instrumentTitles.${id}`),
+  count: t('chordCount', { count: getChordsByInstrument(id).length }),
+}));
+
+/** Open chords to start with, shown by their symbol in the page's language ("Lam"); the tooltip has the full name. */
+const starterChords = ['c-major', 'd-major', 'e-major', 'g-major', 'a-major', 'e-minor', 'a-minor', 'd-minor'].map((slug) => {
+  const chord = getChordBySlug('guitar', slug);
+  if (!chord) throw new Error(`No guitar chord "${slug}"`);
+  return {
+    href: getLocalizedPath(`/tools/chords/guitar/${slug}`, locale),
+    symbol: chordSymbol(chord, noteName(chord.root)),
+    name: chordName(locale, chord),
+  };
+});
 ---
 <BaseLayout title={title} description={description} locale={locale} jsonLd={jsonLd}>
   <div class="container mx-auto px-4 py-8">
     <div class="max-w-4xl mx-auto">
       <h1 class="text-2xl sm:text-3xl font-bold text-white text-center mb-2">
-        {t('chordLibrary')}
+        {t('library')}
       </h1>
       <p class="text-text-secondary text-center mb-8">
-        {t('chordLibraryDesc')}
+        {t('libraryIntro')}
       </p>
 
       <div class="grid sm:grid-cols-2 gap-6">
         {chordInstruments.map((instrument) => (
           <a
-            href={getLocalizedPath(`/tools/chords/${instrument.slug}`, locale)}
+            href={instrument.href}
             class="card hover:bg-tuner-faded transition-colors group bg-tuner-card rounded-lg p-6"
           >
             <div class="flex items-center gap-4">
@@ -41,10 +57,10 @@ const chordInstruments = [
               </div>
               <div>
                 <h2 class="text-xl font-semibold text-white">
-                  {t('title', { instrument: tInstruments(instrument.id) })}
+                  {instrument.title}
                 </h2>
                 <p class="text-sm text-text-secondary">
-                  {t('viewAllChords', { count: instrument.stringCount })}
+                  {instrument.count}
                 </p>
               </div>
             </div>
@@ -52,25 +68,21 @@ const chordInstruments = [
         ))}
       </div>
 
-      <!-- Popular chords quick links -->
+      <!-- Open chords to start with -->
       <div class="mt-12">
         <h2 class="text-xl font-semibold text-white mb-4">
-          {t('popularChords')}
+          {t('starterChords')}
         </h2>
         <div class="grid grid-cols-4 sm:grid-cols-6 md:grid-cols-8 gap-2">
-          {['c-major', 'd-major', 'e-major', 'g-major', 'a-major', 'e-minor', 'a-minor', 'd-minor'].map(
-            (chord) => (
-              <a
-                href={getLocalizedPath(`/tools/chords/guitar/${chord}`, locale)}
-                class="p-3 text-center rounded-lg bg-tuner-card text-text-secondary hover:bg-tuner-faded transition-colors"
-              >
-                <span class="block font-medium">
-                  {chord.split('-')[0].toUpperCase()}
-                  {chord.includes('minor') ? 'm' : ''}
-                </span>
-              </a>
-            )
-          )}
+          {starterChords.map((chord) => (
+            <a
+              href={chord.href}
+              title={chord.name}
+              class="p-3 text-center rounded-lg bg-tuner-card text-text-secondary hover:bg-tuner-faded transition-colors"
+            >
+              <span class="block font-medium">{chord.symbol}</span>
+            </a>
+          ))}
         </div>
       </div>
     </div>

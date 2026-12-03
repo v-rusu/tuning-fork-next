@@ -2,9 +2,9 @@
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import type { GetStaticPaths } from 'astro';
 import { type Locale, getClientMessages } from '@/i18n/utils';
-import { guitarChords, ukuleleChords, getChordBySlug } from '@/lib/data/chords';
-import { ChordDetailPageIsland } from '@/components/pages/ChordDetailPageIsland';
-import { chordMeta } from '@/lib/seo/meta';
+import { guitarChords, ukuleleChords, getChordBySlug, getChordsByInstrument, type InstrumentChords } from '@/lib/data/chords';
+import { ChordDetailPageIsland, relatedChords, type ChordDetailText } from '@/components/pages/ChordDetailPageIsland';
+import { chordMeta, chordName, fill, instrumentParams, optional, required } from '@/lib/seo/meta';
 import { chordJsonLd } from '@/lib/seo/structured-data';
 
 export const getStaticPaths: GetStaticPaths = () => {
@@ -19,12 +19,35 @@ export const getStaticPaths: GetStaticPaths = () => {
 };
 
 const locale = Astro.params.locale as Locale;
-const messages = getClientMessages(locale);
 const { instrument: instrumentSlug, chord: chordSlug } = Astro.params;
-const chord = getChordBySlug(instrumentSlug as 'guitar' | 'ukulele', chordSlug);
+const instrument = instrumentSlug as InstrumentChords;
+const chord = getChordBySlug(instrument, chordSlug);
 if (!chord) throw new Error(`No ${instrumentSlug} chord "${chordSlug}"`);
-const { title, description } = chordMeta(locale, instrumentSlug as 'guitar' | 'ukulele', chord);
-const jsonLd = chordJsonLd(Astro.site, locale, instrumentSlug as 'guitar' | 'ukulele', chord);
+const { title, description } = chordMeta(locale, instrument, chord);
+const jsonLd = chordJsonLd(Astro.site, locale, instrument, chord);
+
+// The island gets only the labels its components read, plus this page's wording and the
+// names it shows: this chord and its related chords, its root and its notes.
+const { chords: labels } = getClientMessages(locale);
+const t = (key: string, params: Record<string, string | number> = {}) =>
+  fill(required(locale, 'chords', `page.${key}`), params);
+const noteName = (note: string) => optional(locale, 'seo', `noteNames.${note}`) ?? note;
+const name = chordName(locale, chord);
+const strings = chord.positions[0].frets.length;
+const text: ChordDetailText = {
+  chordsLink: required(locale, 'nav', 'chords'),
+  instrument: String(instrumentParams(locale, instrument, instrument).instrument),
+  heading: t(`chordHeadings.${instrument}`, { chord: name }),
+  intro: t('chordIntro', { chord: name }),
+  aboutHeading: t('aboutChord'),
+  fingeringHeading: t('fingering'),
+  relatedHeading: t('related'),
+  howToHeading: t('howToRead'),
+  howToSteps: ['step1', 'step2', 'step3', 'step4', 'step5'].map((step) => t(`howToReadSteps.${step}`, { strings })),
+};
+const related = relatedChords(getChordsByInstrument(instrument), chord);
+const names = Object.fromEntries([chord, ...related].map((c) => [c.slug, chordName(locale, c)]));
+const noteNames = Object.fromEntries([...new Set([chord.root, ...chord.notes])].map((note) => [note, noteName(note)]));
 ---
 <BaseLayout title={title} description={description} locale={locale} jsonLd={jsonLd}>
   <ChordDetailPageIsland
@@ -32,6 +55,9 @@ const jsonLd = chordJsonLd(Astro.site, locale, instrumentSlug as 'guitar' | 'uku
     instrumentSlug={instrumentSlug}
     chordSlug={chordSlug}
     locale={locale}
-    messages={messages}
+    text={text}
+    names={names}
+    noteNames={noteNames}
+    messages={{ chords: { detail: labels.detail, qualities: labels.qualities, diagramLabel: labels.diagramLabel } }}
   />
 </BaseLayout>

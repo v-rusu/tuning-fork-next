@@ -1,11 +1,11 @@
 ---
 import BaseLayout from '@/layouts/BaseLayout.astro';
-import { useTranslations, getLocalizedPath } from '@/i18n/utils';
-import { toolsHubMeta } from '@/lib/seo/meta';
+import { getLocalizedPath } from '@/i18n/utils';
+import { required, toolsHubMeta } from '@/lib/seo/meta';
 import { toolsHubJsonLd } from '@/lib/seo/structured-data';
 
 const locale = 'en' as const;
-const t = useTranslations(locale, 'tools');
+const t = (key: string) => required(locale, 'tools', key);
 const { title, description } = toolsHubMeta(locale);
 const jsonLd = toolsHubJsonLd(Astro.site, locale);
 ---

@@ -34,31 +34,20 @@ const waveforms: { value: WaveformType; icon: string }[] = [
 export function WaveformSelector({ value, onChange, messages }: WaveformSelectorProps) {
   const t = createT(messages.tuningFork);
 
-  const getLabel = (waveform: WaveformType) => {
-    switch (waveform) {
-      case 'sine':
-        return t('sine');
-      case 'triangle':
-        return t('triangle');
-      case 'sawtooth':
-        return t('sawtooth');
-      case 'square':
-        return 'Square';
-      default:
-        return waveform;
-    }
-  };
+  // `tuningFork.sine`, `.triangle`, `.sawtooth`, `.square`
+  const getLabel = (waveform: WaveformType) => t(waveform);
 
   return (
     <div className="w-full">
-      <label className="block text-sm font-medium text-text-secondary mb-2">
+      <p id="waveform-label" className="block text-sm font-medium text-text-secondary mb-2">
         {t('waveform')}
-      </label>
-      <div className="flex gap-2">
+      </p>
+      <div role="group" aria-labelledby="waveform-label" className="flex gap-2">
         {waveforms.map((wf) => (
           <button
             key={wf.value}
             onClick={() => onChange(wf.value)}
+            aria-pressed={value === wf.value}
             className={`flex-1 flex flex-col items-center justify-center py-3 px-2 rounded-lg border-2 transition-all ${
               value === wf.value
                 ? 'bg-primary-500/20 border-primary-500 text-primary-400'
@@ -66,7 +55,7 @@ export function WaveformSelector({ value, onChange, messages }: WaveformSelector
             }`}
             title={getLabel(wf.value)}
           >
-            <span className="text-2xl mb-1">{wf.icon}</span>
+            <span className="text-2xl mb-1" aria-hidden="true">{wf.icon}</span>
             <span className="text-xs">{getLabel(wf.value)}</span>
           </button>
         ))}

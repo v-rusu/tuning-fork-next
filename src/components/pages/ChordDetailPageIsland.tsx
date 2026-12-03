@@ -1,9 +1,10 @@
 import { useMemo } from 'react';
-import { ChordDiagram } from '@/components/chords/ChordDiagram';
+import { ChordDiagram, chordSymbol } from '@/components/chords/ChordDiagram';
 import {
   getChordBySlug,
   getChordsByInstrument,
   guitarChords,
+  type Chord,
   type InstrumentChords,
 } from '@/lib/data/chords';
 import { getLocalizedPath, type Locale } from '@/i18n/utils';
@@ -13,30 +14,60 @@ const instrumentConfig: Record<string, { id: InstrumentChords; stringCount: numb
   ukulele: { id: 'ukulele', stringCount: 4 },
 };
 
+/**
+ * Up to six chords with the same root or the same type, in library order. The
+ * page template calls this too, to pass the names of exactly these chords.
+ */
+export function relatedChords(allChords: Chord[], chord: Chord): Chord[] {
+  return allChords
+    .filter((c) => c.id !== chord.id && (c.root === chord.root || c.quality === chord.quality))
+    .slice(0, 6);
+}
+
+/** The page's own wording, built at build time from `chords.page`, `instruments` and `nav`. */
+export interface ChordDetailText {
+  /** Breadcrumb link to `/tools/chords/`: `nav.chords`. */
+  chordsLink: string;
+  instrument: string;
+  heading: string;
+  intro: string;
+  aboutHeading: string;
+  fingeringHeading: string;
+  relatedHeading: string;
+  howToHeading: string;
+  howToSteps: string[];
+}
+
 interface ChordDetailPageIslandProps {
   instrumentSlug: string;
   chordSlug: string;
   locale: Locale;
-  messages: Record<string, any>;
+  text: ChordDetailText;
+  /** The names of this chord and the related chords in the page's language, by slug. */
+  names: Record<string, string>;
+  /** The names of this chord's root and notes in the page's language (`seo.noteNames`). */
+  noteNames: Record<string, string>;
+  /** `chords.detail`, `chords.qualities`, `chords.diagramLabel`. */
+  messages: {
+    chords: { detail: Record<string, string>; qualities: Record<string, string>; diagramLabel: string };
+  };
 }
 
-export function ChordDetailPageIsland({ instrumentSlug, chordSlug, locale, messages }: ChordDetailPageIslandProps) {
-  const t = (key: string, params?: Record<string, string | number>): string => {
-    // Support dot notation
-    const parts = key.split('.');
-    let value: any = messages.chords;
-    for (const part of parts) {
-      if (value == null || typeof value !== 'object') return key;
-      value = value[part];
-    }
-    if (typeof value !== 'string') return key;
-    if (params) {
-      return value.replace(/\{(\w+)\}/g, (_, k: string) =>
-        params[k] !== undefined ? String(params[k]) : `{${k}}`
-      );
-    }
-    return value;
-  };
+const fillIn = (template: string, params: Record<string, string | number>) =>
+  template.replace(/\{(\w+)\}/g, (match, key: string) => (params[key] !== undefined ? String(params[key]) : match));
+
+/** `/tools/chords/{instrument}/{chord}/`: one chord's chart, fingering, notes and related chords. */
+export function ChordDetailPageIsland({
+  instrumentSlug,
+  chordSlug,
+  locale,
+  text,
+  names,
+  noteNames,
+  messages,
+}: ChordDetailPageIslandProps) {
+  const t = (key: string, params: Record<string, string | number> = {}) =>
+    fillIn(messages.chords.detail[key] ?? key, params);
 
   const config = instrumentConfig[instrumentSlug];
 
@@ -50,63 +81,63 @@ export function ChordDetailPageIsland({ instrumentSlug, chordSlug, locale, messa
     return getChordsByInstrument(config.id);
   }, [config]);
 
-  const relatedChords = useMemo(() => {
-    if (!chord) return [];
-    return allChords
-      .filter((c) => c.id !== chord.id && (c.root === chord.root || c.quality === chord.quality))
-      .slice(0, 6);
-  }, [allChords, chord]);
+  const related = useMemo(() => (chord ? relatedChords(allChords, chord) : []), [allChords, chord]);
 
   if (!config || !chord) {
     return <div className="container mx-auto px-4 py-8 text-center text-text-secondary">Not found</div>;
   }
 
-  const instrumentName = messages.instruments?.[config.id] || instrumentSlug;
+  const nameOf = (c: Chord) => names[c.slug] ?? c.name;
+  const noteName = (note: string) => noteNames[note] ?? note;
 
   return (
     <div className="container mx-auto px-4 py-8">
       <div className="max-w-2xl mx-auto">
         <nav className="mb-4 text-sm">
           <a href={getLocalizedPath('/tools/chords', locale)} className="text-text-secondary hover:text-white">
-            {messages.nav?.chords || 'Chords'}
+            {text.chordsLink}
           </a>
           <span className="text-text-muted mx-2">/</span>
           <a href={getLocalizedPath(`/tools/chords/${instrumentSlug}`, locale)} className="text-text-secondary hover:text-white">
-            {instrumentName}
+            {text.instrument}
           </a>
           <span className="text-text-muted mx-2">/</span>
-          <span className="text-white">{chord.name}</span>
+          <span className="text-white">{nameOf(chord)}</span>
         </nav>
 
-        <h1 className="text-2xl sm:text-3xl font-bold text-white text-center mb-2">{chord.name}</h1>
-        <p className="text-text-secondary text-center mb-8">
-          {t('description', { chord: chord.name, instrument: instrumentName })}
-        </p>
+        <h1 className="text-2xl sm:text-3xl font-bold text-white text-center mb-2">{text.heading}</h1>
+        <p className="text-text-secondary text-center mb-8">{text.intro}</p>
 
         <div className="card mb-8 flex justify-center">
           <div className="w-48 sm:w-64">
-            <ChordDiagram name={chord.name} position={chord.positions[0]} stringCount={config.stringCount} size="lg" />
+            <ChordDiagram
+              label={chordSymbol(chord, noteName(chord.root))}
+              ariaLabel={fillIn(messages.chords.diagramLabel, { chord: nameOf(chord) })}
+              position={chord.positions[0]}
+              stringCount={config.stringCount}
+              size="lg"
+            />
           </div>
         </div>
 
         <div className="card mb-8">
-          <h2 className="text-lg font-semibold text-white mb-4">{t('aboutChord', { chord: chord.name })}</h2>
+          <h2 className="text-lg font-semibold text-white mb-4">{text.aboutHeading}</h2>
           <div className="grid grid-cols-2 gap-4 mb-4">
             <div>
-              <span className="text-sm text-text-secondary">{t('rootNote')}</span>
-              <p className="text-white font-medium">{chord.root}</p>
+              <span className="text-sm text-text-secondary">{t('root')}</span>
+              <p className="text-white font-medium">{noteName(chord.root)}</p>
             </div>
             <div>
-              <span className="text-sm text-text-secondary">{t('quality')}</span>
-              <p className="text-white font-medium capitalize">{messages.chords?.[chord.quality] || chord.quality}</p>
+              <span className="text-sm text-text-secondary">{t('type')}</span>
+              <p className="text-white font-medium">{messages.chords.qualities[chord.quality] ?? chord.quality}</p>
             </div>
           </div>
           <div>
-            <span className="text-sm text-text-secondary">{t('notesInChord')}</span>
+            <span className="text-sm text-text-secondary">{t('notes')}</span>
             <div className="flex gap-2 mt-2">
               {chord.notes.map((note) => (
                 <span key={note} className="px-3 py-1 bg-primary-500/20 text-primary-400 rounded-full text-sm font-medium">
-                  {note}
+                  {noteName(note)}
                 </span>
               ))}
             </div>
@@ -114,12 +145,12 @@ export function ChordDetailPageIsland({ instrumentSlug, chordSlug, locale, messa
         </div>
 
         <div className="card mb-8">
-          <h2 className="text-lg font-semibold text-white mb-4">{t('fingerPositions')}</h2>
+          <h2 className="text-lg font-semibold text-white mb-4">{text.fingeringHeading}</h2>
           <div className="grid grid-cols-6 gap-2 text-center">
             {chord.positions[0].frets.map((fret, index) => (
               <div key={index}>
                 <div className="text-xs text-text-secondary mb-1">
-                  {t('string')} {config.stringCount - index}
+                  {t('stringN', { number: config.stringCount - index })}
                 </div>
                 <div className="text-white font-medium">
                   {fret === -1 ? (
@@ -127,28 +158,28 @@ export function ChordDetailPageIsland({ instrumentSlug, chordSlug, locale, messa
                   ) : fret === 0 ? (
                     <span className="text-text-secondary">{t('open')}</span>
                   ) : (
-                    `${t('fret')} ${fret}`
+                    t('fretN', { fret })
                   )}
                 </div>
                 {chord.positions[0].fingers[index] > 0 && (
-                  <div className="text-xs text-text-muted">{t('finger')} {chord.positions[0].fingers[index]}</div>
+                  <div className="text-xs text-text-muted">{t('fingerN', { finger: chord.positions[0].fingers[index] })}</div>
                 )}
               </div>
             ))}
           </div>
         </div>
 
-        {relatedChords.length > 0 && (
+        {related.length > 0 && (
           <div className="card">
-            <h2 className="text-lg font-semibold text-white mb-4">{t('relatedChords')}</h2>
+            <h2 className="text-lg font-semibold text-white mb-4">{text.relatedHeading}</h2>
             <div className="grid grid-cols-3 sm:grid-cols-6 gap-2">
-              {relatedChords.map((relatedChord) => (
+              {related.map((relatedChord) => (
                 <a
                   key={relatedChord.id}
                   href={getLocalizedPath(`/tools/chords/${instrumentSlug}/${relatedChord.slug}`, locale)}
                   className="p-2 text-center rounded-lg bg-tuner-card text-text-secondary hover:bg-tuner-faded transition-colors"
                 >
-                  <span className="block font-medium text-sm">{relatedChord.name}</span>
+                  <span className="block font-medium text-sm">{nameOf(relatedChord)}</span>
                 </a>
               ))}
             </div>
@@ -156,15 +187,11 @@ export function ChordDetailPageIsland({ instrumentSlug, chordSlug, locale, messa
         )}
 
         <div className="mt-8 text-text-secondary text-sm">
-          <h2 className="text-lg font-semibold text-white mb-4">
-            {t('howToPlay', { chord: chord.name, instrument: instrumentName })}
-          </h2>
+          <h2 className="text-lg font-semibold text-white mb-4">{text.howToHeading}</h2>
           <ol className="list-decimal list-inside space-y-2">
-            <li>{t('howToPlaySteps.step1')}</li>
-            <li>{t('howToPlaySteps.step2')}</li>
-            <li>{t('howToPlaySteps.step3')}</li>
-            <li>{t('howToPlaySteps.step4')}</li>
-            <li>{t('howToPlaySteps.step5')}</li>
+            {text.howToSteps.map((step) => (
+              <li key={step}>{step}</li>
+            ))}
           </ol>
         </div>
       </div>

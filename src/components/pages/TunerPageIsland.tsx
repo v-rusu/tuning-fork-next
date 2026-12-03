@@ -13,21 +13,16 @@ import {
 } from '@/lib/data/instruments';
 
 interface TunerPageIslandProps {
-  messages: Record<string, any>;
+  /** The `<h1>`, built by the page from `tools.tunerPages.hubHeading`. */
+  heading: string;
+  /** Decimal sign of the frequencies in the string tooltips: `tools.decimalSeparator`. */
+  decimalSeparator: string;
+  /** The labels the tuner components read: `tuner`, `tunings`, `instruments`. */
+  messages: { tuner: Record<string, any>; tunings: Record<string, any>; instruments: Record<string, any> };
 }
 
-export function TunerPageIsland({ messages }: TunerPageIslandProps) {
-  const t = (key: string, params?: Record<string, string | number>): string => {
-    const value = messages.tuner?.[key];
-    if (typeof value !== 'string') return key;
-    if (params) {
-      return value.replace(/\{(\w+)\}/g, (_, k: string) =>
-        params[k] !== undefined ? String(params[k]) : `{${k}}`
-      );
-    }
-    return value;
-  };
-
+/** `/tools/tuner/`: the chromatic tuner, with every instrument and tuning to choose from. */
+export function TunerPageIsland({ heading, decimalSeparator, messages }: TunerPageIslandProps) {
   const [selectedInstrument, setSelectedInstrument] = useState<Instrument>(
     instruments[0]
   );
@@ -56,9 +51,7 @@ export function TunerPageIsland({ messages }: TunerPageIslandProps) {
   return (
     <div className="container mx-auto px-4 py-8">
       <div className="max-w-lg mx-auto">
-        <h1 className="text-2xl sm:text-3xl font-bold text-white text-center mb-8">
-          {t('chromatic')} {t('title', { instrument: '' })}
-        </h1>
+        <h1 className="text-2xl sm:text-3xl font-bold text-white text-center mb-8">{heading}</h1>
 
         <div className="mb-8">
           <TunerDisplay pitch={currentPitch} isListening={isListening} messages={messages} />
@@ -69,6 +62,7 @@ export function TunerPageIsland({ messages }: TunerPageIslandProps) {
             strings={selectedTuning.strings}
             activeNote={currentPitch?.note}
             activeOctave={currentPitch?.octave}
+            decimalSeparator={decimalSeparator}
           />
         </div>
 

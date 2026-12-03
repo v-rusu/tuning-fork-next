@@ -12,23 +12,25 @@ import {
 import { instruments, getDefaultTuning } from '@/lib/data/instruments';
 import { getLocalizedPath, type Locale } from '@/i18n/utils';
 
-interface TuningForkPageIslandProps {
-  locale: Locale;
-  messages: Record<string, any>;
+/** A reference pitch in the page's language: `tools.forkPages.pitchNames` and `.pitchInfo`. */
+export interface PitchText {
+  name: string;
+  info: string;
 }
 
-export function TuningForkPageIsland({ locale, messages }: TuningForkPageIslandProps) {
-  const t = (key: string, params?: Record<string, string | number>): string => {
-    const value = messages.tuningFork?.[key];
-    if (typeof value !== 'string') return key;
-    if (params) {
-      return value.replace(/\{(\w+)\}/g, (_, k: string) =>
-        params[k] !== undefined ? String(params[k]) : `{${k}}`
-      );
-    }
-    return value;
-  };
+interface TuningForkPageIslandProps {
+  locale: Locale;
+  decimalSeparator: string;
+  /** The `<h1>` and the line under it, built at build time from `tools.forkPages`. */
+  text: { heading: string; intro: string };
+  /** Every reference pitch by id: the select switches between them on the page. */
+  pitches: Record<string, PitchText>;
+  /** The labels the tone components read: `tuningFork`. */
+  messages: { tuningFork: Record<string, any> };
+}
 
+/** `/tools/tuning-fork/`: the tuning fork with all five reference pitches to choose from. */
+export function TuningForkPageIsland({ locale, decimalSeparator, text, pitches, messages }: TuningForkPageIslandProps) {
   const [selectedFrequency, setSelectedFrequency] = useState<ReferenceFrequency>(
     referenceFrequencies[0]
   );
@@ -52,29 +54,33 @@ export function TuningForkPageIsland({ locale, messages }: TuningForkPageIslandP
     setFrequency(freq.frequency);
   };
 
+  const pitchNames = Object.fromEntries(Object.entries(pitches).map(([id, pitch]) => [id, pitch.name]));
+  const selectedPitch = pitches[selectedFrequency.id];
+
   return (
     <div className="container mx-auto px-4 py-8">
       <div className="max-w-lg mx-auto">
-        <h1 className="text-2xl sm:text-3xl font-bold text-white text-center mb-2">
-          {t('title', { frequency: selectedFrequency.frequency })}
-        </h1>
-        <p className="text-text-secondary text-center mb-8">
-          {t('description', { frequency: selectedFrequency.frequency })}
-        </p>
+        <h1 className="text-2xl sm:text-3xl font-bold text-white text-center mb-2">{text.heading}</h1>
+        <p className="text-text-secondary text-center mb-8">{text.intro}</p>
 
         <div className="flex justify-center mb-8">
           <TonePlayer isPlaying={isPlaying} frequency={frequency} onToggle={toggle} messages={messages} />
         </div>
 
         <div className="card mb-8 space-y-6">
-          <FrequencySelector value={selectedFrequency.frequency} onChange={handleFrequencyChange} messages={messages} />
+          <FrequencySelector
+            value={selectedFrequency.frequency}
+            onChange={handleFrequencyChange}
+            messages={messages}
+            pitchNames={pitchNames}
+          />
           <WaveformSelector value={waveform} onChange={setWaveform} messages={messages} />
           <VolumeSlider value={volume} onChange={setVolume} messages={messages} />
         </div>
 
         <div className="card mb-8">
-          <h2 className="text-lg font-semibold text-white mb-2">{selectedFrequency.name}</h2>
-          <p className="text-text-secondary text-sm">{selectedFrequency.description}</p>
+          <h2 className="text-lg font-semibold text-white mb-2">{selectedPitch?.name ?? selectedFrequency.name}</h2>
+          <p className="text-text-secondary text-sm">{selectedPitch?.info ?? selectedFrequency.description}</p>
         </div>
 
         <div className="card mb-8">
@@ -84,6 +90,7 @@ export function TuningForkPageIsland({ locale, messages }: TuningForkPageIslandP
             isPlaying={isPlaying}
             onPlay={playFrequency}
             messages={messages}
+            decimalSeparator={decimalSeparator}
           />
         </div>
 

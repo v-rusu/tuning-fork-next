@@ -5,6 +5,8 @@ interface StringIndicatorProps {
   activeNote?: string;
   activeOctave?: number;
   onStringSelect?: (string: StringDefinition) => void;
+  /** Decimal sign of the frequencies in the tooltips ("329.6 Hz", "329,6 Hz"): `tools.decimalSeparator`. */
+  decimalSeparator?: string;
 }
 
 export function StringIndicator({
@@ -12,6 +14,7 @@ export function StringIndicator({
   activeNote,
   activeOctave,
   onStringSelect,
+  decimalSeparator = '.',
 }: StringIndicatorProps) {
   const isStringActive = (string: StringDefinition) => {
     if (!activeNote || activeOctave === undefined) return false;
@@ -41,7 +44,7 @@ export function StringIndicator({
                 ? 'border-primary-500/50 text-primary-400'
                 : 'string-button-inactive'
             }`}
-            title={`${string.note}${string.octave} (${string.frequency.toFixed(1)} Hz)`}
+            title={`${string.note}${string.octave} (${string.frequency.toFixed(1).replace('.', decimalSeparator)} Hz)`}
           >
             <span className="text-sm font-bold">{string.note}</span>
             <span className="text-xs">{string.octave}</span>

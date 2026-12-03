@@ -1,9 +1,9 @@
 {
   "common": {
     "appName": "TuningFork",
-    "tagline": "Free Online Instrument Tuner",
-    "loading": "Loading...",
-    "error": "An error occurred",
+    "tagline": "Free online instrument tuner",
+    "loading": "Loading",
+    "error": "Something went wrong",
     "close": "Close",
     "back": "Back",
     "next": "Next",
@@ -80,30 +80,24 @@
     }
   },
   "tuner": {
-    "title": "Online {instrument} Tuner",
-    "description": "Free online {instrument} tuner with microphone support. Tune your {instrument} to {tuning} tuning.",
-    "selectInstrument": "Select Instrument",
-    "selectTuning": "Select Tuning",
-    "startListening": "Start Tuning",
+    "selectInstrument": "Instrument",
+    "selectTuning": "Tuning",
+    "startListening": "Start tuning",
     "stopListening": "Stop",
-    "permissionRequired": "Microphone access required",
-    "permissionDenied": "Microphone permission denied. Please enable it in your browser settings.",
-    "grantPermission": "Grant Permission",
-    "inTune": "In Tune!",
-    "tooSharp": "Too Sharp",
-    "tooFlat": "Too Flat",
+    "inTune": "In tune",
+    "tooSharp": "Too sharp",
+    "tooFlat": "Too flat",
     "flat": "Flat",
     "sharp": "Sharp",
     "cents": "cents",
-    "string": "String",
-    "frequency": "Hz",
-    "noSignal": "Play a note...",
-    "chromatic": "Chromatic",
-    "aboutTuning": "About {instrument} Tuning",
-    "aboutTuningDesc": "This free online {instrument} tuner uses your device's microphone to detect the pitch of your instrument. Simply play a note and watch the display to see if you're sharp, flat, or in tune.",
-    "availableTunings": "Available tunings",
-    "tuningNotes": "{tuning} Tuning Notes",
-    "otherTunings": "Other {instrument} Tunings"
+    "noSignal": "Play a note",
+    "errors": {
+      "denied": "The browser has blocked the microphone. Allow it in the site settings, then press the button again.",
+      "notFound": "No microphone found.",
+      "inUse": "Another app is using the microphone.",
+      "unsupported": "This browser does not let the page use the microphone.",
+      "generic": "The microphone could not be started."
+    }
   },
   "instruments": {
     "guitar": "Guitar",
@@ -131,115 +125,122 @@
     "baritone": "Baritone",
     "tenor": "Tenor",
     "doubleC": "Double C",
-    "sawmill": "Sawmill (Mountain Modal)"
+    "sawmill": "Sawmill"
   },
   "tuningDescriptions": {
     "guitar": {
-      "standard": "Standard EADGBE tuning for guitar",
-      "dropD": "Drop D tuning with low E dropped to D",
-      "openG": "Open G tuning for slide guitar and blues",
-      "openD": "Open D tuning for slide and fingerstyle",
-      "dadgad": "DADGAD Celtic tuning",
-      "halfStepDown": "Half step down tuning (Eb standard)",
-      "fullStepDown": "Full step down tuning (D standard)",
-      "dropC": "Drop C tuning for heavy metal",
-      "openE": "Open E tuning for slide guitar",
-      "openA": "Open A tuning"
+      "standard": "The tuning most guitar music and tab is written for.",
+      "dropD": "Standard tuning with the low E string tuned a whole step down to D. Played open, the three lowest strings then make a D power chord.",
+      "openG": "Strummed open, the strings sound a G major chord. From standard, lower strings 6, 5 and 1 a whole step. Common for slide and blues.",
+      "openD": "Strummed open, the strings sound a D major chord. From standard, lower strings 6, 2 and 1 a whole step and string 3 a half step.",
+      "dadgad": "Named after its notes. Strummed open it sounds a Dsus4 chord, neither major nor minor; common in Celtic and folk guitar.",
+      "halfStepDown": "Every string a half step below standard, also called E♭ tuning. Chord shapes stay the same and sound a half step lower.",
+      "fullStepDown": "Every string a whole step below standard, also called D standard. Chord shapes stay the same and sound a whole step lower.",
+      "dropC": "D standard with string 6 lowered another whole step, to C.",
+      "openE": "Strummed open, the strings sound an E major chord. From standard, raise strings 5 and 4 a whole step and string 3 a half step.",
+      "openA": "Strummed open, the strings sound an A major chord. From standard, raise strings 4, 3 and 2 a whole step."
     },
     "bass": {
-      "standard": "Standard 4-string bass tuning",
-      "dropD": "Drop D bass tuning",
-      "halfStepDown": "Half step down bass tuning",
-      "fullStepDown": "Full step down bass tuning (D standard)"
+      "standard": "The usual four-string tuning, E A D G: the same notes as the four lowest strings of a guitar.",
+      "dropD": "Standard tuning with the E string tuned a whole step down to D.",
+      "halfStepDown": "Every string a half step below standard (E♭ tuning), to match guitars tuned the same way.",
+      "fullStepDown": "Every string a whole step below standard, also called D standard."
     },
     "bass5": {
-      "standard": "Standard 5-string bass tuning",
-      "tenor": "5-string bass tenor tuning"
+      "standard": "The usual four strings, E A D G, plus a low B.",
+      "tenor": "A high C string above E A D G instead of a low B."
     },
     "ukulele": {
-      "standard": "Standard soprano/concert/tenor ukulele tuning",
-      "lowG": "Low G ukulele tuning",
-      "dTuning": "D tuning (ADF#B) for ukulele",
-      "baritone": "Baritone ukulele tuning (same as guitar top 4)"
+      "standard": "G C E A, with the G string tuned higher than the C next to it. Soprano, concert and tenor ukuleles use it.",
+      "lowG": "The same notes as standard, but with the G string an octave lower, so the strings rise in pitch from G to A. It needs a thicker G string.",
+      "dTuning": "Every string a whole step above standard: A D F# B. Many older songbooks use it.",
+      "baritone": "D G B E, the same as the four highest strings of a guitar. The usual tuning of the baritone ukulele."
     },
     "banjo": {
-      "openG": "Standard 5-string banjo open G tuning",
-      "doubleC": "Double C banjo tuning for old-time",
-      "sawmill": "Sawmill/Mountain modal banjo tuning"
+      "openG": "The usual tuning of the five-string banjo, g D G B D: the short fifth string is the high g. Strummed open it sounds a G major chord.",
+      "doubleC": "From open G, lower string 4 to C and raise string 2 to C: g C G C D. Common in old-time clawhammer playing.",
+      "sawmill": "From open G, raise string 2 from B to C: g D G C D. Also called mountain modal; it suits modal old-time tunes."
     },
     "violin": {
-      "standard": "Standard violin tuning GDAE"
+      "standard": "G D A E, a fifth apart, from the lowest string up."
     },
     "mandolin": {
-      "standard": "Standard mandolin tuning GDAE (same as violin)"
+      "standard": "G D A E, the same as a violin, with each pair of strings tuned to the same note."
     }
   },
   "tuningFork": {
-    "title": "Online Tuning Fork - {frequency}Hz",
-    "description": "Play a {frequency}Hz reference tone online. Perfect for tuning instruments by ear.",
-    "playTone": "Play Tone",
+    "playTone": "Play",
     "stopTone": "Stop",
-    "selectFrequency": "Reference Frequency",
-    "frequency440": "A440 (Standard)",
-    "frequency432": "A432 (Verdi)",
-    "frequency415": "A415 (Baroque)",
+    "selectFrequency": "Reference A",
     "waveform": "Waveform",
-    "sine": "Sine (Pure)",
-    "triangle": "Triangle (Soft)",
-    "sawtooth": "Sawtooth (Bright)",
-    "volume": "Volume",
-    "playStringTones": "Play String Reference Tones",
-    "aboutFrequency": "About {frequency} Hz",
-    "otherFrequencies": "Other Reference Frequencies",
-    "howToUse": "How to Use This Online Tuning Fork",
-    "howToUseSteps": {
-      "step1": "Click the play button to hear the {frequency} Hz reference tone",
-      "step2": "Play the corresponding note on your instrument",
-      "step3": "Adjust your instrument until the pitches match",
-      "step4": "Use the string buttons to play individual string frequencies"
-    }
+    "sine": "Sine",
+    "triangle": "Triangle",
+    "sawtooth": "Sawtooth",
+    "square": "Square",
+    "volumeLevel": "Volume: {percent}%",
+    "playStringTones": "Guitar strings in standard tuning",
+    "playString": "Play {note} ({frequency} Hz)"
   },
   "chords": {
-    "title": "{instrument} Chords",
-    "description": "Learn {chord} chord on {instrument}. View finger positions and variations.",
-    "searchPlaceholder": "Search chords...",
-    "filterByRoot": "Root Note",
-    "filterByQuality": "Quality",
-    "allRoots": "All Notes",
-    "allQualities": "All Types",
-    "major": "Major",
-    "minor": "Minor",
-    "seventh": "7th",
-    "majorSeventh": "Major 7th",
-    "minorSeventh": "Minor 7th",
-    "diminished": "Diminished",
-    "augmented": "Augmented",
-    "suspended": "Suspended",
-    "fret": "Fret",
-    "finger": "Finger",
-    "muted": "Muted",
-    "open": "Open",
-    "chordLibrary": "Chord Library",
-    "chordLibraryDesc": "Learn chords for guitar and ukulele with our free chord diagrams",
-    "viewAllChords": "View all {count}-string chord diagrams",
-    "popularChords": "Popular Guitar Chords",
-    "diagramsAvailable": "{count} chord diagrams available",
-    "learningChords": "Learning {instrument} Chords",
-    "learningChordsDesc": "Our {instrument} chord library includes diagrams for all the essential chords you need to play thousands of songs. Each diagram shows the correct finger positions on the fretboard.",
-    "learningChordsTip": "Start with the basic open chords (C, D, E, G, A) and their minor variations, then progress to barre chords and more complex voicings.",
-    "aboutChord": "About {chord}",
-    "rootNote": "Root Note",
-    "quality": "Quality",
-    "notesInChord": "Notes in Chord",
-    "fingerPositions": "Finger Positions",
-    "relatedChords": "Related Chords",
-    "howToPlay": "How to Play {chord} on {instrument}",
-    "howToPlaySteps": {
-      "step1": "Position your fingers according to the diagram above",
-      "step2": "Strings marked with × should not be played (muted or avoided)",
-      "step3": "Strings marked with ○ are played open (no finger)",
-      "step4": "Numbers inside dots indicate which finger to use",
-      "step5": "Strum all non-muted strings together to play the chord"
+    "search": {
+      "label": "Find a chord",
+      "placeholder": "e.g. Am or G7",
+      "root": "Root",
+      "type": "Type",
+      "allRoots": "All",
+      "allTypes": "All",
+      "noResults": "No chord matches this search."
+    },
+    "qualities": {
+      "major": "Major",
+      "minor": "Minor",
+      "7": "Seventh",
+      "maj7": "Major seventh",
+      "min7": "Minor seventh"
+    },
+    "diagramLabel": "Chord chart for {chord}",
+    "detail": {
+      "root": "Root",
+      "type": "Type",
+      "notes": "Notes in the chord",
+      "stringN": "String {number}",
+      "fretN": "Fret {fret}",
+      "fingerN": "Finger {finger}",
+      "muted": "Not played",
+      "open": "Open"
+    },
+    "page": {
+      "library": "Guitar and ukulele chords",
+      "libraryIntro": "Each chart shows where the fingers go. Open a chord for its notes and the fingering string by string.",
+      "instrumentTitles": {
+        "guitar": "Guitar chords",
+        "ukulele": "Ukulele chords"
+      },
+      "chordCount": "{count} chord charts",
+      "starterChords": "Open chords to start with",
+      "instrumentIntro": "{count} charts. Search by name or note, or filter by root and type.",
+      "tipsHeading": "Where to start",
+      "chartHelp": "On each chart the vertical lines are the strings, string {strings} on the left, and the horizontal lines are the frets, with the nut at the top. A dot shows where a finger goes; the chord's own page also gives the finger numbers.",
+      "tips": {
+        "guitar": "Start with the open chords, which need no barre: C, D, E, G and A, the minor chords Am, Dm and Em, and the seventh chords. F, B and the minor chords on C, F, G and B need a barre, one finger pressing several strings at once.",
+        "ukulele": "C and Am take one finger each, F and A two, so start with those. G, D, Em and Cm need three fingers."
+      },
+      "chordHeadings": {
+        "guitar": "{chord} chord on guitar",
+        "ukulele": "{chord} chord on ukulele"
+      },
+      "chordIntro": "One way to play {chord}, with the fret and finger for each string.",
+      "aboutChord": "How the chord is built",
+      "fingering": "String by string",
+      "related": "Related chords",
+      "howToRead": "How to read the chart",
+      "howToReadSteps": {
+        "step1": "The vertical lines are the strings, string {strings} on the left and string 1 on the right. The horizontal lines are the frets; the thick bar at the top is the nut.",
+        "step2": "A dot is a fretted note. The number in it is the finger: 1 index, 2 middle, 3 ring, 4 little finger.",
+        "step3": "A bar across several strings is a barre: one finger presses all of them.",
+        "step4": "An x above a string means you don't play it; a circle means you play it open.",
+        "step5": "Strum every string that has no x."
+      }
     }
   },
   "seo": {
@@ -380,14 +381,72 @@
     "similarArtists": "Similar guitarists"
   },
   "tools": {
-    "title": "Guitar Tools",
-    "description": "Free online guitar tools including tuner, tuning fork, and chord library",
-    "tuner": "Guitar Tuner",
-    "tunerDesc": "Tune your guitar with microphone pitch detection",
-    "tuningFork": "Tuning Fork",
-    "tuningForkDesc": "Play reference tones at 440Hz, 432Hz, and more",
-    "chords": "Chord Library",
-    "chordsDesc": "Learn guitar and ukulele chords with diagrams"
+    "title": "Tuner, tuning fork and chords",
+    "description": "All three run in your browser, with nothing to install.",
+    "tuner": "Chromatic tuner",
+    "tunerDesc": "Shows the note you play into the microphone and how many cents sharp or flat it is.",
+    "tuningFork": "Tuning fork",
+    "tuningForkDesc": "Plays A at 440 Hz or another reference pitch until you stop it.",
+    "chords": "Chord charts",
+    "chordsDesc": "Fingering charts for guitar and ukulele chords.",
+    "decimalSeparator": ".",
+    "tunerPages": {
+      "hubHeading": "Chromatic tuner",
+      "instrumentHeading": "{instrumentLower} tuner",
+      "tuningHeadings": {
+        "standard": "{instrumentLower} tuner in standard tuning",
+        "dropD": "Drop D {instrumentLower} tuner",
+        "openG": "Open G {instrumentLower} tuner",
+        "openD": "Open D {instrumentLower} tuner",
+        "openE": "Open E {instrumentLower} tuner",
+        "openA": "Open A {instrumentLower} tuner",
+        "dadgad": "DADGAD {instrumentLower} tuner",
+        "halfStepDown": "Half step down {instrumentLower} tuner",
+        "fullStepDown": "Full step down {instrumentLower} tuner",
+        "dropC": "Drop C {instrumentLower} tuner",
+        "lowG": "Low G {instrumentLower} tuner",
+        "dTuning": "{instrumentLower} tuner in D tuning",
+        "baritone": "Baritone {instrumentLower} tuner",
+        "tenor": "{instrumentLower} tuner in tenor tuning",
+        "doubleC": "Double C {instrumentLower} tuner",
+        "sawmill": "Sawmill {instrumentLower} tuner"
+      },
+      "howToHeading": "Tuning string by string",
+      "howToText": "Press the microphone button and allow access when the browser asks. Play one string at a time and let it ring: the tuner shows the note it hears and how many cents sharp or flat it is. When the dot stays in the middle and turns green, the string is in tune. The buttons above are the strings of the chosen tuning; the one you are playing lights up.",
+      "allTunings": "All {instrumentLower} tunings:",
+      "stringN": "String {number}",
+      "tuningNotes": "Note and frequency of each string",
+      "otherTunings": "Other {instrumentLower} tunings"
+    },
+    "forkPages": {
+      "hubHeading": "Online Tuning Fork: 440 Hz and other reference pitches",
+      "hubIntro": "Choose a reference pitch and a waveform, then press play. The tone keeps sounding until you stop it.",
+      "toneHeading": "Online Tuning Fork at {frequency} Hz",
+      "toneIntro": "Press play for a steady A at {frequency} Hz, a sine wave unless you pick another waveform. On a phone speaker the triangle or sawtooth wave is easier to hear than the sine.",
+      "aboutPitch": "About {frequency} Hz",
+      "otherPitches": "Other reference pitches",
+      "howToHeading": "How to tune with it",
+      "howToSteps": {
+        "step1": "Press play. The {frequency} Hz tone sounds until you press stop.",
+        "step2": "Play your A string and tune it until the wobble between the two sounds slows down and stops.",
+        "step3": "On a guitar, play the harmonic at the 5th fret of the A string instead: it sounds two octaves above the open string, at the fork's pitch.",
+        "step4": "Tune the other strings from the A string. The string buttons play the open strings of a guitar in standard tuning, at A = 440 Hz."
+      },
+      "pitchNames": {
+        "a440": "A440 (standard)",
+        "a432": "A432 (Verdi)",
+        "a415": "A415 (Baroque)",
+        "a442": "A442",
+        "a444": "A444"
+      },
+      "pitchInfo": {
+        "a440": "The international standard pitch (ISO 16), and the default on electronic tuners.",
+        "a432": "About 32 cents below 440, often called Verdi pitch.",
+        "a415": "The usual Baroque pitch, almost exactly a semitone below 440. Period-instrument ensembles tune here.",
+        "a442": "About 8 cents above 440. Many orchestras in continental Europe tune to it.",
+        "a444": "About 16 cents above 440, higher than most orchestras tune today."
+      }
+    }
   },
   "browse": {
     "tuningHeading": "{tuning} tuning",
