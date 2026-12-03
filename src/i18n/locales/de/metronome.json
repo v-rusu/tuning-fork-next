@@ -35,6 +35,6 @@
     "marks": "Der Klick ertönt am Ende jeder Schwingung, wenn das Pendel eine der beiden Markierungen oben erreicht. Die Markierung, auf die es zuläuft, leuchtet. Wer sie im Blick behält, sieht den nächsten Klick kommen, bevor er zu hören ist. Ein mechanisches Metronom tickt kurz, nachdem das Pendel die Mitte passiert hat; hier liegt der Klick am Umkehrpunkt, dem das Auge leichter folgen kann.",
     "silentHeading": "Üben ohne Ton",
     "silent": "Stellen Sie Klang auf Aus, dann läuft nur das Pendel. Spielen Sie mit Blick auf das Pendel, schauen Sie ein paar Takte weg und prüfen Sie dann, ob Sie noch gleichzeitig mit ihm an der Markierung ankommen. Ist Ihr Gerät auf reduzierte Bewegung eingestellt, bleibt das Pendel stehen und nur die Punkte darunter zeigen den Schlag an; mit Pendelbewegung schalten Sie das Schwingen wieder ein.",
-    "practical": "Solange das Metronom läuft, bleibt der Bildschirm in Browsern, die das erlauben, eingeschaltet. Auf einem iPhone im Stummmodus sind auch die Klicks stumm, das Pendel läuft aber weiter."
+    "practical": "Solange das Metronom läuft, bleibt der Bildschirm in Browsern, die das erlauben, eingeschaltet."
   }
 }

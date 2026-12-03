@@ -35,6 +35,6 @@
     "marks": "Le clic sonne au bout de chaque oscillation, quand le balancier atteint l'un des deux repères en haut. Le repère vers lequel il se dirige est allumé : en le regardant, vous voyez venir le clic suivant avant de l'entendre. Un métronome mécanique fait tic peu après le passage du balancier au centre ; ici, le clic tombe au point où il fait demi-tour, plus facile à suivre des yeux.",
     "silentHeading": "Travailler sans le son",
     "silent": "Réglez Son sur Coupé : seul le balancier bouge. Jouez en le regardant, détournez les yeux quelques mesures, puis vérifiez si vous arrivez encore au repère en même temps que lui. Si votre appareil est réglé pour réduire les animations, le balancier reste immobile et seuls les points en dessous indiquent les temps ; Balancier en mouvement le remet en marche.",
-    "practical": "Tant que le métronome tourne, l'écran reste allumé dans les navigateurs qui le permettent. Sur un iPhone en mode silencieux, les clics sont muets eux aussi, mais le balancier continue."
+    "practical": "Tant que le métronome tourne, l'écran reste allumé dans les navigateurs qui le permettent."
   }
 }

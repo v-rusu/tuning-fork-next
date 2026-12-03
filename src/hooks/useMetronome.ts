@@ -27,6 +27,11 @@
 // - The screen is kept awake while running (Screen Wake Lock), re-requested
 //   when the page is shown again (the browser releases it when hidden), and
 //   released on stop. Nothing is stored and nothing is sent.
+// - While it runs with a sound, the page declares a playback audio session
+//   (`navigator.audioSession.type`, where the browser has it), so that an
+//   iPhone set to silent plays the clicks; on stop, or with the sound off,
+//   the type goes back to auto. src/lib/metronome/audio-session.ts says why
+//   and what it costs.
 
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { BeatScheduler, type Beat } from '@/lib/metronome/scheduler';
@@ -35,6 +40,7 @@ import { clampBeatsPerBar, DEFAULT_BEATS_PER_BAR } from '@/lib/metronome/bar';
 import { addTap, tempoFromTaps } from '@/lib/metronome/tap';
 import { bell, clickSamples, type ClickSound } from '@/lib/metronome/sounds';
 import { armFraction, currentBeat, headingSide, type Side } from '@/lib/metronome/pendulum';
+import { audioSessionType, setAudioSessionType } from '@/lib/metronome/audio-session';
 
 export type SoundChoice = ClickSound | 'off';
 
@@ -144,6 +150,8 @@ class MetronomeEngine {
       clearTimeout(this.suspendTimer);
       this.suspendTimer = null;
     }
+    // Before the context resumes, so that the first click already plays on an iPhone set to silent.
+    this.updateAudioSession(true);
     if (ctx && ctx.state !== 'running') ctx.resume().catch(() => {});
     this.scheduler = new BeatScheduler({
       startTime: this.now() + START_DELAY,
@@ -168,6 +176,7 @@ class MetronomeEngine {
     this.scheduler = null;
     this.stopTicks();
     this.releaseWakeLock();
+    this.updateAudioSession(false);
     // Let the last click die away, then let the audio hardware sleep.
     const ctx = this.ctx;
     if (ctx) {
@@ -195,6 +204,7 @@ class MetronomeEngine {
 
   setSound(sound: SoundChoice): void {
     this.settings.sound = sound;
+    this.updateAudioSession(this.running);
     this.change((scheduler, at) => scheduler.rewind(at));
   }
 
@@ -249,6 +259,7 @@ class MetronomeEngine {
     this.running = false;
     this.stopTicks();
     this.releaseWakeLock();
+    this.updateAudioSession(false);
     if (this.suspendTimer !== null) clearTimeout(this.suspendTimer);
     this.worker?.terminate();
     this.worker = null;
@@ -360,6 +371,11 @@ class MetronomeEngine {
     if (this.clockOffset === null || Math.abs(offset - this.clockOffset) > 0.03) this.clockOffset = offset;
     else this.clockOffset += (offset - this.clockOffset) * 0.05;
     return ms / 1000 + this.clockOffset;
+  }
+
+  /** Playback while running with a sound, auto otherwise, where the browser has the Audio Session API. */
+  private updateAudioSession(running: boolean): void {
+    setAudioSessionType(typeof navigator === 'undefined' ? undefined : navigator, audioSessionType(running, this.settings.sound));
   }
 
   private resumeIfNeeded(): void {
