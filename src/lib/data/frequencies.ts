@@ -40,9 +40,44 @@ const wikipedia = (lang: string, article: string): PitchSource => ({
 
 const CONCERT_PITCH = wikipedia('en', 'Concert_pitch');
 const A440_STANDARD = wikipedia('en', 'A440_(pitch_standard)');
-const PITCH_MUSIC = wikipedia('en', 'Pitch_(music)');
 const SCIENTIFIC_PITCH = wikipedia('en', 'Scientific_pitch');
-const KAMMERTON = wikipedia('de', 'Kammerton');
+const ISO_16: PitchSource = {
+  title: 'ISO 16:1975 Acoustics — Standard tuning frequency (Standard musical pitch)',
+  publisher: 'ISO',
+  url: 'https://www.iso.org/standard/3601.html',
+  lang: 'en',
+};
+const MONTAGU: PitchSource = {
+  title: 'Why Differing Pitch Standards?',
+  publisher: 'Jeremy Montagu (PDF)',
+  url: 'https://www.jeremymontagu.co.uk/WhyDifferingPitchStandards.pdf',
+  lang: 'en',
+};
+/** A piano maker's list of the pitches European orchestras tune to, on two pages (served over http only). */
+const NISTL_AT_DK: PitchSource = {
+  title: 'Europa AT - DK',
+  publisher: 'Franz Nistl, Klaviermachermeister',
+  url: 'http://www.nistl.com/europa%20at%20-%20dk.htm',
+  lang: 'de',
+};
+const NISTL_ES_SK: PitchSource = {
+  title: 'Europa ES - SK',
+  publisher: 'Franz Nistl, Klaviermachermeister',
+  url: 'http://www.nistl.com/europa%20es%20-%20sk.htm',
+  lang: 'de',
+};
+const DIE_ZEIT: PitchSource = {
+  title: 'Der Zauber des perfekten Klangs',
+  publisher: 'Emanuel Eckardt, Die Zeit',
+  url: 'https://www.zeit.de/2003/01/Philharmoniker/komplettansicht',
+  lang: 'de',
+};
+const AUSTRIA_FORUM: PitchSource = {
+  title: 'Wiener Philharmoniker (english)',
+  publisher: 'AEIOU Österreich-Lexikon, Austria-Forum',
+  url: 'https://austria-forum.org/af/AEIOU/Wiener_Philharmoniker/Wiener_Philharmoniker_english',
+  lang: 'en',
+};
 const CAVANAGH: PitchSource = {
   title: 'A brief history of the establishment of international standard pitch a=440 hertz',
   publisher: 'Lynn Cavanagh (PDF)',
@@ -102,9 +137,9 @@ export const referenceFrequencies: ReferenceFrequency[] = [
     frequency: 415,
     featured: 3,
     legacyRedirect: true,
-    sources: [CONCERT_PITCH, PITCH_MUSIC],
+    sources: [CONCERT_PITCH, MONTAGU],
   },
-  { id: 'a430', name: 'A430', slug: '430', frequency: 430, sources: [HANDEL_HAYDN, MOZARTISTS, PITCH_MUSIC] },
+  { id: 'a430', name: 'A430', slug: '430', frequency: 430, sources: [HANDEL_HAYDN, MOZARTISTS] },
   {
     id: 'a432',
     name: 'A432',
@@ -114,8 +149,8 @@ export const referenceFrequencies: ReferenceFrequency[] = [
     legacyRedirect: true,
     sources: [LOCKHART, SCIENTIFIC_PITCH, CONCERT_PITCH, AP_432],
   },
-  { id: 'a435', name: 'A435', slug: '435', frequency: 435, sources: [CONCERT_PITCH, CAVANAGH, PITCH_MUSIC] },
-  { id: 'a439', name: 'A439', slug: '439', frequency: 439, sources: [CAVANAGH, CONCERT_PITCH, A440_STANDARD] },
+  { id: 'a435', name: 'A435', slug: '435', frequency: 435, sources: [CONCERT_PITCH, CAVANAGH, LOCKHART, MONTAGU] },
+  { id: 'a439', name: 'A439', slug: '439', frequency: 439, sources: [CAVANAGH, CONCERT_PITCH, MONTAGU] },
   {
     id: 'a440',
     name: 'A440',
@@ -123,9 +158,9 @@ export const referenceFrequencies: ReferenceFrequency[] = [
     frequency: 440,
     featured: 1,
     legacyRedirect: true,
-    sources: [CONCERT_PITCH, CAVANAGH, A440_STANDARD, THOMANN_TUNERS],
+    sources: [ISO_16, CAVANAGH, A440_STANDARD, THOMANN_TUNERS],
   },
-  { id: 'a441', name: 'A441', slug: '441', frequency: 441, sources: [CONCERT_PITCH, THOMANN_TUNERS] },
+  { id: 'a441', name: 'A441', slug: '441', frequency: 441, sources: [NISTL_ES_SK, CONCERT_PITCH, THOMANN_TUNERS] },
   {
     id: 'a442',
     name: 'A442',
@@ -133,9 +168,9 @@ export const referenceFrequencies: ReferenceFrequency[] = [
     frequency: 442,
     featured: 4,
     legacyRedirect: true,
-    sources: [KAMMERTON, A440_STANDARD],
+    sources: [NISTL_AT_DK, NISTL_ES_SK, A440_STANDARD],
   },
-  { id: 'a443', name: 'A443', slug: '443', frequency: 443, sources: [CONCERT_PITCH, KAMMERTON] },
+  { id: 'a443', name: 'A443', slug: '443', frequency: 443, sources: [NISTL_AT_DK, AUSTRIA_FORUM, DIE_ZEIT] },
   {
     id: 'a444',
     name: 'A444',
@@ -143,11 +178,10 @@ export const referenceFrequencies: ReferenceFrequency[] = [
     frequency: 444,
     featured: 5,
     legacyRedirect: true,
-    sources: [A440_STANDARD, KAMMERTON, CAVANAGH],
+    sources: [A440_STANDARD, NISTL_AT_DK, CAVANAGH],
   },
-  { id: 'a445', name: 'A445', slug: '445', frequency: 445, sources: [CONCERT_PITCH, KAMMERTON, THOMANN_TUNERS] },
   { id: 'a452', name: 'A452', slug: '452', frequency: 452, sources: [CONCERT_PITCH, DOLMETSCH] },
-  { id: 'a466', name: 'A466', slug: '466', frequency: 466, sources: [A440_STANDARD, CONCERT_PITCH, KAMMERTON] },
+  { id: 'a466', name: 'A466', slug: '466', frequency: 466, sources: [A440_STANDARD, CONCERT_PITCH, DOLMETSCH] },
 ];
 
 /** The pitches the compact controls offer, in their `featured` order. */

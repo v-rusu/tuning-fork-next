@@ -46,11 +46,12 @@ describe('reference pitches', () => {
     expect(legacy).toEqual([415, 432, 440, 442, 444]);
   });
 
-  it('each list at least one source, an https link with its language', () => {
+  it('each list at least one source, a web link with its language', () => {
     for (const f of referenceFrequencies) {
       expect(f.sources.length, f.id).toBeGreaterThan(0);
       for (const source of f.sources) {
-        expect(source.url, f.id).toMatch(/^https:\/\//);
+        // One source, Franz Nistl's list of orchestra pitches, is served over http only.
+        expect(source.url, f.id).toMatch(source.url.startsWith('http://www.nistl.com/') ? /^http:\/\// : /^https:\/\//);
         expect(source.title.length, f.id).toBeGreaterThan(0);
         expect(source.publisher.length, f.id).toBeGreaterThan(0);
         expect(source.lang, f.id).toMatch(/^[a-z]{2}$/);
