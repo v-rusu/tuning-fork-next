@@ -35,6 +35,6 @@
     "marks": "El clic suena al final de cada oscilación, cuando el péndulo llega a una de las dos marcas de arriba. La marca hacia la que se dirige está iluminada: si la miras, ves venir el siguiente clic antes de oírlo. Un metrónomo mecánico hace tic poco después de que el péndulo pase por el centro; aquí el clic cae en el punto donde da la vuelta, que se sigue mejor con la vista.",
     "silentHeading": "Practicar sin sonido",
     "silent": "Pon Sonido en Silencio y solo se mueve el péndulo. Toca mirándolo, aparta la vista unos compases y comprueba si, al volver a mirar, sigues llegando a la marca a la vez que él. Si tu dispositivo tiene activada la opción de reducir el movimiento, el péndulo se queda quieto y solo los puntos de abajo marcan los tiempos; Péndulo en movimiento lo vuelve a poner en marcha.",
-    "practical": "Mientras el metrónomo está en marcha, la pantalla no se apaga en los navegadores que lo permiten. En un iPhone en modo silencio los clics tampoco suenan, pero el péndulo sigue moviéndose."
+    "practical": "Mientras el metrónomo está en marcha, la pantalla no se apaga en los navegadores que lo permiten."
   }
 }

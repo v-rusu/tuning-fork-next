@@ -17,6 +17,7 @@
     "tools": "Werkzeuge",
     "tuner": "Stimmgerät",
     "tuningFork": "Stimmgabel",
+    "metronome": "Metronom",
     "chords": "Akkorde"
   },
   "home": {
@@ -27,6 +28,11 @@
       "text": "Ein Sinuston, der klingt, bis Sie ihn stoppen. Stimmen Sie die A-Saite danach und die übrigen Saiten nach dieser. Die leere A-Saite der Gitarre klingt zwei Oktaven tiefer. Spielen Sie deshalb das Flageolett am 5. Bund dieser Saite: Ist sie gestimmt, klingt es genau wie die Stimmgabel.",
       "pitchLabel": "Kammerton",
       "pages": "Jeder Ton hat auch eine eigene Seite:"
+    },
+    "metronome": {
+      "heading": "Metronom",
+      "text": "Das {link} hat ein Pendel, das zeigt, wann der nächste Klick kommt: Er ertönt, wenn das Pendel die leuchtende Markierung erreicht.",
+      "link": "Online-Metronom"
     },
     "tuner": {
       "heading": "Stimmgerät",
@@ -246,7 +252,7 @@
   "seo": {
     "homeTitle": "Stimmgerät und Stimmgabel online, kostenlos",
     "homeDescription": "Kammerton A440 spielen oder auf 415, 432, 442 oder 444 Hz wechseln. Das Stimmgerät hört über das Mikrofon und zeigt, ob eine Saite zu hoch oder zu tief ist.",
-    "toolsDescription": "Stimmgerät, Stimmgabel und Griffbilder im Browser, kostenlos. Das Stimmgerät hört über das Mikrofon, die Stimmgabel spielt A440 und weitere Referenztöne.",
+    "toolsDescription": "Stimmgerät, Stimmgabel, Metronom und Griffbilder im Browser, kostenlos. Das Stimmgerät hört über das Mikrofon, das Metronom reicht von 30 bis 250 BPM.",
     "tuningForkHubTitle": "Stimmgabel online – kostenloser Referenzton A 440 Hz",
     "tuningForkHubDescription": "Kostenlose Stimmgabel online. Sie spielt den Kammerton {default}, auf Wunsch auch {others}, und läuft auf Smartphone und Computer.",
     "pitchShort": "A{frequency}",
@@ -413,12 +419,14 @@
     "similarArtists": "Ähnliche Gitarristen"
   },
   "tools": {
-    "title": "Stimmgerät, Stimmgabel und Akkorde",
-    "description": "Alle drei laufen im Browser, ohne Installation.",
+    "title": "Stimmgerät, Stimmgabel, Metronom und Akkorde",
+    "description": "Alle vier laufen im Browser, ohne Installation.",
     "tuner": "Chromatisches Stimmgerät",
     "tunerDesc": "Zeigt den Ton, den Sie ins Mikrofon spielen, und wie viele Cent er zu hoch oder zu tief ist.",
     "tuningFork": "Stimmgabel",
     "tuningForkDesc": "Spielt A mit 440 Hz oder einen anderen Stimmton, bis Sie ihn stoppen.",
+    "metronome": "Metronom",
+    "metronomeDesc": "Gibt das Tempo von 30 bis 250 Schlägen pro Minute vor, mit einem Pendel, das zeigt, wann der nächste Klick kommt.",
     "chords": "Griffbilder",
     "chordsDesc": "Gitarren- und Ukulele-Akkorde mit Fingersatz.",
     "decimalSeparator": ",",

@@ -17,6 +17,7 @@
     "tools": "Tools",
     "tuner": "Tuner",
     "tuningFork": "Tuning Fork",
+    "metronome": "Metronome",
     "chords": "Chords"
   },
   "home": {
@@ -27,6 +28,11 @@
       "text": "A sine tone that keeps sounding until you stop it. Tune your A string to it, then the other strings from that one. A guitar's open A is two octaves lower, so play the harmonic at the 5th fret of that string: when the string is in tune, the harmonic matches the fork.",
       "pitchLabel": "Reference A",
       "pages": "Each pitch also has its own page:"
+    },
+    "metronome": {
+      "heading": "Metronome",
+      "text": "The {link} has a pendulum that shows when the next click lands: the click sounds as the pendulum reaches the lit mark.",
+      "link": "online metronome"
     },
     "tuner": {
       "heading": "Tuner",
@@ -246,7 +252,7 @@
   "seo": {
     "homeTitle": "Free Online Tuner and Tuning Fork",
     "homeDescription": "Play A440 or switch to 415, 432, 442 or 444 Hz. The tuner listens through your microphone and shows how far each string is from the note.",
-    "toolsDescription": "A tuner, a tuning fork and chord charts, free in the browser. The tuner listens through your microphone; the fork plays A440 and a few other reference pitches.",
+    "toolsDescription": "A tuner, a tuning fork, a metronome and chord charts, free in the browser. The tuner listens through your microphone; the metronome goes from 30 to 250 BPM.",
     "tuningForkHubTitle": "Online Tuning Fork – Free A440 Reference Tone",
     "tuningForkHubDescription": "A free online tuning fork. It plays {default} by default and also offers {others}. Works the same on a phone or a computer.",
     "pitchShort": "A{frequency}",
@@ -381,12 +387,14 @@
     "similarArtists": "Similar guitarists"
   },
   "tools": {
-    "title": "Tuner, tuning fork and chords",
-    "description": "All three run in your browser, with nothing to install.",
+    "title": "Tuner, tuning fork, metronome and chords",
+    "description": "All four run in your browser, with nothing to install.",
     "tuner": "Chromatic tuner",
     "tunerDesc": "Shows the note you play into the microphone and how many cents sharp or flat it is.",
     "tuningFork": "Tuning fork",
     "tuningForkDesc": "Plays A at 440 Hz or another reference pitch until you stop it.",
+    "metronome": "Metronome",
+    "metronomeDesc": "Keeps time from 30 to 250 beats per minute, with a pendulum that shows when the next click lands.",
     "chords": "Chord charts",
     "chordsDesc": "Fingering charts for guitar and ukulele chords.",
     "decimalSeparator": ".",
