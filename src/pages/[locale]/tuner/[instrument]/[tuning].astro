@@ -1,15 +1,14 @@
 ---
 import type { GetStaticPaths } from 'astro';
-import { instruments } from '@/lib/data/instruments';
+import { LEGACY_TUNINGS } from '@/pages/tuner/_legacyTunings';
 
+// Only the old site's addresses: a tuning added later gets no stub.
 export const getStaticPaths: GetStaticPaths = () => {
   const locales = ['es', 'de', 'fr'] as const;
   return locales.flatMap((locale) =>
-    instruments.flatMap((i) =>
-      i.tunings.map((t) => ({
-        params: { locale, instrument: i.slug, tuning: t.slug },
-      }))
-    )
+    LEGACY_TUNINGS.map(({ instrument, tuning }) => ({
+      params: { locale, instrument, tuning },
+    }))
   );
 };
 

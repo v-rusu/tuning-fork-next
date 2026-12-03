@@ -86,6 +86,59 @@ describe('tunings', () => {
     }
   });
 
+  describe('guitar tunings derived from another tuning', () => {
+    const guitar = instruments.find((i) => i.id === 'guitar')!;
+    const tuning = (id: string) => {
+      const found = guitar.tunings.find((t) => t.id === id);
+      if (!found) throw new Error(`no guitar tuning "${id}"`);
+      return found;
+    };
+    const keys = (id: string) => tuning(id).strings.map((s) => `${s.note}${s.octave}`);
+    // The table lists every semitone in order (checked above), so moving n
+    // places in its keys is moving n semitones.
+    const table = Object.keys(NOTE_FREQUENCIES);
+    const shift = (key: string, semitones: number) => {
+      const index = table.indexOf(key);
+      expect(index, key).toBeGreaterThanOrEqual(0);
+      const shifted = table[index + semitones];
+      expect(shifted, `${key} ${semitones > 0 ? '+' : ''}${semitones}`).toBeDefined();
+      return shifted;
+    };
+    /** `semitones[i]` is the shift of string i + 1 (string 1 = highest). */
+    const derive = (from: string, semitones: number[]) => keys(from).map((key, i) => shift(key, semitones[i]));
+    const every = (n: number) => Array(6).fill(n);
+
+    // id: the tuning it derives from, the shift of strings 1 to 6, and the
+    // notes of strings 6 to 1 as written in the bead's table.
+    const derived: Record<string, { from: string; semitones: number[]; notes: string }> = {
+      dropCSharp: { from: 'dropD', semitones: every(-1), notes: 'C#2 G#2 C#3 F#3 A#3 D#4' },
+      cSharpStandard: { from: 'standard', semitones: every(-3), notes: 'C#2 F#2 B2 E3 G#3 C#4' },
+      dropB: { from: 'cSharpStandard', semitones: [0, 0, 0, 0, 0, -2], notes: 'B1 F#2 B2 E3 G#3 C#4' },
+      doubleDropD: { from: 'dropD', semitones: [-2, 0, 0, 0, 0, 0], notes: 'D2 A2 D3 G3 B3 D4' },
+    };
+
+    for (const [id, { from, semitones, notes }] of Object.entries(derived)) {
+      it(`${id} is ${from} shifted by ${semitones.join(' ')} semitones (strings 1 to 6)`, () => {
+        expect(keys(id)).toEqual(derive(from, semitones));
+        // The frequency of each string is the table's, not a typed number.
+        tuning(id).strings.forEach((s, i) => expect(s.frequency, `string ${i + 1}`).toBe(NOTE_FREQUENCIES[keys(id)[i]]));
+      });
+
+      it(`${id} lists string 1 (highest) first: strings 6 to 1 are ${notes}`, () => {
+        expect(tuning(id).strings).toHaveLength(6);
+        expect([...keys(id)].reverse().join(' ')).toBe(notes);
+        for (const key of keys(id)) expect(NOTE_FREQUENCIES[key], key).toBeDefined();
+        const frequencies = tuning(id).strings.map((s) => s.frequency);
+        expect(frequencies).toEqual([...frequencies].sort((a, b) => b - a));
+      });
+    }
+
+    it('the base tunings are the ones the relations name', () => {
+      expect(keys('standard').join(' ')).toBe('E4 B3 G3 D3 A2 E2');
+      expect(keys('dropD').join(' ')).toBe('E4 B3 G3 D3 A2 D2');
+    });
+  });
+
   it('bass and 5-string bass are at their real pitch', () => {
     const tunings = (slug: string) =>
       Object.fromEntries(instruments.find((i) => i.slug === slug)!.tunings.map((t) => [t.slug, notation(t.strings)]));

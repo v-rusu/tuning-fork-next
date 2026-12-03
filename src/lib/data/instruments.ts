@@ -252,6 +252,70 @@ const guitarTunings: Tuning[] = [
     description: 'Open A tuning',
     keywords: ['open a', 'EAEAC#E'],
   },
+  {
+    // Drop D with every string a half step lower.
+    id: 'dropCSharp',
+    name: 'Drop C#',
+    slug: 'drop-c-sharp',
+    strings: [
+      createString('D#', 4),
+      createString('A#', 3),
+      createString('F#', 3),
+      createString('C#', 3),
+      createString('G#', 2),
+      createString('C#', 2),
+    ],
+    description: 'Drop C# tuning (Drop D a half step down, also called Drop Db)',
+    keywords: ['drop c#', 'drop db', 'C#G#C#F#A#D#'],
+  },
+  {
+    // Standard with every string three half steps lower.
+    id: 'cSharpStandard',
+    name: 'C# Standard',
+    slug: 'c-sharp-standard',
+    strings: [
+      createString('C#', 4),
+      createString('G#', 3),
+      createString('E', 3),
+      createString('B', 2),
+      createString('F#', 2),
+      createString('C#', 2),
+    ],
+    description: 'C# standard tuning (a step and a half down, also called Db standard)',
+    keywords: ['c# standard', 'db standard', 'step and a half down'],
+  },
+  {
+    // C# standard with string 6 a whole step lower.
+    id: 'dropB',
+    name: 'Drop B',
+    slug: 'drop-b',
+    strings: [
+      createString('C#', 4),
+      createString('G#', 3),
+      createString('E', 3),
+      createString('B', 2),
+      createString('F#', 2),
+      createString('B', 1),
+    ],
+    description: 'Drop B tuning (C# standard with the low string dropped to B)',
+    keywords: ['drop b', 'BF#BEG#C#'],
+  },
+  {
+    // Drop D with string 1 a whole step lower.
+    id: 'doubleDropD',
+    name: 'Double Drop D',
+    slug: 'double-drop-d',
+    strings: [
+      createString('D', 4),
+      createString('B', 3),
+      createString('G', 3),
+      createString('D', 3),
+      createString('A', 2),
+      createString('D', 2),
+    ],
+    description: 'Double drop D tuning (both E strings dropped to D)',
+    keywords: ['double drop d', 'DADGBD'],
+  },
 ];
 
 // Bass tunings
