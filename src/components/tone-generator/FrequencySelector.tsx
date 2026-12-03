@@ -1,5 +1,5 @@
 import {
-  referenceFrequencies,
+  featuredFrequencies,
   type ReferenceFrequency,
 } from '@/lib/data/frequencies';
 
@@ -25,7 +25,7 @@ interface FrequencySelectorProps {
   value: number;
   onChange: (frequency: ReferenceFrequency) => void;
   messages: { tuningFork: Record<string, any> };
-  /** The pitches' names in the page's language, by id (`tools.forkPages.pitchNames`). */
+  /** The pitches' names in the page's language, by id (`tools.forkPages.pitchNames`). It offers the featured pitches only. */
   pitchNames: Record<string, string>;
 }
 
@@ -33,7 +33,7 @@ export function FrequencySelector({ value, onChange, messages, pitchNames }: Fre
   const t = createT(messages.tuningFork);
 
   const handleChange = (e: React.ChangeEvent<HTMLSelectElement>) => {
-    const freq = referenceFrequencies.find(
+    const freq = featuredFrequencies.find(
       (f) => f.frequency === parseInt(e.target.value)
     );
     if (freq) {
@@ -55,7 +55,7 @@ export function FrequencySelector({ value, onChange, messages, pitchNames }: Fre
         onChange={handleChange}
         className="w-full bg-tuner-card text-white rounded-lg px-4 py-3 border border-tuner-faded/50 focus:outline-none focus:ring-2 focus:ring-primary-500 min-h-touch"
       >
-        {referenceFrequencies.map((freq) => (
+        {featuredFrequencies.map((freq) => (
           <option key={freq.id} value={freq.frequency}>
             {pitchNames[freq.id] ?? freq.name}
           </option>

@@ -1,8 +1,9 @@
 ---
 import { referenceFrequencies } from '@/lib/data/frequencies';
 
+// Only the pitches that had a page here before /tools/ existed: the others never had an old URL.
 export function getStaticPaths() {
-  return referenceFrequencies.map((f) => ({ params: { frequency: f.slug } }));
+  return referenceFrequencies.filter((f) => f.legacyRedirect).map((f) => ({ params: { frequency: f.slug } }));
 }
 
 const { frequency } = Astro.params;

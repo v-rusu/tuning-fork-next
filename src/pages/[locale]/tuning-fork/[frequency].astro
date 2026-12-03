@@ -2,10 +2,11 @@
 import type { GetStaticPaths } from 'astro';
 import { referenceFrequencies } from '@/lib/data/frequencies';
 
+// Only the pitches that had a page here before /tools/ existed: the others never had an old URL.
 export const getStaticPaths: GetStaticPaths = () => {
   const locales = ['es', 'de', 'fr'] as const;
   return locales.flatMap((locale) =>
-    referenceFrequencies.map((f) => ({ params: { locale, frequency: f.slug } }))
+    referenceFrequencies.filter((f) => f.legacyRedirect).map((f) => ({ params: { locale, frequency: f.slug } }))
   );
 };
 
