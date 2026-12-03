@@ -94,7 +94,7 @@ const notes = page.numbers.filter((row) => row.note).map((row) => row.note);
               {tuning.none ? (
                 <p class="text-sm text-text-secondary">{tuning.none}</p>
               ) : (
-                <ul class="space-y-1 text-sm text-text-primary">
+                <ul class="space-y-2 text-sm text-text-primary">
                   {tuning.positions.map((position) => <li>{position}</li>)}
                 </ul>
               )}
@@ -115,7 +115,7 @@ const notes = page.numbers.filter((row) => row.note).map((row) => row.note);
                 <div class="py-2 border-b border-tuner-faded/30">
                   <dt class="text-white font-medium mb-1">{group.instrument}</dt>
                   <dd>
-                    <ul class="space-y-1 text-sm text-text-secondary">
+                    <ul class="space-y-2 text-sm text-text-secondary">
                       {group.tunings.map((tuning) => (
                         <li>
                           <a href={tuning.href} class="text-primary-500 hover:text-primary-400 underline underline-offset-2">{tuning.name}</a> ({tuning.string})
@@ -135,7 +135,7 @@ const notes = page.numbers.filter((row) => row.note).map((row) => row.note);
           <h2 class="text-xl font-semibold text-white mb-2">{page.octaves.heading}</h2>
           <dl>
             {page.octaves.rows.map((row) => (
-              <div class="flex justify-between gap-4 py-2 border-b border-tuner-faded/30">
+              <div class="flex flex-wrap justify-between gap-2 py-2 border-b border-tuner-faded/30">
                 <dt class="text-text-secondary">{row.label}</dt>
                 <dd class="text-white">
                   {row.href ? (
@@ -159,7 +159,7 @@ const notes = page.numbers.filter((row) => row.note).map((row) => row.note);
 
       <section class="mt-10" id="sources">
         <h2 class="text-xl font-semibold text-white mb-2">{page.sources.heading}</h2>
-        <ul class="list-disc list-inside space-y-1 text-sm text-text-secondary">
+        <ul class="list-disc list-inside space-y-2 text-sm text-text-secondary">
           {page.sources.list.map((source) => (
             <li>
               <a href={source.url} hreflang={source.lang} class="text-primary-500 hover:text-primary-400 underline underline-offset-2"><span lang={source.lang}>{source.title}</span></a>, {host(source.url)}
