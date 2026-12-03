@@ -34,6 +34,27 @@
       "read": "2026-12-03"
     },
     {
+      "id": "mr-frances-farmer",
+      "url": "https://www.musicradar.com/how-to/nirvana-fancis-farmer-will-have-her-revenge-on-seattle-guitar-lesson",
+      "title": "Guitar song lesson: learn how to play Nirvana's Frances Farmer Will Have Her Revenge On Seattle",
+      "publisher": "MusicRadar",
+      "read": "2026-12-03"
+    },
+    {
+      "id": "hl-pennyroyal-tea",
+      "url": "https://www.sheetmusicdirect.com/en-US/se/ID_No/23124/Product.aspx",
+      "title": "Pennyroyal Tea, guitar tab transcription, page 1",
+      "publisher": "Hal Leonard (Sheet Music Direct)",
+      "read": "2026-12-03"
+    },
+    {
+      "id": "hl-heart-shaped-box",
+      "url": "https://www.sheetmusicdirect.com/en-US/se/ID_No/23128/Product.aspx",
+      "title": "Heart Shaped Box, guitar tab transcription, page 1",
+      "publisher": "Hal Leonard (Sheet Music Direct)",
+      "read": "2026-12-03"
+    },
+    {
       "id": "tg-loony-tunes",
       "url": "https://www.musicradar.com/totalguitar/loony-tunes-songs-in-different-guitar-tunings-248287",
       "title": "Loony Tunes: Songs In Different Guitar Tunings",
@@ -52,13 +73,6 @@
       "url": "https://www.fender.com/articles/fender-performances/fender-play-live-dive-into-nirvana",
       "title": "Fender Play Live: Dive into Nirvana",
       "publisher": "Fender",
-      "read": "2026-12-03"
-    },
-    {
-      "id": "mr-frances-farmer",
-      "url": "https://www.musicradar.com/how-to/nirvana-fancis-farmer-will-have-her-revenge-on-seattle-guitar-lesson",
-      "title": "Guitar song lesson: learn how to play Nirvana's Frances Farmer Will Have Her Revenge On Seattle",
-      "publisher": "MusicRadar",
       "read": "2026-12-03"
     },
     {
@@ -107,12 +121,12 @@
       "sources": ["gw-slts"]
     },
     {
-      "tuning": "dropD",
-      "sources": ["tg-loony-tunes", "fender-learn-nirvana", "fender-play-live"]
+      "tuning": "halfStepDown",
+      "sources": ["mr-frances-farmer", "hl-pennyroyal-tea"]
     },
     {
-      "tuning": "halfStepDown",
-      "sources": ["mr-frances-farmer"]
+      "tuning": "dropCSharp",
+      "sources": ["hl-heart-shaped-box"]
     }
   ],
   "songs": [
@@ -132,14 +146,25 @@
       "sources": ["gw-slts"]
     },
     {
-      "title": "Heart-Shaped Box",
-      "tuning": "dropD",
-      "sources": ["tg-loony-tunes", "fender-learn-nirvana", "fender-play-live"]
-    },
-    {
       "title": "Frances Farmer Will Have Her Revenge on Seattle",
       "tuning": "halfStepDown",
       "sources": ["mr-frances-farmer"]
+    },
+    {
+      "title": "Pennyroyal Tea",
+      "tuning": "halfStepDown",
+      "sources": ["hl-pennyroyal-tea"]
+    },
+    {
+      "title": "Heart-Shaped Box",
+      "tuning": "dropCSharp",
+      "note": {
+        "en": "Hal Leonard's transcription has it in drop D tuned down a half step. Fender's lessons and a Total Guitar feature on tunings give it as plain drop D.",
+        "es": "La transcripción de Hal Leonard la da en drop D con todo medio tono más abajo. Las lecciones de Fender y un artículo de Total Guitar sobre afinaciones la dan en drop D normal.",
+        "de": "Die Transkription von Hal Leonard notiert den Song in Drop D, einen Halbton tiefer gestimmt. Die Lektionen von Fender und ein Artikel von Total Guitar über Stimmungen geben einfaches Drop D an.",
+        "fr": "La transcription de Hal Leonard le donne en drop D accordé un demi-ton plus bas. Les leçons de Fender et un article de Total Guitar sur les accordages l'indiquent en drop D simple."
+      },
+      "sources": ["hl-heart-shaped-box", "fender-learn-nirvana", "fender-play-live", "tg-loony-tunes"]
     }
   ],
   "strings": [
@@ -159,11 +184,19 @@
   ],
   "text": {
     "summary": {
-      "en": "Kurt Cobain often tuned a whole step down, D G C F A D from low to high, and that is how Come as You Are and Lithium were played. Smells Like Teen Spirit was recorded in standard tuning. Heart-Shaped Box is in drop D.",
-      "es": "Kurt Cobain solía bajar la guitarra un tono entero, Re Sol Do Fa La Re de grave a agudo, y así tocaba Come as You Are y Lithium. Smells Like Teen Spirit se grabó con afinación estándar. Heart-Shaped Box va en drop D.",
-      "de": "Kurt Cobain stimmte seine Gitarre oft einen Ganzton tiefer, von tief nach hoch D G C F A D. So spielte er Come as You Are und Lithium. Smells Like Teen Spirit wurde in Standardstimmung aufgenommen, Heart-Shaped Box steht in Drop D.",
-      "fr": "Kurt Cobain accordait souvent sa guitare un ton plus bas, Ré Sol Do Fa La Ré du grave à l'aigu, et c'est ainsi qu'il jouait Come as You Are et Lithium. Smells Like Teen Spirit a été enregistré en accordage standard. Heart-Shaped Box est en drop D.",
-      "sources": ["gw-grunge", "gw-come-as-you-are", "gw-lithium", "gw-slts", "fender-learn-nirvana"]
+      "en": "Kurt Cobain often tuned a whole step down, D G C F A D from low to high, and that is how Come as You Are and Lithium were played. Smells Like Teen Spirit was recorded in standard tuning, with Dean Markley Nickel Steel strings, .010 to .052. On In Utero, Pennyroyal Tea and Frances Farmer Will Have Her Revenge on Seattle are played a half step down, and Heart-Shaped Box is in drop D tuned a half step lower.",
+      "es": "Kurt Cobain solía bajar la guitarra un tono entero, Re Sol Do Fa La Re de grave a agudo, y así tocaba Come as You Are y Lithium. Smells Like Teen Spirit se grabó con afinación estándar y cuerdas Dean Markley Nickel Steel de .010 a .052. En In Utero, Pennyroyal Tea y Frances Farmer Will Have Her Revenge on Seattle van medio tono abajo, y Heart-Shaped Box va en drop D, todo medio tono más abajo.",
+      "de": "Kurt Cobain stimmte seine Gitarre oft einen Ganzton tiefer, von tief nach hoch D G C F A D, und so spielte er Come as You Are und Lithium. Smells Like Teen Spirit wurde in Standardstimmung aufgenommen, mit Saiten von Dean Markley (Nickel Steel, .010 bis .052). Auf In Utero sind Pennyroyal Tea und Frances Farmer Will Have Her Revenge on Seattle einen Halbton tiefer gestimmt, Heart-Shaped Box steht in Drop D, ebenfalls einen Halbton tiefer.",
+      "fr": "Kurt Cobain accordait souvent sa guitare un ton plus bas, Ré Sol Do Fa La Ré du grave à l'aigu, et c'est ainsi qu'il jouait Come as You Are et Lithium. Smells Like Teen Spirit a été enregistré en accordage standard, avec des cordes Dean Markley Nickel Steel en .010-.052. Sur In Utero, Pennyroyal Tea et Frances Farmer Will Have Her Revenge on Seattle se jouent un demi-ton plus bas, et Heart-Shaped Box est en drop D, lui aussi un demi-ton plus bas.",
+      "sources": [
+        "gw-grunge",
+        "gw-come-as-you-are",
+        "gw-lithium",
+        "gw-slts",
+        "mr-frances-farmer",
+        "hl-pennyroyal-tea",
+        "hl-heart-shaped-box"
+      ]
     },
     "setup": [
       {
