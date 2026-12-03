@@ -1,6 +1,8 @@
 import { useState, useCallback, useRef, useEffect } from 'react';
 import {
+  ToneControls,
   ToneGenerator,
+  type ToneView,
   type WaveformType,
   type ToneGeneratorOptions,
 } from '@/lib/tuner/tone-generator';
@@ -12,6 +14,17 @@ interface UseToneGeneratorState {
   volume: number;
 }
 
+/**
+ * The tone player of the tuning fork's islands (the home page, the hub, the
+ * pitch pages) and of the note pages' button. `ToneControls` decides which
+ * tone sounds and what the player shows (`isPlaying`, and `frequency`: the
+ * player's own pitch, or a string's while it sounds); the hook drives it from
+ * the buttons and keeps its view in React state. The state starts from the
+ * options, not playing, so the server render and the first client render are
+ * the same. The generator is made on the first press or change, and nothing
+ * touches the audio hardware before a tone is asked for: `ToneGenerator`
+ * creates its AudioContext in `start()`.
+ */
 export function useToneGenerator(initialOptions: ToneGeneratorOptions = {}) {
   const [state, setState] = useState<UseToneGeneratorState>({
     isPlaying: false,
@@ -20,99 +33,77 @@ export function useToneGenerator(initialOptions: ToneGeneratorOptions = {}) {
     volume: initialOptions.volume ?? 0.5,
   });
 
-  const generatorRef = useRef<ToneGenerator | null>(null);
-
   // Store initial options in a ref to avoid dependency issues
   const initialOptionsRef = useRef(initialOptions);
 
-  // Initialize generator
-  useEffect(() => {
-    generatorRef.current = new ToneGenerator(initialOptionsRef.current);
+  const playerRef = useRef<{ generator: ToneGenerator; controls: ToneControls } | null>(null);
 
-    return () => {
-      if (generatorRef.current) {
-        generatorRef.current.dispose();
-        generatorRef.current = null;
-      }
-    };
+  /** The generator and its controls, made on first use. Every change goes through them, so they start from the initial options. */
+  const player = useCallback(() => {
+    if (!playerRef.current) {
+      const options = initialOptionsRef.current;
+      const generator = new ToneGenerator(options);
+      const show = (view: ToneView) =>
+        setState((prev) =>
+          prev.isPlaying === view.isPlaying && prev.frequency === view.frequency ? prev : { ...prev, ...view }
+        );
+      const controls = new ToneControls(generator, options.frequency ?? 440, show, (error) =>
+        console.error('Failed to start tone generator:', error)
+      );
+      playerRef.current = { generator, controls };
+    }
+    return playerRef.current;
   }, []);
 
-  const start = useCallback(async () => {
-    if (!generatorRef.current) {
-      generatorRef.current = new ToneGenerator({
-        frequency: state.frequency,
-        waveform: state.waveform,
-        volume: state.volume,
-      });
-    }
+  // On unmount: the string timer is cancelled, no update follows, and the tone stops.
+  useEffect(
+    () => () => {
+      const current = playerRef.current;
+      playerRef.current = null;
+      if (current) {
+        current.controls.dispose();
+        current.generator.dispose();
+      }
+    },
+    []
+  );
 
-    try {
-      await generatorRef.current.start();
-      setState((prev) => ({ ...prev, isPlaying: true }));
-    } catch (error) {
-      console.error('Failed to start tone generator:', error);
-    }
-  }, [state.frequency, state.waveform, state.volume]);
+  const start = useCallback(() => player().controls.play(), [player]);
 
   const stop = useCallback(() => {
-    if (generatorRef.current) {
-      generatorRef.current.stop();
-      setState((prev) => ({ ...prev, isPlaying: false }));
-    }
+    playerRef.current?.controls.stop();
   }, []);
 
-  const toggle = useCallback(async () => {
-    if (state.isPlaying) {
-      stop();
-    } else {
-      await start();
-    }
-  }, [state.isPlaying, start, stop]);
+  /** The Play/Stop button: it stops whatever sounds, a string included. */
+  const toggle = useCallback(() => player().controls.toggle(), [player]);
 
-  const setFrequency = useCallback((frequency: number) => {
-    setState((prev) => ({ ...prev, frequency }));
-    if (generatorRef.current) {
-      generatorRef.current.setFrequency(frequency);
-    }
-  }, []);
+  /** The fork's pitch (the pitch select). */
+  const setFrequency = useCallback((frequency: number) => player().controls.setPitch(frequency), [player]);
 
-  const setWaveform = useCallback((waveform: WaveformType) => {
-    setState((prev) => ({ ...prev, waveform }));
-    if (generatorRef.current) {
-      generatorRef.current.setWaveform(waveform);
-    }
-  }, []);
-
-  const setVolume = useCallback((volume: number) => {
-    const clampedVolume = Math.max(0, Math.min(1, volume));
-    setState((prev) => ({ ...prev, volume: clampedVolume }));
-    if (generatorRef.current) {
-      generatorRef.current.setVolume(clampedVolume);
-    }
-  }, []);
-
-  // Play a specific frequency momentarily (for string buttons)
-  const playFrequency = useCallback(
-    async (frequency: number, duration: number = 2000) => {
-      const wasPlaying = state.isPlaying;
-      const previousFrequency = state.frequency;
-
-      if (wasPlaying) {
-        stop();
-      }
-
-      setFrequency(frequency);
-      await start();
-
-      // Auto-stop after duration unless user was already playing
-      setTimeout(() => {
-        if (!wasPlaying) {
-          stop();
-          setFrequency(previousFrequency);
-        }
-      }, duration);
+  const setWaveform = useCallback(
+    (waveform: WaveformType) => {
+      setState((prev) => ({ ...prev, waveform }));
+      player().generator.setWaveform(waveform);
     },
-    [state.isPlaying, state.frequency, start, stop, setFrequency]
+    [player]
+  );
+
+  const setVolume = useCallback(
+    (volume: number) => {
+      const clampedVolume = Math.max(0, Math.min(1, volume));
+      setState((prev) => ({ ...prev, volume: clampedVolume }));
+      player().generator.setVolume(clampedVolume);
+    },
+    [player]
+  );
+
+  /**
+   * A string button: two seconds of the string when nothing sounded, else the
+   * tone moves to it (`ToneControls.playString` says which).
+   */
+  const playFrequency = useCallback(
+    (frequency: number, duration?: number) => player().controls.playString(frequency, duration),
+    [player]
   );
 
   return {

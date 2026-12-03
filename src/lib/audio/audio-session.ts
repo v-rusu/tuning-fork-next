@@ -28,8 +28,19 @@
 // How to use it (agents.md says the same):
 // - A player calls `pageAudioSession.playback()` when a tone starts, inside
 //   the visitor's gesture and before its AudioContext resumes, and calls the
-//   function it got back when the tone stops, when it is disposed and when
-//   its island unmounts.
+//   function it got back once on every path that ends the tone. A tone that
+//   fades out has ended when its last voice's `ended` fires, not when the
+//   fade begins: on an iPhone set to silent the switch back to `'auto'`
+//   could cut the fade at full level, a click. So `ToneGenerator` and
+//   `FreeToneEngine` hold one claim while a tone is asked for, sounds or
+//   fades out, keep it with no `'auto'` in between when a tone starts during
+//   a fade, and give it back on the `ended` of the last fading voice; with
+//   no voice fading, a stop before any sound and a start that fails give it
+//   back at once, and dispose or unmount always does, as the context is
+//   closed and `ended` may never come. A context suspended by the browser
+//   during a fade holds the claim until its `ended`, and nothing sounds
+//   meanwhile. The metronome, whose clicks are short and not faded, gives
+//   its claim back on stop.
 // - A microphone user calls `pageAudioSession.microphone()` before
 //   `getUserMedia`, and calls the function it got back on stop, on every
 //   error and on unmount.
