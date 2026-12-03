@@ -93,7 +93,7 @@ export function TuningTunerPageIsland({ instrumentSlug, tuningSlug, locale, mess
             {tuning.strings.map((string, index) => (
               <div key={index} className="text-center">
                 <div className="text-xs text-text-secondary mb-1">
-                  {t('tuner', 'string')} {tuning.strings.length - index}
+                  {t('tuner', 'string')} {index + 1}
                 </div>
                 <div className="text-xl font-bold text-white">
                   {string.note}
