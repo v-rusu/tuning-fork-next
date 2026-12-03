@@ -1,8 +1,8 @@
 #!/usr/bin/env node
 // Announce new pages to IndexNow (https://www.indexnow.org/documentation).
 // IndexNow shares each submission with every participating search engine
-// (Bing, Yandex, Naver, Seznam, Yep, ...), so new pages are found without
-// waiting for the next sitemap crawl.
+// (Bing and the others listed on indexnow.org), so new pages are found
+// without waiting for the next sitemap crawl.
 //
 //   node scripts/indexnow.mjs --previous <sitemap> [--new <sitemap>] [--all] [--dry-run]
 //
@@ -18,8 +18,8 @@
 // Without --all it submits the URLs that are in the new sitemap and not in the
 // previous one. If the previous sitemap is missing or unreadable it submits
 // nothing: "could not read" never means "everything is new".
-// Only URLs on https://tuningfork.co are submitted; any other <loc> is
-// reported and skipped. More than 10,000 URLs are sent in several requests.
+// Only http(s) URLs on the host tuningfork.co are submitted; any other <loc>
+// is reported and skipped. More than 10,000 URLs are sent in several requests.
 //
 // Exit status: 0 when every request got HTTP 200 or 202, when there is nothing
 // to submit, when the previous sitemap is unavailable, and after a dry run;
@@ -27,7 +27,7 @@
 // 2 on a usage error.
 //
 // Node 20 or later, no dependencies. In GitHub Actions (GITHUB_ACTIONS=true)
-// problems are also emitted as ::warning annotations.
+// warnings and the final count are also emitted as annotations.
 
 import { readFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
