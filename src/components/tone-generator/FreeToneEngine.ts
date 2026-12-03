@@ -1,4 +1,5 @@
 import type { WaveformType } from '@/lib/tuner/tone-generator';
+import { pageAudioSession, type Release } from '../../lib/audio/audio-session';
 
 /**
  * Highest gain the tone generator can reach: the ceiling of the site's
@@ -53,6 +54,12 @@ export const webAudioSupported = () => audioContextClass() !== undefined;
  * - A new waveform cross-fades from the old oscillator to a new one.
  * - A stopped voice ends itself (`stop(when)` on the audio clock) and is
  *   disconnected on `ended`, so a quick stop and start cannot cut the new voice.
+ * - From `start()` to `stop()` the engine holds a playback claim on the page's
+ *   audio session (src/lib/audio/audio-session.ts), so that an iPhone set to
+ *   silent plays the tone; the page stays on auto while the microphone is in
+ *   use. The claim is taken before the context resumes and given back by
+ *   `stop()` (as the fade-out starts), by `dispose()` and by a `start()` whose
+ *   context does not resume. A frequency, volume or waveform change keeps it.
  */
 export class FreeToneEngine {
   private context: AudioContext | null = null;
@@ -60,6 +67,8 @@ export class FreeToneEngine {
   /** Whether the visitor last asked to play; a start that resolves after a stop does nothing. */
   private wanted = false;
   private settings: FreeToneSettings;
+  /** The playback claim on the page's audio session, held from `start()` to `stop()`. */
+  private releaseSession: Release | null = null;
 
   constructor(settings: FreeToneSettings) {
     this.settings = { ...settings };
@@ -72,7 +81,16 @@ export class FreeToneEngine {
       if (!Context) throw new Error('The Web Audio API is not available');
       this.context = new Context();
     }
-    if (this.context.state !== 'running') await this.context.resume();
+    // Before the context resumes, inside the visitor's gesture, as the metronome does.
+    this.releaseSession ??= pageAudioSession.playback();
+    if (this.context.state !== 'running') {
+      try {
+        await this.context.resume();
+      } catch (error) {
+        this.giveSessionBack();
+        throw error;
+      }
+    }
     if (!this.wanted || this.voice || !this.context) return;
     this.voice = this.startVoice(this.context);
   }
@@ -81,6 +99,7 @@ export class FreeToneEngine {
     this.wanted = false;
     if (this.voice && this.context) this.releaseVoice(this.voice, this.context);
     this.voice = null;
+    this.giveSessionBack();
   }
 
   setFrequency(frequency: number): void {
@@ -112,6 +131,12 @@ export class FreeToneEngine {
     const context = this.context;
     this.context = null;
     if (context && context.state !== 'closed') void context.close().catch(() => undefined);
+  }
+
+  /** Gives the playback claim back, if the engine holds it. */
+  private giveSessionBack(): void {
+    this.releaseSession?.();
+    this.releaseSession = null;
   }
 
   private gainValue(): number {

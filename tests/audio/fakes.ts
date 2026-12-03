@@ -67,13 +67,15 @@ export class FakeAudioContext {
   static created: FakeAudioContext[] = [];
   /** Set to make every new context reject `resume()`. */
   static resumeFails = false;
+  /** Cleared to make every new context wait in `resume()` until `finishResume()`. */
+  static autoResumeDefault = true;
   state: 'suspended' | 'running' | 'closed' = 'suspended';
   currentTime = 0;
   destination = new FakeNode();
   oscillators: FakeOscillator[] = [];
-  /** Settles the pending `resume()`, or null when none is pending. */
-  private pendingResume: (() => void) | null = null;
-  autoResume = true;
+  /** Settle the pending `resume()` calls. */
+  private pendingResumes: (() => void)[] = [];
+  autoResume = FakeAudioContext.autoResumeDefault;
 
   constructor() {
     FakeAudioContext.created.push(this);
@@ -86,17 +88,16 @@ export class FakeAudioContext {
       return Promise.resolve();
     }
     return new Promise((resolve) => {
-      this.pendingResume = () => {
+      this.pendingResumes.push(() => {
         this.state = 'running';
         resolve();
-      };
+      });
     });
   }
 
-  /** Lets a pending `resume()` finish. */
+  /** Lets the pending `resume()` calls finish. */
   finishResume() {
-    this.pendingResume?.();
-    this.pendingResume = null;
+    for (const finish of this.pendingResumes.splice(0)) finish();
   }
 
   close(): Promise<void> {
