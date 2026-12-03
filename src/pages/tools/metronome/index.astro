@@ -1,0 +1,13 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import MetronomePage from '@/components/metronome/MetronomePage.astro';
+import { metronomeMeta } from '@/lib/seo/metronome';
+
+const locale = 'en' as const;
+// Hidden until a later change publishes it: noindex, left out of the sitemap
+// (astro.config.mjs) and linked from no other page.
+const { title, description } = metronomeMeta(locale);
+---
+<BaseLayout title={title} description={description} locale={locale} noindex>
+  <MetronomePage locale={locale} />
+</BaseLayout>
