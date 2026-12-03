@@ -29,6 +29,9 @@
 // claim is taken in start(), before the context resumes, and given back by
 // stop() (as the fade-out begins), by dispose() and by a start() whose
 // context does not resume. A frequency, waveform or volume change keeps it.
+//
+// ToneControls, below, is what the player's buttons do (Play/Stop, the pitch
+// select, and the string buttons with their two seconds); the hook drives it.
 
 import { pageAudioSession, type Release } from '../audio/audio-session';
 
