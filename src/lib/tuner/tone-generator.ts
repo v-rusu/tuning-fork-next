@@ -15,8 +15,8 @@
 // same way.
 //
 // Every gain change is scheduled at the context's current time, so no event
-// lies ahead of a fade-out to undo it: a linear fade-in ending 50 ms later,
-// as before, took the gain of a tone stopped within those 50 ms back up.
+// lies ahead of a fade-out to undo it (a linear fade-in ramp ending 50 ms
+// after the start would take a tone stopped within those 50 ms back up).
 //
 // start() waits while the context resumes. The generator keeps whether the
 // visitor last asked for a tone: a start overtaken by stop() or dispose()
