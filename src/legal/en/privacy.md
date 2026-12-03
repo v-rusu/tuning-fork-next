@@ -37,7 +37,7 @@ You can stop Umami from recording your visits in any of these ways:
 
 **Microphone (tuner).** The tuner listens through your microphone, but only after you start it and allow microphone access in your browser. The sound is analysed in your browser to find its pitch and never leaves your device. Nothing is saved. When you stop the tuner, it lets go of the microphone. You can take back the permission at any time in your browser settings.
 
-**Email.** If you write to us, we use your email address and your message only to reply and to deal with your request. Your messages are stored with our email provider, which handles them on our behalf.
+**Email.** If you write to us, we use your email address and your message only to reply and to deal with your request. Our mailbox is hosted by Google, which stores your messages and handles them on our behalf.
 
 There are no user accounts, forms, comments, newsletter, payments or ads on the site. We collect nothing else.
 
@@ -51,15 +51,15 @@ There are no user accounts, forms, comments, newsletter, payments or ads on the 
 ## 4. Who receives data, and transfers outside the EU
 
 - **GitHub, Inc.** (United States) hosts the site and handles its logs under its own [Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement). GitHub stores and processes personal data in several countries, including the United States. For data leaving the EU it generally relies on the European Commission's standard contractual clauses, and it is certified under the EU-U.S. Data Privacy Framework.
-- **Umami Software, Inc.** (United States) runs the visit statistics for us, as our processor, under its [Data Processing Agreement](https://umami.is/dpa). The statistics are stored in the data region chosen for our Umami account. Some of the services Umami relies on, such as content delivery, security, support and logging, may be outside that region, including in the United States. For data leaving the EU, Umami's Data Processing Agreement includes the European Commission's standard contractual clauses.
-- **Our email provider** stores the messages you send us and handles them on our behalf.
+- **Umami Software, Inc.** (United States) runs the visit statistics for us, as our processor, under its [Data Processing Agreement](https://umami.is/dpa). The statistics are stored in the United States, in Umami's US data region. This is a transfer of personal data outside the EU. It is made under the European Commission's standard contractual clauses, which are part of Umami's Data Processing Agreement. Some of the services Umami relies on, such as content delivery, security, support and logging, may be outside that region.
+- **Google Cloud EMEA Limited** (Ireland) hosts our mailbox. It stores the messages you send us and handles them on our behalf, as our processor. Google may process them in any country where Google or its subprocessors have facilities, including the United States. For transfers to the United States, Google relies on the EU-U.S. Data Privacy Framework, under which Google LLC is certified. For transfers to other countries outside the EU, Google's data processing terms provide for the European Commission's standard contractual clauses.
 
 We do not sell personal data, and we do not pass it to anyone else unless the law requires us to.
 
 ## 5. How long data is kept
 
 - GitHub decides how long it keeps its logs. Its Privacy Statement says the retention period "depends on the purpose of data collection and any legal obligations".
-- Umami keeps the statistics for as long as our Umami Cloud plan provides: 6 months on the free Hobby plan, 2 years on Pro and 5 years on Business. Deleted data can stay in Umami's backups until its normal backup cycle removes it.
+- Umami keeps the statistics for 2 years. Deleted data can stay in Umami's backups until its normal backup cycle removes it.
 - The microphone sound is not kept at all.
 - We keep emails for as long as we need them to deal with your request, and longer only if the law requires it.
 
