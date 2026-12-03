@@ -205,6 +205,170 @@ export class ToneGenerator {
   }
 }
 
+/** What a player shows: whether a tone sounds, and its frequency. */
+export interface ToneView {
+  isPlaying: boolean;
+  frequency: number;
+}
+
+/** The part of a ToneGenerator that ToneControls drives. */
+export type ToneSource = Pick<ToneGenerator, 'start' | 'stop' | 'setFrequency'>;
+
+/** How long a string button sounds when nothing else sounded before it, in milliseconds. */
+export const STRING_TONE_MS = 2000;
+
+/**
+ * What sounds: the fork's own pitch (Play), or a string, timed (two seconds)
+ * or held (pressed while Play's tone sounded: until Stop).
+ */
+type Sounding = { kind: 'pitch' } | { kind: 'string'; frequency: number; timed: boolean };
+
+/**
+ * The buttons of a tone player, as src/hooks/useToneGenerator.ts hands them
+ * to the islands: Play/Stop (toggle), the pitch select (setPitch) and the
+ * string buttons (playString). It decides which tone sounds and what the
+ * player shows, and drives one ToneGenerator, one tone at a time:
+ *
+ * - Nothing sounds, a string is pressed: that string sounds for two seconds,
+ *   then stops. Meanwhile the player shows its frequency, which lights its
+ *   button (StringToneButtons); afterwards it shows the fork's pitch again.
+ * - A string is pressed during another string's two seconds: the tone moves to
+ *   the new string at once, for two seconds from this press. The earlier
+ *   press's timer is cancelled.
+ * - Play's tone sounds, a string is pressed: the tone moves to the string and
+ *   sounds until Stop; another string moves it again. After Stop the player
+ *   shows the fork's pitch, and the next Play plays it.
+ * - Play/Stop during a string's two seconds: the button shows Stop then, so
+ *   it stops the tone at once and cancels the timer. Pressed again, it plays
+ *   the fork's pitch until Stop.
+ * - The pitch select sets the fork's pitch. Play's tone, or a string held
+ *   after it, moves to the new pitch; a string's two seconds go on, and the
+ *   player shows the new pitch after them.
+ *
+ * A press changes what the player shows at once, as the tone generator's
+ * button does (FreeToneGenerator.tsx); the sound follows once the context has
+ * resumed. A start that fails shows the player stopped again. dispose(), for
+ * an island that unmounts, cancels the timer and sends no update afterwards.
+ */
+export class ToneControls {
+  private readonly tone: ToneSource;
+  private readonly onChange: (view: ToneView) => void;
+  private readonly onError: (error: unknown) => void;
+  /** The fork's own pitch: what Play plays, and what the player shows when no string sounds. */
+  private pitch: number;
+  private sounding: Sounding | null = null;
+  /** The timer of a string's two seconds. */
+  private timer: ReturnType<typeof setTimeout> | null = null;
+  /** Counts the presses that started the tone, so that a failed start undoes only itself. */
+  private starts = 0;
+  private disposed = false;
+
+  constructor(
+    tone: ToneSource,
+    pitch: number,
+    onChange: (view: ToneView) => void,
+    onError: (error: unknown) => void = () => undefined,
+  ) {
+    this.tone = tone;
+    this.pitch = pitch;
+    this.onChange = onChange;
+    this.onError = onError;
+  }
+
+  get view(): ToneView {
+    const sounding = this.sounding;
+    return {
+      isPlaying: sounding !== null,
+      frequency: sounding?.kind === 'string' ? sounding.frequency : this.pitch,
+    };
+  }
+
+  /** The Play/Stop button: stops whatever sounds, or plays the fork's pitch. */
+  toggle(): Promise<void> {
+    if (this.sounding) {
+      this.stop();
+      return Promise.resolve();
+    }
+    return this.play();
+  }
+
+  /** Plays the fork's pitch until stop(); a string that sounds moves to it. */
+  play(): Promise<void> {
+    this.cancelTimer();
+    const silent = this.sounding === null;
+    this.sounding = { kind: 'pitch' };
+    this.tone.setFrequency(this.pitch);
+    this.changed();
+    return silent ? this.startTone() : Promise.resolve();
+  }
+
+  /** Stops the tone (it fades out); the player shows the fork's pitch. */
+  stop(): void {
+    this.cancelTimer();
+    if (!this.sounding) return;
+    this.sounding = null;
+    this.tone.stop();
+    this.tone.setFrequency(this.pitch);
+    this.changed();
+  }
+
+  /** A string button. */
+  playString(frequency: number, duration: number = STRING_TONE_MS): Promise<void> {
+    this.cancelTimer();
+    const before = this.sounding;
+    const timed = before === null || (before.kind === 'string' && before.timed);
+    this.sounding = { kind: 'string', frequency, timed };
+    this.tone.setFrequency(frequency);
+    if (timed) {
+      this.timer = setTimeout(() => {
+        this.timer = null;
+        this.stop();
+      }, duration);
+    }
+    this.changed();
+    return before === null ? this.startTone() : Promise.resolve();
+  }
+
+  /** The pitch select: sets the fork's pitch. */
+  setPitch(pitch: number): void {
+    this.pitch = pitch;
+    const sounding = this.sounding;
+    if (sounding?.kind === 'string' && sounding.timed) return;
+    if (sounding) this.sounding = { kind: 'pitch' };
+    this.tone.setFrequency(pitch);
+    this.changed();
+  }
+
+  /** The island unmounts: no timer fires and no update is sent afterwards. The generator is its owner's to dispose. */
+  dispose(): void {
+    this.disposed = true;
+    this.cancelTimer();
+  }
+
+  private startTone(): Promise<void> {
+    const start = ++this.starts;
+    return this.tone.start().catch((error: unknown) => {
+      if (this.disposed) return;
+      this.onError(error);
+      // Undone only if no later press has started the tone again.
+      if (start !== this.starts || !this.sounding) return;
+      this.cancelTimer();
+      this.sounding = null;
+      this.tone.setFrequency(this.pitch);
+      this.changed();
+    });
+  }
+
+  private cancelTimer(): void {
+    if (this.timer !== null) clearTimeout(this.timer);
+    this.timer = null;
+  }
+
+  private changed(): void {
+    if (!this.disposed) this.onChange(this.view);
+  }
+}
+
 // Play a single tone for a specified duration
 export async function playTone(
   frequency: number,
