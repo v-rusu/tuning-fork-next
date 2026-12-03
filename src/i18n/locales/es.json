@@ -431,7 +431,7 @@
     "lastChecked": "Última revisión: {date}",
     "sourceLanguage": "(en {language})",
     "sourceRef": "Fuente {number}",
-    "gauges": "Calibres, de la más fina a la más gruesa: {gauges}",
+    "gauges": "Calibres, de la cuerda más fina a la más gruesa: {gauges}",
     "gaugeRange": "Calibres: de {thinnest} a {thickest} (la fuente da solo estos dos)"
   },
   "tools": {
