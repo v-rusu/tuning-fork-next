@@ -7,11 +7,11 @@
 // between two clicks) and slowing into the end where the next click lands.
 //
 // A wind-up metronome ticks elsewhere: its escapement gives the pendulum a
-// kick, with the tick, as the arm passes a fixed angle on its way out, about
+// kick, with the tick, as the arm passes a set angle on its way out, about
 // 14 degrees of a 45-degree swing (Goldsztein et al., "Coupled metronomes on
 // a moving platform with Coulomb friction", arXiv:2201.06161), so about a
 // tenth of a beat after the centre. Here the click is at the end of the
-// swing instead, because a fixed point where the arm turns is the easiest
+// swing instead, because the point where the arm turns is the easiest
 // place to see the next beat coming.
 //
 // The caller computes the beat position from the audio clock on every

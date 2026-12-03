@@ -193,7 +193,7 @@ export const Pendulum = forwardRef<PendulumHandle, PendulumProps>(function Pendu
           ))}
         </g>
 
-        <g ref={arm} transform={`rotate(0 ${CX} ${PIVOT_Y})`}>
+        <g ref={arm} transform={`rotate(${(0).toFixed(3)} ${CX} ${PIVOT_Y})`}>
           <line x1={CX} y1={PIVOT_Y + 8} x2={CX} y2={ROD_TOP} stroke="#cfcfbf" strokeWidth="3" strokeLinecap="round" />
           <circle cx={CX} cy={ROD_TOP} r="3" fill="#cfcfbf" />
           <path

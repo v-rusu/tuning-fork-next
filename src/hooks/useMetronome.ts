@@ -23,9 +23,9 @@
 //   The animation stops while the page is hidden and resumes in phase.
 // - Audio starts only from the visitor's press of Start. iOS can suspend
 //   or interrupt the context while the page is hidden: it is resumed when the
-//   page is visible again and on the next tap or key press.
+//   page is shown again and on the next tap or key press.
 // - The screen is kept awake while running (Screen Wake Lock), re-requested
-//   when the page becomes visible (the browser releases it when hidden), and
+//   when the page is shown again (the browser releases it when hidden), and
 //   released on stop. Nothing is stored and nothing is sent.
 
 import { useCallback, useEffect, useRef, useState } from 'react';
@@ -70,7 +70,7 @@ export const DEFAULT_SETTINGS: MetronomeSettings = {
 
 /** Timer period of the scheduling loop. */
 const TICK_MS = 25;
-/** How far ahead clicks are scheduled while the page is visible, seconds. */
+/** How far ahead clicks are scheduled while the page is on screen, seconds. */
 const LOOKAHEAD = 0.2;
 /** ... and while it is hidden, when timers may be slowed to one a second. */
 const HIDDEN_LOOKAHEAD = 2.5;
@@ -163,10 +163,12 @@ class MetronomeEngine {
     this.running = false;
     const now = this.now();
     this.cancel((click) => click.time > now);
+    // The clicks that have played need no tracking; a new start counts beats from 0 again.
+    this.clicks = [];
     this.scheduler = null;
     this.stopTicks();
     this.releaseWakeLock();
-    // Let the last click ring, then let the audio hardware sleep.
+    // Let the last click die away, then let the audio hardware sleep.
     const ctx = this.ctx;
     if (ctx) {
       this.suspendTimer = setTimeout(() => {
@@ -226,9 +228,9 @@ class MetronomeEngine {
     };
   }
 
-  /** The page became visible or hidden. */
+  /** The page was hidden or shown again. */
   visibilityChanged = (): void => {
-    if (document.visibilityState === 'visible') {
+    if (document.visibilityState !== 'hidden') {
       this.clockOffset = null;
       if (this.running) {
         this.resumeIfNeeded();
@@ -291,8 +293,10 @@ class MetronomeEngine {
 
   private change(apply: (scheduler: BeatScheduler, at: number) => number): void {
     if (!this.running || !this.scheduler) return;
-    const first = apply(this.scheduler, this.now() + CHANGE_DELAY);
-    this.cancel((click) => click.index >= first);
+    const now = this.now();
+    const first = apply(this.scheduler, now + CHANGE_DELAY);
+    // Those clicks are all later than now + CHANGE_DELAY: none has started.
+    this.cancel((click) => click.index >= first && click.time > now);
     this.pump();
   }
 
@@ -384,7 +388,7 @@ class MetronomeEngine {
 
   private async requestWakeLock(): Promise<void> {
     this.wantWakeLock = true;
-    if (this.wakeLock || !('wakeLock' in navigator) || document.visibilityState !== 'visible') return;
+    if (this.wakeLock || !('wakeLock' in navigator) || document.visibilityState === 'hidden') return;
     try {
       const sentinel = await navigator.wakeLock.request('screen');
       if (!this.wantWakeLock || this.wakeLock) {
@@ -428,7 +432,7 @@ export interface UseMetronome extends MetronomeSettings {
 
 /**
  * The metronome. `onFrame` is called on every animation frame while it runs
- * and the page is visible, and once when it stops; draw the pendulum from it
+ * and the page is on screen, and once when it stops; draw the pendulum from it
  * directly (no React state per frame).
  */
 export function useMetronome(onFrame: (frame: MetronomeFrame) => void, initial: MetronomeSettings = DEFAULT_SETTINGS): UseMetronome {
@@ -462,7 +466,7 @@ export function useMetronome(onFrame: (frame: MetronomeFrame) => void, initial: 
     };
   }, [engine]);
 
-  // The animation: every frame while running and visible; one still frame when stopped.
+  // The animation: every frame while running and on screen; one still frame when stopped.
   useEffect(() => {
     const metronome = engine();
     if (!running) {
@@ -477,7 +481,7 @@ export function useMetronome(onFrame: (frame: MetronomeFrame) => void, initial: 
     };
     const play = () => {
       cancelAnimationFrame(id);
-      if (document.visibilityState === 'visible') id = requestAnimationFrame(draw);
+      if (document.visibilityState !== 'hidden') id = requestAnimationFrame(draw);
     };
     play();
     document.addEventListener('visibilitychange', play);
