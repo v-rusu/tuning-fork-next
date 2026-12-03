@@ -37,7 +37,7 @@ Pour empêcher Umami d'enregistrer vos visites, une seule de ces solutions suffi
 
 **Micro (accordeur).** L'accordeur écoute par votre micro, mais seulement une fois que vous l'avez lancé et que vous avez autorisé l'accès au micro dans votre navigateur. Le son est analysé dans votre navigateur pour en déterminer la note et ne quitte jamais votre appareil. Rien n'est enregistré. Quand vous arrêtez l'accordeur, il libère le micro. Vous pouvez retirer l'autorisation à tout moment dans les réglages de votre navigateur.
 
-**E-mail.** Si vous nous écrivez, nous utilisons votre adresse e-mail et votre message uniquement pour vous répondre et traiter votre demande. Vos messages sont conservés chez notre fournisseur de messagerie, qui les traite pour notre compte.
+**E-mail.** Si vous nous écrivez, nous utilisons votre adresse e-mail et votre message uniquement pour vous répondre et traiter votre demande. Notre messagerie est hébergée par Google, qui conserve vos messages et les traite pour notre compte.
 
 Le site n'a ni comptes utilisateurs, ni formulaires, ni commentaires, ni newsletter, ni paiements, ni publicité. Nous ne collectons rien d'autre.
 
@@ -51,15 +51,15 @@ Le site n'a ni comptes utilisateurs, ni formulaires, ni commentaires, ni newslet
 ## 4. Destinataires et transferts hors de l'UE
 
 - **GitHub, Inc.** (États-Unis) héberge le site et traite ses journaux selon sa propre [déclaration de confidentialité](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement). GitHub stocke et traite des données personnelles dans plusieurs pays, dont les États-Unis. Pour les transferts depuis l'UE, GitHub s'appuie en général sur les clauses contractuelles types de la Commission européenne, et il est certifié au titre du cadre de protection des données UE-États-Unis (EU-U.S. Data Privacy Framework).
-- **Umami Software, Inc.** (États-Unis) gère les statistiques de visite pour notre compte, en tant que sous-traitant, dans le cadre de son [accord de traitement des données](https://umami.is/dpa). Les statistiques sont stockées dans la région de données choisie pour notre compte Umami. Certains des services sur lesquels s'appuie Umami, par exemple pour la diffusion des contenus, la sécurité, l'assistance et la journalisation, peuvent se trouver hors de cette région, y compris aux États-Unis. Pour les transferts depuis l'UE, l'accord de traitement des données d'Umami intègre les clauses contractuelles types de la Commission européenne.
-- **Notre fournisseur de messagerie** conserve les messages que vous nous envoyez et les traite pour notre compte.
+- **Umami Software, Inc.** (États-Unis) gère les statistiques de visite pour notre compte, en tant que sous-traitant, dans le cadre de son [accord de traitement des données](https://umami.is/dpa). Les statistiques sont stockées aux États-Unis, dans la région de données américaine d'Umami. Il s'agit donc d'un transfert de données personnelles hors de l'UE. Ce transfert est encadré par les clauses contractuelles types de la Commission européenne, qui font partie de l'accord de traitement des données d'Umami. Certains des services sur lesquels s'appuie Umami, par exemple pour la diffusion des contenus, la sécurité, l'assistance et la journalisation, peuvent se trouver hors de cette région.
+- **Google Cloud EMEA Limited** (Irlande) héberge notre messagerie. Elle conserve les messages que vous nous envoyez et les traite pour notre compte, en tant que sous-traitant. Google peut les traiter dans tout pays où Google ou ses sous-traitants ultérieurs disposent d'installations, y compris aux États-Unis. Pour les transferts vers les États-Unis, Google s'appuie sur le cadre de protection des données UE-États-Unis (EU-U.S. Data Privacy Framework), au titre duquel Google LLC est certifiée. Pour les transferts vers d'autres pays hors de l'UE, les conditions de traitement des données de Google prévoient les clauses contractuelles types de la Commission européenne.
 
 Nous ne vendons pas de données personnelles et ne les transmettons à personne d'autre, sauf si la loi nous y oblige.
 
 ## 5. Durée de conservation
 
 - C'est GitHub qui décide combien de temps il conserve ses journaux. Selon sa déclaration de confidentialité, cette durée dépend de la finalité de la collecte et des obligations légales.
-- Umami conserve les statistiques pendant la durée prévue par notre offre Umami Cloud : 6 mois avec l'offre gratuite Hobby, 2 ans avec Pro et 5 ans avec Business. Des données supprimées peuvent subsister dans les sauvegardes d'Umami jusqu'à ce que son cycle normal de sauvegarde les efface.
+- Umami conserve les statistiques pendant 2 ans. Des données supprimées peuvent subsister dans les sauvegardes d'Umami jusqu'à ce que son cycle normal de sauvegarde les efface.
 - Le son du micro n'est pas conservé du tout.
 - Nous conservons les e-mails le temps nécessaire pour traiter votre demande, et plus longtemps seulement si la loi l'exige.
 

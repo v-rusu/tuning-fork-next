@@ -37,7 +37,7 @@ Jede der folgenden Möglichkeiten verhindert, dass Umami Ihre Besuche erfasst:
 
 **Mikrofon (Stimmgerät).** Das Stimmgerät hört über Ihr Mikrofon zu, aber erst, wenn Sie es starten und den Mikrofonzugriff in Ihrem Browser erlauben. Der Ton wird in Ihrem Browser ausgewertet, um die Tonhöhe zu bestimmen, und verlässt Ihr Gerät nie. Gespeichert wird nichts. Wenn Sie das Stimmgerät stoppen, gibt es das Mikrofon wieder frei. Die Berechtigung können Sie jederzeit in den Einstellungen Ihres Browsers widerrufen.
 
-**E-Mail.** Wenn Sie uns schreiben, verwenden wir Ihre E-Mail-Adresse und Ihre Nachricht nur, um Ihnen zu antworten und Ihr Anliegen zu bearbeiten. Ihre Nachrichten werden bei unserem E-Mail-Anbieter gespeichert, der sie in unserem Auftrag verarbeitet.
+**E-Mail.** Wenn Sie uns schreiben, verwenden wir Ihre E-Mail-Adresse und Ihre Nachricht nur, um Ihnen zu antworten und Ihr Anliegen zu bearbeiten. Unser Postfach liegt bei Google. Google speichert Ihre Nachrichten und verarbeitet sie in unserem Auftrag.
 
 Auf der Website gibt es keine Benutzerkonten, keine Formulare, keine Kommentare, keinen Newsletter, keine Zahlungen und keine Werbung. Darüber hinaus erheben wir nichts.
 
@@ -51,15 +51,15 @@ Auf der Website gibt es keine Benutzerkonten, keine Formulare, keine Kommentare,
 ## 4. Empfänger und Übermittlung in Drittländer
 
 - **GitHub, Inc.** (USA) hostet die Website und verarbeitet die Protokolle nach seiner eigenen [Datenschutzerklärung](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement). GitHub speichert und verarbeitet personenbezogene Daten in mehreren Ländern, darunter die USA. Für Übermittlungen aus der EU stützt sich GitHub in der Regel auf die Standardvertragsklauseln der Europäischen Kommission und ist nach dem EU-US-Datenschutzrahmen (EU-U.S. Data Privacy Framework) zertifiziert.
-- **Umami Software, Inc.** (USA) betreibt die Besucherstatistik als unser Auftragsverarbeiter auf Grundlage seines [Auftragsverarbeitungsvertrags](https://umami.is/dpa). Die Statistik wird in der Datenregion gespeichert, die für unser Umami-Konto gewählt wurde. Einige Dienste, auf die Umami angewiesen ist, etwa für Auslieferung, Sicherheit, Support und Protokollierung, können außerhalb dieser Region liegen, auch in den USA. Für Übermittlungen aus der EU enthält der Auftragsverarbeitungsvertrag von Umami die Standardvertragsklauseln der Europäischen Kommission.
-- **Unser E-Mail-Anbieter** speichert die Nachrichten, die Sie uns schicken, und verarbeitet sie in unserem Auftrag.
+- **Umami Software, Inc.** (USA) betreibt die Besucherstatistik als unser Auftragsverarbeiter auf Grundlage seines [Auftragsverarbeitungsvertrags](https://umami.is/dpa). Die Statistik wird in den USA gespeichert, in der US-Datenregion von Umami. Personenbezogene Daten werden damit in ein Land außerhalb der EU übermittelt. Grundlage dafür sind die Standardvertragsklauseln der Europäischen Kommission, die Teil des Auftragsverarbeitungsvertrags von Umami sind. Einige Dienste, auf die Umami angewiesen ist, etwa für Auslieferung, Sicherheit, Support und Protokollierung, können außerhalb dieser Region liegen.
+- **Google Cloud EMEA Limited** (Irland) stellt unser Postfach bereit. Google speichert die Nachrichten, die Sie uns schicken, und verarbeitet sie als unser Auftragsverarbeiter. Google kann sie in jedem Land verarbeiten, in dem Google oder seine Unterauftragsverarbeiter Einrichtungen betreiben, auch in den USA. Für Übermittlungen in die USA stützt sich Google auf den EU-US-Datenschutzrahmen (EU-U.S. Data Privacy Framework), nach dem die Google LLC zertifiziert ist. Für Übermittlungen in andere Länder außerhalb der EU sehen die Datenverarbeitungsbedingungen von Google die Standardvertragsklauseln der Europäischen Kommission vor.
 
 Wir verkaufen keine personenbezogenen Daten und geben sie an niemanden weiter, es sei denn, das Gesetz verpflichtet uns dazu.
 
 ## 5. Speicherdauer
 
 - Wie lange GitHub seine Protokolle aufbewahrt, entscheidet GitHub. Nach seiner Datenschutzerklärung hängt die Dauer vom Zweck der Erhebung und von rechtlichen Pflichten ab.
-- Umami speichert die Statistik so lange, wie unser Umami-Cloud-Tarif es vorsieht: 6 Monate im kostenlosen Hobby-Tarif, 2 Jahre im Pro-Tarif und 5 Jahre im Business-Tarif. Gelöschte Daten können in den Backups von Umami bleiben, bis der normale Backup-Zyklus sie entfernt.
+- Umami speichert die Statistik 2 Jahre lang. Gelöschte Daten können in den Backups von Umami bleiben, bis der normale Backup-Zyklus sie entfernt.
 - Der Ton aus dem Mikrofon wird überhaupt nicht gespeichert.
 - E-Mails bewahren wir so lange auf, wie wir sie für Ihr Anliegen brauchen, und länger nur, wenn das Gesetz es verlangt.
 

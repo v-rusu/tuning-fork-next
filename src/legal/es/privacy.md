@@ -37,7 +37,7 @@ Puedes impedir que Umami registre tus visitas de cualquiera de estas formas:
 
 **Micrófono (afinador).** El afinador escucha a través de tu micrófono, pero solo después de que lo pongas en marcha y permitas el acceso al micrófono en tu navegador. El sonido se analiza en el propio navegador para saber qué nota suena y nunca sale de tu dispositivo. No se guarda nada. Cuando detienes el afinador, deja de usar el micrófono. Puedes retirar el permiso cuando quieras en la configuración del navegador.
 
-**Correo electrónico.** Si nos escribes, usamos tu dirección y tu mensaje solo para responderte y atender tu solicitud. Tus mensajes los guarda nuestro proveedor de correo electrónico, que los trata por cuenta nuestra.
+**Correo electrónico.** Si nos escribes, usamos tu dirección y tu mensaje solo para responderte y atender tu solicitud. Nuestro buzón de correo está alojado en Google, que guarda tus mensajes y los trata por cuenta nuestra.
 
 En el sitio no hay cuentas de usuario, formularios, comentarios, boletín, pagos ni publicidad. No recogemos nada más.
 
@@ -51,15 +51,15 @@ En el sitio no hay cuentas de usuario, formularios, comentarios, boletín, pagos
 ## 4. Destinatarios y transferencias fuera de la UE
 
 - **GitHub, Inc.** (Estados Unidos) aloja el sitio y trata sus registros según su propia [declaración de privacidad](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement). GitHub almacena y trata datos personales en varios países, entre ellos Estados Unidos. Para las transferencias desde la UE se basa, por lo general, en las cláusulas contractuales tipo de la Comisión Europea, y está certificada en el Marco de Privacidad de Datos UE-EE. UU. (EU-U.S. Data Privacy Framework).
-- **Umami Software, Inc.** (Estados Unidos) gestiona por cuenta nuestra las estadísticas de visitas, como encargado del tratamiento, según su [acuerdo de tratamiento de datos](https://umami.is/dpa). Las estadísticas se almacenan en la región de datos elegida para nuestra cuenta de Umami. Algunos de los servicios de los que depende Umami, como la distribución de contenidos, la seguridad, el soporte y los registros, pueden estar fuera de esa región, también en Estados Unidos. Para las transferencias desde la UE, el acuerdo de tratamiento de datos de Umami incluye las cláusulas contractuales tipo de la Comisión Europea.
-- **Nuestro proveedor de correo electrónico** guarda los mensajes que nos envías y los trata por cuenta nuestra.
+- **Umami Software, Inc.** (Estados Unidos) gestiona por cuenta nuestra las estadísticas de visitas, como encargado del tratamiento, según su [acuerdo de tratamiento de datos](https://umami.is/dpa). Las estadísticas se almacenan en Estados Unidos, en la región de datos estadounidense de Umami. Se trata, por tanto, de una transferencia de datos personales fuera de la UE. Esta transferencia se basa en las cláusulas contractuales tipo de la Comisión Europea, que forman parte del acuerdo de tratamiento de datos de Umami. Algunos de los servicios de los que depende Umami, como la distribución de contenidos, la seguridad, el soporte y los registros, pueden estar fuera de esa región.
+- **Google Cloud EMEA Limited** (Irlanda) aloja nuestro buzón de correo. Guarda los mensajes que nos envías y los trata por cuenta nuestra, como encargado del tratamiento. Google puede tratarlos en cualquier país donde Google o sus subencargados tengan instalaciones, entre ellos Estados Unidos. Para las transferencias a Estados Unidos, Google se basa en el Marco de Privacidad de Datos UE-EE. UU. (EU-U.S. Data Privacy Framework), en el que está certificada Google LLC. Para las transferencias a otros países fuera de la UE, las condiciones de tratamiento de datos de Google prevén las cláusulas contractuales tipo de la Comisión Europea.
 
 No vendemos datos personales ni se los pasamos a nadie más, salvo que la ley nos obligue.
 
 ## 5. Cuánto tiempo se conservan los datos
 
 - GitHub decide cuánto tiempo conserva sus registros. Según su declaración de privacidad, el plazo depende de la finalidad de la recogida de datos y de las obligaciones legales.
-- Umami conserva las estadísticas durante el plazo que prevé nuestro plan de Umami Cloud: 6 meses en el plan gratuito Hobby, 2 años en Pro y 5 años en Business. Los datos eliminados pueden seguir en las copias de seguridad de Umami hasta que su ciclo habitual de copias los borre.
+- Umami conserva las estadísticas durante 2 años. Los datos eliminados pueden seguir en las copias de seguridad de Umami hasta que su ciclo habitual de copias los borre.
 - El sonido del micrófono no se conserva en ningún caso.
 - Conservamos los correos el tiempo que necesitemos para atender tu solicitud, y más tiempo solo si la ley lo exige.
 
