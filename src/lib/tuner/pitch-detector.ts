@@ -5,7 +5,10 @@
 // `src/hooks/useTuner.ts` feeds it from an AnalyserNode.
 //
 // Method: McLeod's normalised square difference function (NSDF; McLeod and
-// Wyvill, "A smarter way to find pitch", 2005), in three steps.
+// Wyvill, "A smarter way to find pitch", 2005), in three steps, after two
+// gates: silence (SILENCE_RMS), and a window that a note only partly fills
+// (its level rises by more than MAX_RISE, or its last quarter falls by more
+// than MAX_FALL), whose period would be biased.
 //
 //  1. Coarse search. The window (the last WINDOW_SECONDS) is low-passed at
 //     0.4 times the coarse rate and decimated to 11-16 kHz (by 4 at 44.1 and
@@ -55,6 +58,17 @@ export const SILENCE_RMS = 0.001;
 export const PEAK_THRESHOLD = 0.9;
 /** Below this peak height the window counts as noise (white noise stays below 0.15). */
 export const MIN_CLARITY = 0.6;
+/**
+ * A window that a note only partly fills gives a biased period (up to 25
+ * cents on the bass strings), so it reports no pitch. The window is cut in
+ * quarters: a quarter whose RMS is more than MAX_RISE times that of an
+ * earlier one means the note starts inside the window; a last quarter more
+ * than MAX_FALL times quieter than the loudest means it ends there (a muted
+ * string). A plucked string's natural decay passes unless its amplitude falls
+ * by MAX_FALL within about 120 ms.
+ */
+export const MAX_RISE = 2; // 6 dB
+export const MAX_FALL = 4; // 12 dB
 
 /** The coarse search runs at sampleRate / factor, the largest whole factor that keeps it at 11025 Hz or more. */
 const COARSE_MIN_RATE = 11025;
@@ -208,7 +222,8 @@ function filteredWindow(
 /**
  * Detects the fundamental frequency in the most recent WINDOW_SECONDS of
  * `samples` (give it `analysisSize(sampleRate)` samples). Returns null for
- * silence, for noise, and for a pitch outside MIN_FREQUENCY..MAX_FREQUENCY.
+ * silence, for noise, for a window that a note only partly fills (MAX_RISE, MAX_FALL),
+ * and for a pitch outside MIN_FREQUENCY..MAX_FREQUENCY.
  */
 export function detectPitch(samples: ArrayLike<number>, sampleRate: number): PitchDetection | null {
   const length = Math.min(samples.length, Math.round(sampleRate * WINDOW_SECONDS));
@@ -225,6 +240,19 @@ export function detectPitch(samples: ArrayLike<number>, sampleRate: number): Pit
   }
   const mean = sum / length;
   if (!(sumSquares / length - mean * mean >= SILENCE_RMS * SILENCE_RMS)) return null;
+
+  // A note starting or ending inside the window (MAX_RISE, MAX_FALL).
+  const quarter = Math.floor(length / 4);
+  const power = [0, 0, 0, 0];
+  for (let q = 0; q < 4; q++) {
+    for (let i = start + q * quarter, end = i + quarter; i < end; i++) power[q] += (samples[i] - mean) ** 2;
+  }
+  let quietestSoFar = power[0];
+  for (let q = 1; q < 4; q++) {
+    if (power[q] > MAX_RISE * MAX_RISE * quietestSoFar) return null;
+    quietestSoFar = Math.min(quietestSoFar, power[q]);
+  }
+  if (power[3] * MAX_FALL * MAX_FALL < Math.max(...power)) return null;
 
   const factor = decimationFactor(sampleRate);
   const searchCutoff = SEARCH_CUTOFF * (sampleRate / factor);
