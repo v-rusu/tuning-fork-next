@@ -4,6 +4,7 @@ import type { GetStaticPaths } from 'astro';
 import { type Locale, useTranslations, getLocalizedPath } from '@/i18n/utils';
 import { getArtistsByGenre } from '@/lib/data/artists';
 import { genres, getGenreBySlug } from '@/lib/data/genres';
+import { browseGenreMeta } from '@/lib/seo/meta';
 
 export const getStaticPaths: GetStaticPaths = () => {
   const locales = ['es', 'de', 'fr'] as const;
@@ -13,7 +14,6 @@ export const getStaticPaths: GetStaticPaths = () => {
 };
 
 const locale = Astro.params.locale as Locale;
-const t = useTranslations(locale, 'browse');
 const tArtists = useTranslations(locale, 'artists');
 
 const { genre: genreSlug } = Astro.params;
@@ -24,8 +24,7 @@ if (!genre) {
 }
 
 const artists = getArtistsByGenre(genre.id);
-const title = `${genre.name} Guitarists - Guitar Setups | TuningFork`;
-const description = t('genreDescription', { genre: genre.name });
+const { title, description } = browseGenreMeta(locale, genre, artists);
 ---
 <BaseLayout title={title} description={description} locale={locale}>
   <div class="container mx-auto px-4 py-6 sm:py-10">

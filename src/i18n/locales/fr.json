@@ -206,12 +206,127 @@
   "seo": {
     "homeTitle": "Accordeur d'Instruments Gratuit | Guitare, Basse, Ukulélé et Plus",
     "homeDescription": "Accordeur en ligne gratuit pour guitare, basse, ukulélé, violon et plus. Utilisez votre microphone pour la détection instantanée. Compatible mobile.",
-    "tunerTitle": "Accordeur de {instrument} en Ligne Gratuit avec Microphone",
-    "tunerDescription": "Accordez votre {instrument} en ligne gratuitement avec votre microphone. Détection précise avec support d'accordage {tuning}.",
-    "tuningForkTitle": "Diapason en Ligne - Ton de Référence {frequency}Hz",
-    "tuningForkDescription": "Jouez un diapason {frequency}Hz en ligne. Ton de référence parfait pour accorder à l'oreille. Options La440, La432 et La415 Hz.",
-    "chordsTitle": "Bibliothèque d'Accords de {instrument} - Diagrammes Gratuits",
-    "chordsDescription": "Apprenez les accords de {instrument} avec notre bibliothèque gratuite. Diagrammes clairs montrant les positions pour majeur, mineur, septième et plus."
+    "toolsDescription": "Outils en ligne gratuits pour musiciens : accordeur chromatique avec micro, diapason La 440 et autres fréquences, accords pour guitare et ukulélé.",
+    "tuningForkHubTitle": "Diapason en ligne gratuit – son de référence La 440 Hz",
+    "tuningForkHubDescription": "Diapason en ligne gratuit : {default} par défaut, et aussi {others}. Fonctionne sur mobile comme sur ordinateur.",
+    "pitchShort": "La {frequency}",
+    "pitchLabels": {
+      "a440": "La 440",
+      "a432": "La 432 (diapason de Verdi)",
+      "a415": "La 415 baroque",
+      "a442": "La 442",
+      "a444": "La 444"
+    },
+    "pitchInfo": {
+      "a440": "Diapason de concert standard, utilisé par la plupart des instruments modernes et des orchestres du monde entier.",
+      "a432": "Accordage alternatif, dit « diapason de Verdi » ou « philosophique ». Certains musiciens préfèrent sa sonorité plus chaude.",
+      "a415": "Diapason baroque, environ un demi-ton plus bas que le diapason moderne. Utilisé pour l'interprétation historiquement informée.",
+      "a442": "Diapason légèrement plus haut, utilisé par certains orchestres européens pour un son plus brillant.",
+      "a444": "Diapason plus haut, parfois utilisé pour un son plus clair et plus brillant."
+    },
+    "tuningForkTitle": [
+      "Diapason {frequency} Hz en ligne – son de référence {label}",
+      "Diapason {frequency} Hz en ligne – {label}"
+    ],
+    "tuningForkDescription": [
+      "{info} Écoutez le son à {frequency} Hz en ligne, gratuitement.",
+      "{info} Écoute gratuite en ligne."
+    ],
+    "tunerHubTitle": "Accordeur chromatique en ligne – gratuit, avec micro",
+    "tunerHubDescription": "Accordeur chromatique en ligne gratuit pour guitare, basse, ukulélé, violon ou tout autre instrument. Il utilise votre micro, sans rien installer.",
+    "tunerTitle": "Accordeur {instrumentLower} en ligne gratuit avec micro",
+    "tunerDescription": {
+      "one": "Accordeur {instrumentLower} en ligne et gratuit, qui écoute via votre micro. Accordage : {tuning}, {notes} du grave à l'aigu.",
+      "other": "Accordeur {instrumentLower} en ligne et gratuit, qui écoute via votre micro. Par défaut : {tuning}, {notes} du grave à l'aigu ; {count} accordages au choix."
+    },
+    "tuningTunerTitle": [
+      "Accordeur {instrumentLower} : {tuning} ({notes}) – gratuit en ligne",
+      "Accordeur {instrumentLower} : {tuning} ({notes})",
+      "Accordeur {instrumentLower} : {tuning}"
+    ],
+    "tuningTunerDescription": "Accordez votre {instrumentLower} gratuitement avec le micro, sans rien installer. {tuning}, du grave à l'aigu : {notes}.",
+    "chordsHubDescription": "Diagrammes d'accords gratuits pour guitare et ukulélé, avec le doigté. Accords majeurs, mineurs et de septième, avec les notes de chacun.",
+    "chordsTitle": "Accords pour {instrumentLower} – diagrammes gratuits",
+    "chordsDescription": "{count} diagrammes d'accords gratuits pour {instrumentLower}, avec le doigté : {families}. Chaque accord indique ses notes.",
+    "chordFamilies": {
+      "major+minor+seventh": "accords majeurs, mineurs et de septième",
+      "major+minor": "accords majeurs et mineurs"
+    },
+    "chordNames": {
+      "major": "{root} majeur ({symbol})",
+      "minor": "{root} mineur ({symbol})",
+      "7": "{root}7 ({symbol})",
+      "maj7": "{root}maj7 ({symbol})",
+      "min7": "{root}m7 ({symbol})"
+    },
+    "chordTitle": [
+      "Accord {chord} pour {instrumentLower} – diagramme et doigté",
+      "Accord {chord} pour {instrumentLower}"
+    ],
+    "chordDescription": "Comment jouer l'accord {chord} : diagramme pour {instrumentLower} avec la case et le doigt de chaque corde. Notes : {notes}.",
+    "chordDescriptionNoNotes": "Comment jouer l'accord {chord} : diagramme gratuit pour {instrumentLower} avec la case et le doigt de chaque corde.",
+    "noteNames": {
+      "C": "Do",
+      "C#": "Do#",
+      "Db": "Réb",
+      "D": "Ré",
+      "D#": "Ré#",
+      "Eb": "Mib",
+      "E": "Mi",
+      "F": "Fa",
+      "F#": "Fa#",
+      "Gb": "Solb",
+      "G": "Sol",
+      "G#": "Sol#",
+      "Ab": "Lab",
+      "A": "La",
+      "A#": "La#",
+      "Bb": "Sib",
+      "B": "Si"
+    },
+    "artistsTitle": "Guitaristes : accordages, tirants de cordes et setups",
+    "artistsDescription": "Accordages, tirants de cordes et setups de {count} guitaristes. Chaque fiche donne l'accordage principal, les cordes et les morceaux par accordage.",
+    "artistTitle": {
+      "band": [
+        "{name} : accordage, tirant de cordes et setup ({band})",
+        "{name} : accordage et cordes ({band})",
+        "{name} : accordage, tirant de cordes et setup"
+      ],
+      "noBand": [
+        "{name} : accordage, tirant de cordes et setup",
+        "{name} : accordage et cordes"
+      ]
+    },
+    "artistDescription": {
+      "preset": [
+        "{name} – accordage principal : {tuning}. Cordes : {gauge}. Morceaux classés par accordage et accordeur préréglé.",
+        "{name} – accordage : {tuning}. Cordes : {gauge}. Morceaux par accordage et accordeur."
+      ],
+      "noPreset": [
+        "{name} – accordage principal : {tuning}. Cordes : {gauge}. Morceaux classés par accordage."
+      ]
+    },
+    "artistHeading": "{name} : accordage, cordes et setup guitare",
+    "browseTuningTitle": "Morceaux et guitaristes en accordage {tuning}",
+    "browseTuningDescription": {
+      "one": "Guitariste en accordage {tuning} : {artists}. Tirant de cordes et setup en détail, avec l'accordeur {tuning}.",
+      "all": "{count} guitaristes en accordage {tuning} : {artists}. Comparez leurs cordes et leurs setups, puis ouvrez l'accordeur.",
+      "some": "{count} guitaristes en accordage {tuning}, dont {artists}. Comparez leurs cordes et leurs setups, puis ouvrez l'accordeur."
+    },
+    "browseGenreTitle": [
+      "Guitaristes de {genre} : accordages, cordes et setups",
+      "Guitaristes de {genre} : accordages et cordes"
+    ],
+    "browseGenreDescription": {
+      "one": "Un guitariste de {genre} : {artists}, avec son accordage principal, son tirant de cordes et son setup.",
+      "all": "{count} guitaristes de {genre} : {artists}, avec leurs accordages, tirants de cordes et setups.",
+      "some": "{count} guitaristes de {genre}, dont {artists}, avec leurs accordages, tirants de cordes et setups."
+    },
+    "genreNames": {
+      "classic_rock": "rock classique",
+      "grunge_alt_rock": "grunge et rock alternatif",
+      "metal": "metal"
+    }
   },
   "footer": {
     "copyright": "© {year} TuningFork. Accordeur en ligne gratuit.",

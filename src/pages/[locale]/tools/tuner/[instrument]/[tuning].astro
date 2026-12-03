@@ -4,6 +4,7 @@ import type { GetStaticPaths } from 'astro';
 import { type Locale, getMessages, useTranslations } from '@/i18n/utils';
 import { instruments, getInstrumentBySlug, getTuningBySlug } from '@/lib/data/instruments';
 import { TuningTunerPageIsland } from '@/components/pages/TuningTunerPageIsland';
+import { tuningTunerMeta } from '@/lib/seo/meta';
 
 export const getStaticPaths: GetStaticPaths = () => {
   const locales = ['es', 'de', 'fr'] as const;
@@ -21,8 +22,10 @@ const messages = getMessages(locale);
 const { instrument: instrumentSlug, tuning: tuningSlug } = Astro.params;
 const instrument = getInstrumentBySlug(instrumentSlug);
 const tuning = instrument ? getTuningBySlug(instrument, tuningSlug) : undefined;
+if (!instrument || !tuning) throw new Error(`No tuning "${tuningSlug}" for instrument "${instrumentSlug}"`);
+const { title, description } = tuningTunerMeta(locale, instrument, tuning);
 ---
-<BaseLayout title={`${instrument?.name || ''} ${tuning?.name || ''} Tuner | TuningFork`} locale={locale}>
+<BaseLayout title={title} description={description} locale={locale}>
   <TuningTunerPageIsland
     client:load
     instrumentSlug={instrumentSlug}

@@ -1,17 +1,19 @@
 ---
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import { useTranslations, getLocalizedPath } from '@/i18n/utils';
+import { chordsHubMeta } from '@/lib/seo/meta';
 
 const locale = 'en' as const;
 const t = useTranslations(locale, 'chords');
 const tInstruments = useTranslations(locale, 'instruments');
+const { title, description } = chordsHubMeta(locale);
 
 const chordInstruments = [
   { id: 'guitar', slug: 'guitar', stringCount: 6 },
   { id: 'ukulele', slug: 'ukulele', stringCount: 4 },
 ];
 ---
-<BaseLayout title={`${t('chordLibrary')} | TuningFork`} description={t('chordLibraryDesc')} locale={locale}>
+<BaseLayout title={title} description={description} locale={locale}>
   <div class="container mx-auto px-4 py-8">
     <div class="max-w-4xl mx-auto">
       <h1 class="text-2xl sm:text-3xl font-bold text-white text-center mb-2">

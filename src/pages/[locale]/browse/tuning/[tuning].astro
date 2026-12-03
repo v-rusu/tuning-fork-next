@@ -4,6 +4,7 @@ import type { GetStaticPaths } from 'astro';
 import { type Locale, useTranslations, getLocalizedPath } from '@/i18n/utils';
 import { getArtistsByTuning, getAllUsedTunings } from '@/lib/data/artists';
 import { getGuitarTuning } from '@/lib/data/tuningMappings';
+import { browseTuningMeta } from '@/lib/seo/meta';
 
 export const getStaticPaths: GetStaticPaths = () => {
   const tunings = getAllUsedTunings();
@@ -15,7 +16,6 @@ export const getStaticPaths: GetStaticPaths = () => {
 
 const locale = Astro.params.locale as Locale;
 const tArtists = useTranslations(locale, 'artists');
-const tBrowse = useTranslations(locale, 'browse');
 
 const { tuning: tuningSlug } = Astro.params;
 const tuning = getGuitarTuning(tuningSlug);
@@ -25,8 +25,7 @@ if (!tuning) {
 }
 
 const artists = getArtistsByTuning(tuningSlug);
-const title = `${tuning.name} Tuning - Artists & Guitar Setups | TuningFork`;
-const description = tBrowse('tuningDescription', { tuning: tuning.name });
+const { title, description } = browseTuningMeta(locale, tuning, artists);
 ---
 <BaseLayout title={title} description={description} locale={locale}>
   <div class="container mx-auto px-4 py-6 sm:py-10">

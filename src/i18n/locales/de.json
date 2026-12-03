@@ -206,12 +206,127 @@
   "seo": {
     "homeTitle": "Kostenloses Online-Stimmgerät | Gitarre, Bass, Ukulele & Mehr",
     "homeDescription": "Kostenloses Online-Stimmgerät für Gitarre, Bass, Ukulele, Violine und mehr. Nutzen Sie Ihr Mikrofon für sofortige Tonerkennung. Mobilfreundlich.",
-    "tunerTitle": "Kostenloses Online {instrument} Stimmgerät mit Mikrofon",
-    "tunerDescription": "Stimmen Sie Ihre {instrument} kostenlos online mit Ihrem Mikrofon. Präzise Tonerkennung mit {tuning} Stimmung.",
-    "tuningForkTitle": "Online Stimmgabel - {frequency}Hz Referenzton",
-    "tuningForkDescription": "Spielen Sie eine {frequency}Hz Stimmgabel online. Perfekter Referenzton zum Stimmen nach Gehör. A440, A432 und A415 Hz Optionen.",
-    "chordsTitle": "{instrument} Akkord-Bibliothek - Kostenlose Akkorddiagramme",
-    "chordsDescription": "Lernen Sie {instrument} Akkorde mit unserer kostenlosen Bibliothek. Klare Diagramme mit Fingerpositionen für Dur, Moll, Septakkorde und mehr."
+    "toolsDescription": "Kostenlose Online-Tools für Musiker: chromatisches Stimmgerät mit Mikrofon, Stimmgabel mit A440 und weiteren Tönen sowie Akkorde für Gitarre und Ukulele.",
+    "tuningForkHubTitle": "Stimmgabel online – kostenloser Referenzton A 440 Hz",
+    "tuningForkHubDescription": "Kostenlose Stimmgabel online: spielt standardmäßig den Kammerton {default}, dazu {others}. Funktioniert auf Smartphone und Computer.",
+    "pitchShort": "A{frequency}",
+    "pitchLabels": {
+      "a440": "A440 (Kammerton)",
+      "a432": "A=432 (Verdi-Stimmung)",
+      "a415": "A=415 (Barockstimmung)",
+      "a442": "A442",
+      "a444": "A444"
+    },
+    "pitchInfo": {
+      "a440": "Der Standard-Kammerton, auf den die meisten modernen Instrumente und Orchester weltweit stimmen.",
+      "a432": "Alternative Stimmung, auch „Verdi-Stimmung“ oder „philosophische Stimmung“ genannt. Manche Musiker schätzen ihren wärmeren Klang.",
+      "a415": "Barockstimmung, etwa einen Halbton tiefer als der heutige Kammerton. Üblich in der historischen Aufführungspraxis.",
+      "a442": "Etwas höherer Kammerton, den einige europäische Orchester für einen brillanteren Klang nutzen.",
+      "a444": "Höherer Kammerton, der manchmal für einen helleren, brillanteren Klang genutzt wird."
+    },
+    "tuningForkTitle": [
+      "Stimmgabel {frequency} Hz online – Referenzton {label}",
+      "Stimmgabel {frequency} Hz online – {label}"
+    ],
+    "tuningForkDescription": [
+      "{info} Den {frequency}-Hz-Ton kostenlos online abspielen.",
+      "{info} Kostenlos online abspielen."
+    ],
+    "tunerHubTitle": "Chromatisches Stimmgerät online – kostenlos, mit Mikrofon",
+    "tunerHubDescription": "Kostenloses chromatisches Stimmgerät online für Gitarre, Bass, Ukulele, Geige und jedes andere Instrument. Nutzt Ihr Mikrofon, ohne Installation.",
+    "tunerTitle": "{instrument} stimmen – kostenloses Online-Stimmgerät mit Mikrofon",
+    "tunerDescription": {
+      "one": "Kostenloses Online-Stimmgerät für {instrument}, das über Ihr Mikrofon hört. Stimmung: {tuning}, {notes} von tief nach hoch.",
+      "other": "Kostenloses Online-Stimmgerät für {instrument}, das über Ihr Mikrofon hört. Voreingestellt: {tuning}, {notes} von tief nach hoch; {count} Stimmungen verfügbar."
+    },
+    "tuningTunerTitle": [
+      "Stimmgerät für {instrument}: {tuning} ({notes}) – kostenlos online",
+      "Stimmgerät für {instrument}: {tuning} ({notes})",
+      "Stimmgerät für {instrument}: {tuning}"
+    ],
+    "tuningTunerDescription": "{instrument} kostenlos online stimmen, mit Mikrofon und ohne Installation. {tuning}, von tief nach hoch: {notes}.",
+    "chordsHubDescription": "Kostenlose Griffbilder für Gitarre und Ukulele mit Fingersatz. Dur-, Moll- und Septakkorde, jeweils mit den Tönen des Akkords.",
+    "chordsTitle": "Akkorde für {instrument} – kostenlose Griffbilder",
+    "chordsDescription": "{count} kostenlose Griffbilder für {instrument} mit Fingersatz: {families}. Zu jedem Akkord sind die Töne angegeben.",
+    "chordFamilies": {
+      "major+minor+seventh": "Dur-, Moll- und Septakkorde",
+      "major+minor": "Dur- und Mollakkorde"
+    },
+    "chordNames": {
+      "major": "{root}-Dur",
+      "minor": "{rootLower}-Moll",
+      "7": "{root}7",
+      "maj7": "{root}maj7",
+      "min7": "{root}m7"
+    },
+    "chordTitle": [
+      "{chord}-Akkord für {instrument} – Griffbild und Fingersatz",
+      "{chord}-Akkord für {instrument} – Griffbild"
+    ],
+    "chordDescription": "So wird {chord} gegriffen: Griffbild für {instrument} mit Bund und Finger für jede Saite. Töne im Akkord: {notes}.",
+    "chordDescriptionNoNotes": "So wird {chord} gegriffen: kostenloses Griffbild für {instrument} mit Bund und Finger für jede Saite.",
+    "noteNames": {
+      "C": "C",
+      "C#": "Cis",
+      "Db": "Des",
+      "D": "D",
+      "D#": "Dis",
+      "Eb": "Es",
+      "E": "E",
+      "F": "F",
+      "F#": "Fis",
+      "Gb": "Ges",
+      "G": "G",
+      "G#": "Gis",
+      "Ab": "As",
+      "A": "A",
+      "A#": "Ais",
+      "Bb": "B",
+      "B": "H"
+    },
+    "artistsTitle": "Gitarristen: Stimmungen, Saitenstärken und Setups",
+    "artistsDescription": "Stimmungen, Saitenstärken und Gitarren-Setups von {count} Gitarristen. Jede Seite zeigt die Hauptstimmung, die Saiten und die Songs nach Stimmung.",
+    "artistTitle": {
+      "band": [
+        "{name}: Stimmung, Saitenstärke & Gitarren-Setup ({band})",
+        "{name}: Stimmung, Saiten & Setup ({band})",
+        "{name}: Stimmung, Saitenstärke & Gitarren-Setup"
+      ],
+      "noBand": [
+        "{name}: Stimmung, Saitenstärke & Gitarren-Setup",
+        "{name}: Stimmung, Saiten & Setup"
+      ]
+    },
+    "artistDescription": {
+      "preset": [
+        "Hauptstimmung von {name}: {tuning}. Saiten: {gauge}. Songs nach Stimmung, dazu ein passend eingestelltes Stimmgerät.",
+        "Hauptstimmung von {name}: {tuning}. Saiten: {gauge}. Songs nach Stimmung und Stimmgerät."
+      ],
+      "noPreset": [
+        "Hauptstimmung von {name}: {tuning}. Saiten: {gauge}. Songs nach Stimmung sortiert."
+      ]
+    },
+    "artistHeading": "{name}: Stimmung, Saiten & Gitarren-Setup",
+    "browseTuningTitle": "Songs und Gitarristen in der Stimmung {tuning}",
+    "browseTuningDescription": {
+      "one": "Gitarrist in der Stimmung {tuning}: {artists}. Saitenstärke und Setup im Überblick, dazu das Stimmgerät für {tuning}.",
+      "all": "{count} Gitarristen in der Stimmung {tuning}: {artists}. Saitenstärken und Setups im Vergleich, dazu das passende Stimmgerät.",
+      "some": "{count} Gitarristen in der Stimmung {tuning}, darunter {artists}. Saiten und Setups im Vergleich, dazu das Stimmgerät."
+    },
+    "browseGenreTitle": [
+      "{genre}-Gitarristen: Stimmungen, Saiten und Setups",
+      "{genre}-Gitarristen: Stimmungen und Saiten"
+    ],
+    "browseGenreDescription": {
+      "one": "Ein {genre}-Gitarrist: {artists}, mit Hauptstimmung, Saitenstärke und Gitarren-Setup.",
+      "all": "{count} {genre}-Gitarristen: {artists}, jeweils mit Hauptstimmung, Saitenstärke und Gitarren-Setup.",
+      "some": "{count} {genre}-Gitarristen, darunter {artists}, jeweils mit Hauptstimmung, Saitenstärke und Gitarren-Setup."
+    },
+    "genreNames": {
+      "classic_rock": "Classic-Rock",
+      "grunge_alt_rock": "Grunge- und Alternative-Rock",
+      "metal": "Metal"
+    }
   },
   "footer": {
     "copyright": "© {year} TuningFork. Kostenloses Online-Stimmgerät.",

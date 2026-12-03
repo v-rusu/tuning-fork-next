@@ -4,6 +4,7 @@ import type { GetStaticPaths } from 'astro';
 import { type Locale, getMessages, useTranslations, getLocalizedPath } from '@/i18n/utils';
 import { getAllArtists, getArtistsByGenre } from '@/lib/data/artists';
 import { genres } from '@/lib/data/genres';
+import { artistsIndexMeta } from '@/lib/seo/meta';
 
 export const getStaticPaths: GetStaticPaths = () => {
   return [
@@ -16,8 +17,9 @@ export const getStaticPaths: GetStaticPaths = () => {
 const locale = Astro.params.locale as Locale;
 const t = useTranslations(locale, 'artists');
 const artists = getAllArtists();
+const { title, description } = artistsIndexMeta(locale, artists);
 ---
-<BaseLayout title={`${t('title')} | TuningFork`} description={t('description')} locale={locale}>
+<BaseLayout title={title} description={description} locale={locale}>
   <div class="container mx-auto px-4 py-6 sm:py-10">
     <!-- Header -->
     <header class="text-center mb-10">
