@@ -18,7 +18,7 @@ Für die auf dieser Seite beschriebenen Daten sind wir Verantwortlicher im Sinne
 
 **Hosting.** Die Website besteht aus statischen Seiten, die bei GitHub Pages liegen, einem Dienst der GitHub, Inc. Einen eigenen Server betreiben wir nicht. Wenn Sie eine Seite öffnen, ruft Ihr Browser sie von den Servern von GitHub ab; diese sehen dabei Ihre IP-Adresse und die angeforderte Seite. Laut der Dokumentation von GitHub wird beim Besuch einer GitHub-Pages-Website die IP-Adresse des Besuchers aus Sicherheitsgründen protokolliert und gespeichert.
 
-**Besucherstatistik.** Wir nutzen Umami Cloud von der Umami Software, Inc., um zu sehen, wie viele Menschen die Website besuchen und welche Seiten sie aufrufen. Dazu lädt jede Seite ein kleines Skript von den Servern von Umami. Für jede Seite, die Sie aufrufen, übermittelt das Skript an Umami:
+**Besucherstatistik.** Wir nutzen Umami Cloud von der Umami Software, Inc., um zu sehen, wie viele Menschen die Website besuchen und welche Seiten sie aufrufen. Dazu lädt jede Seite ein kleines Skript von den Servern von Umami. Für jede Seite, die Sie aufrufen, erhält Umami:
 
 - Adresse und Titel der Seite sowie die Seite, von der Sie kommen;
 - Ihren Browser, Ihr Betriebssystem, den Gerätetyp, die Bildschirmgröße und die Sprache.

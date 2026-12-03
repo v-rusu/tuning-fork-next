@@ -4,7 +4,7 @@ Este texto es una traducción del original en inglés. Si hay alguna diferencia 
 
 ## 1. Quiénes somos
 
-TuningFork lo gestiona:
+El titular de TuningFork es:
 
 - Empresa: VAR TIM SOFTWARE SRL
 - Domicilio social: Municipiul Timișoara, Calea Martirilor 1989, Nr. 82, Camera 2, Ap. 27, Județ Timiș, Romania
@@ -18,7 +18,7 @@ Para los datos que se describen en esta página, somos el responsable del tratam
 
 **Alojamiento.** El sitio es un conjunto de páginas estáticas alojadas en GitHub Pages, un servicio de GitHub, Inc. No tenemos servidor propio. Cuando abres una página, tu navegador se la pide a los servidores de GitHub, que ven así tu dirección IP y la página que has pedido. Según la documentación de GitHub, cuando alguien visita un sitio de GitHub Pages, su dirección IP se registra y se conserva por motivos de seguridad.
 
-**Estadísticas de visitas.** Usamos Umami Cloud, de la empresa Umami Software, Inc., para saber cuánta gente nos visita y qué páginas consulta. Cada página carga un pequeño script desde los servidores de Umami. Por cada página que ves, el script envía a Umami:
+**Estadísticas de visitas.** Usamos Umami Cloud, de la empresa Umami Software, Inc., para saber cuánta gente nos visita y qué páginas consulta. Cada página carga un pequeño script desde los servidores de Umami. Por cada página que ves, Umami recibe:
 
 - la dirección y el título de la página, y la página de la que vienes;
 - tu navegador, sistema operativo, tipo de dispositivo, tamaño de pantalla e idioma.

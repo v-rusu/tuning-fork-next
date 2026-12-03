@@ -4,7 +4,7 @@ Este texto es una traducción del original en inglés. Si hay alguna diferencia 
 
 ## 1. Quién ofrece el sitio
 
-TuningFork lo ofrece:
+El titular de TuningFork es:
 
 - Empresa: VAR TIM SOFTWARE SRL
 - Domicilio social: Municipiul Timișoara, Calea Martirilor 1989, Nr. 82, Camera 2, Ap. 27, Județ Timiș, Romania

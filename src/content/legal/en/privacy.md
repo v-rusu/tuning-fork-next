@@ -18,7 +18,7 @@ For the data described on this page, we are the controller under the EU General 
 
 **Hosting.** The site is a set of static pages hosted on GitHub Pages, a service of GitHub, Inc. We do not run a server of our own. When you open a page, your browser asks GitHub's servers for it, so they see your IP address and the page you asked for. GitHub's documentation says that when a GitHub Pages site is visited, "the visitor's IP address is logged and stored for security purposes".
 
-**Visit statistics.** We use Umami Cloud, run by Umami Software, Inc., to see how many people visit and which pages they use. Each page loads a small script from Umami's servers. For every page you view, the script sends Umami:
+**Visit statistics.** We use Umami Cloud, run by Umami Software, Inc., to see how many people visit and which pages they use. Each page loads a small script from Umami's servers. For every page you view, Umami receives:
 
 - the page address and title, and the page you came from;
 - your browser, operating system, device type, screen size and language.

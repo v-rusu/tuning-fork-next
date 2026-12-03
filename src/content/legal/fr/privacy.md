@@ -1,4 +1,4 @@
-Cette page explique ce que deviennent vos données lorsque vous utilisez tuningfork.co. En bref : le site ne dépose aucun cookie, le son capté par l'accordeur ne quitte jamais votre appareil, et nous comptons les visites avec Umami, qui ne conserve ni nom, ni adresse e-mail, ni adresse IP dans ses statistiques. Le détail suit.
+Cette page explique ce que deviennent vos données lorsque vous utilisez tuningfork.co. En bref : le site ne dépose aucun cookie, le son capté par l'accordeur ne quitte jamais votre appareil, et nous comptons les visites avec Umami, qui ne conserve ni nom, ni adresse e-mail, ni adresse IP dans ses statistiques. Voici le détail.
 
 Cette page est une traduction de l'anglais. En cas de divergence, la version anglaise fait foi.
 
@@ -18,7 +18,7 @@ Pour les données décrites sur cette page, nous sommes responsable du traitemen
 
 **Hébergement.** Le site est un ensemble de pages statiques hébergées sur GitHub Pages, un service de GitHub, Inc. Nous n'avons pas de serveur à nous. Quand vous ouvrez une page, votre navigateur la demande aux serveurs de GitHub, qui voient donc votre adresse IP et la page demandée. D'après la documentation de GitHub, lorsqu'un site GitHub Pages est consulté, l'adresse IP du visiteur est enregistrée et conservée pour des raisons de sécurité.
 
-**Statistiques de visite.** Nous utilisons Umami Cloud, de la société Umami Software, Inc., pour savoir combien de personnes viennent sur le site et quelles pages elles consultent. Chaque page charge pour cela un petit script depuis les serveurs d'Umami. Pour chaque page que vous consultez, ce script transmet à Umami :
+**Statistiques de visite.** Nous utilisons Umami Cloud, de la société Umami Software, Inc., pour savoir combien de personnes viennent sur le site et quelles pages elles consultent. Chaque page charge pour cela un petit script depuis les serveurs d'Umami. Pour chaque page que vous consultez, Umami reçoit :
 
 - l'adresse et le titre de la page, ainsi que la page d'où vous venez ;
 - votre navigateur, votre système d'exploitation, le type d'appareil, la taille de l'écran et la langue.
