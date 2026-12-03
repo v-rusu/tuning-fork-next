@@ -1,8 +1,14 @@
 ---
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import { getClientMessages } from '@/i18n/utils';
-import { referenceFrequencies } from '@/lib/data/frequencies';
-import { TuningForkPageIsland, type PitchText } from '@/components/pages/TuningForkPageIsland';
+import {
+  centsFromStandard,
+  featuredFrequencies,
+  pitchParams,
+  referenceFrequencies,
+  type ReferenceFrequency,
+} from '@/lib/data/frequencies';
+import { TuningForkPageIsland, type PitchLinkText, type PitchText } from '@/components/pages/TuningForkPageIsland';
 import { fill, required, tuningForkHubMeta } from '@/lib/seo/meta';
 import { tuningForkHubJsonLd } from '@/lib/seo/structured-data';
 
@@ -12,22 +18,34 @@ const jsonLd = tuningForkHubJsonLd(Astro.site, locale);
 
 // The island gets only the namespace its components read, plus this page's wording.
 const { tuningFork } = getClientMessages(locale);
-const t = (key: string) => fill(required(locale, 'tools', `forkPages.${key}`), {});
-/** All five pitches: the select switches between them on the page. */
+const t = (key: string, frequency?: ReferenceFrequency) =>
+  fill(required(locale, 'tools', `forkPages.${key}`), frequency ? pitchParams(frequency) : {});
+/** The featured pitches: the select switches between them on the page. */
 const pitches: Record<string, PitchText> = Object.fromEntries(
-  referenceFrequencies.map((frequency) => [
+  featuredFrequencies.map((frequency) => [
     frequency.id,
-    { name: t(`pitchNames.${frequency.id}`), info: t(`pitchInfo.${frequency.id}`) },
+    { name: t(`pitchNames.${frequency.id}`), info: t(`pitchInfo.${frequency.id}`, frequency) },
   ]),
 );
+/** Every pitch, lowest first, with its distance from 440 Hz. */
+const list: PitchLinkText[] = referenceFrequencies.map((frequency) => {
+  const cents = centsFromStandard(frequency);
+  return {
+    slug: frequency.slug,
+    frequency: frequency.frequency,
+    name: t(`pitchNames.${frequency.id}`),
+    offset: cents === 0 ? undefined : t(cents < 0 ? 'centsBelow' : 'centsAbove', frequency),
+  };
+});
 ---
 <BaseLayout title={title} description={description} locale={locale} jsonLd={jsonLd}>
   <TuningForkPageIsland
     client:load
     locale={locale}
     decimalSeparator={required(locale, 'tools', 'decimalSeparator')}
-    text={{ heading: t('hubHeading'), intro: t('hubIntro') }}
+    text={{ heading: t('hubHeading'), intro: t('hubIntro'), listHeading: t('hubListHeading') }}
     pitches={pitches}
+    list={list}
     messages={{ tuningFork }}
   />
 </BaseLayout>

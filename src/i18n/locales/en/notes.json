@@ -1,0 +1,102 @@
+{
+  "section": "Notes",
+  "index": {
+    "title": [
+      "Note frequencies in Hz: guitar strings, middle C and A4",
+      "Note frequencies in Hz"
+    ],
+    "description": [
+      "Frequencies in hertz of a guitar's open strings in standard tuning, middle C and A4, with MIDI numbers, piano keys and where each note is on the fretboard."
+    ],
+    "heading": "Note frequencies",
+    "intro": "Each note's page gives its frequency at A4 = 440 Hz and at other reference pitches, its MIDI number and piano key, where it is on guitar, bass and ukulele, and a button that plays it.",
+    "frequency": "{frequency} Hz",
+    "guitarString": "Guitar: open string {string}"
+  },
+  "note": {
+    "label": "{name}",
+    "labelNickname": "{Nickname} ({name})",
+    "heading": "{label}: {frequency} Hz",
+    "title": [
+      "{name} frequency: {frequency} Hz, MIDI note {midi}",
+      "{name} frequency: {frequency} Hz"
+    ],
+    "titleNickname": [
+      "{Nickname} ({name}) frequency: {frequency} Hz, MIDI note {midi}",
+      "{Nickname} ({name}) frequency: {frequency} Hz"
+    ],
+    "description": [
+      "{name} is {frequency} Hz with A4 at 440 Hz, MIDI note {midi}. Its frequency at A = 415, 432 and 442 Hz, its wavelength and where to play it on guitar, bass and ukulele.",
+      "{name} is {frequency} Hz with A4 at 440 Hz, MIDI note {midi}: other reference pitches, wavelength and where to play it on guitar, bass and ukulele."
+    ],
+    "descriptionNickname": [
+      "{Nickname} ({name}) is {frequency} Hz with A4 at 440 Hz, MIDI note {midi}. Its frequency at A = 415, 432 and 442 Hz, wavelength and where to play it on guitar, bass and ukulele.",
+      "{Nickname} ({name}) is {frequency} Hz with A4 at 440 Hz, MIDI note {midi}: other reference pitches, wavelength and where to play it on guitar, bass and ukulele."
+    ],
+    "descriptionFor": {
+      "A4": [
+        "A4 is 440 Hz, the international standard pitch, MIDI note 69: wavelength, where to play it on guitar, bass and ukulele, and the tuning fork at other pitches."
+      ]
+    }
+  },
+  "nicknames": {
+    "C4": "middle C",
+    "E2": "low E string"
+  },
+  "extraNoteNames": {},
+  "names": {},
+  "player": {
+    "play": "Play {name}",
+    "stop": "Stop"
+  },
+  "numbers": {
+    "midi": "MIDI note number",
+    "pianoKey": "Piano key",
+    "pianoKeyValue": "{key} of 88",
+    "offPiano": "Not on an 88-key piano",
+    "wavelength": "Wavelength in air at 20 °C",
+    "wavelengthValue": "{value} {unit}",
+    "speed": "Sound travels at {speed} m/s at that temperature.",
+    "enharmonic": "Enharmonic spelling"
+  },
+  "reference": {
+    "heading": "Frequency at other reference pitches",
+    "intro": "This note's frequency when A4 is tuned to each of these values.",
+    "pitch": "{a4} = {frequency} Hz",
+    "value": "{frequency} Hz",
+    "forkHeading": "Tuning fork at each reference pitch",
+    "forkIntro": "Each link opens the site's tuning fork with A4 at that frequency, and a button that plays it."
+  },
+  "fretboard": {
+    "heading": "On guitar, bass and ukulele",
+    "intro": "String and fret, from the open string to fret 15. Strings are numbered as on the tuner, with the open string's note in brackets.",
+    "tuning": "{instrument} in standard tuning",
+    "position": "String {string} ({open}): {fret}",
+    "fret": "fret {fret}",
+    "open": "open",
+    "none": "Not playable between the open strings and fret 15."
+  },
+  "openStrings": {
+    "heading": "Open strings tuned to {name}",
+    "intro": "Every tuning on this site with an open string that is exactly {nameLower}. Each link opens the tuner for that tuning.",
+    "string": "string {string}",
+    "none": "No tuning on this site has an open string that is exactly {nameLower}."
+  },
+  "octaves": {
+    "heading": "Octaves",
+    "below": "An octave lower",
+    "above": "An octave higher",
+    "value": "{label}, {frequency} Hz"
+  },
+  "naming": {},
+  "facts": {
+    "iso16": "A4 at 440 Hz is the international standard pitch, set by ISO 16: a recommendation in 1955 and a standard since 1975.",
+    "middleC": "C4 is middle C, the fourth C key from the left on an 88-key piano.",
+    "lowestGuitarString": "E2 is the lowest note of a guitar in standard tuning: string {string}, played open.",
+    "guitarWritten": "Guitar music is written an octave higher than it sounds, so {name} appears on the staff as {written}.",
+    "germanH": "In German this note is called H, and B means B flat."
+  },
+  "sources": {
+    "heading": "Sources"
+  }
+}

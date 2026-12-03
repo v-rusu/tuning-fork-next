@@ -1,0 +1,112 @@
+{
+  "section": "Töne",
+  "index": {
+    "title": [
+      "Tonfrequenzen in Hz: Gitarrensaiten, eingestrichenes c und Kammerton a′",
+      "Tonfrequenzen in Hz: Gitarrensaiten, c′ und a′",
+      "Tonfrequenzen in Hz"
+    ],
+    "description": [
+      "Frequenzen in Hertz der leeren Gitarrensaiten in Standardstimmung, des eingestrichenen c und des Kammertons a′, mit MIDI-Nummer und Klaviertaste."
+    ],
+    "heading": "Tonfrequenzen",
+    "intro": "Die Seite jedes Tons nennt seine Frequenz bei a′ = 440 Hz und bei anderen Stimmtönen, MIDI-Nummer und Klaviertaste und die Lagen auf Gitarre, Bass und Ukulele, und sie spielt den Ton auf Knopfdruck ab.",
+    "frequency": "{frequency} Hz",
+    "guitarString": "Gitarre: leere Saite {string}"
+  },
+  "note": {
+    "label": "{Spoken} ({name}, {scientific})",
+    "labelNickname": "{Nickname} ({scientific})",
+    "heading": "{label}: {frequency} Hz",
+    "title": [
+      "{Spoken} ({name}, {scientific}): Frequenz {frequency} Hz, MIDI {midi}",
+      "{Spoken} ({name}, {scientific}): Frequenz {frequency} Hz"
+    ],
+    "titleNickname": [
+      "{Nickname} ({scientific}): Frequenz {frequency} Hz, MIDI {midi}",
+      "{Nickname} ({scientific}): Frequenz {frequency} Hz"
+    ],
+    "description": [
+      "{Spoken} ({name}, {scientific}): {frequency} Hz bei a′ = 440 Hz, MIDI-Nummer {midi}. Frequenz bei 415, 432 und 442 Hz, Wellenlänge, Lagen auf Gitarre, Bass und Ukulele.",
+      "{Spoken} ({name}, {scientific}): {frequency} Hz bei a′ = 440 Hz, MIDI-Nummer {midi}. Andere Stimmtöne, Wellenlänge und Lagen auf Gitarre, Bass und Ukulele."
+    ],
+    "descriptionNickname": [
+      "{Nickname} ({spoken}, {scientific}): {frequency} Hz, MIDI-Nummer {midi}. Frequenz bei 415, 432 und 442 Hz, Wellenlänge, Lagen auf Gitarre, Bass und Ukulele."
+    ],
+    "descriptionFor": {
+      "A4": [
+        "Kammerton a′ (eingestrichenes a, A4): 440 Hz, MIDI-Nummer 69. Wellenlänge, Lagen auf Gitarre, Bass und Ukulele und die Stimmgabel bei anderen Stimmtönen."
+      ]
+    }
+  },
+  "nicknames": {
+    "A4": "Kammerton a′"
+  },
+  "extraNoteNames": {
+    "Fb": "Fes",
+    "Cb": "Ces",
+    "E#": "Eis",
+    "B#": "His"
+  },
+  "names": {
+    "spoken": "Gesprochen",
+    "scientific": "Wissenschaftliche Schreibweise"
+  },
+  "player": {
+    "play": "{name} abspielen",
+    "stop": "Stopp"
+  },
+  "numbers": {
+    "midi": "MIDI-Notennummer",
+    "pianoKey": "Klaviertaste",
+    "pianoKeyValue": "{key} von 88",
+    "offPiano": "Nicht auf einem Klavier mit 88 Tasten",
+    "wavelength": "Wellenlänge in Luft bei 20 °C",
+    "wavelengthValue": "{value} {unit}",
+    "speed": "Der Schall breitet sich bei dieser Temperatur mit {speed} m/s aus.",
+    "enharmonic": "Enharmonische Verwechslung"
+  },
+  "reference": {
+    "heading": "Frequenz bei anderen Stimmtönen",
+    "intro": "Die Frequenz dieses Tons, wenn a′ auf einen dieser Werte gestimmt ist.",
+    "pitch": "{a4} = {frequency} Hz",
+    "value": "{frequency} Hz",
+    "forkHeading": "Stimmgabel für jeden Stimmton",
+    "forkIntro": "Jeder Link öffnet die Stimmgabel dieser Website, die a′ mit dieser Frequenz abspielt."
+  },
+  "fretboard": {
+    "heading": "Auf Gitarre, Bass und Ukulele",
+    "intro": "Saite und Bund, von der leeren Saite bis zum 15. Bund. Die Saiten sind wie beim Stimmgerät nummeriert, der Ton der leeren Saite steht in Klammern.",
+    "tuning": "{instrument} in Standardstimmung",
+    "position": "Saite {string} ({open}): {fret}",
+    "fret": "{fret}. Bund",
+    "open": "leer",
+    "none": "Zwischen leeren Saiten und 15. Bund nicht spielbar."
+  },
+  "openStrings": {
+    "heading": "Auf {name} gestimmte Leersaiten",
+    "intro": "Alle Stimmungen dieser Website mit einer leeren Saite, die genau auf {name} gestimmt ist. Jeder Link öffnet das Stimmgerät für diese Stimmung.",
+    "string": "Saite {string}",
+    "none": "Keine Stimmung dieser Website hat eine leere Saite, die genau auf {name} gestimmt ist."
+  },
+  "octaves": {
+    "heading": "Oktaven",
+    "below": "Eine Oktave tiefer",
+    "above": "Eine Oktave höher",
+    "value": "{label}, {frequency} Hz"
+  },
+  "naming": {
+    "heading": "Oktavlage im Tonnamen",
+    "note": "Im Deutschen steht die Oktavlage im Tonnamen, gesprochen und geschrieben: großes e (E), kleines h (h), eingestrichenes a (a′). Die wissenschaftliche Schreibweise zählt die Oktaven von C0 an; das eingestrichene c (c′) heißt dort C4."
+  },
+  "facts": {
+    "iso16": "Das eingestrichene a ist der Kammerton: Die internationale Norm ISO 16 legt es auf 440 Hz fest.",
+    "middleC": "Das eingestrichene c heißt wegen seiner Lage am Schloss des Klavierdeckels oft Schloss-C.",
+    "lowestGuitarString": "{name} ist der tiefste Ton der Gitarre in Standardstimmung: die leere Saite {string}.",
+    "guitarWritten": "Gitarrennoten stehen im oktavierten Violinschlüssel und klingen eine Oktave tiefer als notiert: {name} wird als {written} geschrieben.",
+    "germanH": "In englischen Noten heißt dieser Ton B3: Das englische B ist das deutsche H, das deutsche B heißt im Englischen B flat (B♭)."
+  },
+  "sources": {
+    "heading": "Quellen"
+  }
+}

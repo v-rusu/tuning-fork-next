@@ -1,8 +1,8 @@
 ---
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import type { GetStaticPaths } from 'astro';
-import { type Locale, getClientMessages } from '@/i18n/utils';
-import { referenceFrequencies, getFrequencyBySlug } from '@/lib/data/frequencies';
+import { type Locale, getClientMessages, getLocalizedPath } from '@/i18n/utils';
+import { referenceFrequencies, getFrequencyBySlug, frequencyNeighbours, pitchParams } from '@/lib/data/frequencies';
 import { FrequencyPageIsland, type FrequencyText } from '@/components/pages/FrequencyPageIsland';
 import { fill, required, tuningForkFrequencyMeta } from '@/lib/seo/meta';
 import { tuningForkFrequencyJsonLd } from '@/lib/seo/structured-data';
@@ -21,32 +21,79 @@ if (!freq) throw new Error(`No reference frequency "${frequencySlug}"`);
 const { title, description } = tuningForkFrequencyMeta(locale, freq);
 const jsonLd = tuningForkFrequencyJsonLd(Astro.site, locale, freq);
 
-// The island gets only the namespace its components read, plus this page's wording:
-// this pitch's description (which meta.ts also uses) and the other pitches' names.
+// The island gets only the namespace its components read, plus its own wording.
+// The text below it (what the pitch is, its sources, its neighbours and how to
+// tune) is rendered here, with `{frequency}` and `{cents}` filled in.
 const { tuningFork } = getClientMessages(locale);
-const t = (key: string) => fill(required(locale, 'tools', `forkPages.${key}`), { frequency: freq.frequency });
+const t = (key: string, params: Record<string, string | number> = {}) =>
+  fill(required(locale, 'tools', `forkPages.${key}`), { ...pitchParams(freq), ...params });
 const text: FrequencyText = {
   hubLink: required(locale, 'nav', 'tuningFork'),
   heading: t('toneHeading'),
   intro: t('toneIntro'),
-  aboutHeading: t('aboutPitch'),
-  info: t(`pitchInfo.${freq.id}`),
-  otherHeading: t('otherPitches'),
-  howToHeading: t('howToHeading'),
-  howToSteps: ['step1', 'step2', 'step3', 'step4'].map((step) => t(`howToSteps.${step}`)),
 };
-const pitchNames = Object.fromEntries(
-  referenceFrequencies.filter((other) => other.id !== freq.id).map((other) => [other.id, t(`pitchNames.${other.id}`)]),
-);
+const languageNames = new Intl.DisplayNames([locale], { type: 'language' });
+const sources = freq.sources.map((source) => ({
+  ...source,
+  language: source.lang === locale ? undefined : t('sourceLanguage', { language: languageNames.of(source.lang)! }),
+}));
+const neighbours = frequencyNeighbours(freq).map((other) => ({
+  href: getLocalizedPath(`/tools/tuning-fork/${other.slug}`, locale),
+  frequency: other.frequency,
+  name: t(`pitchNames.${other.id}`),
+}));
+const howToSteps = ['step1', 'step2', 'step3', 'step4'].map((step) => t(`howToSteps.${step}`));
+const textLink = 'text-primary-500 hover:text-primary-400 underline underline-offset-2';
 ---
 <BaseLayout title={title} description={description} locale={locale} jsonLd={jsonLd}>
   <FrequencyPageIsland
     client:load
-    frequencySlug={frequencySlug}
+    frequency={freq.frequency}
     locale={locale}
     decimalSeparator={required(locale, 'tools', 'decimalSeparator')}
     text={text}
-    pitchNames={pitchNames}
     messages={{ tuningFork }}
   />
+  <div class="container mx-auto px-4 mb-8">
+    <div class="max-w-lg mx-auto">
+      <section class="card mb-8">
+        <h2 class="text-lg font-semibold text-white mb-4">{t('aboutPitch')}</h2>
+        <p class="text-text-secondary text-sm">{t(`pitchInfo.${freq.id}`)}</p>
+        <p class="text-text-secondary text-sm mt-3">{t(`pitchHistory.${freq.id}`)}</p>
+        <h3 class="text-sm font-semibold text-white mt-4 mb-2">{t('sourcesHeading')}</h3>
+        <ul class="text-sm text-text-secondary space-y-2">
+          {sources.map((source) => (
+            <li>
+              <a href={source.url} hreflang={source.lang} target="_blank" rel="noopener noreferrer" class={textLink}>{source.title}</a>, {source.publisher}{source.language && `, ${source.language}`}
+            </li>
+          ))}
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2 class="text-lg font-semibold text-white mb-4">{t('otherPitches')}</h2>
+        <div class="grid grid-cols-2 gap-2 mb-4">
+          {neighbours.map((neighbour) => (
+            <a
+              href={neighbour.href}
+              class="p-3 text-center rounded-lg bg-tuner-card text-text-secondary hover:bg-tuner-faded transition-colors"
+            >
+              <span class="block text-lg font-bold">{neighbour.frequency}</span>
+              <span class="block text-xs">{neighbour.name}</span>
+            </a>
+          ))}
+        </div>
+        <a href={getLocalizedPath('/tools/tuning-fork', locale)} class={`text-sm ${textLink}`}>
+          {t('allPitches', { count: referenceFrequencies.length })}
+        </a>
+      </section>
+
+      <section class="mt-8 text-text-secondary text-sm">
+        <h2 class="text-lg font-semibold text-white mb-4">{t('howToHeading')}</h2>
+        <ol class="list-decimal list-inside space-y-2">
+          {howToSteps.map((step) => <li>{step}</li>)}
+        </ol>
+      </section>
+    </div>
+  </div>
 </BaseLayout>

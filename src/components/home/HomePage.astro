@@ -13,7 +13,7 @@
  */
 import { getClientMessages, getLocalizedPath, type Locale } from '@/i18n/utils';
 import { instruments, getDefaultTuning } from '@/lib/data/instruments';
-import { referenceFrequencies } from '@/lib/data/frequencies';
+import { featuredFrequencies } from '@/lib/data/frequencies';
 import { getAllArtists, getAllUsedTunings, getArtistsByGenre, getFeaturedArtists } from '@/lib/data/artists';
 import { genres, type Genre } from '@/lib/data/genres';
 import { getChordsByInstrument } from '@/lib/data/chords';
@@ -51,7 +51,8 @@ const tunerMessages = {
   instruments: clientMessages.instruments,
 };
 
-const pitches = [...referenceFrequencies]
+/** The featured pitches only, lowest first: the full list is on the tuning fork page, linked below them. */
+const pitches = [...featuredFrequencies]
   .sort((a, b) => a.frequency - b.frequency)
   .map((frequency) => ({
     href: getLocalizedPath(`/tools/tuning-fork/${frequency.slug}`, locale),
