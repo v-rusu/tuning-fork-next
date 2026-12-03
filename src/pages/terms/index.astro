@@ -2,6 +2,7 @@
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import type { MarkdownInstance } from 'astro';
 import { useTranslations } from '@/i18n/utils';
+import { legalPageJsonLd } from '@/lib/seo/structured-data';
 
 const locale = 'en' as const;
 const t = useTranslations(locale, 'legal');
@@ -15,8 +16,9 @@ if (!text) {
   throw new Error(`terms: missing src/legal/${locale}/terms.md`);
 }
 const { Content } = text;
+const jsonLd = legalPageJsonLd(Astro.site, locale, 'terms');
 ---
-<BaseLayout title={`${t('terms.title')} | TuningFork`} description={t('terms.description')} locale={locale}>
+<BaseLayout title={`${t('terms.title')} | TuningFork`} description={t('terms.description')} locale={locale} jsonLd={jsonLd}>
   <article class="legal-text container mx-auto max-w-3xl px-4 py-6 sm:py-10">
     <h1 class="text-3xl sm:text-4xl font-bold text-white mb-6">{t('terms.title')}</h1>
     <Content />

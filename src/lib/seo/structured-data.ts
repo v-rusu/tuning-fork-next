@@ -323,3 +323,13 @@ export function browseGenreJsonLd(
     itemList(site, locale, artistPages(artists)),
   ];
 }
+
+/** `/privacy/` and `/terms/`: breadcrumbs only, named like the page's `<h1>` (`legal.privacy.title`, `legal.terms.title`). */
+export function legalPageJsonLd(site: URL | undefined, locale: Locale, page: 'privacy' | 'terms'): JsonLdNode[] {
+  return [
+    breadcrumbList(site, locale, [
+      ...homeTrail(locale),
+      { name: required(locale, 'legal', `${page}.title`), path: `/${page}` },
+    ]),
+  ];
+}
