@@ -85,10 +85,10 @@ describe('artist loader on a valid file', () => {
       ['mag', 1, undefined],
       ['heft', 2, 'de'],
     ]);
-    // The first tuning is the main one; a site tuning carries the site's Tuning.
-    expect(artist.mainTuning).toBe(artist.tunings[0]);
-    expect(artist.mainTuning.ref).toMatchObject({ kind: 'site', tuning: { id: 'dropD', slug: 'drop-d' } });
-    expect(artist.mainTuning.note?.de).toBe('Live, from 1991 (de)');
+    // `firstTuning` is the first of `tunings`; a site tuning carries the site's Tuning.
+    expect(artist.firstTuning).toBe(artist.tunings[0]);
+    expect(artist.firstTuning.ref).toMatchObject({ kind: 'site', tuning: { id: 'dropD', slug: 'drop-d' } });
+    expect(artist.firstTuning.note?.de).toBe('Live, from 1991 (de)');
     expect(artist.tunings[1].ref).toEqual({ kind: 'described', label: 'CGDGCD', notes: ['C2', 'G2', 'D3', 'G3', 'C4', 'D4'] });
     expect(artist.siteTunings.map((tuning) => tuning.id)).toEqual(['dropD']);
     expect(artist.songs.map((song) => [song.title, song.ref.kind, song.sources])).toEqual([
@@ -108,7 +108,7 @@ describe('artist loader on a valid file', () => {
   it('turns a legacy file into an Artist that keeps the old labels and texts', () => {
     const [artist] = loadArtistFiles({ [FILE]: validLegacy() }, context);
     expect(artist.status).toBe('legacy');
-    expect(artist.mainTuning).toMatchObject({ asWritten: 'Eb Standard', ref: { kind: 'site', tuning: { id: 'halfStepDown' } } });
+    expect(artist.firstTuning).toMatchObject({ asWritten: 'Eb Standard', ref: { kind: 'site', tuning: { id: 'halfStepDown' } } });
     expect(artist.tunings[1].ref).toEqual({ kind: 'unresolved', label: 'Various extended range' });
     expect(artist.siteTunings.map((tuning) => tuning.id)).toEqual(['halfStepDown']);
     expect(artist.songs[0].note).toEqual({ en: 'Ozzy' });

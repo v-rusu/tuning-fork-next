@@ -345,13 +345,33 @@
       ],
       "noPreset": [
         "Afinación principal de {name}: {tuning}. Cuerdas: {gauge}. Canciones ordenadas por afinación."
+      ]
+    },
+    "artistTuningsLead": {
+      "one": "Afinación de {name}: {tunings}",
+      "other": "Afinaciones de {name}: {tunings}"
+    },
+    "artistTuningsMore": {
+      "one": "1 más",
+      "other": "{count} más"
+    },
+    "artistSourcedDescription": {
+      "preset": [
+        "{lead}. Cuerdas: {gauge}. Canciones por afinación, cada una con su fuente, y un afinador ya ajustado.",
+        "{lead}. Cuerdas: {gauge}. Canciones por afinación, con fuentes y afinador.",
+        "{lead}. Cuerdas: {gauge}. Canciones por afinación, con fuentes."
+      ],
+      "noPreset": [
+        "{lead}. Cuerdas: {gauge}. Canciones por afinación, cada una con su fuente.",
+        "{lead}. Cuerdas: {gauge}. Canciones por afinación, con fuentes."
       ],
       "presetNoStrings": [
-        "Afinación principal de {name}: {tuning}. Canciones por afinación, cada una con su fuente, y un afinador ya ajustado.",
-        "Afinación principal de {name}: {tuning}. Canciones por afinación, con fuentes y afinador."
+        "{lead}. Canciones por afinación, cada una con su fuente, y un afinador ya ajustado.",
+        "{lead}. Canciones por afinación, con fuentes y afinador."
       ],
       "noPresetNoStrings": [
-        "Afinación principal de {name}: {tuning}. Canciones ordenadas por afinación, cada una con su fuente."
+        "{lead}. Canciones ordenadas por afinación, cada una con la fuente de la que sale.",
+        "{lead}. Canciones por afinación, con fuentes."
       ]
     },
     "artistHeading": "{name}: afinación, cuerdas y equipo",
@@ -426,7 +446,7 @@
     "openTuner": "Abrir el afinador",
     "otherTunings": "Otras afinaciones",
     "similarArtists": "Guitarristas parecidos",
-    "tunings": "Afinaciones",
+    "tuningsAndSongs": "Afinaciones y canciones",
     "notesFromLow": "De grave a agudo: {notes}",
     "lastChecked": "Última revisión: {date}",
     "sourceLanguage": "(en {language})",

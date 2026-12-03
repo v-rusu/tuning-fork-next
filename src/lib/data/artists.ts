@@ -14,7 +14,7 @@ import { genres } from './genres';
 import { getArtistSlug } from './artistSlugs';
 import { compareArtistOrder, LEGACY_ORDER } from './artistOrder';
 import { loadArtistFiles, ArtistDataError } from './artistValidation';
-import { tuningKey, type Artist, type ArtistSong, type TuningRef } from './artistModel';
+import { tuningKey, type Artist, type ArtistSong, type ArtistTuning, type TuningRef } from './artistModel';
 
 export type { Artist, ArtistSong, ArtistTuning, ArtistStrings, ArtistSource, TuningRef } from './artistModel';
 
@@ -69,6 +69,17 @@ export function getAllUsedTunings(): Tuning[] {
   return [...used.values()];
 }
 
+/**
+ * The guitar tunings of the site that no artist lists. Every guitar tuning has
+ * a browse address in each language: a page when some artist lists it, else a
+ * redirect stub to `/artists/` (`src/pages/browse/tuning/[tuning]/index.html.ts`),
+ * so a browse page that loses its last artist never becomes a 404.
+ */
+export function getUnusedGuitarTunings(): Tuning[] {
+  const used = new Set(getAllUsedTunings().map((tuning) => tuning.id));
+  return guitarTunings.filter((tuning) => !used.has(tuning.id));
+}
+
 /** Other artists by similarity: the same genre counts 3, each shared site tuning 1; ties keep list order. */
 export function getSimilarArtists(artist: Artist, limit = 4): Artist[] {
   return getAllArtists()
@@ -94,23 +105,50 @@ export function getFeaturedArtists(limit = 6): Artist[] {
 
 export interface SongGroup {
   ref: TuningRef;
-  /** The old data's label (legacy artists), which the legacy page shows as the group heading. */
+  /** The old data's label, which the legacy page shows as the group heading. */
   asWritten?: string;
   songs: ArtistSong[];
 }
 
 /**
- * The songs grouped by tuning, groups in the order of their first song: by the
- * tuning itself for a sourced artist, by the old label (`asWritten`) for a
- * legacy one, as the legacy page always grouped them.
+ * A legacy page's "Songs by tuning": the songs grouped under their old label
+ * (`asWritten`), as the legacy page always grouped them, groups in the order
+ * of their first song.
  */
 export function groupSongsByTuning(artist: Artist): SongGroup[] {
+  if (artist.status !== 'legacy') throw new Error(`${artist.file}: groupSongsByTuning is for legacy artists; a sourced page uses tuningsWithSongs`);
   const groups = new Map<string, SongGroup>();
   for (const song of artist.songs) {
-    const key = artist.status === 'legacy' ? `label:${song.asWritten}` : tuningKey(song.ref);
-    const group = groups.get(key) ?? { ref: song.ref, asWritten: song.asWritten, songs: [] };
+    const group = groups.get(song.asWritten!) ?? { ref: song.ref, asWritten: song.asWritten, songs: [] };
     group.songs.push(song);
-    groups.set(key, group);
+    groups.set(song.asWritten!, group);
   }
   return [...groups.values()];
+}
+
+export interface TuningWithSongs {
+  tuning: ArtistTuning;
+  /** The songs in this tuning, in the file's order. */
+  songs: ArtistSong[];
+}
+
+/**
+ * A sourced page's "Tunings and songs": each of the artist's `tunings` in the
+ * file's order, with the songs in that tuning under it (a song is placed under
+ * the first entry of its tuning). The loader makes sure every song of a
+ * sourced artist is in one of its tunings; a song that is not throws.
+ */
+export function tuningsWithSongs(artist: Artist): TuningWithSongs[] {
+  const placed = new Set<ArtistSong>();
+  const entries = artist.tunings.map((tuning) => {
+    const key = tuningKey(tuning.ref);
+    const songs = artist.songs.filter((song) => !placed.has(song) && tuningKey(song.ref) === key);
+    songs.forEach((song) => placed.add(song));
+    return { tuning, songs };
+  });
+  const left = artist.songs.filter((song) => !placed.has(song));
+  if (left.length > 0) {
+    throw new Error(`${artist.file}: songs in none of the artist's tunings: ${left.map((song) => song.title).join(', ')}`);
+  }
+  return entries;
 }

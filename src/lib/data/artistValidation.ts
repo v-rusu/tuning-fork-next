@@ -175,7 +175,7 @@ function checkArtist(
   // Tunings
   const tunings: ArtistTuning[] = [];
   if (!Array.isArray(data.tunings) || data.tunings.length === 0) {
-    problem('tunings', 'must list at least one tuning; the first is the main one');
+    problem('tunings', 'must list at least one tuning (the first is the one cards and the tuner box show)');
   } else {
     data.tunings.forEach((entry, index) => {
       const at = `tunings[${index}]`;
@@ -189,7 +189,11 @@ function checkArtist(
     });
   }
 
-  // Songs
+  // Songs. On a sourced artist every song's tuning is one of its `tunings`, so
+  // the page can show each song under its tuning. Checked only when every
+  // tuning loaded, so a broken tuning is reported once, not again for its songs.
+  const tuningKeys = new Set(tunings.map((tuning) => tuningKey(tuning.ref)));
+  const allTuningsLoaded = Array.isArray(data.tunings) && tunings.length > 0 && tunings.length === data.tunings.length;
   const songs: ArtistSong[] = [];
   if (!Array.isArray(data.songs)) {
     problem('songs', 'must be a list (an empty list if none)');
@@ -204,6 +208,10 @@ function checkArtist(
       const note = checkNote(entry.note, `${at}.note`, checks);
       const cited = checkSourceRefs(entry.sources, `${at}.sources`, checks);
       const asWritten = checkAsWritten(entry.asWritten, at, checks);
+      if (sourced && ref && allTuningsLoaded && !tuningKeys.has(tuningKey(ref))) {
+        const name = ref.kind === 'site' ? ref.tuning.id : ref.kind === 'described' ? ref.label : '';
+        problem(`${at}.tuning`, `"${name}" is not among the tunings of this file: a sourced artist lists every tuning its songs are in`);
+      }
       if (ref && asWritten !== undefined) {
         // The legacy page groups songs by this label, so one label must mean one tuning.
         const known = refByLabel.get(asWritten);
@@ -262,6 +270,21 @@ function checkArtist(
     }
   }
 
+  // On a sourced artist every source supports a statement: the numbered list
+  // has no entry nothing points to. Read from the file as written, so an entry
+  // that failed another check still counts its citations.
+  if (sourced) {
+    const cited = new Set(citedIds(data));
+    const seen = new Set<string>();
+    (Array.isArray(data.sources) ? data.sources : []).forEach((source, index) => {
+      if (!isObject(source) || !isText(source.id) || seen.has(source.id)) return;
+      seen.add(source.id);
+      if (!cited.has(source.id)) {
+        problem(`sources[${index}].id`, `"${source.id}" is cited nowhere: on a sourced artist every source supports a statement of the file`);
+      }
+    });
+  }
+
   if (!genre || !isText(name) || tunings.length === 0 || (status !== 'sourced' && status !== 'legacy')) return undefined;
   return {
     file,
@@ -276,13 +299,27 @@ function checkArtist(
     status: status as ArtistStatus,
     sources,
     tunings,
-    mainTuning: tunings[0],
+    firstTuning: tunings[0],
     siteTunings: [...new Map(tunings.flatMap((t) => (t.ref.kind === 'site' ? [[t.ref.tuning.id, t.ref.tuning]] : []))).values()],
     songs,
     strings,
     text,
     legacy: data.legacy as Artist['legacy'],
   };
+}
+
+/** Every source id the file cites: on tunings, songs, strings, the summary and the setup paragraphs. */
+function citedIds(data: Json): string[] {
+  const lists: unknown[] = [];
+  for (const field of ['tunings', 'songs', 'strings'] as const) {
+    const entries = data[field];
+    if (Array.isArray(entries)) for (const entry of entries) if (isObject(entry)) lists.push(entry.sources);
+  }
+  if (isObject(data.text)) {
+    if (isObject(data.text.summary)) lists.push(data.text.summary.sources);
+    if (Array.isArray(data.text.setup)) for (const paragraph of data.text.setup) if (isObject(paragraph)) lists.push(paragraph.sources);
+  }
+  return lists.flatMap((list) => (Array.isArray(list) ? list.filter((id): id is string => typeof id === 'string') : []));
 }
 
 interface Checks {

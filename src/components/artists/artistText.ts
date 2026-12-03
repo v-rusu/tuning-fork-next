@@ -9,7 +9,11 @@
  * - A `legacy` artist keeps the English texts and labels of the old data
  *   (`legacy`, `asWritten`), shown in every language as before.
  * - A site tuning is named in the page's language (`tuningName`); a described
- *   tuning by its label and notes; a legacy label as written.
+ *   tuning by its label; a legacy label as written.
+ * - A tuning's notes are written in letters with the octave where it is known
+ *   ("D2 G2 C3 F3 A3 D4", "G D G B D"), as the tuner pages write them, in every
+ *   language. Never a local note name with a scientific octave number: in
+ *   French the 440 Hz A is "La3", so "La3" for A3 would name the wrong octave.
  *
  * Artist names, band names, song titles and source titles are never translated.
  */
@@ -18,7 +22,6 @@ import type { Artist, ArtistStrings, ArtistTuning, TuningRef } from '@/lib/data/
 import { formatGauge, gaugeSpan, type LocalizedText } from '@/lib/data/artistModel';
 import type { Tuning } from '@/lib/data/instruments';
 import { tuningName } from '@/lib/i18n/names';
-import { optional } from '@/lib/seo/meta';
 
 /** A text of the model in the page's language. */
 export function localized(text: LocalizedText | undefined, locale: Locale, where: string): string {
@@ -42,16 +45,6 @@ export function refName(locale: Locale, ref: TuningRef): string {
 export const siteTuningNotes = (tuning: Tuning) =>
   [...tuning.strings].reverse().map((string) => `${string.note}${string.octave}`);
 
-/**
- * A note of the model ("F#2", "B") in the page's language, as the site names
- * notes elsewhere (`seo.noteNames`): "Fa#2" in es and fr, "Fis2" in de.
- */
-export function localNote(locale: Locale, note: string): string {
-  const [, name, octave] = note.match(/^([A-G](?:#|b)?)(\d?)$/) ?? [];
-  if (name === undefined) throw new Error(`artist pages: "${note}" is not a note`);
-  return `${optional(locale, 'seo', `noteNames.${name}`) ?? name}${octave}`;
-}
-
 /** The notes of a tuning from the lowest string up; none for a legacy label that is not one tuning. */
 export function refNotes(ref: TuningRef): string[] {
   if (ref.kind === 'site') return siteTuningNotes(ref.tuning);
@@ -60,17 +53,21 @@ export function refNotes(ref: TuningRef): string[] {
 }
 
 /**
- * The name of the artist's main tuning (the first of `tunings`) on cards, quick
- * facts, "similar artists" and the home page: a site tuning's name in the
- * page's language; else, for a legacy artist, the old label as written, for a
- * sourced one the described tuning's label.
+ * The name of the artist's first tuning (`tunings[0]`) on cards, the legacy
+ * page's quick facts, "similar artists" and the home page: a site tuning's name
+ * in the page's language; else, for a legacy artist, the old label as written,
+ * for a sourced one the described tuning's label. A legacy page labels it the
+ * main tuning, as the old data did; nothing labels a sourced artist's.
  */
-export function mainTuningName(locale: Locale, artist: Artist): string {
-  const main: ArtistTuning = artist.mainTuning;
-  if (main.ref.kind === 'site') return tuningName(locale, main.ref.tuning);
-  if (artist.status === 'legacy' && main.asWritten !== undefined) return main.asWritten;
-  return main.ref.label;
+export function firstTuningName(locale: Locale, artist: Artist): string {
+  const first: ArtistTuning = artist.firstTuning;
+  if (first.ref.kind === 'site') return tuningName(locale, first.ref.tuning);
+  if (artist.status === 'legacy' && first.asWritten !== undefined) return first.asWritten;
+  return first.ref.label;
 }
+
+/** The notes line of a tuning: its notes from the lowest string up, in letters, space-separated. */
+export const notesText = (ref: TuningRef) => refNotes(ref).join(' ');
 
 export { formatGauge, gaugeSpan };
 

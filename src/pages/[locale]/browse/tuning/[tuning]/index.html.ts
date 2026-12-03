@@ -1,17 +1,16 @@
 /**
- * `/{locale}/browse/tuning/{tuning}/` (es, de, fr) for a published browse page
- * that no artist uses any more: a redirect stub to `/{locale}/artists/`. See
- * `src/pages/browse/tuning/_published.ts`.
+ * `/{locale}/browse/tuning/{tuning}/` (es, de, fr) for a guitar tuning of the
+ * site that no artist lists: a redirect stub to `/{locale}/artists/`. See
+ * `src/pages/browse/tuning/[tuning]/index.html.ts`.
  */
 import type { APIRoute, GetStaticPaths } from 'astro';
 import { getLocalizedPath, type Locale } from '@/i18n/utils';
-import { getAllUsedTunings } from '@/lib/data/artists';
-import { browseStubHtml, browseStubSlugs } from '../../../../browse/tuning/_published';
+import { getUnusedGuitarTunings } from '@/lib/data/artists';
+import { browseStubHtml } from '../../../../browse/tuning/_stub';
 
 export const getStaticPaths: GetStaticPaths = () => {
-  const stubs = browseStubSlugs(getAllUsedTunings().map((tuning) => tuning.slug));
   const locales = ['es', 'de', 'fr'] as const;
-  return locales.flatMap((locale) => stubs.map((tuning) => ({ params: { locale, tuning } })));
+  return locales.flatMap((locale) => getUnusedGuitarTunings().map((tuning) => ({ params: { locale, tuning: tuning.slug } })));
 };
 
 export const GET: APIRoute = ({ params, site }) => {

@@ -153,9 +153,14 @@ export interface Artist {
   checked: string;
   status: ArtistStatus;
   sources: ArtistSource[];
+  /**
+   * In the file's order. The first is the one cards, the sidebar tuner box and
+   * "similar artists" show: a legacy page calls it the main tuning, as the old
+   * data did; a sourced page never labels any tuning the main one.
+   */
   tunings: ArtistTuning[];
   /** `tunings[0]`. */
-  mainTuning: ArtistTuning;
+  firstTuning: ArtistTuning;
   /** The site tunings among `tunings`, each once, in order. */
   siteTunings: Tuning[];
   songs: ArtistSong[];

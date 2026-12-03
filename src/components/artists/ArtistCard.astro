@@ -3,7 +3,7 @@
 import { getLocalizedPath, type Locale } from '@/i18n/utils';
 import type { Artist } from '@/lib/data/artists';
 import { genreName } from '@/lib/i18n/names';
-import { bandsText, cardStringsText, mainTuningName } from './artistText';
+import { bandsText, cardStringsText, firstTuningName } from './artistText';
 import { pageCopy } from './copy';
 
 interface Props {
@@ -29,7 +29,7 @@ const strings = cardStringsText(artist) ?? '';
     )}
     <div class="mt-3 flex flex-wrap gap-2">
       <span class="inline-flex items-center px-2 py-0.5 rounded text-xs bg-primary-500/20 text-primary-400">
-        {mainTuningName(locale, artist)}
+        {firstTuningName(locale, artist)}
       </span>
       <span class="inline-flex items-center px-2 py-0.5 rounded text-xs bg-tuner-faded text-text-secondary">
         {genreName(locale, artist.genre)}

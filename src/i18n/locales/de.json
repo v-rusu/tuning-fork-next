@@ -345,13 +345,33 @@
       ],
       "noPreset": [
         "Hauptstimmung von {name}: {tuning}. Saiten: {gauge}. Dazu die Songs nach Stimmung."
+      ]
+    },
+    "artistTuningsLead": {
+      "one": "Stimmung von {name}: {tunings}",
+      "other": "Stimmungen von {name}: {tunings}"
+    },
+    "artistTuningsMore": {
+      "one": "eine weitere",
+      "other": "{count} weitere"
+    },
+    "artistSourcedDescription": {
+      "preset": [
+        "{lead}. Saiten: {gauge}. Dazu die Songs nach Stimmung, jeweils mit Quelle, und ein fertig eingestelltes Stimmgerät.",
+        "{lead}. Saiten: {gauge}. Songs nach Stimmung, mit Quellen und Stimmgerät.",
+        "{lead}. Saiten: {gauge}. Songs nach Stimmung, mit Quellen."
+      ],
+      "noPreset": [
+        "{lead}. Saiten: {gauge}. Dazu die Songs nach Stimmung, jeweils mit Quelle.",
+        "{lead}. Saiten: {gauge}. Songs nach Stimmung, mit Quellen."
       ],
       "presetNoStrings": [
-        "Hauptstimmung von {name}: {tuning}. Dazu die Songs nach Stimmung mit Quellenangaben und ein fertig eingestelltes Stimmgerät.",
-        "Hauptstimmung von {name}: {tuning}. Songs nach Stimmung, mit Quellen und Stimmgerät."
+        "{lead}. Dazu die Songs nach Stimmung, jeweils mit Quelle, und ein fertig eingestelltes Stimmgerät.",
+        "{lead}. Songs nach Stimmung, mit Quellen und Stimmgerät."
       ],
       "noPresetNoStrings": [
-        "Hauptstimmung von {name}: {tuning}. Dazu die Songs nach Stimmung, jeweils mit Quelle."
+        "{lead}. Dazu die Songs nach Stimmung, jeweils mit der Quelle, aus der sie stammen.",
+        "{lead}. Songs nach Stimmung, mit Quellen."
       ]
     },
     "artistHeading": "{name}: Stimmung, Saiten & Gitarren-Setup",
@@ -426,7 +446,7 @@
     "openTuner": "Stimmgerät öffnen",
     "otherTunings": "Weitere Stimmungen",
     "similarArtists": "Ähnliche Gitarristen",
-    "tunings": "Stimmungen",
+    "tuningsAndSongs": "Stimmungen und Songs",
     "notesFromLow": "Von tief nach hoch: {notes}",
     "lastChecked": "Zuletzt geprüft: {date}",
     "sourceLanguage": "(auf {language})",

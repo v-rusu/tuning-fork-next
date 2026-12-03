@@ -197,6 +197,18 @@ export const RULE_CASES: RuleCase[] = [
     files: sourcedWith((file) => delete file.text.setup[0].sources),
     message: at('text.setup[0].sources', `missing: ${NEEDS_SOURCE}`),
   },
+  {
+    rule: 'sourced: a song in a tuning that is not among the tunings',
+    files: sourcedWith((file) => (file.songs[0].tuning = 'standard')),
+    message: at('songs[0].tuning', '"standard" is not among the tunings of this file: a sourced artist lists every tuning its songs are in'),
+  },
+  {
+    rule: 'sourced: a source cited nowhere',
+    files: sourcedWith((file) =>
+      file.sources.push({ id: 'unused', url: 'https://example.com/unused', title: 'Unused', publisher: 'A magazine', read: '2026-12-03' }),
+    ),
+    message: at('sources[2].id', '"unused" is cited nowhere: on a sourced artist every source supports a statement of the file'),
+  },
   // The model's own rules (agents.md, "Data: artists").
   {
     rule: 'a field the model does not have',
@@ -236,7 +248,7 @@ export const RULE_CASES: RuleCase[] = [
   {
     rule: 'no tunings',
     files: sourcedWith((file) => (file.tunings = [])),
-    message: at('tunings', 'must list at least one tuning; the first is the main one'),
+    message: at('tunings', 'must list at least one tuning (the first is the one cards and the tuner box show)'),
   },
   {
     rule: 'a described tuning without a label',

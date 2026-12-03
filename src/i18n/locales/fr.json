@@ -345,13 +345,33 @@
       ],
       "noPreset": [
         "Chez {name}, accordage principal : {tuning}. Cordes : {gauge}. Les morceaux classés par accordage."
+      ]
+    },
+    "artistTuningsLead": {
+      "one": "Accordage de {name} : {tunings}",
+      "other": "Accordages de {name} : {tunings}"
+    },
+    "artistTuningsMore": {
+      "one": "un autre",
+      "other": "{count} autres"
+    },
+    "artistSourcedDescription": {
+      "preset": [
+        "{lead}. Cordes : {gauge}. Les morceaux classés par accordage, chacun avec sa source, et un accordeur déjà réglé.",
+        "{lead}. Cordes : {gauge}. Morceaux par accordage, sources et accordeur réglé.",
+        "{lead}. Cordes : {gauge}. Morceaux par accordage, avec leurs sources."
+      ],
+      "noPreset": [
+        "{lead}. Cordes : {gauge}. Les morceaux classés par accordage, chacun avec sa source.",
+        "{lead}. Cordes : {gauge}. Morceaux par accordage, avec leurs sources."
       ],
       "presetNoStrings": [
-        "Chez {name}, accordage principal : {tuning}. Les morceaux classés par accordage, chacun avec sa source, et un accordeur déjà réglé.",
-        "Chez {name}, accordage principal : {tuning}. Morceaux par accordage, sources et accordeur réglé."
+        "{lead}. Les morceaux classés par accordage, chacun avec sa source, et un accordeur déjà réglé.",
+        "{lead}. Morceaux par accordage, sources et accordeur réglé."
       ],
       "noPresetNoStrings": [
-        "Chez {name}, accordage principal : {tuning}. Les morceaux classés par accordage, chacun avec sa source."
+        "{lead}. Les morceaux classés par accordage, chacun avec la source dont il vient.",
+        "{lead}. Morceaux par accordage, avec leurs sources."
       ]
     },
     "artistHeading": "{name} : accordage, cordes et setup guitare",
@@ -426,7 +446,7 @@
     "openTuner": "Ouvrir l'accordeur",
     "otherTunings": "Autres accordages",
     "similarArtists": "Guitaristes similaires",
-    "tunings": "Accordages",
+    "tuningsAndSongs": "Accordages et morceaux",
     "notesFromLow": "Du grave à l'aigu : {notes}",
     "lastChecked": "Dernière vérification : {date}",
     "sourceLanguage": "(en {language})",

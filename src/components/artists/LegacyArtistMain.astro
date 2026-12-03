@@ -10,7 +10,7 @@
 import { getLocalizedPath, type Locale } from '@/i18n/utils';
 import { groupSongsByTuning, type Artist } from '@/lib/data/artists';
 import { genreName, tuningName } from '@/lib/i18n/names';
-import { mainTuningName, monthText, sourceHost } from './artistText';
+import { firstTuningName, monthText, sourceHost } from './artistText';
 import { CORRECTIONS_EMAIL, pageCopy } from './copy';
 
 interface Props {
@@ -44,7 +44,7 @@ const corrections = around('corrections', 'email');
     <div>
       <dt class="text-xs text-text-secondary uppercase tracking-wide">{t('primaryTuning')}</dt>
       <dd class="text-white font-medium mt-1">
-        {mainTuningName(locale, artist)}
+        {firstTuningName(locale, artist)}
       </dd>
     </div>
     <div>

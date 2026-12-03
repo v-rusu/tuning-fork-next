@@ -6,9 +6,10 @@
  * `locale` and find the artist.
  *
  * Two layouts, by the artist's `status` (`src/lib/data/artistModel.ts`):
- * - `sourced`: the summary, the tunings, the songs grouped by tuning, the
- *   strings and the setup notes, every statement citing its numbers in the
- *   Sources list (`SourcedArtistMain.astro`). Texts in the page's language.
+ * - `sourced`: the summary, the tunings each with its songs, the strings and
+ *   the setup notes, every statement citing its numbers in the Sources list
+ *   (`SourcedArtistMain.astro`). Texts in the page's language. No tuning is
+ *   called the main one: no source has to say which one an artist used most.
  * - `legacy`: the page as it was before the model, from the old English data
  *   (`LegacyArtistMain.astro`), with exact tuner links.
  *
@@ -22,7 +23,7 @@ import { getSimilarArtists, type Artist } from '@/lib/data/artists';
 import { artistHeading, artistMeta } from '@/lib/seo/meta';
 import { artistJsonLd } from '@/lib/seo/structured-data';
 import { tuningName } from '@/lib/i18n/names';
-import { bandsText, mainTuningName } from './artistText';
+import { bandsText, firstTuningName } from './artistText';
 import { pageCopy } from './copy';
 import Cite from './Cite.astro';
 import LegacyArtistMain from './LegacyArtistMain.astro';
@@ -42,26 +43,27 @@ const tunerPath = (slug: string) => getLocalizedPath(`/tools/tuner/guitar/${slug
 const similarArtists = getSimilarArtists(artist, 5).map((similar) => ({
   artist: similar,
   band: bandsText(similar),
-  tuning: mainTuningName(locale, similar),
+  tuning: firstTuningName(locale, similar),
 }));
 
 /**
- * The tuner box of the sidebar, shown when the main tuning (the first of
- * `tunings`) is a site tuning, as before the model: its name, its notes and the
- * button to its tuner. A legacy page also lists the artist's other site tunings
- * there, as links to the tuner; a sourced page cites the main tuning's sources
- * instead (its tunings section lists and links the rest).
+ * The tuner box of the sidebar, shown when the first of `tunings` is a site
+ * tuning, as before the model: its name, its notes and the button to its tuner.
+ * A legacy page heads it "Main tuning: ..." (the old data's word) and lists the
+ * artist's other site tunings there as tuner links. A sourced page heads it
+ * with the tuning's name alone and its citations; its "Tunings and songs"
+ * section lists and links the rest.
  */
-const main = artist.mainTuning;
-const mainSite = main.ref.kind === 'site' ? main.ref.tuning : undefined;
-const tunerBox = mainSite && {
-  heading: t('tunerHeading', { tuning: tuningName(locale, mainSite) }),
-  notes: mainSite.strings.map((string) => ({ note: string.note, octave: String(string.octave) })),
-  href: tunerPath(mainSite.slug),
+const first = artist.firstTuning;
+const firstSite = first.ref.kind === 'site' ? first.ref.tuning : undefined;
+const tunerBox = firstSite && {
+  heading: sourced ? tuningName(locale, firstSite) : t('tunerHeading', { tuning: tuningName(locale, firstSite) }),
+  notes: firstSite.strings.map((string) => ({ note: string.note, octave: String(string.octave) })),
+  href: tunerPath(firstSite.slug),
   others: sourced
     ? []
     : artist.siteTunings
-        .filter((tuning) => tuning.id !== mainSite.id)
+        .filter((tuning) => tuning.id !== firstSite.id)
         .map((tuning) => ({ href: tunerPath(tuning.slug), name: tuningName(locale, tuning) })),
 };
 
@@ -100,7 +102,7 @@ const jsonLd = artistJsonLd(Astro.site, locale, artist);
         {tunerBox && (
           <section class="bg-tuner-card rounded-lg p-5">
             <h2 class="text-lg font-semibold text-white mb-4">
-              {tunerBox.heading}{sourced && <Cite locale={locale} artist={artist} sources={main.sources} />}
+              {tunerBox.heading}{sourced && <Cite locale={locale} artist={artist} sources={first.sources} />}
             </h2>
 
             <!-- Tuning display -->
