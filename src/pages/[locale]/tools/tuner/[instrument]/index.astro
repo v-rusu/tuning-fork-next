@@ -1,9 +1,11 @@
 ---
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import type { GetStaticPaths } from 'astro';
-import { type Locale, getMessages, useTranslations } from '@/i18n/utils';
+import { type Locale, getClientMessages } from '@/i18n/utils';
 import { instruments, getInstrumentBySlug } from '@/lib/data/instruments';
 import { InstrumentTunerPageIsland } from '@/components/pages/InstrumentTunerPageIsland';
+import { instrumentTunerMeta } from '@/lib/seo/meta';
+import { instrumentTunerJsonLd } from '@/lib/seo/structured-data';
 
 export const getStaticPaths: GetStaticPaths = () => {
   const locales = ['es', 'de', 'fr'] as const;
@@ -13,15 +15,14 @@ export const getStaticPaths: GetStaticPaths = () => {
 };
 
 const locale = Astro.params.locale as Locale;
-const messages = getMessages(locale);
+const messages = getClientMessages(locale);
 const { instrument: instrumentSlug } = Astro.params;
 const instrument = getInstrumentBySlug(instrumentSlug);
-const tSeo = useTranslations(locale, 'seo');
-const title = instrument
-  ? tSeo('tunerTitle', { instrument: instrument.name })
-  : 'Instrument Tuner | TuningFork';
+if (!instrument) throw new Error(`No instrument "${instrumentSlug}"`);
+const { title, description } = instrumentTunerMeta(locale, instrument);
+const jsonLd = instrumentTunerJsonLd(Astro.site, locale, instrument);
 ---
-<BaseLayout title={`${title} | TuningFork`} locale={locale}>
+<BaseLayout title={title} description={description} locale={locale} jsonLd={jsonLd}>
   <InstrumentTunerPageIsland
     client:load
     instrumentSlug={instrumentSlug}

@@ -13,6 +13,16 @@ export function getMessages(locale: Locale): Record<string, any> {
   return messages[locale] ?? messages[defaultLocale];
 }
 
+/**
+ * Messages to pass to client components (React islands): every namespace
+ * except `seo`. Only build-time code reads `seo` (src/lib/seo/meta.ts), and
+ * island props are serialised into the page HTML.
+ */
+export function getClientMessages(locale: Locale): Record<string, any> {
+  const { seo: _seo, ...clientMessages } = getMessages(locale);
+  return clientMessages;
+}
+
 export function getNamespace(locale: Locale, namespace: string): Record<string, any> {
   const all = getMessages(locale);
   return all[namespace] ?? {};

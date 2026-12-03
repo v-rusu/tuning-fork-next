@@ -6,22 +6,22 @@ Notes for coding agents and developers. Everything here was checked against the 
 
 - Static site in four languages: online tuner, tuning fork, chord charts and artist tuning pages. Astro 5, React 18 components hydrated as islands (`client:load`), Tailwind 3. Import alias `@/*` = `src/*` (`tsconfig.json`).
 - `astro.config.mjs` sets `site: 'https://tuningfork.co'`, `output: 'static'` and `build.format: 'directory'`. Each page builds to `dist/<path>/index.html` and is served at `/<path>/`.
-- Deploy: `.github/workflows/deploy.yml` runs `npm ci` and `npm run build` on Node 20 and publishes `dist/` to GitHub Pages on every push to `main`. There is no server.
-- The `Dockerfile` is left over from an earlier, non-Astro version of the project and cannot build this site (nothing in it uses `dist/`). Do not rely on it.
+- Deploy: `.github/workflows/deploy.yml` runs on every push to `main` (and by hand). The `build` job runs `npm ci` and `npm run build` on Node 20, `deploy` publishes `dist/` to GitHub Pages, then `indexnow` announces new pages (see IndexNow below). There is no server.
+- Tailwind's `content` is `./src/**/*.{astro,html,js,jsx,ts,tsx}`: a word in those files that is a Tailwind class, even in a comment (`visible`, `hidden`), adds its rule to the CSS.
 
 ## i18n
 
 - Locales: `en` (default, no URL prefix), `es`, `de`, `fr` (prefixed: `/es/...`). Every locale uses the English slugs: `/es/tools/tuner/guitar/drop-d/`.
 - UI strings live in `src/i18n/locales/{en,es,de,fr}.json`. Add a new key to all four files.
-- Helpers in `src/i18n/utils.ts`: `getMessages(locale)`, `useTranslations(locale, namespace)` (a plain function, not a React hook; its `t(key, params)` returns the key itself when the key is missing), `getLocaleFromUrl`, `getPathnameWithoutLocale`, `getLocalizedPath`.
-- React islands do not load strings themselves; the page passes `messages={getMessages(locale)}` (or part of it) as a prop.
+- Helpers in `src/i18n/utils.ts`: `getMessages(locale)`, `getClientMessages(locale)`, `useTranslations(locale, namespace)` (a plain function, not a React hook; its `t(key, params)` returns the key itself when the key is missing), `getLocaleFromUrl`, `getPathnameWithoutLocale`, `getLocalizedPath`.
+- React islands do not load strings themselves; they get them as a prop, which is serialised into the page HTML. Page islands get `messages={getClientMessages(locale)}`: every namespace except `seo`. `BaseLayout` gives `Header` only `nav` and `Footer` only `footer`. Never pass `seo` (or the whole of `getMessages(locale)`) to an island; only build-time code reads it.
 - `src/lib/data/slugs.ts` and `genreSlugs` in `src/lib/data/genres.ts` contain translated slugs, but no page uses them. Do not build URLs from them.
 - The locale list is repeated in `astro.config.mjs`, `src/i18n/utils.ts`, `ogLocales` in `src/lib/seo/alternates.ts`, `localeNames` in `src/components/layout/LocaleSwitcher.tsx`, and the `getStaticPaths` of every page under `src/pages/[locale]/`.
 
 ## Pages: two trees
 
 - Page templates exist twice: `src/pages/<path>.astro` (English, `const locale = 'en' as const`) and `src/pages/[locale]/<path>.astro` (es/de/fr; `getStaticPaths` lists the three locales and `locale` comes from `Astro.params.locale`). A change to a page almost always needs both files.
-- The copies have drifted in places (for example, the English `tools/tuner/[instrument]/[tuning].astro` builds its title from the `seo` strings, the `[locale]` copy does not). Diff the pair after editing.
+- Apart from `getStaticPaths` and `locale`, the copies differ today only in unused imports and one HTML comment. Keep it that way: diff the pair after editing.
 - Only `src/pages/404.astro` (English, `noindex`) and `src/pages/robots.txt.ts` have a single copy.
 
 ## Links
@@ -31,14 +31,27 @@ Notes for coding agents and developers. Everything here was checked against the 
 
 ## Head metadata: `src/layouts/BaseLayout.astro`
 
-Every page renders inside `BaseLayout`. Props: `title` and `locale` (required), `description`, `ogTitle`, `ogDescription`, `noindex`, and `canonicalPath` (overrides the canonical path, locale prefix included; no page uses it today).
+Every page renders inside `BaseLayout`. Props: `title` and `locale` (required), `description`, `ogTitle`, `ogDescription`, `noindex`, `jsonLd` (see Structured data), and `canonicalPath` (overrides the canonical path, locale prefix included; no page uses it today).
 
 `BaseLayout` emits on its own, so pages must not add them:
 - `rel="canonical"`: absolute URL on `site`, always ending in `/`, taken from `Astro.url.pathname` unless `canonicalPath` is given;
 - `rel="alternate" hreflang` for each locale plus `x-default` (the English URL), from `getAlternateLinks` in `src/lib/seo/alternates.ts`;
-- Open Graph tags (`og:title`, `og:description`, `og:url`, `og:locale`, `og:locale:alternate`, `og:site_name`, `og:type`) and `twitter:card`.
+- Open Graph tags (`og:title`, `og:description`, `og:url`, `og:locale`, `og:locale:alternate`, `og:site_name`, `og:type`) and `twitter:card`;
+- icon links to the files in `public/`: `favicon.ico` (16, 32 and 48 px), `favicon.svg` (a copy of `icons/icon.svg`, the source artwork), `apple-touch-icon.png` (180 px), and `manifest.json`, which lists `icons/icon-192.png`, `icons/icon-512.png` and `icons/icon-maskable.png`.
 
-`noindex` adds `<meta name="robots" content="noindex">` and omits canonical, hreflang and `og:url`. The build fails if `site` is not set, or if the page's own-locale hreflang URL differs from its canonical (for example, a `canonicalPath` whose locale prefix does not match `locale`).
+`noindex` adds `<meta name="robots" content="noindex">` and omits canonical, hreflang, `og:url` and the JSON-LD script. The build fails if `site` is not set, or if the page's own-locale hreflang URL differs from its canonical (for example, a `canonicalPath` whose locale prefix does not match `locale`).
+
+## Titles and descriptions: `src/lib/seo/meta.ts`
+
+- Every page except the home pages and `404.astro` gets its `title` and `description` from one function of `meta.ts` per page type (`toolsHubMeta`, `tuningTunerMeta`, `artistMeta`, ...), called by both trees. The home pages use `artists.title` + ` | TuningFork` and `artists.description`; `404.astro` hard-codes its title.
+- The wording is in the `seo` namespace of the locale files. A missing template or label, a `{placeholder}` without a value, or no template within the length rules (title at most 70 characters, ` | TuningFork` added only if the result stays within 60; description 70 to 160) throws, so the build fails instead of publishing a raw key. Translated names (instruments, tunings, notes, genres, pitch labels) fall back to the English data.
+
+## Structured data: `src/lib/seo/structured-data.ts`
+
+- Pages pass `jsonLd={...JsonLd(Astro.site, locale, ...)}` to `BaseLayout`, one builder per page type (`homeJsonLd`, `tuningTunerJsonLd`, `artistJsonLd`, ...), called by both trees. Unless the page is `noindex`, `BaseLayout` emits one `<script type="application/ld+json">` with `{"@context":"https://schema.org","@graph":[...]}`; `serializeJsonLd` writes every `<` as `\u003c` so no value can close the script. The 404 page and the stubs have none.
+- Every page except the home pages has a `BreadcrumbList` that follows the URL hierarchy (Home › Tools › Tuner › Guitar › Drop D). `/browse/` and `/browse/{tuning,genre}/` have no page, so the browse pages hang under `/artists/`.
+- Also: home pages `WebSite`; `/tools/tuner/**` and `/tools/tuning-fork/**` `WebApplication` (free, `MusicApplication`); artist pages `WebPage` about a `Person`, `memberOf` a `MusicGroup` when the data names a band; `/tools/`, `/artists/`, `/browse/**` and `/tools/chords/{instrument}/` an `ItemList` of the pages they link to. `/tools/chords/` and chord pages have breadcrumbs only.
+- URLs are absolute on `site` and end in `/`, built like the canonical. Names are in the page's language, from the locale files and the name helpers exported by `meta.ts`; a missing label or template fails the build, translated names fall back to the English data as in `meta.ts`. Mark up only what the page shows: no ratings, reviews or FAQ.
 
 ## Legacy redirect stubs and the sitemap
 
@@ -66,10 +79,17 @@ Then inspect `dist/`, for example:
 - sitemap size: `grep -o '<loc>' dist/sitemap-0.xml | wc -l` (468 at the time of writing: 117 paths in 4 locales)
 - no stub in the sitemap: `grep -oE 'tuningfork.co/((es|de|fr)/)?(tuner|chords|tuning-fork)/' dist/sitemap-0.xml` prints nothing
 - stubs: `grep -rl 'http-equiv="refresh"' dist | wc -l` (288 at the time of writing)
+- JSON-LD: `grep -o '<script type="application/ld+json">.*</script>' dist/es/tools/tuner/guitar/drop-d/index.html`; `grep -rla 'application/ld+json' dist | wc -l` gives 468, one per sitemap page (`-a`: see Known issues)
 
 `npm run dev` starts the dev server; `npm run preview` serves the built `dist/`.
+
+## IndexNow
+
+- `scripts/indexnow.mjs` (Node 20, no dependencies) sends new URLs to `https://api.indexnow.org/indexnow`, which shares them with the participating search engines. It submits the URLs that are in the new sitemap (default `dist/sitemap-index.xml`) and not in `--previous`; if the previous sitemap is missing or unreadable it submits nothing. `--all` submits every URL; `--dry-run` prints the requests and sends nothing.
+- The key is `KEY` in the script. `public/ec7a320a68479f63fb541e148662af80.txt` holds it, without a trailing newline, and is served at the site root, where search engines check it. Change both together: the script exits 1 without submitting if they differ.
+- `deploy.yml`: the `build` job downloads the live sitemap before building and uploads it with the new one as the `indexnow-sitemaps` artifact. The `indexnow` job runs only after `deploy` succeeds, with `continue-on-error: true` and a 5-minute timeout, so it can neither block nor undo a deployment. Run the workflow by hand with the `indexnow_all` input to submit every URL.
 
 ## Known issues
 
 - Bass tunings in `instruments.ts` have the low strings an octave too high (standard bass lists `A2` and `E2`; the real strings are A1 and E1), and `src/hooks/useTuner.ts` ignores pitches below 50 Hz. Fix both together; `NOTE_FREQUENCIES` will also need the lower notes.
-- `BaseLayout` links `/favicon.svg`, which is not in `public/`.
+- The build writes a stray NUL byte, just before a non-ASCII letter, into `de/tools/tuning-fork/`, `de/tools/chords/guitar/d-7/` and `fr/tools/chords/guitar/c-maj7/`; the source files contain none and the cause is unknown. `grep` treats those pages as binary and skips them unless given `-a`.

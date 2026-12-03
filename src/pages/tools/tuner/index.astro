@@ -1,11 +1,15 @@
 ---
 import BaseLayout from '@/layouts/BaseLayout.astro';
-import { getMessages } from '@/i18n/utils';
+import { getClientMessages } from '@/i18n/utils';
 import { TunerPageIsland } from '@/components/pages/TunerPageIsland';
+import { tunerHubMeta } from '@/lib/seo/meta';
+import { tunerHubJsonLd } from '@/lib/seo/structured-data';
 
 const locale = 'en' as const;
-const messages = getMessages(locale);
+const messages = getClientMessages(locale);
+const { title, description } = tunerHubMeta(locale);
+const jsonLd = tunerHubJsonLd(Astro.site, locale);
 ---
-<BaseLayout title="Chromatic Online Tuner | TuningFork" locale={locale}>
+<BaseLayout title={title} description={description} locale={locale} jsonLd={jsonLd}>
   <TunerPageIsland client:load messages={messages} />
 </BaseLayout>

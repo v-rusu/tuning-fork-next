@@ -3,6 +3,7 @@ import BaseLayout from '@/layouts/BaseLayout.astro';
 import { getMessages, useTranslations, getLocalizedPath } from '@/i18n/utils';
 import { getFeaturedArtists, getArtistsByGenre, getAllUsedTunings } from '@/lib/data/artists';
 import { genres } from '@/lib/data/genres';
+import { homeJsonLd } from '@/lib/seo/structured-data';
 
 const locale = 'en' as const;
 const messages = getMessages(locale);
@@ -12,8 +13,9 @@ const tNav = useTranslations(locale, 'nav');
 
 const featuredArtists = getFeaturedArtists(6);
 const usedTunings = getAllUsedTunings();
+const jsonLd = homeJsonLd(Astro.site, locale);
 ---
-<BaseLayout title={`${t('title')} | TuningFork`} description={t('description')} locale={locale}>
+<BaseLayout title={`${t('title')} | TuningFork`} description={t('description')} locale={locale} jsonLd={jsonLd}>
   <div class="container mx-auto px-4 py-6 sm:py-10">
     <!-- Hero section -->
     <header class="text-center mb-12">

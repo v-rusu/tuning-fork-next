@@ -4,6 +4,11 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+    inputs:
+      indexnow_all:
+        description: 'IndexNow: submit every URL of the sitemap, not only the new ones'
+        type: boolean
+        default: false
 
 permissions:
   contents: read
@@ -30,6 +35,28 @@ jobs:
       - name: Install dependencies
         run: npm ci
 
+      # IndexNow: the sitemap that is live before this deployment, compared
+      # after the deploy with the one built below. A failed download does not
+      # fail the build: the files stay missing and scripts/indexnow.mjs reports
+      # "previous sitemap unavailable" and submits nothing.
+      - name: Download live sitemap
+        continue-on-error: true
+        run: |
+          dir="$RUNNER_TEMP/sitemaps/previous"
+          mkdir -p "$dir"
+          # Keep a file only if it downloaded in full with a 2xx status.
+          get() {
+            curl --fail --silent --show-error --location --connect-timeout 10 --max-time 30 --retry 2 \
+              --output "$2.part" "$1" && mv "$2.part" "$2" || { rm -f "$2.part"; return 1; }
+          }
+          if get https://tuningfork.co/sitemap-index.xml "$dir/sitemap-index.xml"; then
+            # The chunks the index lists; today only https://tuningfork.co/sitemap-0.xml.
+            for url in $(grep -oE 'https://tuningfork\.co/[A-Za-z0-9_-]+\.xml' "$dir/sitemap-index.xml"); do
+              get "$url" "$dir/${url##*/}" || true
+            done
+          fi
+          ls -l "$dir"
+
       - name: Build
         run: npm run build
 
@@ -37,6 +64,21 @@ jobs:
         uses: actions/upload-pages-artifact@v3
         with:
           path: dist/
+
+      - name: Stage sitemaps for IndexNow
+        continue-on-error: true
+        run: |
+          mkdir -p "$RUNNER_TEMP/sitemaps/new"
+          cp dist/sitemap-*.xml "$RUNNER_TEMP/sitemaps/new/"
+
+      # One directory, so the artifact keeps the previous/ and new/ folders.
+      - name: Upload sitemaps for IndexNow
+        continue-on-error: true
+        uses: actions/upload-artifact@v7
+        with:
+          name: indexnow-sitemaps
+          path: ${{ runner.temp }}/sitemaps/
+          retention-days: 7
 
   deploy:
     needs: build
@@ -48,3 +90,41 @@ jobs:
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
+
+  # Announces the pages this deployment added. It starts only after the deploy
+  # job succeeded, so it can neither block nor undo the deployment, and
+  # continue-on-error keeps a failure here from failing the run: it shows as
+  # a failed job with a warning annotation and the response in the log.
+  indexnow:
+    needs: deploy
+    if: needs.deploy.result == 'success'
+    runs-on: ubuntu-latest
+    continue-on-error: true
+    # The run holds the "pages" concurrency group until this job ends, so a
+    # stuck request must not delay the next deployment for long.
+    timeout-minutes: 5
+    permissions:
+      contents: read
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+
+      - name: Setup Node
+        uses: actions/setup-node@v7
+        with:
+          node-version: 20
+
+      - name: Download sitemaps
+        uses: actions/download-artifact@v8
+        with:
+          name: indexnow-sitemaps
+          path: ${{ runner.temp }}/sitemaps
+
+      - name: Submit new URLs to IndexNow
+        env:
+          INDEXNOW_ALL: ${{ inputs.indexnow_all }}
+        run: |
+          args=(--previous "$RUNNER_TEMP/sitemaps/previous/sitemap-index.xml"
+                --new "$RUNNER_TEMP/sitemaps/new/sitemap-index.xml")
+          if [ "$INDEXNOW_ALL" = "true" ]; then args+=(--all); fi
+          node scripts/indexnow.mjs "${args[@]}"

@@ -206,12 +206,127 @@
   "seo": {
     "homeTitle": "Afinador de Instrumentos Gratuito | Guitarra, Bajo, Ukelele y Más",
     "homeDescription": "Afinador online gratuito para guitarra, bajo, ukelele, violín y más. Usa tu micrófono para detección de tono instantánea. Compatible con móviles.",
-    "tunerTitle": "Afinador de {instrument} Online Gratuito con Micrófono",
-    "tunerDescription": "Afina tu {instrument} online gratis usando tu micrófono. Detección precisa de tono con soporte de afinación {tuning}.",
-    "tuningForkTitle": "Diapasón Online - Tono de Referencia {frequency}Hz",
-    "tuningForkDescription": "Reproduce un diapasón de {frequency}Hz online. Tono de referencia perfecto para afinar instrumentos de oído. Opciones A440, A432 y A415 Hz.",
-    "chordsTitle": "Biblioteca de Acordes de {instrument} - Diagramas Gratuitos",
-    "chordsDescription": "Aprende acordes de {instrument} con nuestra biblioteca gratuita. Diagramas claros mostrando posiciones de dedos para mayor, menor, séptima y más."
+    "toolsDescription": "Afinador, diapasón y acordes en el navegador, gratis. El afinador te escucha por el micro y el diapasón da el La 440 y otras referencias.",
+    "tuningForkHubTitle": "Diapasón online gratis – tono de referencia La 440 Hz",
+    "tuningForkHubDescription": "Un diapasón online y gratis. Suena en {default} por defecto y también tiene {others}. Funciona igual en el móvil que en el ordenador.",
+    "pitchShort": "La {frequency}",
+    "pitchLabels": {
+      "a440": "La 440",
+      "a432": "La 432 de Verdi",
+      "a415": "La 415 barroco",
+      "a442": "La 442",
+      "a444": "La 444"
+    },
+    "pitchInfo": {
+      "a440": "Diapasón de concierto estándar, el que usan la mayoría de los instrumentos modernos y las orquestas de todo el mundo.",
+      "a432": "Afinación alternativa, también llamada «diapasón de Verdi» o «afinación filosófica». Algunos músicos prefieren su sonido más cálido.",
+      "a415": "Diapasón barroco, aproximadamente un semitono más bajo que el actual. Se usa en la interpretación historicista.",
+      "a442": "Afinación algo más alta que usan algunas orquestas europeas para lograr un sonido más brillante.",
+      "a444": "Afinación más alta que se usa a veces para obtener un tono más claro y brillante."
+    },
+    "tuningForkTitle": [
+      "Diapasón {frequency} Hz online – tono de referencia {label}",
+      "Diapasón {frequency} Hz online – {label}"
+    ],
+    "tuningForkDescription": [
+      "{info} Suena online y gratis hasta que lo paras.",
+      "{info} Escúchalo online, gratis."
+    ],
+    "tunerHubTitle": "Afinador cromático online – gratis y con micrófono",
+    "tunerHubDescription": "Toca una nota y verás si estás alto o bajo, y por cuántos cents. Sirve para cualquier instrumento: usa el micrófono, es gratis y no hay que instalar nada.",
+    "tunerTitle": "Afinador de {instrumentLower} online gratis con micrófono",
+    "tunerDescription": {
+      "one": "Afinador de {instrumentLower} que te escucha por el micro, gratis. Afinación {tuning}: {notes}.",
+      "other": "Afinador de {instrumentLower} que te escucha por el micro, gratis. Arranca en {tuning} ({notes}) y tiene {count} afinaciones."
+    },
+    "tuningTunerTitle": [
+      "Afinador de {instrumentLower}: {tuning} ({notes}) – online y gratis",
+      "Afinador de {instrumentLower}: {tuning} ({notes})",
+      "Afinador de {instrumentLower}: {tuning}"
+    ],
+    "tuningTunerDescription": "Pon tu {instrumentLower} en {tuning} ({notes}) con el micrófono del móvil o del ordenador. Gratis y sin instalar nada.",
+    "chordsHubDescription": "Diagramas de acordes gratis para guitarra y ukelele: dónde va cada dedo y qué notas tiene cada acorde.",
+    "chordsTitle": "Acordes de {instrumentLower} – diagramas gratis",
+    "chordsDescription": "{count} diagramas de acordes de {instrumentLower} con digitación: {families}. Cada acorde lleva sus notas y la posición cuerda a cuerda.",
+    "chordFamilies": {
+      "major+minor+seventh": "acordes mayores, menores y de séptima",
+      "major+minor": "acordes mayores y menores"
+    },
+    "chordNames": {
+      "major": "{root} mayor ({symbol})",
+      "minor": "{root} menor ({symbol})",
+      "7": "{root}7 ({symbol})",
+      "maj7": "{root}maj7 ({symbol})",
+      "min7": "{root}m7 ({symbol})"
+    },
+    "chordTitle": [
+      "Acorde de {chord} en {instrumentLower} – diagrama y posición de dedos",
+      "Acorde de {chord} en {instrumentLower} – diagrama"
+    ],
+    "chordDescription": "Cómo tocar el acorde de {chord} en {instrumentLower}: traste y dedo de cada cuerda en un solo diagrama. Notas: {notes}.",
+    "chordDescriptionNoNotes": "Cómo tocar el acorde de {chord} en {instrumentLower}: traste y dedo de cada cuerda en un diagrama gratis.",
+    "noteNames": {
+      "C": "Do",
+      "C#": "Do#",
+      "Db": "Reb",
+      "D": "Re",
+      "D#": "Re#",
+      "Eb": "Mib",
+      "E": "Mi",
+      "F": "Fa",
+      "F#": "Fa#",
+      "Gb": "Solb",
+      "G": "Sol",
+      "G#": "Sol#",
+      "Ab": "Lab",
+      "A": "La",
+      "A#": "La#",
+      "Bb": "Sib",
+      "B": "Si"
+    },
+    "artistsTitle": "Guitarristas: afinaciones, calibres de cuerdas y equipo",
+    "artistsDescription": "Afinaciones y calibres de cuerda de {count} guitarristas, cada uno con su ficha y sus canciones ordenadas por afinación.",
+    "artistTitle": {
+      "band": [
+        "{name}: afinación, calibre de cuerdas y equipo ({band})",
+        "{name}: afinación y cuerdas ({band})",
+        "{name}: afinación, calibre de cuerdas y equipo"
+      ],
+      "noBand": [
+        "{name}: afinación, calibre de cuerdas y equipo",
+        "{name}: afinación y cuerdas"
+      ]
+    },
+    "artistDescription": {
+      "preset": [
+        "Afinación principal de {name}: {tuning}. Cuerdas: {gauge}. Canciones por afinación y un afinador ya ajustado.",
+        "Afinación principal de {name}: {tuning}. Cuerdas: {gauge}. Canciones por afinación y afinador."
+      ],
+      "noPreset": [
+        "Afinación principal de {name}: {tuning}. Cuerdas: {gauge}. Canciones ordenadas por afinación."
+      ]
+    },
+    "artistHeading": "{name}: afinación, cuerdas y equipo",
+    "browseTuningTitle": "Canciones y guitarristas en afinación {tuning}",
+    "browseTuningDescription": {
+      "one": "La afinación {tuning} en el repertorio de {artists}, con su calibre de cuerdas y un enlace al afinador.",
+      "all": "{count} guitarristas con la afinación {tuning} en su repertorio: {artists}. Mira sus calibres de cuerda o abre el afinador.",
+      "some": "{count} guitarristas con la afinación {tuning} en su repertorio, entre ellos {artists}. Mira sus calibres de cuerda o abre el afinador."
+    },
+    "browseGenreTitle": [
+      "Guitarristas de {genre}: afinaciones, cuerdas y equipo",
+      "Guitarristas de {genre}: afinaciones y cuerdas"
+    ],
+    "browseGenreDescription": {
+      "one": "Un guitarrista de {genre}, {artists}, con su afinación principal y su calibre de cuerdas.",
+      "all": "{count} guitarristas de {genre}: {artists}. En cada ficha, la afinación principal y el calibre de cuerdas.",
+      "some": "{count} guitarristas de {genre}, entre ellos {artists}. En cada ficha, la afinación principal y el calibre de cuerdas."
+    },
+    "genreNames": {
+      "classic_rock": "rock clásico",
+      "grunge_alt_rock": "grunge y rock alternativo",
+      "metal": "metal"
+    }
   },
   "footer": {
     "copyright": "© {year} TuningFork. Afinador online gratuito.",
