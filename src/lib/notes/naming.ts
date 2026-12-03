@@ -141,7 +141,7 @@ export function writtenNote(locale: Locale, pitchClassNames: readonly string[], 
   if (pitchClassNames.length !== PITCH_CLASSES.length) {
     throw new Error(`notes: ${locale} needs ${PITCH_CLASSES.length} pitch-class names, not ${pitchClassNames.length}`);
   }
-  if (!Number.isInteger(midi)) throw new Error(`notes: ${midi} is not a MIDI note number`);
+  if (!Number.isInteger(midi)) throw new Error(`notes: MIDI number ${midi} is not a whole number`);
   const index = ((midi % 12) + 12) % 12;
   const octave = midiOctave(midi);
   const name = localNoteName(locale, pitchClassNames[index], octave);
