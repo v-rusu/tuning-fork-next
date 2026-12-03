@@ -1,0 +1,40 @@
+{
+  "title": ["Online metronome with a swinging pendulum", "Online metronome"],
+  "description": [
+    "Online metronome from 30 to 250 BPM. The pendulum swings to the beat, so you can see when the next click lands, even with the sound off.",
+    "Online metronome from 30 to 250 BPM with a swinging pendulum that shows when the next click lands."
+  ],
+  "heading": "Metronome",
+  "island": {
+    "start": "Start",
+    "stop": "Stop",
+    "bpm": "BPM",
+    "slower": "1 BPM slower",
+    "faster": "1 BPM faster",
+    "weight": "Weight on the pendulum",
+    "weightValue": "{bpm} beats per minute",
+    "tapTempo": "Tap tempo",
+    "beatsPerBar": "Beats per bar",
+    "bell": "Bell on beat 1",
+    "sound": "Sound",
+    "wood": "Wood",
+    "beep": "Beep",
+    "off": "Off",
+    "volume": "Volume",
+    "swing": "Swing the pendulum",
+    "noAudio": "This browser plays no sound here. The pendulum still keeps time."
+  },
+  "howTo": {
+    "heading": "How to use it",
+    "tempoHeading": "Setting the tempo",
+    "tempo": "Drag the weight up the pendulum to slow down and down to speed up, as on a wind-up metronome. The minus and plus buttons change the tempo by one beat per minute and repeat while you hold them. You can also type a number from 30 to 250. Or press Tap tempo a few times in time with the music: the metronome takes the tempo from your last taps, and after a pause of more than two and a half seconds it starts counting again. On a keyboard, the space bar starts and stops the metronome and the arrow keys change the tempo.",
+    "scale": "The numbers beside the pendulum are the scale of a mechanical metronome, 40 to 208. The Italian names show the range each one usually covers on that scale, from Largo (40 to 60) to Prestissimo (200 to 208). Composers never tied these words to exact speeds, so take them as a rough guide.",
+    "barHeading": "The bar",
+    "bar": "Choose how many beats the bar has, from 1 to 12. Beat 1 rings a bell, as on a metronome with a bell; switch the bell off to make every click the same. With one beat per bar there is no bell. The row of dots under the pendulum lights up beat by beat and shows where you are in the bar.",
+    "marksHeading": "Where the click lands",
+    "marks": "The click sounds at the end of each swing, when the pendulum reaches one of the two marks at the top. The mark it is heading for is lit. Watch that one and you can see the next click coming before you hear it. A wind-up metronome ticks shortly after the pendulum passes the middle; here the click is at the turning point, which is easier to follow by eye.",
+    "silentHeading": "Practice with the sound off",
+    "silent": "Set Sound to Off and only the pendulum runs. Play along while you watch it, look away for a few bars, then check whether you and the pendulum still reach the mark together. If your device is set to reduce motion, the pendulum stays still and only the dots under it show the beat; Swing the pendulum turns the swing back on.",
+    "practical": "While the metronome runs, the screen stays on in browsers that allow it. On an iPhone set to silent the clicks are silent too, but the pendulum keeps going."
+  }
+}
