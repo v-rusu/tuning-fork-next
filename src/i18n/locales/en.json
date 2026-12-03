@@ -323,7 +323,8 @@
         "{name}'s main tuning: {tuning}. Strings: {gauge}. Songs sorted by tuning."
       ],
       "presetNoStrings": [
-        "{name}'s main tuning: {tuning}. Songs sorted by tuning, each with its source, and a tuner set up to match."
+        "{name}'s main tuning: {tuning}. Songs sorted by tuning, each with its source, and a tuner set up to match.",
+        "{name}'s main tuning: {tuning}. Songs by tuning, with sources and a matching tuner."
       ],
       "noPresetNoStrings": [
         "{name}'s main tuning: {tuning}. Songs sorted by tuning, each with the source it comes from."

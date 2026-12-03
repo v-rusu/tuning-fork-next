@@ -347,7 +347,8 @@
         "Hauptstimmung von {name}: {tuning}. Saiten: {gauge}. Dazu die Songs nach Stimmung."
       ],
       "presetNoStrings": [
-        "Hauptstimmung von {name}: {tuning}. Dazu die Songs nach Stimmung mit Quellenangaben und ein fertig eingestelltes Stimmgerät."
+        "Hauptstimmung von {name}: {tuning}. Dazu die Songs nach Stimmung mit Quellenangaben und ein fertig eingestelltes Stimmgerät.",
+        "Hauptstimmung von {name}: {tuning}. Songs nach Stimmung, mit Quellen und Stimmgerät."
       ],
       "noPresetNoStrings": [
         "Hauptstimmung von {name}: {tuning}. Dazu die Songs nach Stimmung, jeweils mit Quelle."

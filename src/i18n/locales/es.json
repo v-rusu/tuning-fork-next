@@ -347,7 +347,8 @@
         "Afinación principal de {name}: {tuning}. Cuerdas: {gauge}. Canciones ordenadas por afinación."
       ],
       "presetNoStrings": [
-        "Afinación principal de {name}: {tuning}. Canciones por afinación, cada una con su fuente, y un afinador ya ajustado."
+        "Afinación principal de {name}: {tuning}. Canciones por afinación, cada una con su fuente, y un afinador ya ajustado.",
+        "Afinación principal de {name}: {tuning}. Canciones por afinación, con fuentes y afinador."
       ],
       "noPresetNoStrings": [
         "Afinación principal de {name}: {tuning}. Canciones ordenadas por afinación, cada una con su fuente."

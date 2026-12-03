@@ -347,7 +347,8 @@
         "Chez {name}, accordage principal : {tuning}. Cordes : {gauge}. Les morceaux classés par accordage."
       ],
       "presetNoStrings": [
-        "Chez {name}, accordage principal : {tuning}. Les morceaux classés par accordage, chacun avec sa source, et un accordeur déjà réglé."
+        "Chez {name}, accordage principal : {tuning}. Les morceaux classés par accordage, chacun avec sa source, et un accordeur déjà réglé.",
+        "Chez {name}, accordage principal : {tuning}. Morceaux par accordage, sources et accordeur réglé."
       ],
       "noPresetNoStrings": [
         "Chez {name}, accordage principal : {tuning}. Les morceaux classés par accordage, chacun avec sa source."
