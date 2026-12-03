@@ -12,9 +12,10 @@ Notes for coding agents and developers. Everything here was checked against the 
 ## i18n
 
 - Locales: `en` (default, no URL prefix), `es`, `de`, `fr` (prefixed: `/es/...`). Every locale uses the English slugs: `/es/tools/tuner/guitar/drop-d/`.
-- UI strings live in `src/i18n/locales/{en,es,de,fr}.json`. Add a new key to all four files.
-- Helpers in `src/i18n/utils.ts`: `getMessages(locale)`, `getClientMessages(locale)`, `useTranslations(locale, namespace)` (a plain function, not a React hook; its `t(key, params)` returns the key itself when the key is missing), `getLocaleFromUrl`, `getPathnameWithoutLocale`, `getLocalizedPath`.
-- React islands do not load strings themselves; they get them as a prop, which is serialised into the page HTML. `getClientMessages(locale)` gives every namespace except `seo`, `home`, `artists`, `browse` and `legal`, which only build-time code reads (`meta.ts`, the home page, the artist and browse pages, the privacy and terms pages). No page passes all of it: each tool page passes only the namespaces its island's components read (`messages={{ tuner, tunings }}`, ...), plus the page's own wording, already filled in at build time, as a `text` prop (and name maps such as `names`, `pitches`); the home page's two islands get `tuner`, `tunings`, `instruments` and `tuningFork` (see the home page below). The artist and browse pages have no islands besides `Header` and `Footer`. `BaseLayout` gives `Header` only `nav` and `Footer` only `footer`. Never pass `seo` (or the whole of `getMessages(locale)`) to an island.
+- UI strings live in `src/i18n/locales/{en,es,de,fr}.json`, and a feature's own strings in namespace files, `src/i18n/locales/{en,es,de,fr}/<namespace>.json` (see Adding a feature). Add a new key to all four files.
+- Helpers in `src/i18n/utils.ts`: `getMessages(locale)`, `getClientMessages(locale)`, `useTranslations(locale, namespace)` (a plain function, not a React hook; its `t(key, params)` returns the key itself when the key is missing), `getLocaleFromUrl`, `getPathnameWithoutLocale`, `getLocalizedPath`. `getMessages`, `getNamespace` and `useTranslations` also see the namespace files, each as the namespace its file name gives; the build fails, naming the file, if a namespace file is missing in one of the four locales, has the name of a namespace of the main locale file, or is in a directory that is not a locale.
+- Islands import the path helpers from `src/i18n/utils.ts`, so it is part of the client bundles, but the locale data is not: the JSON imports and the namespace-file glob compile to side-effect-free code, and the files are merged and checked on the first call, so Rollup drops all of it from the islands, which call none of it. Keep it that way (no top-level code in that module that loops, calls a function or can throw), and after changing it check that `dist/_astro/*.js` contains no locale string: `grep -laF "Guitarists' tunings and strings" dist/_astro/*.js` prints nothing.
+- React islands do not load strings themselves; they get them as a prop, which is serialised into the page HTML. `getClientMessages(locale)` gives every namespace of the main locale file except `seo`, `home`, `artists`, `browse` and `legal`, which only build-time code reads (`meta.ts`, the home page, the artist and browse pages, the privacy and terms pages). No page passes all of it: each tool page passes only the namespaces its island's components read (`messages={{ tuner, tunings }}`, ...), plus the page's own wording, already filled in at build time, as a `text` prop (and name maps such as `names`, `pitches`); the home page's two islands get `tuner`, `tunings`, `instruments` and `tuningFork` (see the home page below). The artist and browse pages have no islands besides `Header` and `Footer`. `BaseLayout` gives `Header` only `nav` and `Footer` only `footer`. Never pass `seo` (or the whole of `getMessages(locale)`) to an island. `getClientMessages` never includes a namespace file: a feature's page passes its island exactly the strings the island shows.
 - Namespaces of the tool pages (`/tools/**`):
   - `tuner`, `tuningFork`: labels of the tuner and tone-player components (buttons, selects, meter, status, microphone errors). The home page's islands get these two whole, so keep page wording out of them.
   - `tunings`, `instruments`: the names, as a label in that language writes it ("Medio tono abajo", "Halbton tiefer"). Drop D, Drop C, DADGAD, Double C and Sawmill keep their English names in every language, as do the open tunings in de and fr and Low G in de. They also feed titles, descriptions and JSON-LD through `meta.ts`, the home page, and the artist and browse pages through `src/lib/i18n/names.ts`, so after renaming one, read the built titles, descriptions and artist and browse pages. In es, de and fr the `seo` templates and the `browse` and `artists` strings that carry a name (`browse.tuningHeading`, `artists.tunerLink`, `artists.tunerHeading`) put it in label position, next to a colon, and `browse.tuningArtists` and `browse.openTuner` say "this tuning" because the `<h1>` above names it. A name written as a label reads wrong inside a phrase ("Afinación Medio tono abajo"), so keep new strings to those two patterns.
@@ -68,15 +69,86 @@ Every page renders inside `BaseLayout`. Props: `title` and `locale` (required), 
 
 ## Titles and descriptions: `src/lib/seo/meta.ts`
 
-- Every page except `404.astro` gets its `title` and `description` from one function of `meta.ts` per page type (`homeMeta`, `toolsHubMeta`, `tuningTunerMeta`, `artistMeta`, ...), called by both trees. `404.astro` hard-codes its title.
+- Every page except `404.astro`, `/privacy/` and `/terms/` gets its `title` and `description` from one function per page type, called by both trees: in `meta.ts` (`homeMeta`, `toolsHubMeta`, `tuningTunerMeta`, `artistMeta`, ...) for the existing pages, in `src/lib/seo/<feature>.ts` for a feature's pages (see Adding a feature). `404.astro` hard-codes its title; the privacy and terms pages use `legal.<page>.title` plus ` | TuningFork` and `legal.<page>.description`.
 - The wording is in the `seo` namespace of the locale files. A missing template or label, a `{placeholder}` without a value, or no template within the length rules (title at most 70 characters, ` | TuningFork` added only if the result stays within 60; description 70 to 160) throws, so the build fails instead of publishing a raw key. Translated names (instruments, tunings, notes, genres, pitch labels) fall back to the English data.
+- The rules and the helpers that apply them are in `src/lib/seo/meta-core.ts`: `optional` and `required` (read a string), `templates` (the template list of a key), `fill`, `pickTitle`, `pickDescription`, and `titleFrom` and `descriptionFrom`, which take the namespace as well as the key (`titleFrom(locale, 'seo', 'homeTitle')`). `meta.ts` still exports `fill`, `optional`, `required` and `PageMeta` for the modules that import them from there; the name helpers (`tuningName`, `instrumentParams`, `chordName`, `artistHeading`) are in `meta.ts`.
 
 ## Structured data: `src/lib/seo/structured-data.ts`
 
-- Pages pass `jsonLd={...JsonLd(Astro.site, locale, ...)}` to `BaseLayout`, one builder per page type (`homeJsonLd`, `tuningTunerJsonLd`, `artistJsonLd`, ...), called by both trees. Unless the page is `noindex`, `BaseLayout` emits one `<script type="application/ld+json">` with `{"@context":"https://schema.org","@graph":[...]}`; `serializeJsonLd` writes every `<` as `\u003c` so no value can close the script. The 404 page and the stubs have none.
+- Pages pass `jsonLd={...JsonLd(Astro.site, locale, ...)}` to `BaseLayout`, one builder per page type, called by both trees: in `structured-data.ts` (`homeJsonLd`, `tuningTunerJsonLd`, `artistJsonLd`, ...) for the existing pages, in `src/lib/seo/<feature>.ts` for a feature's pages. Unless the page is `noindex`, `BaseLayout` emits one `<script type="application/ld+json">` with `{"@context":"https://schema.org","@graph":[...]}`; `serializeJsonLd` writes every `<` as `\u003c` so no value can close the script. The 404 page and the stubs have none.
 - Every page except the home pages has a `BreadcrumbList` that follows the URL hierarchy (Home › Tools › Tuner › Guitar › Drop D). `/browse/` and `/browse/{tuning,genre}/` have no page, so the browse pages hang under `/artists/`.
 - Also: home pages `WebSite`; `/tools/tuner/**` and `/tools/tuning-fork/**` `WebApplication` (free, `MusicApplication`); artist pages `WebPage` about a `Person`, `memberOf` a `MusicGroup` when the data names a band; `/tools/`, `/artists/`, `/browse/**` and `/tools/chords/{instrument}/` an `ItemList` of the pages they link to. `/tools/chords/`, chord pages, `/privacy/` and `/terms/` have breadcrumbs only (`legalPageJsonLd`: Home › Privacy Policy, Home › Terms of Use).
 - URLs are absolute on `site` and end in `/`, built like the canonical. Names are in the page's language, from the locale files and the name helpers exported by `meta.ts`; a missing label or template fails the build, translated names fall back to the English data as in `meta.ts`. Mark up only what the page shows: no ratings, reviews or FAQ.
+- The building blocks are in `src/lib/seo/structured-data-core.ts`: `pageUrl`, `breadcrumbList`, `itemList`, `webApplication`, `navLabel`, `homeTrail` (Home), `toolsTrail` (Home › Tools), `serializeJsonLd` and the types `PageRef` and `JsonLdNode`. `structured-data.ts` still exports `serializeJsonLd` and `JsonLdNode` for `BaseLayout`.
+
+## Adding a feature
+
+A feature (a tool, a set of pages, new data with its pages) adds files of its own, so that features built in parallel do not conflict on merge. Pick one camelCase name for it, not a namespace of the main locale files (below: `metronome`), and use it for both its strings and its SEO module.
+
+- **Strings**: `src/i18n/locales/{en,es,de,fr}/metronome.json`, four files with the same keys. Each file is the namespace `metronome` of its locale; `required`, `optional`, `titleFrom`, `getNamespace` and `useTranslations` read it like any other namespace, nested keys by dot path (`island.start`). The build fails, naming the file, if one of the four is missing or if the name is already a namespace of the main locale files. The first namespace file creates its locale's directory; put nothing else there.
+- **Titles and descriptions**: `src/lib/seo/metronome.ts`, one function per page type returning `PageMeta`, built with `titleFrom` and `descriptionFrom` from `src/lib/seo/meta-core.ts` on templates in the feature's namespace, not in `seo`. The rules of "Titles and descriptions" apply: a key holds one template or a list, preferred first; a missing key or `{placeholder}` value, or no template within the length rules, fails the build. The name helpers of `meta.ts` (`tuningName`, `instrumentParams`, `chordName`) may be imported.
+- **JSON-LD**: the builders go in the same file, made of the building blocks of `src/lib/seo/structured-data-core.ts`. The breadcrumb trail follows the URL from `homeTrail` or `toolsTrail`, each level named as the page shows it.
+- **Pages**: both trees (see "Pages: two trees"); they pass the title, the description and the JSON-LD to `BaseLayout`.
+- **Islands** get their strings as explicit props, filled in at build time by the page: a `text` object with exactly the strings the island shows (plus, if it reuses existing components, the namespaces those read, from `getClientMessages(locale)`, which never includes a namespace file). An island must not import `meta-core.ts`, `structured-data-core.ts`, `meta.ts`, `structured-data.ts` or `src/lib/seo/<feature>.ts`, nor call `getMessages`, `getNamespace` or `useTranslations`: they read every locale file, which would then ship in the island's JavaScript. From `src/i18n/utils.ts` an island imports only `getLocalizedPath`, `getPathnameWithoutLocale`, `locales` and the `Locale` type.
+- **Tests**: a feature with logic worth testing puts it, as pure code (no browser API, no Astro), in `src/lib/metronome/` and its tests in `tests/metronome/*.test.ts`, run by `npm test`, as `tests/tuner/` tests `src/lib/tuner/`. Vitest runs without a config, so the `@/` alias does not resolve there: tests import with relative paths (`../../src/lib/metronome/...`), and so does the code they reach, except `import type`, which is erased.
+- **Do not edit** the main locale files (`src/i18n/locales/{en,es,de,fr}.json`), `meta.ts` or `structured-data.ts`. A string that an existing component shows (a header or footer link to the feature) belongs to that component's namespace in the main files: that is a separate change, made only if the task asks for it.
+
+`src/i18n/locales/en/metronome.json` (and the same keys in `es`, `de`, `fr`):
+
+```json
+{
+  "title": ["Online metronome: a steady click for practice", "Online metronome"],
+  "description": ["A metronome that clicks a steady beat in your browser, from 40 to 240 beats per minute, with nothing to install."],
+  "heading": "Metronome",
+  "island": { "start": "Start", "stop": "Stop" }
+}
+```
+
+`src/lib/seo/metronome.ts`:
+
+```ts
+import type { Locale } from '@/i18n/utils';
+import { descriptionFrom, required, titleFrom, type PageMeta } from '@/lib/seo/meta-core';
+import { breadcrumbList, toolsTrail, webApplication, type JsonLdNode, type PageRef } from '@/lib/seo/structured-data-core';
+
+/** `/tools/metronome/` */
+export function metronomeMeta(locale: Locale): PageMeta {
+  return {
+    title: titleFrom(locale, 'metronome', 'title'),
+    description: descriptionFrom(locale, 'metronome', 'description'),
+  };
+}
+
+/** `/tools/metronome/`: Home › Tools › Metronome, and the tool itself. */
+export function metronomeJsonLd(site: URL | undefined, locale: Locale): JsonLdNode[] {
+  const page: PageRef = { name: required(locale, 'metronome', 'heading'), path: '/tools/metronome' };
+  return [breadcrumbList(site, locale, [...toolsTrail(locale), page]), webApplication(site, locale, page)];
+}
+```
+
+`src/pages/tools/metronome/index.astro` (the `[locale]` copy adds `getStaticPaths` and takes `locale` from `Astro.params`, as the other pages do):
+
+```astro
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import { required } from '@/lib/seo/meta-core';
+import { metronomeJsonLd, metronomeMeta } from '@/lib/seo/metronome';
+import { Metronome, type MetronomeText } from '@/components/metronome/Metronome';
+
+const locale = 'en' as const;
+const { title, description } = metronomeMeta(locale);
+const text: MetronomeText = {
+  start: required(locale, 'metronome', 'island.start'),
+  stop: required(locale, 'metronome', 'island.stop'),
+};
+---
+<BaseLayout title={title} description={description} locale={locale} jsonLd={metronomeJsonLd(Astro.site, locale)}>
+  <h1>{required(locale, 'metronome', 'heading')}</h1>
+  <Metronome client:load locale={locale} text={text} />
+</BaseLayout>
+```
+
+Then build, read the built pages' `<title>`, description and JSON-LD in at least two languages, and check that no client chunk carries the feature's strings: `grep -laF '<a string from metronome.json>' dist/_astro/*.js` prints nothing.
 
 ## Analytics: Umami Cloud
 
