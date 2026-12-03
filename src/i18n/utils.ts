@@ -7,24 +7,85 @@ export const locales = ['en', 'es', 'de', 'fr'] as const;
 export type Locale = (typeof locales)[number];
 export const defaultLocale: Locale = 'en';
 
-const messages: Record<Locale, Record<string, any>> = { en, es, de, fr };
+// Messages. React islands import the path helpers below from this module, so it
+// is part of the client bundles. The locale data stays out of them only because
+// everything here is unused in the browser and side-effect free, so Rollup drops
+// it: JSON imports and the eager glob compile to pure expressions, and the files
+// are merged and checked on the first call, never at module load. Keep it that
+// way (no top-level code that runs a loop or can throw), and check the built
+// `dist/_astro/*.js` for locale strings after changing it.
 
+/** The main locale files, `src/i18n/locales/<locale>.json`. */
+const mainFiles: Record<Locale, Record<string, any>> = { en, es, de, fr };
+
+/**
+ * Namespace files, `src/i18n/locales/<locale>/<namespace>.json`: each file's
+ * content is the namespace `<namespace>` of that locale. A feature keeps its
+ * strings in files of its own instead of adding to the main files.
+ */
+const namespaceFiles = import.meta.glob<unknown>('/src/i18n/locales/*/*.json', { eager: true, import: 'default' });
+
+const NAMESPACE_FILE = /^\/src\/i18n\/locales\/([^/]+)\/([^/]+)\.json$/;
+
+/**
+ * Every locale's messages: its main file plus its namespace files. Fails the
+ * build, naming the file, if a namespace file is missing for some locale, if
+ * its name is already a namespace of the main locale file, or if its directory
+ * is not a locale.
+ */
+function loadMessages(): Record<Locale, Record<string, any>> {
+  const byNamespace = new Map<string, Map<Locale, unknown>>();
+  for (const [path, content] of Object.entries(namespaceFiles)) {
+    const [, locale, namespace] = path.match(NAMESPACE_FILE) ?? [];
+    if (!locales.includes(locale as Locale)) {
+      throw new Error(`i18n: ${path.slice(1)} is not in a locale directory (${locales.join(', ')})`);
+    }
+    if (Object.hasOwn(mainFiles[locale as Locale], namespace)) {
+      throw new Error(
+        `i18n: ${path.slice(1)} has the name of the "${namespace}" namespace of src/i18n/locales/${locale}.json; rename the file`,
+      );
+    }
+    if (!byNamespace.has(namespace)) byNamespace.set(namespace, new Map());
+    byNamespace.get(namespace)!.set(locale as Locale, content);
+  }
+  const loaded = {} as Record<Locale, Record<string, any>>;
+  for (const locale of locales) loaded[locale] = { ...mainFiles[locale] };
+  for (const [namespace, files] of byNamespace) {
+    for (const locale of locales) {
+      if (!files.has(locale)) {
+        throw new Error(
+          `i18n: missing src/i18n/locales/${locale}/${namespace}.json (the "${namespace}" namespace needs a file in every locale: ${locales.join(', ')})`,
+        );
+      }
+      loaded[locale][namespace] = files.get(locale);
+    }
+  }
+  return loaded;
+}
+
+let messages: Record<Locale, Record<string, any>> | undefined;
+
+/** Every namespace of `locale`: the main locale file's and the namespace files'. */
 export function getMessages(locale: Locale): Record<string, any> {
+  messages ??= loadMessages();
   return messages[locale] ?? messages[defaultLocale];
 }
 
 /**
- * Messages to pass to client components (React islands): every namespace
- * except `seo`, `home`, `artists`, `browse` and `legal`. Island props are
- * serialised into the page HTML, so every string passed here is shipped in
- * every page that passes it. Only build-time code reads the namespaces left
- * out, and no island reads them: `seo` is read by src/lib/seo/meta.ts, `home`
- * by `src/components/home/HomePage.astro`, `artists` and `browse` by the
- * artist and browse pages (`src/components/artists/`), `legal` by the privacy
- * and terms pages. The tool pages that pass all client messages would
- * otherwise carry them.
+ * Messages to pass to client components (React islands): every namespace of
+ * the main locale file except `seo`, `home`, `artists`, `browse` and `legal`,
+ * and no namespace file. Island props are serialised into the page HTML, so
+ * every string passed here is shipped in every page that passes it. Only
+ * build-time code reads the namespaces left out, and no island reads them:
+ * `seo` is read by src/lib/seo/meta.ts, `home` by
+ * `src/components/home/HomePage.astro`, `artists` and `browse` by the artist
+ * and browse pages (`src/components/artists/`), `legal` by the privacy and
+ * terms pages. The tool pages that pass all client messages would otherwise
+ * carry them. A feature with its own namespace file passes its island exactly
+ * the strings the island reads, as props.
  */
 export function getClientMessages(locale: Locale): Record<string, any> {
+  getMessages(locale); // the same checks as every other reader of the messages
   const {
     seo: _seo,
     home: _home,
@@ -32,7 +93,7 @@ export function getClientMessages(locale: Locale): Record<string, any> {
     browse: _browse,
     legal: _legal,
     ...clientMessages
-  } = getMessages(locale);
+  } = mainFiles[locale] ?? mainFiles[defaultLocale];
   return clientMessages;
 }
 
