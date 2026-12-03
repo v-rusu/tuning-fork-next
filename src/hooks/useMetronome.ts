@@ -136,7 +136,7 @@ class MetronomeEngine {
   /** Smoothed difference between the audio clock as heard and performance.now(), seconds. */
   private clockOffset: number | null = null;
   /** The playback claim on the page's audio session, held while running with a sound. */
-  private readonly audioSession = metronomeSessionClaim(pageAudioSession);
+  private readonly sessionClaim = metronomeSessionClaim(pageAudioSession);
 
   constructor(settings: MetronomeSettings) {
     this.settings = { ...settings };
@@ -380,7 +380,7 @@ class MetronomeEngine {
 
   /** Holds the page's playback claim while running with a sound, and gives it back otherwise. */
   private updateAudioSession(running: boolean): void {
-    this.audioSession(running, this.settings.sound);
+    this.sessionClaim(running, this.settings.sound);
   }
 
   private resumeIfNeeded(): void {
