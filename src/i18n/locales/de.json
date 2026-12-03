@@ -503,7 +503,7 @@
         "a443": "Etwa {cents} Cent über 440, der übliche Stimmton deutscher und österreichischer Orchester.",
         "a445": "Etwa {cents} Cent über 440. Die Berliner und die Wiener Philharmoniker stimmten früher so hoch.",
         "a452": "Etwa {cents} Cent über 440, nahe am hohen Stimmton der Londoner Orchester vor 1896.",
-        "a466": "Etwa {cents} Cent über 440, fast einen Halbton höher. Der Chorton der deutschen Kirchenmusik des Barock."
+        "a466": "Etwa {cents} Cent über 440, fast einen Halbton höher. Für deutsche Kirchenmusik des Barock dient er als Chorton."
       },
       "pitchHistory": {
         "a440": "Eine internationale Konferenz in London empfahl 1939 den Stimmton 440 Hz. Die ISO übernahm ihn 1955 als Norm und bestätigte ihn 1975 als ISO 16. Er ist weltweit am weitesten verbreitet, Orchester in Kontinentaleuropa stimmen aber meist irgendwo zwischen 440 und 444 Hz.",

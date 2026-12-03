@@ -471,7 +471,7 @@
         "a443": "About {cents} cents above 440, the usual pitch of German and Austrian orchestras.",
         "a445": "About {cents} cents above 440. The Berlin and Vienna Philharmonic orchestras once tuned this high.",
         "a452": "About {cents} cents above 440, close to the high pitch of London orchestras before 1896.",
-        "a466": "About {cents} cents above 440, almost a semitone up. Used as Chorton for German Baroque church music."
+        "a466": "About {cents} cents above 440, almost a semitone up. Period ensembles use it as Chorton for German Baroque church music."
       },
       "pitchHistory": {
         "a440": "An international conference in London recommended 440 Hz in 1939. ISO adopted it as a standard in 1955 and reaffirmed it in 1975 as ISO 16. It is the most common standard in the world, though orchestras in continental Europe commonly tune anywhere from 440 to 444 Hz.",
