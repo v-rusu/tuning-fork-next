@@ -22,6 +22,17 @@ function isRedirectStub(page) {
   return redirectStubSections.has(segments[0]);
 }
 
+// Pages built but not published yet (noindex, linked from nowhere): the
+// metronome, /tools/metronome/ in every locale, until a later change makes it public.
+/** @param {string} page absolute page URL, as passed to the sitemap `filter` */
+function isUnpublished(page) {
+  const segments = new URL(page).pathname.split('/').filter(Boolean);
+  if (segments.length > 0 && segments[0] !== defaultLocale && locales.includes(segments[0])) {
+    segments.shift();
+  }
+  return segments.join('/') === 'tools/metronome';
+}
+
 export default defineConfig({
   site: 'https://tuningfork.co',
   output: 'static',
@@ -35,7 +46,7 @@ export default defineConfig({
     react(),
     tailwind(),
     sitemap({
-      filter: (page) => !isRedirectStub(page),
+      filter: (page) => !isRedirectStub(page) && !isUnpublished(page),
     }),
   ],
   i18n: {

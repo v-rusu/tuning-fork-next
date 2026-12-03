@@ -1,0 +1,40 @@
+{
+  "title": ["Metronom online mit schwingendem Pendel", "Metronom online"],
+  "description": [
+    "Metronom online von 30 bis 250 Schlägen pro Minute. Das Pendel schwingt im Takt, so sehen Sie, wann der nächste Klick kommt, auch ohne Ton.",
+    "Metronom online von 30 bis 250 BPM mit einem Pendel, das zeigt, wann der nächste Klick kommt."
+  ],
+  "heading": "Metronom",
+  "island": {
+    "start": "Start",
+    "stop": "Stopp",
+    "bpm": "BPM",
+    "slower": "1 BPM langsamer",
+    "faster": "1 BPM schneller",
+    "weight": "Gewicht am Pendel",
+    "weightValue": "{bpm} Schläge pro Minute",
+    "tapTempo": "Tap-Tempo",
+    "beatsPerBar": "Schläge pro Takt",
+    "bell": "Glocke auf der Eins",
+    "sound": "Klang",
+    "wood": "Holz",
+    "beep": "Piepton",
+    "off": "Aus",
+    "volume": "Lautstärke",
+    "swing": "Pendelbewegung",
+    "noAudio": "Dieser Browser gibt hier keinen Ton aus. Das Pendel zeigt den Takt trotzdem an."
+  },
+  "howTo": {
+    "heading": "Bedienung",
+    "tempoHeading": "Tempo einstellen",
+    "tempo": "Ziehen Sie das Gewicht am Pendel nach oben, um langsamer zu werden, und nach unten für ein schnelleres Tempo, wie bei einem mechanischen Metronom. Die Tasten Minus und Plus ändern das Tempo um einen Schlag pro Minute und wiederholen sich, solange Sie sie gedrückt halten. Sie können auch eine Zahl von 30 bis 250 eingeben. Oder tippen Sie im Takt der Musik mehrmals auf Tap-Tempo: Das Metronom übernimmt das Tempo, in dem Sie zuletzt getippt haben. Nach einer Pause von mehr als zweieinhalb Sekunden beginnt es neu zu zählen. Mit der Tastatur startet und stoppt die Leertaste das Metronom, die Pfeiltasten ändern das Tempo.",
+    "scale": "Die Zahlen neben dem Pendel sind die Skala eines mechanischen Metronoms, 40 bis 208. Die italienischen Bezeichnungen zeigen, welchen Bereich jede davon auf dieser Skala üblicherweise abdeckt, von Largo (40 bis 60) bis Prestissimo (200 bis 208). Komponisten haben diese Begriffe nie an genaue Tempi gebunden; nehmen Sie sie als grobe Orientierung.",
+    "barHeading": "Der Takt",
+    "bar": "Wählen Sie, wie viele Schläge ein Takt hat, von 1 bis 12. Auf der Eins klingt eine Glocke wie bei einem Metronom mit Glocke; schalten Sie sie aus, wenn alle Schläge gleich klingen sollen. Bei einem Schlag pro Takt gibt es keine Glocke. Die Reihe von Punkten unter dem Pendel leuchtet Schlag für Schlag auf und zeigt, wo im Takt Sie gerade sind.",
+    "marksHeading": "Wann der Klick kommt",
+    "marks": "Der Klick ertönt am Ende jeder Schwingung, wenn das Pendel eine der beiden Markierungen oben erreicht. Die Markierung, auf die es zuläuft, leuchtet. Wer sie im Blick behält, sieht den nächsten Klick kommen, bevor er zu hören ist. Ein mechanisches Metronom tickt kurz, nachdem das Pendel die Mitte passiert hat; hier liegt der Klick am Umkehrpunkt, dem das Auge leichter folgen kann.",
+    "silentHeading": "Üben ohne Ton",
+    "silent": "Stellen Sie Klang auf Aus, dann läuft nur das Pendel. Spielen Sie mit Blick auf das Pendel, schauen Sie ein paar Takte weg und prüfen Sie dann, ob Sie noch gleichzeitig mit ihm an der Markierung ankommen. Ist Ihr Gerät auf reduzierte Bewegung eingestellt, bleibt das Pendel stehen und nur die Punkte darunter zeigen den Schlag an; mit Pendelbewegung schalten Sie das Schwingen wieder ein.",
+    "practical": "Solange das Metronom läuft, bleibt der Bildschirm in Browsern, die das erlauben, eingeschaltet. Auf einem iPhone im Stummmodus sind auch die Klicks stumm, das Pendel läuft aber weiter."
+  }
+}

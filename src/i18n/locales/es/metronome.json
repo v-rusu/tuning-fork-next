@@ -1,0 +1,40 @@
+{
+  "title": ["Metrónomo online con péndulo que oscila", "Metrónomo online"],
+  "description": [
+    "Metrónomo online de 30 a 250 pulsaciones por minuto. El péndulo oscila al compás y se ve cuándo llega el siguiente clic, incluso sin sonido.",
+    "Metrónomo online de 30 a 250 ppm con un péndulo que muestra cuándo llega el siguiente clic."
+  ],
+  "heading": "Metrónomo",
+  "island": {
+    "start": "Iniciar",
+    "stop": "Detener",
+    "bpm": "ppm",
+    "slower": "1 ppm más lento",
+    "faster": "1 ppm más rápido",
+    "weight": "Pesa del péndulo",
+    "weightValue": "{bpm} pulsaciones por minuto",
+    "tapTempo": "Marcar tempo",
+    "beatsPerBar": "Tiempos por compás",
+    "bell": "Campana en el primer tiempo",
+    "sound": "Sonido",
+    "wood": "Madera",
+    "beep": "Pitido",
+    "off": "Silencio",
+    "volume": "Volumen",
+    "swing": "Péndulo en movimiento",
+    "noAudio": "Este navegador no reproduce sonido aquí. El péndulo sigue marcando el tiempo."
+  },
+  "howTo": {
+    "heading": "Cómo se usa",
+    "tempoHeading": "Ajustar el tempo",
+    "tempo": "Arrastra la pesa hacia arriba por el péndulo para ir más lento y hacia abajo para ir más rápido, como en un metrónomo mecánico. Los botones de menos y más suben o bajan el tempo una pulsación por minuto y se repiten mientras los mantienes pulsados. También puedes escribir un número entre 30 y 250. O pulsa varias veces Marcar tempo al ritmo de la música: el metrónomo toma el tempo de tus últimos toques y, tras una pausa de más de dos segundos y medio, empieza a contar de nuevo. Con teclado, la barra espaciadora inicia y detiene el metrónomo y las flechas cambian el tempo.",
+    "scale": "Los números junto al péndulo son la escala de un metrónomo mecánico, de 40 a 208. Los nombres italianos indican el margen que cada uno suele abarcar en esa escala, desde Largo (40 a 60) hasta Prestissimo (200 a 208). Los compositores nunca ataron estas palabras a velocidades exactas, así que tómalas como una orientación.",
+    "barHeading": "El compás",
+    "bar": "Elige cuántos tiempos tiene el compás, de 1 a 12. El primer tiempo suena con una campana, como en los metrónomos con campana; desactívala si quieres que todos los clics suenen igual. Con un tiempo por compás no hay campana. La fila de puntos bajo el péndulo se ilumina tiempo a tiempo y muestra en qué parte del compás estás.",
+    "marksHeading": "Dónde cae el clic",
+    "marks": "El clic suena al final de cada oscilación, cuando el péndulo llega a una de las dos marcas de arriba. La marca hacia la que se dirige está iluminada: si la miras, ves venir el siguiente clic antes de oírlo. Un metrónomo mecánico hace tic poco después de que el péndulo pase por el centro; aquí el clic cae en el punto donde da la vuelta, que se sigue mejor con la vista.",
+    "silentHeading": "Practicar sin sonido",
+    "silent": "Pon Sonido en Silencio y solo se mueve el péndulo. Toca mirándolo, aparta la vista unos compases y comprueba si, al volver a mirar, sigues llegando a la marca a la vez que él. Si tu dispositivo tiene activada la opción de reducir el movimiento, el péndulo se queda quieto y solo los puntos de abajo marcan los tiempos; Péndulo en movimiento lo vuelve a poner en marcha.",
+    "practical": "Mientras el metrónomo está en marcha, la pantalla no se apaga en los navegadores que lo permiten. En un iPhone en modo silencio los clics tampoco suenan, pero el péndulo sigue moviéndose."
+  }
+}

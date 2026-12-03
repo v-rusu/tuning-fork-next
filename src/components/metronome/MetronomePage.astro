@@ -1,0 +1,62 @@
+---
+/**
+ * The body of `/tools/metronome/`, shared by `src/pages/tools/metronome/index.astro`
+ * (en) and `src/pages/[locale]/tools/metronome/index.astro` (es, de, fr): the
+ * `<h1>`, the metronome island and the text on how to use it.
+ *
+ * The wording is the `metronome` namespace (`src/i18n/locales/<locale>/metronome.json`),
+ * read here at build time; a missing key fails the build. The island gets
+ * exactly the strings it shows, as `text`.
+ */
+import type { Locale } from '@/i18n/utils';
+import { required } from '@/lib/seo/meta-core';
+import { Metronome, type MetronomeText } from './Metronome';
+
+interface Props {
+  locale: Locale;
+}
+
+const { locale } = Astro.props;
+const t = (key: string) => required(locale, 'metronome', key);
+const island = (key: keyof MetronomeText) => t(`island.${key}`);
+
+const text: MetronomeText = {
+  start: island('start'),
+  stop: island('stop'),
+  bpm: island('bpm'),
+  slower: island('slower'),
+  faster: island('faster'),
+  weight: island('weight'),
+  weightValue: island('weightValue'),
+  tapTempo: island('tapTempo'),
+  beatsPerBar: island('beatsPerBar'),
+  bell: island('bell'),
+  sound: island('sound'),
+  wood: island('wood'),
+  beep: island('beep'),
+  off: island('off'),
+  volume: island('volume'),
+  swing: island('swing'),
+  noAudio: island('noAudio'),
+};
+
+const sections = [
+  { heading: t('howTo.tempoHeading'), paragraphs: [t('howTo.tempo'), t('howTo.scale')] },
+  { heading: t('howTo.barHeading'), paragraphs: [t('howTo.bar')] },
+  { heading: t('howTo.marksHeading'), paragraphs: [t('howTo.marks')] },
+  { heading: t('howTo.silentHeading'), paragraphs: [t('howTo.silent'), t('howTo.practical')] },
+];
+---
+<div class="container mx-auto px-4 pb-12 pt-4 sm:pt-6">
+  <h1 class="mb-2 text-center text-2xl font-bold text-white sm:text-3xl">{t('heading')}</h1>
+  <Metronome client:load text={text} />
+  <section class="mx-auto mt-12 max-w-2xl">
+    <h2 class="mb-4 text-xl font-semibold text-white">{t('howTo.heading')}</h2>
+    {sections.map(({ heading, paragraphs }) => (
+      <div class="mb-6">
+        <h3 class="mb-2 font-semibold text-text-primary">{heading}</h3>
+        {paragraphs.map((paragraph) => <p class="mb-3 leading-relaxed text-text-secondary">{paragraph}</p>)}
+      </div>
+    ))}
+  </section>
+</div>
