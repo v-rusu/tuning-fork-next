@@ -1,0 +1,95 @@
+---
+/**
+ * `/tools/tone-generator/{n}-hz/` in one language: the player set to the
+ * tone, its nearest note, cents, wavelength and period (computed), what the
+ * frequency is known for (sourced), a caution where it applies, links to the
+ * neighbouring tones and the generator, and the sources. Both page trees
+ * render this component.
+ */
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import { getClientMessages, type Locale } from '@/i18n/utils';
+import type { TestTone } from '@/lib/data/testTones';
+import { testToneJsonLd, testToneMeta } from '@/lib/seo/toneGenerator';
+import { FreeToneGenerator } from '@/components/tone-generator/FreeToneGenerator';
+import FreeToneBreadcrumb from '@/components/tone-generator/FreeToneBreadcrumb.astro';
+import FreeToneSources from '@/components/tone-generator/FreeToneSources.astro';
+import FreeToneRefs from '@/components/tone-generator/FreeToneRefs.astro';
+import { islandText, testTonePageCopy } from '@/components/tone-generator/FreeToneCopy';
+
+interface Props {
+  locale: Locale;
+  tone: TestTone;
+}
+
+const { locale, tone } = Astro.props;
+const { title, description } = testToneMeta(locale, tone);
+const copy = testTonePageCopy(locale, tone);
+// The island gets the namespace its reused components read, plus exactly the strings it shows.
+const { tuningFork } = getClientMessages(locale);
+---
+<BaseLayout title={title} description={description} locale={locale} jsonLd={testToneJsonLd(Astro.site, locale, tone)}>
+  <div class="container mx-auto px-4 py-8">
+    <div class="max-w-lg mx-auto">
+      <FreeToneBreadcrumb breadcrumb={copy.breadcrumb} />
+      <h1 class="text-2xl sm:text-3xl font-bold text-white text-center mb-2">{copy.heading}</h1>
+      <p class="text-text-secondary text-center mb-8">{copy.intro}</p>
+
+      <div class="mb-8">
+        <FreeToneGenerator
+          client:load
+          locale={locale}
+          initialFrequency={tone.frequency}
+          text={islandText(locale, false)}
+          messages={{ tuningFork }}
+        />
+      </div>
+
+      {copy.caution && (
+        <section class="card mb-8 border-primary-500/50">
+          <h2 class="text-lg font-semibold text-white mb-2">{copy.cautionHeading}</h2>
+          <p class="text-sm text-text-secondary leading-relaxed">{copy.caution.text}<FreeToneRefs refs={copy.caution.refs} /></p>
+        </section>
+      )}
+
+      <section class="card mb-8">
+        <h2 class="text-lg font-semibold text-white mb-4">{copy.pitchHeading}</h2>
+        <dl class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          {copy.pitch.map((row) => (
+            <div>
+              <dt class="text-xs text-text-secondary">{row.label}</dt>
+              <dd class="text-lg font-semibold text-white">
+                {row.value}<FreeToneRefs refs={row.refs} />
+              </dd>
+            </div>
+          ))}
+        </dl>
+      </section>
+
+      <section class="card mb-8">
+        <h2 class="text-lg font-semibold text-white mb-4">{copy.factsHeading}</h2>
+        <div class="space-y-4 text-sm text-text-secondary leading-relaxed">
+          {copy.facts.map((fact) => <p>{fact.text}<FreeToneRefs refs={fact.refs} /></p>)}
+        </div>
+      </section>
+
+      <section class="card mb-8">
+        <h2 class="text-lg font-semibold text-white mb-4">{copy.neighboursHeading}</h2>
+        {copy.neighbours.length > 0 && (
+          <ul class="grid grid-cols-2 gap-2 mb-4">
+            {copy.neighbours.map((link) => (
+              <li>
+                <a href={link.href} class="block p-3 text-center rounded-lg bg-tuner-background text-text-secondary hover:bg-tuner-faded transition-colors">
+                  <span class="block text-xs">{link.label}</span>
+                  <span class="block text-lg font-bold text-white">{link.text}</span>
+                </a>
+              </li>
+            ))}
+          </ul>
+        )}
+        <a href={copy.generatorLink.href} class="text-sm text-primary-500 hover:text-primary-400">{copy.generatorLink.text}</a>
+      </section>
+
+      <FreeToneSources heading={copy.sourcesHeading} sources={copy.sources} />
+    </div>
+  </div>
+</BaseLayout>

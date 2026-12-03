@@ -1,0 +1,199 @@
+{
+  "noteNames": ["C", "C#", "D", "D#", "E", "F", "F#", "G", "G#", "A", "A#", "B"],
+  "breadcrumb": "Tone generator",
+  "generator": {
+    "title": [
+      "Online tone generator: any frequency from {min} to {max} Hz",
+      "Online tone generator, {min} to {max} Hz"
+    ],
+    "description": [
+      "A frequency generator in your browser: type any frequency from {min} to {max} Hz or set it with a logarithmic slider, then press play."
+    ],
+    "heading": "Online tone generator",
+    "intro": "Type a frequency or set it with the slider, then press play. The tone keeps sounding until you stop it, and if you change the frequency while it plays, the pitch slides to the new value without a click.",
+    "slider": "The slider is logarithmic, so every octave takes up the same distance on it. The buttons move the frequency by {small} or {large} Hz.",
+    "cents": "The nearest note is worked out in equal temperament with A4 = {a4}, which divides the octave into 12 equal semitones, and the offset is given in cents, 100 to the semitone.",
+    "cautionHeading": "Very low and very high tones",
+    "cautionLow": "Small speakers often do not reproduce low notes, so a very low tone can be silent on a phone or a laptop. Do not turn the volume up to make up for it.",
+    "cautionHigh": "Hearing loses sensitivity to high frequencies with age, and measured thresholds climb abruptly between 16,000 and 20,000 Hz, so a very high tone may be inaudible. Do not turn the volume up to make up for it.",
+    "testTonesHeading": "Test tones",
+    "testTonesIntro": "Pages for single frequencies, each with what is known about it and where that comes from.",
+    "sourcesHeading": "Sources"
+  },
+  "controls": {
+    "field": "Frequency (Hz)",
+    "apply": "Set",
+    "slider": "Frequency slider",
+    "lower": "{step} lower",
+    "higher": "{step} higher",
+    "nearestNote": "Nearest note (A4 = {a4})",
+    "cents": { "one": "{n} cent", "other": "{n} cents" },
+    "invalid": "Type a frequency from {min} to {max} Hz.",
+    "noAudio": "This browser cannot play sound with the Web Audio API."
+  },
+  "page": {
+    "pitchHeading": "Pitch and wavelength",
+    "nearestNote": "Nearest note (A4 = {a4})",
+    "offset": "Offset from that note",
+    "wavelength": "Wavelength in air at 20 °C",
+    "period": "Length of one cycle",
+    "factsHeading": "About this frequency",
+    "cautionHeading": "Volume",
+    "caution": {
+      "low": "Small speakers often do not reproduce low notes, so on a phone or a laptop this tone can be faint or silent. Do not turn the volume up to make up for it.",
+      "high": "Hearing loses sensitivity to high frequencies with age, so you may not hear this tone. Do not turn the volume up to make up for it.",
+      "sensitive": "Hearing is much more sensitive in this range than at very low or very high frequencies, so start with the volume low."
+    },
+    "neighboursHeading": "Other test tones",
+    "lower": "Lower",
+    "higher": "Higher",
+    "generatorLink": "Any other frequency in the tone generator",
+    "sourcesHeading": "Sources"
+  },
+  "sources": {
+    "headingNoted": "Sources",
+    "language": {
+      "fr": "in French"
+    }
+  },
+  "tones": {
+    "hz20": {
+      "title": [
+        "{hz} Hz tone: the low limit of human hearing"
+      ],
+      "description": [
+        "A steady {hz} Hz tone, at the bottom of the audible range, where a pure tone stops sounding like a note. With its nearest note and its wavelength in air."
+      ],
+      "heading": "{hz} Hz tone, the bottom of the hearing range",
+      "intro": "Press play for a steady {hz} Hz tone. It keeps sounding until you press stop.",
+      "facts": {
+        "range": "The audible range of the human ear is roughly 20 Hz to 20,000 Hz.",
+        "infrasound": "Sound from 20 to 200 Hz is called low-frequency sound, and sound below 20 Hz infrasound. The threshold of hearing is standardized down to 20 Hz.",
+        "tone": "As the frequency falls, a pure tone sounds less and less continuous. The sense of a note ends around 20 Hz, and below 10 Hz the single cycles can be heard.",
+        "level": "Hearing gets gradually less sensitive as the frequency falls, and the span from barely audible to loud gets narrower: at these frequencies a small increase in level can take a sound from barely audible to loud."
+      }
+    },
+    "hz50": {
+      "title": [
+        "{hz} Hz hum: the mains frequency of Europe and eastern Japan"
+      ],
+      "description": [
+        "Play {hz} Hz, the mains frequency of Europe and eastern Japan, whose hum in a recording lets forensic labs date it. Its nearest note is {note}."
+      ],
+      "heading": "{hz} Hz tone, the mains frequency of Europe and eastern Japan",
+      "intro": "Press play for a steady {hz} Hz tone, the frequency of mains electricity in Europe and in eastern Japan.",
+      "facts": {
+        "grid": "The continental European grid has a nominal frequency of 50.000 Hz, and the British grid runs at about 50 Hz.",
+        "japan": "Tokyo and the rest of eastern Japan run on 50 Hz because Tokyo's electricity companies of the 19th century installed generators mainly from Germany.",
+        "forensic": "Recordings made near mains equipment pick up its hum. The grid frequency drifts by a few thousandths of a hertz as demand changes, and forensic laboratories log that drift day and night, so comparing the hum in a recording with the log dates it and shows whether it runs on without a cut."
+      }
+    },
+    "hz60": {
+      "title": [
+        "{hz} Hz hum: the mains frequency of North America"
+      ],
+      "description": [
+        "Play {hz} Hz, the mains frequency of North America and western Japan, and the pitch of the hum it leaves in audio. Its nearest note is {note}."
+      ],
+      "heading": "{hz} Hz tone, the mains frequency of North America",
+      "intro": "Press play for a steady {hz} Hz tone. In North America, hum from the mains supply sits at this frequency and its harmonics.",
+      "facts": {
+        "grid": "The North American grids are scheduled at 60.00 Hz. Control is imperfect, so over time the frequency averages slightly above or below that and electric clocks drift; a standard procedure then corrects the time error.",
+        "japan": "The big cities southwest of Tokyo and the rest of western Japan run on 60 Hz because Osaka chose 60 Hz equipment from the United States in the 19th century.",
+        "hum": "Hum in audio usually comes from the mains supply, so in North America it sits at 60 Hz, often with harmonics at 120, 180 and 240 Hz.",
+        "transformer": "Transformers on US circuits hum at 120 Hz, twice the mains frequency."
+      }
+    },
+    "hz100": {
+      "title": [
+        "{hz} Hz tone: transformer hum on 50 Hz power"
+      ],
+      "description": [
+        "Play {hz} Hz, twice the 50 Hz mains frequency and the pitch at which a transformer on a 50 Hz grid hums. Its nearest note is {note}."
+      ],
+      "heading": "{hz} Hz tone, twice the mains frequency",
+      "intro": "Press play for a steady {hz} Hz tone. A transformer on a 50 Hz grid hums at this pitch.",
+      "facts": {
+        "transformer": "The fundamental of transformer noise is twice the line frequency, so a transformer on a 50 Hz grid hums at 100 Hz.",
+        "cause": "The cause is magnetostriction: the iron core expands and contracts with the alternating magnetic field, and its change in length peaks twice in every cycle.",
+        "smallSpeakers": "The ear and brain can reconstruct the fundamental of a low note from its higher harmonics alone, so the note is still heard on a small speaker that does not reproduce the fundamental itself. A sine wave is a pure tone with no harmonics, so it can vanish on a small speaker; the other waveforms repeat a shape that is not a sine and contain harmonics at whole multiples of 100 Hz, which carry the pitch."
+      }
+    },
+    "hz528": {
+      "title": [
+        "{hz} Hz tone: {cents} above {note}"
+      ],
+      "description": [
+        "A steady {hz} Hz tone, {cents} above {note} and in the ratio {ratio} to 440 Hz. The health claims made for 528 Hz, such as DNA repair, have no scientific support."
+      ],
+      "heading": "{hz} Hz tone, {cents} above {note}",
+      "intro": "Press play for a steady {hz} Hz tone. Below are its place among the notes and what is known about the health claims made for it.",
+      "facts": {
+        "interval": "528 Hz and 440 Hz are in the ratio {ratio}, a just minor third ({justCents} cents). The equal-tempered minor third is {temperedCents} cents, which is why 528 Hz lies {cents} above {note}.",
+        "claims": "528 Hz is one of the so-called Solfeggio frequencies. Its promoters call it the “love frequency” and say it repairs DNA.",
+        "evidence": "There is no evidence that a musical tone can repair DNA, and the healing claims made for these frequencies have no scientific support."
+      }
+    },
+    "hz1000": {
+      "title": [
+        "{hz} Hz test tone: the 1 kHz line-up and reference tone",
+        "{hz} Hz test tone: the 1 kHz reference"
+      ],
+      "description": [
+        "A steady {hz} Hz sine, the frequency of the EBU line-up tone and the reference frequency for sound level and loudness. Its nearest note is {note}."
+      ],
+      "heading": "{hz} Hz test tone",
+      "intro": "Press play for a steady 1 kHz tone. Broadcasters line up their equipment with it, and sound level and loudness are referred to it.",
+      "facts": {
+        "lineUp": "The EBU stereo line-up tone is 1 kHz at alignment level, with the left channel interrupted for 250 ms every 3 seconds so that left and right can be told apart.",
+        "alignment": "In digital equipment the EBU recommends an alignment level 18 dB below the maximum coding level, that is −18 dBFS.",
+        "threshold": "The 0 dB reference of sound pressure level, 20 µPa, is roughly the threshold of hearing at 1000 Hz.",
+        "phon": "At 1 kHz, levels in phon and in decibels are the same by definition. At other frequencies, the phon value comes from listeners matching the loudness of the sound to that of a 1 kHz tone."
+      }
+    },
+    "hz4000": {
+      "title": [
+        "{hz} Hz tone: in the range where hearing is most sensitive",
+        "{hz} Hz tone: where hearing is most sensitive"
+      ],
+      "description": [
+        "A steady {hz} Hz tone, in the range where hearing is most sensitive and at the frequency of the dip that noise leaves on an audiogram. Nearest note: {note}."
+      ],
+      "heading": "{hz} Hz tone, in the ear's most sensitive range",
+      "intro": "Press play for a steady {hz} Hz tone. Start quietly: it sits where hearing is most sensitive.",
+      "facts": {
+        "sensitivity": "Hearing is much more sensitive from about 1 kHz to 7 kHz than at very low or very high frequencies, and it is most sensitive around 3000 Hz.",
+        "notch": "A dip at 4000 Hz on the audiogram is the familiar mark of occupational hearing loss. The ear is most vulnerable where it is most sensitive, because the outer and middle ear pass sound energy to the inner ear best at those frequencies."
+      }
+    },
+    "hz10000": {
+      "title": [
+        "{hz} Hz tone: above the range of standard audiometry"
+      ],
+      "description": [
+        "A steady {hz} Hz tone, where high-frequency audiometry starts and conventional audiometry, which stops at 8000 Hz, does not reach."
+      ],
+      "heading": "{hz} Hz tone, above the standard audiogram",
+      "intro": "Press play for a steady 10 kHz tone. This page is not a hearing test: it plays the tone and says what is known about this range.",
+      "facts": {
+        "audiometry": "Conventional audiometry tests frequencies from 250 to 8000 Hz, and high-frequency audiometry from 10,000 to 20,000 Hz.",
+        "study": "In a study of adults aged 25 to 35 and 45 to 55, all with normal conventional audiograms, the older group had significantly higher thresholds, most of all between 8 and 16 kHz."
+      }
+    },
+    "hz15000": {
+      "title": [
+        "{hz} Hz tone: the upper limit of FM radio audio"
+      ],
+      "description": [
+        "A steady {hz} Hz tone, the upper limit of the audio that FM radio carries, in a range where hearing thresholds rise with age. Its nearest note is {note}."
+      ],
+      "heading": "{hz} Hz tone, the upper limit of FM radio audio",
+      "intro": "Press play for a steady 15 kHz tone. This page is not a hearing test: it plays the tone and says what is known about this range.",
+      "facts": {
+        "radio": "Under the US rules for FM broadcasting, the main channel carries the band from 50 to 15,000 Hz, and stereo broadcasts use a pilot subcarrier at 19 kHz.",
+        "thresholds": "In a study of 645 people aged 5 to 90, hearing thresholds rose with frequency and with age across the high frequencies up to 20 kHz.",
+        "abrupt": "In another study, thresholds rose abruptly from 16 to 20 kHz and more gradually from 20 to 28 kHz."
+      }
+    }
+  }
+}

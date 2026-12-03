@@ -1,0 +1,199 @@
+{
+  "noteNames": ["C", "Cis", "D", "Dis", "E", "F", "Fis", "G", "Gis", "A", "Ais", "H"],
+  "breadcrumb": "Tongenerator",
+  "generator": {
+    "title": [
+      "Tongenerator online: jede Frequenz von {min} bis {max} Hz",
+      "Tongenerator online, {min} bis {max} Hz"
+    ],
+    "description": [
+      "Frequenzgenerator im Browser: Geben Sie eine Frequenz von {min} bis {max} Hz ein oder stellen Sie sie am logarithmischen Schieberegler ein."
+    ],
+    "heading": "Tongenerator online",
+    "intro": "Geben Sie eine Frequenz ein oder stellen Sie sie am Schieberegler ein und klicken Sie auf „Ton abspielen“. Der Ton klingt, bis Sie ihn stoppen. Ändern Sie die Frequenz, während er klingt, gleitet die Tonhöhe ohne Knacken zum neuen Wert.",
+    "slider": "Der Schieberegler ist logarithmisch: Jede Oktave nimmt darauf dieselbe Strecke ein. Die Tasten verschieben die Frequenz um {small} oder {large} Hz.",
+    "cents": "Die nächstliegende Note wird in gleichstufiger Stimmung mit A4 = {a4} berechnet, die die Oktave in 12 gleiche Halbtöne teilt; die Abweichung steht in Cent, 100 je Halbton.",
+    "cautionHeading": "Sehr tiefe und sehr hohe Töne",
+    "cautionLow": "Kleine Lautsprecher geben tiefe Töne oft nicht wieder, auf dem Handy oder Laptop kann ein sehr tiefer Ton also stumm bleiben. Drehen Sie die Lautstärke nicht hoch, um das auszugleichen.",
+    "cautionHigh": "Mit dem Alter lässt die Empfindlichkeit für hohe Frequenzen nach, und gemessene Hörschwellen steigen zwischen 16.000 und 20.000 Hz sprunghaft an. Ein sehr hoher Ton kann daher unhörbar sein. Drehen Sie die Lautstärke nicht hoch, um das auszugleichen.",
+    "testTonesHeading": "Testtöne",
+    "testTonesIntro": "Seiten zu einzelnen Frequenzen, jeweils mit dem, was über sie bekannt ist, und den Quellen dazu.",
+    "sourcesHeading": "Quellen (auf Englisch)"
+  },
+  "controls": {
+    "field": "Frequenz (Hz)",
+    "apply": "Übernehmen",
+    "slider": "Frequenzregler",
+    "lower": "{step} tiefer",
+    "higher": "{step} höher",
+    "nearestNote": "Nächstliegende Note (A4 = {a4})",
+    "cents": { "one": "{n} Cent", "other": "{n} Cent" },
+    "invalid": "Geben Sie eine Frequenz von {min} bis {max} Hz ein.",
+    "noAudio": "Dieser Browser kann über die Web Audio API keinen Ton abspielen."
+  },
+  "page": {
+    "pitchHeading": "Tonhöhe und Wellenlänge",
+    "nearestNote": "Nächstliegende Note (A4 = {a4})",
+    "offset": "Abweichung von dieser Note",
+    "wavelength": "Wellenlänge in Luft bei 20 °C",
+    "period": "Dauer einer Schwingung",
+    "factsHeading": "Über diese Frequenz",
+    "cautionHeading": "Lautstärke",
+    "caution": {
+      "low": "Kleine Lautsprecher geben tiefe Töne oft nicht wieder, auf dem Handy oder Laptop ist dieser Ton also vielleicht nur schwach oder gar nicht zu hören. Drehen Sie die Lautstärke nicht hoch, um das auszugleichen.",
+      "high": "Mit dem Alter lässt die Empfindlichkeit für hohe Frequenzen nach, vielleicht hören Sie diesen Ton also nicht. Drehen Sie die Lautstärke nicht hoch, um das auszugleichen.",
+      "sensitive": "In diesem Bereich ist das Gehör viel empfindlicher als bei sehr tiefen oder sehr hohen Frequenzen. Beginnen Sie mit geringer Lautstärke."
+    },
+    "neighboursHeading": "Weitere Testtöne",
+    "lower": "Tiefer",
+    "higher": "Höher",
+    "generatorLink": "Jede andere Frequenz im Tongenerator",
+    "sourcesHeading": "Quellen (auf Englisch)"
+  },
+  "sources": {
+    "headingNoted": "Quellen (auf Englisch, sofern nicht anders angegeben)",
+    "language": {
+      "fr": "auf Französisch"
+    }
+  },
+  "tones": {
+    "hz20": {
+      "title": [
+        "{hz}-Hz-Ton: die untere Grenze des menschlichen Gehörs"
+      ],
+      "description": [
+        "Ein gleichmäßiger {hz}-Hz-Ton am unteren Ende des Hörbereichs, wo ein reiner Ton nicht mehr als Ton klingt. Mit nächstliegender Note und Wellenlänge in Luft."
+      ],
+      "heading": "{hz}-Hz-Ton an der unteren Hörgrenze",
+      "intro": "„Ton abspielen“ startet einen gleichmäßigen Ton mit {hz} Hz, der klingt, bis Sie ihn stoppen.",
+      "facts": {
+        "range": "Der Hörbereich des menschlichen Ohrs reicht ungefähr von 20 Hz bis 20.000 Hz.",
+        "infrasound": "Schall von 20 bis 200 Hz heißt tieffrequenter Schall, Schall unter 20 Hz Infraschall. Die Hörschwelle ist bis hinab zu 20 Hz genormt.",
+        "tone": "Mit sinkender Frequenz klingt ein reiner Ton immer weniger kontinuierlich. Die Tonempfindung endet um 20 Hz, unter 10 Hz sind die einzelnen Schwingungen zu hören.",
+        "level": "Mit sinkender Frequenz wird das Gehör allmählich unempfindlicher, und der Abstand zwischen kaum hörbar und laut wird kleiner: Bei diesen Frequenzen kann eine kleine Pegelerhöhung einen Schall von kaum hörbar zu laut machen."
+      }
+    },
+    "hz50": {
+      "title": [
+        "{hz}-Hz-Brummen: die Netzfrequenz Europas und Ostjapans"
+      ],
+      "description": [
+        "Hören Sie {hz} Hz, die Netzfrequenz Europas und Ostjapans, deren Brummen in einer Aufnahme Forensikern die Datierung erlaubt. Nächstliegende Note: {note}."
+      ],
+      "heading": "{hz}-Hz-Ton, die Netzfrequenz Europas und Ostjapans",
+      "intro": "„Ton abspielen“ startet einen gleichmäßigen {hz}-Hz-Ton. Mit dieser Frequenz wechselt der Netzstrom in Europa und im Osten Japans.",
+      "facts": {
+        "grid": "Das kontinentaleuropäische Verbundnetz hat eine Nennfrequenz von 50,000 Hz, das britische Netz läuft mit etwa 50 Hz.",
+        "japan": "Tokio und der übrige Osten Japans arbeiten mit 50 Hz, weil die Elektrizitätsunternehmen in Tokio im 19. Jahrhundert Generatoren vor allem aus Deutschland aufstellten.",
+        "forensic": "Aufnahmen in der Nähe netzbetriebener Geräte fangen deren Brummen ein. Die Netzfrequenz schwankt je nach Last um einige Tausendstel Hertz, und forensische Labore zeichnen diese Schwankungen rund um die Uhr auf. Der Vergleich des Brummens mit den Aufzeichnungen datiert eine Aufnahme und zeigt, ob sie ohne Schnitt durchläuft."
+      }
+    },
+    "hz60": {
+      "title": [
+        "{hz}-Hz-Brummen: die Netzfrequenz Nordamerikas"
+      ],
+      "description": [
+        "Hören Sie {hz} Hz, die Netzfrequenz Nordamerikas und Westjapans und die Tonhöhe des Brummens, das sie im Audiosignal hinterlässt. Nächstliegende Note: {note}."
+      ],
+      "heading": "{hz}-Hz-Ton, die Netzfrequenz Nordamerikas",
+      "intro": "„Ton abspielen“ startet einen gleichmäßigen {hz}-Hz-Ton. In Nordamerika liegt das Netzbrummen auf dieser Frequenz und ihren Harmonischen.",
+      "facts": {
+        "grid": "Die nordamerikanischen Netze werden auf 60,00 Hz gefahren. Die Regelung ist nicht perfekt: Im Lauf der Zeit liegt die Frequenz im Mittel etwas darüber oder darunter, und netzgesteuerte Uhren gehen vor oder nach. Ein genormtes Verfahren korrigiert dann diesen Zeitfehler.",
+        "japan": "Die Großstädte südwestlich von Tokio und der übrige Westen Japans arbeiten mit 60 Hz, weil Osaka im 19. Jahrhundert 60-Hz-Anlagen aus den USA wählte.",
+        "hum": "Brummen im Audiosignal kommt meist aus dem Stromnetz und liegt in Nordamerika daher bei 60 Hz, oft mit Harmonischen bei 120, 180 und 240 Hz.",
+        "transformer": "Transformatoren an US-Stromkreisen brummen mit 120 Hz, der doppelten Netzfrequenz."
+      }
+    },
+    "hz100": {
+      "title": [
+        "{hz}-Hz-Ton: das Trafobrummen in 50-Hz-Netzen"
+      ],
+      "description": [
+        "Hören Sie {hz} Hz, die doppelte 50-Hz-Netzfrequenz und die Tonhöhe, auf der ein Transformator in solchen Netzen brummt. Nächstliegende Note: {note}."
+      ],
+      "heading": "{hz}-Hz-Ton, die doppelte Netzfrequenz",
+      "intro": "„Ton abspielen“ startet einen gleichmäßigen {hz}-Hz-Ton. Ein Transformator an einem 50-Hz-Netz brummt auf dieser Tonhöhe.",
+      "facts": {
+        "transformer": "Der Grundton des Transformatorgeräuschs liegt bei der doppelten Netzfrequenz, an einem 50-Hz-Netz also bei 100 Hz.",
+        "cause": "Die Ursache ist die Magnetostriktion: Der Eisenkern dehnt sich im magnetischen Wechselfeld aus und zieht sich zusammen, und seine Längenänderung erreicht in jeder Periode zweimal ihr Maximum.",
+        "smallSpeakers": "Ohr und Gehirn können den Grundton eines tiefen Tons allein aus seinen Obertönen erschließen, deshalb ist der Ton auch auf einem kleinen Lautsprecher zu hören, der den Grundton selbst nicht wiedergibt. Eine Sinuswelle ist ein reiner Ton ohne Obertöne und kann auf einem kleinen Lautsprecher verschwinden; die anderen Wellenformen wiederholen eine Form, die kein Sinus ist, und enthalten Obertöne bei ganzzahligen Vielfachen von 100 Hz, die die Tonhöhe tragen."
+      }
+    },
+    "hz528": {
+      "title": [
+        "{hz}-Hz-Ton: {cents} über {note}"
+      ],
+      "description": [
+        "Ein gleichmäßiger {hz}-Hz-Ton, {cents} über {note}. Für die Heilwirkungen, die 528 Hz zugeschrieben werden, etwa DNA-Reparatur, gibt es keine Belege."
+      ],
+      "heading": "{hz}-Hz-Ton, {cents} über {note}",
+      "intro": "„Ton abspielen“ startet einen gleichmäßigen {hz}-Hz-Ton. Hier steht, wo er zwischen den Noten liegt und was über die Behauptungen zu ihm bekannt ist.",
+      "facts": {
+        "interval": "528 Hz und 440 Hz stehen im Verhältnis {ratio}, dem einer reinen kleinen Terz ({justCents} Cent). Die gleichstufige kleine Terz misst {temperedCents} Cent, deshalb liegt 528 Hz {cents} über {note}.",
+        "claims": "528 Hz gehört zu den sogenannten Solfeggio-Frequenzen. Ihre Anhänger nennen sie „Frequenz der Liebe“ und behaupten, sie repariere die DNA.",
+        "evidence": "Es gibt keine Belege dafür, dass ein musikalischer Ton die DNA reparieren kann, und die Heilwirkungen, die diesen Frequenzen zugeschrieben werden, sind wissenschaftlich nicht belegt."
+      }
+    },
+    "hz1000": {
+      "title": [
+        "{hz}-Hz-Testton: der 1-kHz-Bezugs- und Pegelton",
+        "{hz}-Hz-Testton: der 1-kHz-Bezugston"
+      ],
+      "description": [
+        "Ein gleichmäßiger {hz}-Hz-Sinus, die Frequenz des EBU-Pegeltons und die Bezugsfrequenz von Schallpegel und Lautstärke. Nächstliegende Note: {note}."
+      ],
+      "heading": "{hz}-Hz-Testton",
+      "intro": "„Ton abspielen“ startet einen gleichmäßigen 1-kHz-Ton. Sendeanstalten pegeln ihre Geräte damit ein, und Schallpegel und Lautstärke beziehen sich auf ihn.",
+      "facts": {
+        "lineUp": "Der Stereo-Pegelton der EBU ist ein 1-kHz-Ton auf Bezugspegel, dessen linker Kanal alle 3 Sekunden für 250 ms unterbrochen wird, damit sich links und rechts unterscheiden lassen.",
+        "alignment": "Für digitale Geräte empfiehlt die EBU einen Bezugspegel 18 dB unter dem maximalen Aussteuerungspegel, also −18 dBFS.",
+        "threshold": "Der Bezugswert von 0 dB für den Schalldruckpegel, 20 µPa, entspricht ungefähr der Hörschwelle bei 1000 Hz.",
+        "phon": "Bei 1 kHz sind Pegel in Phon und in Dezibel per Definition gleich. Bei anderen Frequenzen ergibt sich der Wert in Phon daraus, dass Versuchspersonen die Lautstärke des Schalls an die eines 1-kHz-Tons angleichen."
+      }
+    },
+    "hz4000": {
+      "title": [
+        "{hz}-Hz-Ton: im Bereich, in dem das Gehör am empfindlichsten ist",
+        "{hz}-Hz-Ton: wo das Gehör am empfindlichsten ist"
+      ],
+      "description": [
+        "Ein gleichmäßiger {hz}-Hz-Ton im empfindlichsten Bereich des Gehörs, bei der Frequenz der Senke, die Lärm im Audiogramm hinterlässt. Nächstliegende Note: {note}."
+      ],
+      "heading": "{hz}-Hz-Ton im empfindlichsten Bereich des Gehörs",
+      "intro": "„Ton abspielen“ startet einen gleichmäßigen {hz}-Hz-Ton. Beginnen Sie leise: Er liegt dort, wo das Gehör am empfindlichsten ist.",
+      "facts": {
+        "sensitivity": "Das Gehör ist zwischen etwa 1 und 7 kHz viel empfindlicher als bei sehr tiefen oder sehr hohen Frequenzen, am empfindlichsten um 3000 Hz.",
+        "notch": "Eine Senke bei 4000 Hz im Audiogramm ist das bekannte Zeichen der berufsbedingten Lärmschwerhörigkeit. Das Ohr ist dort am verletzlichsten, wo es am empfindlichsten ist, weil Außen- und Mittelohr die Schallenergie bei diesen Frequenzen am besten ins Innenohr übertragen."
+      }
+    },
+    "hz10000": {
+      "title": [
+        "{hz}-Hz-Ton: oberhalb der üblichen Audiometrie"
+      ],
+      "description": [
+        "Ein gleichmäßiger {hz}-Hz-Ton, wo die Hochfrequenzaudiometrie beginnt und die konventionelle Audiometrie, die bei 8000 Hz endet, nicht mehr hinreicht."
+      ],
+      "heading": "{hz}-Hz-Ton oberhalb des üblichen Audiogramms",
+      "intro": "„Ton abspielen“ startet einen gleichmäßigen 10-kHz-Ton. Diese Seite ist kein Hörtest: Sie spielt den Ton und sagt, was über diesen Bereich bekannt ist.",
+      "facts": {
+        "audiometry": "Die konventionelle Audiometrie prüft Frequenzen von 250 bis 8000 Hz, die Hochfrequenzaudiometrie von 10.000 bis 20.000 Hz.",
+        "study": "In einer Studie mit Erwachsenen von 25 bis 35 und von 45 bis 55 Jahren, alle mit normalem konventionellem Audiogramm, hatte die ältere Gruppe signifikant höhere Hörschwellen, am deutlichsten zwischen 8 und 16 kHz."
+      }
+    },
+    "hz15000": {
+      "title": [
+        "{hz}-Hz-Ton: die obere Grenzfrequenz im UKW-Rundfunk"
+      ],
+      "description": [
+        "Ein gleichmäßiger {hz}-Hz-Ton, die obere Grenze des Audiosignals im UKW-Rundfunk, in einem Bereich, in dem die Hörschwellen mit dem Alter steigen."
+      ],
+      "heading": "{hz}-Hz-Ton, die obere Grenzfrequenz im UKW-Rundfunk",
+      "intro": "„Ton abspielen“ startet einen gleichmäßigen 15-kHz-Ton. Diese Seite ist kein Hörtest: Sie spielt den Ton und sagt, was über diesen Bereich bekannt ist.",
+      "facts": {
+        "radio": "Nach den US-Vorschriften für UKW-Rundfunk überträgt der Hauptkanal das Band von 50 bis 15.000 Hz, und Stereosendungen nutzen einen Pilotton-Hilfsträger bei 19 kHz.",
+        "thresholds": "In einer Studie mit 645 Personen von 5 bis 90 Jahren stiegen die Hörschwellen im Hochtonbereich bis 20 kHz mit der Frequenz und mit dem Alter.",
+        "abrupt": "In einer anderen Studie stiegen die Schwellen zwischen 16 und 20 kHz sprunghaft an, zwischen 20 und 28 kHz langsamer."
+      }
+    }
+  }
+}
