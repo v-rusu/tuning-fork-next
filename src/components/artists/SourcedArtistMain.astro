@@ -8,6 +8,7 @@
  *
  * A site tuning is named in the page's language, shows its notes and links to
  * its tuner page; a described tuning shows its label and notes and no link.
+ * Notes are named in the page's language (`localNote`).
  */
 import { getLocalizedPath, type Locale } from '@/i18n/utils';
 import { groupSongsByTuning, type Artist } from '@/lib/data/artists';
@@ -16,6 +17,7 @@ import {
   dateText,
   formatGauge,
   languageName,
+  localNote,
   localized,
   noteText,
   refName,
@@ -40,7 +42,7 @@ const tunerLink = (ref: Artist['tunings'][number]['ref']) =>
   ref.kind === 'site' ? { href: tunerPath(ref.tuning.slug), text: t('tunerLink', { tuning: tuningName(locale, ref.tuning) }) } : undefined;
 const notesLine = (ref: Artist['tunings'][number]['ref']) => {
   const notes = refNotes(ref);
-  return notes.length > 0 ? t('notesFromLow', { notes: notes.join(' ') }) : undefined;
+  return notes.length > 0 ? t('notesFromLow', { notes: notes.map((note) => localNote(locale, note)).join(' ') }) : undefined;
 };
 
 const summary = { text: localized(text.summary.text, locale, where('text.summary')), sources: text.summary.sources };
@@ -54,6 +56,7 @@ const tunings = artist.tunings.map((tuning, index) => ({
   sources: tuning.sources,
 }));
 
+/** The songs under their tuning: its name, its notes and, for a site tuning, the tuner link. */
 const songGroups = groupSongsByTuning(artist).map((group) => ({
   heading: count('tuningGroup', group.songs.length, { tuning: refName(locale, group.ref) }),
   notes: notesLine(group.ref),

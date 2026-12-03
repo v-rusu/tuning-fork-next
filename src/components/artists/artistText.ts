@@ -18,6 +18,7 @@ import type { Artist, ArtistStrings, ArtistTuning, TuningRef } from '@/lib/data/
 import { formatGauge, gaugeSpan, type LocalizedText } from '@/lib/data/artistModel';
 import type { Tuning } from '@/lib/data/instruments';
 import { tuningName } from '@/lib/i18n/names';
+import { optional } from '@/lib/seo/meta';
 
 /** A text of the model in the page's language. */
 export function localized(text: LocalizedText | undefined, locale: Locale, where: string): string {
@@ -40,6 +41,16 @@ export function refName(locale: Locale, ref: TuningRef): string {
 /** A site tuning's notes from the lowest string up, with octaves ("D2 A2 D3 G3 B3 E4"). */
 export const siteTuningNotes = (tuning: Tuning) =>
   [...tuning.strings].reverse().map((string) => `${string.note}${string.octave}`);
+
+/**
+ * A note of the model ("F#2", "B") in the page's language, as the site names
+ * notes elsewhere (`seo.noteNames`): "Fa#2" in es and fr, "Fis2" in de.
+ */
+export function localNote(locale: Locale, note: string): string {
+  const [, name, octave] = note.match(/^([A-G](?:#|b)?)(\d?)$/) ?? [];
+  if (name === undefined) throw new Error(`artist pages: "${note}" is not a note`);
+  return `${optional(locale, 'seo', `noteNames.${name}`) ?? name}${octave}`;
+}
 
 /** The notes of a tuning from the lowest string up; none for a legacy label that is not one tuning. */
 export function refNotes(ref: TuningRef): string[] {
