@@ -14,13 +14,13 @@ export const getStaticPaths: GetStaticPaths = () => {
 const locale = Astro.params.locale as Locale;
 const t = useTranslations(locale, 'legal');
 
-// The terms text for each locale is src/content/legal/<locale>/terms.md.
-const texts = import.meta.glob<MarkdownInstance<Record<string, unknown>>>('/src/content/legal/*/terms.md', {
+// The terms text for each locale is src/legal/<locale>/terms.md.
+const texts = import.meta.glob<MarkdownInstance<Record<string, unknown>>>('/src/legal/*/terms.md', {
   eager: true,
 });
-const text = texts[`/src/content/legal/${locale}/terms.md`];
+const text = texts[`/src/legal/${locale}/terms.md`];
 if (!text) {
-  throw new Error(`terms: missing src/content/legal/${locale}/terms.md`);
+  throw new Error(`terms: missing src/legal/${locale}/terms.md`);
 }
 const { Content } = text;
 ---
