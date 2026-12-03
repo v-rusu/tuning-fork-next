@@ -20,10 +20,14 @@ interface Props {
 
 const { title, description, locale, canonicalPath, ogTitle, ogDescription } = Astro.props;
 const messages = getMessages(locale);
-const siteUrl = 'https://tuningfork.co';
-const canonicalUrl = canonicalPath
-  ? `${siteUrl}${canonicalPath}`
-  : `${siteUrl}${Astro.url.pathname}`;
+// Absolute URL on `site` (astro.config.mjs), always ending in '/', so it
+// matches the sitemap <loc> for the page (GitHub Pages serves dist/x/index.html at /x/).
+if (!Astro.site) {
+  throw new Error('BaseLayout: `site` must be set in astro.config.mjs to build canonical URLs.');
+}
+const canonical = new URL(canonicalPath || Astro.url.pathname, Astro.site);
+if (!canonical.pathname.endsWith('/')) canonical.pathname += '/';
+const canonicalUrl = canonical.href;
 ---
 
 <!doctype html>
