@@ -272,5 +272,15 @@
     "byTuning": "Künstler nach Stimmung",
     "genreDescription": "Entdecken Sie {genre} Gitarristen und ihre Setups",
     "tuningDescription": "Gitarristen, die {tuning} Stimmung verwenden"
+  },
+  "legal": {
+    "privacy": {
+      "title": "Datenschutzerklärung",
+      "description": "Was TuningFork mit Ihren Daten macht: keine Cookies, der Ton beim Stimmen bleibt auf Ihrem Gerät, Besucherstatistik ohne Cookies, Hosting bei GitHub Pages."
+    },
+    "terms": {
+      "title": "Nutzungsbedingungen",
+      "description": "Nutzungsbedingungen von TuningFork, dem kostenlosen Online-Stimmgerät der VAR TIM SOFTWARE SRL: Genauigkeit, Künstlerangaben, Links und Haftung."
+    }
   }
 }
