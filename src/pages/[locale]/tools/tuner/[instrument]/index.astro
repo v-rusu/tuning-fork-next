@@ -5,6 +5,7 @@ import { type Locale, getClientMessages } from '@/i18n/utils';
 import { instruments, getInstrumentBySlug } from '@/lib/data/instruments';
 import { InstrumentTunerPageIsland } from '@/components/pages/InstrumentTunerPageIsland';
 import { instrumentTunerMeta } from '@/lib/seo/meta';
+import { instrumentTunerJsonLd } from '@/lib/seo/structured-data';
 
 export const getStaticPaths: GetStaticPaths = () => {
   const locales = ['es', 'de', 'fr'] as const;
@@ -19,8 +20,9 @@ const { instrument: instrumentSlug } = Astro.params;
 const instrument = getInstrumentBySlug(instrumentSlug);
 if (!instrument) throw new Error(`No instrument "${instrumentSlug}"`);
 const { title, description } = instrumentTunerMeta(locale, instrument);
+const jsonLd = instrumentTunerJsonLd(Astro.site, locale, instrument);
 ---
-<BaseLayout title={title} description={description} locale={locale}>
+<BaseLayout title={title} description={description} locale={locale} jsonLd={jsonLd}>
   <InstrumentTunerPageIsland
     client:load
     instrumentSlug={instrumentSlug}

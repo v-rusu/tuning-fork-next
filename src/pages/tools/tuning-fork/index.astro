@@ -3,11 +3,13 @@ import BaseLayout from '@/layouts/BaseLayout.astro';
 import { getClientMessages } from '@/i18n/utils';
 import { TuningForkPageIsland } from '@/components/pages/TuningForkPageIsland';
 import { tuningForkHubMeta } from '@/lib/seo/meta';
+import { tuningForkHubJsonLd } from '@/lib/seo/structured-data';
 
 const locale = 'en' as const;
 const messages = getClientMessages(locale);
 const { title, description } = tuningForkHubMeta(locale);
+const jsonLd = tuningForkHubJsonLd(Astro.site, locale);
 ---
-<BaseLayout title={title} description={description} locale={locale}>
+<BaseLayout title={title} description={description} locale={locale} jsonLd={jsonLd}>
   <TuningForkPageIsland client:load locale={locale} messages={messages} />
 </BaseLayout>

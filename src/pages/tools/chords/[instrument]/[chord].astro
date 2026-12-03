@@ -5,6 +5,7 @@ import { getClientMessages, useTranslations } from '@/i18n/utils';
 import { guitarChords, ukuleleChords, getChordBySlug } from '@/lib/data/chords';
 import { ChordDetailPageIsland } from '@/components/pages/ChordDetailPageIsland';
 import { chordMeta } from '@/lib/seo/meta';
+import { chordJsonLd } from '@/lib/seo/structured-data';
 
 export const getStaticPaths: GetStaticPaths = () => {
   const paths = [
@@ -20,8 +21,9 @@ const { instrument: instrumentSlug, chord: chordSlug } = Astro.params;
 const chord = getChordBySlug(instrumentSlug as 'guitar' | 'ukulele', chordSlug);
 if (!chord) throw new Error(`No ${instrumentSlug} chord "${chordSlug}"`);
 const { title, description } = chordMeta(locale, instrumentSlug as 'guitar' | 'ukulele', chord);
+const jsonLd = chordJsonLd(Astro.site, locale, instrumentSlug as 'guitar' | 'ukulele', chord);
 ---
-<BaseLayout title={title} description={description} locale={locale}>
+<BaseLayout title={title} description={description} locale={locale} jsonLd={jsonLd}>
   <ChordDetailPageIsland
     client:load
     instrumentSlug={instrumentSlug}

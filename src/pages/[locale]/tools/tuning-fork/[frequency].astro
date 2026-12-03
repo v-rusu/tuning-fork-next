@@ -5,6 +5,7 @@ import { type Locale, getClientMessages } from '@/i18n/utils';
 import { referenceFrequencies, getFrequencyBySlug } from '@/lib/data/frequencies';
 import { FrequencyPageIsland } from '@/components/pages/FrequencyPageIsland';
 import { tuningForkFrequencyMeta } from '@/lib/seo/meta';
+import { tuningForkFrequencyJsonLd } from '@/lib/seo/structured-data';
 
 export const getStaticPaths: GetStaticPaths = () => {
   const locales = ['es', 'de', 'fr'] as const;
@@ -19,8 +20,9 @@ const { frequency: frequencySlug } = Astro.params;
 const freq = getFrequencyBySlug(frequencySlug);
 if (!freq) throw new Error(`No reference frequency "${frequencySlug}"`);
 const { title, description } = tuningForkFrequencyMeta(locale, freq);
+const jsonLd = tuningForkFrequencyJsonLd(Astro.site, locale, freq);
 ---
-<BaseLayout title={title} description={description} locale={locale}>
+<BaseLayout title={title} description={description} locale={locale} jsonLd={jsonLd}>
   <FrequencyPageIsland
     client:load
     frequencySlug={frequencySlug}

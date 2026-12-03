@@ -5,6 +5,7 @@ import { useTranslations, getLocalizedPath } from '@/i18n/utils';
 import { getArtistsByGenre } from '@/lib/data/artists';
 import { genres, getGenreBySlug } from '@/lib/data/genres';
 import { browseGenreMeta } from '@/lib/seo/meta';
+import { browseGenreJsonLd } from '@/lib/seo/structured-data';
 
 export const getStaticPaths: GetStaticPaths = () => {
   return genres.map((g) => ({ params: { genre: g.slug } }));
@@ -22,8 +23,9 @@ if (!genre) {
 
 const artists = getArtistsByGenre(genre.id);
 const { title, description } = browseGenreMeta(locale, genre, artists);
+const jsonLd = browseGenreJsonLd(Astro.site, locale, genre, artists);
 ---
-<BaseLayout title={title} description={description} locale={locale}>
+<BaseLayout title={title} description={description} locale={locale} jsonLd={jsonLd}>
   <div class="container mx-auto px-4 py-6 sm:py-10">
     <!-- Breadcrumb -->
     <nav class="mb-6 text-sm">

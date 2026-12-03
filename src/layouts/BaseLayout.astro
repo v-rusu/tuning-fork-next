@@ -8,6 +8,7 @@ import { Header } from '@/components/layout/Header';
 import { Footer } from '@/components/layout/Footer';
 import { getMessages, locales, type Locale } from '@/i18n/utils';
 import { getAlternateLinks, ogLocales, type AlternateLink } from '@/lib/seo/alternates';
+import { serializeJsonLd, type JsonLdNode } from '@/lib/seo/structured-data';
 
 interface Props {
   title: string;
@@ -17,8 +18,10 @@ interface Props {
   canonicalPath?: string;
   ogTitle?: string;
   ogDescription?: string;
-  /** Keep the page out of search results: emits robots noindex and omits the canonical, hreflang and og:url. */
+  /** Keep the page out of search results: emits robots noindex and omits the canonical, hreflang, og:url and JSON-LD. */
   noindex?: boolean;
+  /** schema.org objects for the page, from the builders in src/lib/seo/structured-data.ts; emitted as one JSON-LD `@graph`. */
+  jsonLd?: JsonLdNode[];
 }
 
 const {
@@ -29,6 +32,7 @@ const {
   ogTitle,
   ogDescription,
   noindex = false,
+  jsonLd,
 } = Astro.props;
 const messages = getMessages(locale);
 if (!Astro.site) {
@@ -56,6 +60,7 @@ if (!noindex) {
 
 const ogLocaleAlternates = locales.filter((other) => other !== locale).map((other) => ogLocales[other]);
 const ogDescriptionContent = ogDescription || description;
+const jsonLdScript = !noindex && jsonLd && jsonLd.length > 0 ? serializeJsonLd(jsonLd) : undefined;
 ---
 
 <!doctype html>
@@ -81,6 +86,7 @@ const ogDescriptionContent = ogDescription || description;
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
     <link rel="manifest" href="/manifest.json" />
+    {jsonLdScript && <script type="application/ld+json" set:html={jsonLdScript} />}
   </head>
   <body class="font-sans antialiased bg-tuner-background">
     <div class="flex flex-col min-h-screen">

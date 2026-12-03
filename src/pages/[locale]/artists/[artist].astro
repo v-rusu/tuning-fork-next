@@ -4,6 +4,7 @@ import type { GetStaticPaths } from 'astro';
 import { type Locale, useTranslations, getLocalizedPath } from '@/i18n/utils';
 import { getAllArtists, getArtistBySlug, getSimilarArtists, groupSongsByTuning } from '@/lib/data/artists';
 import { artistHeading, artistMeta } from '@/lib/seo/meta';
+import { artistJsonLd } from '@/lib/seo/structured-data';
 
 export const getStaticPaths: GetStaticPaths = () => {
   const artists = getAllArtists();
@@ -26,8 +27,9 @@ const similarArtists = getSimilarArtists(artist, 5);
 const songsByTuning = groupSongsByTuning(artist);
 
 const { title, description } = artistMeta(locale, artist);
+const jsonLd = artistJsonLd(Astro.site, locale, artist);
 ---
-<BaseLayout title={title} description={description} locale={locale}>
+<BaseLayout title={title} description={description} locale={locale} jsonLd={jsonLd}>
   <div class="container mx-auto px-4 py-6 sm:py-10">
     <!-- Header -->
     <header class="mb-8">

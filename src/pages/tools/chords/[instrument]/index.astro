@@ -4,6 +4,7 @@ import type { GetStaticPaths } from 'astro';
 import { getClientMessages } from '@/i18n/utils';
 import { InstrumentChordsPageIsland } from '@/components/pages/InstrumentChordsPageIsland';
 import { instrumentChordsMeta } from '@/lib/seo/meta';
+import { instrumentChordsJsonLd } from '@/lib/seo/structured-data';
 
 export const getStaticPaths: GetStaticPaths = () => {
   return [
@@ -16,8 +17,9 @@ const locale = 'en' as const;
 const messages = getClientMessages(locale);
 const { instrument: instrumentSlug } = Astro.params;
 const { title, description } = instrumentChordsMeta(locale, instrumentSlug as 'guitar' | 'ukulele');
+const jsonLd = instrumentChordsJsonLd(Astro.site, locale, instrumentSlug as 'guitar' | 'ukulele');
 ---
-<BaseLayout title={title} description={description} locale={locale}>
+<BaseLayout title={title} description={description} locale={locale} jsonLd={jsonLd}>
   <InstrumentChordsPageIsland
     client:load
     instrumentSlug={instrumentSlug}

@@ -5,6 +5,7 @@ import { type Locale, useTranslations, getLocalizedPath } from '@/i18n/utils';
 import { getArtistsByTuning, getAllUsedTunings } from '@/lib/data/artists';
 import { getGuitarTuning } from '@/lib/data/tuningMappings';
 import { browseTuningMeta } from '@/lib/seo/meta';
+import { browseTuningJsonLd } from '@/lib/seo/structured-data';
 
 export const getStaticPaths: GetStaticPaths = () => {
   const tunings = getAllUsedTunings();
@@ -26,8 +27,9 @@ if (!tuning) {
 
 const artists = getArtistsByTuning(tuningSlug);
 const { title, description } = browseTuningMeta(locale, tuning, artists);
+const jsonLd = browseTuningJsonLd(Astro.site, locale, tuning, artists);
 ---
-<BaseLayout title={title} description={description} locale={locale}>
+<BaseLayout title={title} description={description} locale={locale} jsonLd={jsonLd}>
   <div class="container mx-auto px-4 py-6 sm:py-10">
     <!-- Breadcrumb -->
     <nav class="mb-6 text-sm">
