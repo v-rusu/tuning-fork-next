@@ -235,7 +235,6 @@ export function Metronome({ text }: { text: MetronomeText }) {
           <button
             type="button"
             onClick={toggle}
-            aria-pressed={running}
             className={`min-h-[52px] flex-1 touch-manipulation rounded-xl text-lg font-semibold transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary-500 focus-visible:ring-offset-2 focus-visible:ring-offset-tuner-background ${
               running ? 'bg-tuner-inTune text-black hover:bg-tuner-inTune/90' : 'border-2 border-accent text-accent hover:bg-accent hover:text-black'
             }`}
