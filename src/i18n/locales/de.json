@@ -20,25 +20,64 @@
     "chords": "Akkorde"
   },
   "home": {
-    "title": "Kostenloses Online-Stimmgerät",
-    "description": "Stimmen Sie Ihre Gitarre, Bass, Ukulele, Violine und mehr mit unserem kostenlosen Online-Stimmgerät. Nutzen Sie Ihr Mikrofon für sofortige Tonerkennung oder spielen Sie Referenztöne ab.",
-    "startTuning": "Stimmen Starten",
-    "playTone": "Referenzton Spielen",
-    "viewChords": "Akkord-Bibliothek",
-    "chooseInstrument": "Wählen Sie Ihr Instrument",
-    "tuningsCount": "{count} Stimmungen",
-    "features": "Funktionen",
-    "microphoneTuningTitle": "Mikrofon-Stimmung",
-    "microphoneTuningDesc": "Nutzen Sie das Mikrofon Ihres Geräts für sofortige, präzise Tonerkennung. Kein App-Download erforderlich.",
-    "referenceTonesTitle": "Referenztöne",
-    "referenceTonesDesc": "Spielen Sie Referenztöne bei 440Hz, 432Hz oder benutzerdefinierten Frequenzen. Stimmen Sie nach Gehör mit Präzision.",
-    "mobileFriendlyTitle": "Mobilfreundlich",
-    "mobileFriendlyDesc": "Optimiert für mobile Geräte. Stimmen Sie überall mit einer responsiven, touchfreundlichen Oberfläche.",
-    "quickLinks": "Schnellzugriff",
-    "dropDTuning": "Drop D Stimmung",
-    "a440TuningFork": "A440 Stimmgabel",
-    "hz432Tuning": "432Hz Stimmung",
-    "guitarChords": "Gitarrenakkorde"
+    "heading": "Stimmgerät und Stimmgabel online",
+    "intro": "Spielen Sie den Kammerton A440 oder vier weitere Referenztöne, oder stimmen Sie Ihr Instrument Saite für Saite über das Mikrofon.",
+    "fork": {
+      "heading": "Stimmgabel",
+      "text": "Ein Sinuston, der klingt, bis Sie ihn stoppen. Stimmen Sie die A-Saite danach und die übrigen Saiten nach dieser. Die leere A-Saite der Gitarre klingt zwei Oktaven tiefer. Spielen Sie deshalb das Flageolett am 5. Bund dieser Saite: Ist sie gestimmt, klingt es genau wie die Stimmgabel.",
+      "pitchLabel": "Kammerton",
+      "pages": "Jeder Ton hat auch eine eigene Seite:"
+    },
+    "tuner": {
+      "heading": "Stimmgerät",
+      "text": "Starten Sie das Stimmgerät mit dem Mikrofonsymbol und spielen Sie eine Saite nach der anderen. Bleibt der Punkt in der Mitte stehen und wird grün, ist die Saite gestimmt."
+    },
+    "instruments": {
+      "heading": "Instrument stimmen",
+      "text": "Jede Stimmgerät-Seite kennt die Saiten und Stimmungen eines Instruments. Fehlt Ihres in der Liste, zeigt das {link} jeden Ton an, den es hört.",
+      "link": "chromatische Stimmgerät",
+      "title": "{instrument} stimmen",
+      "count": {
+        "one": "1 Stimmung",
+        "other": "{count} Stimmungen"
+      },
+      "notes": "{tuning}: {notes}"
+    },
+    "tones": {
+      "heading": "Referenztöne",
+      "name": "A = {frequency} Hz",
+      "items": {
+        "a415": "Barockstimmung, fast genau einen Halbton unter 440. Darauf stimmen Ensembles mit historischen Instrumenten.",
+        "a432": "Oft Verdi-Stimmung genannt. Sie liegt etwa 32 Cent unter 440.",
+        "a440": "Der übliche Kammerton und die Grundeinstellung fast jedes elektronischen Stimmgeräts.",
+        "a442": "Etwa 8 Cent über 440. Viele europäische Orchester stimmen so.",
+        "a444": "Der höchste Ton hier, etwa 16 Cent über 440."
+      },
+      "text": "Die {link} spielt dieselben Töne, mit wählbarer Wellenform und einer Taste für jede Gitarrensaite.",
+      "link": "Online-Stimmgabel"
+    },
+    "artists": {
+      "heading": "So stimmen Gitarristen",
+      "text": "Stimmung und Saitenstärke der einzelnen Gitarristen, dazu ihre Songs nach Stimmung sortiert.",
+      "songs": {
+        "one": "1 Song",
+        "other": "{count} Songs"
+      },
+      "byTuning": "Nach Stimmung",
+      "byGenre": "Nach Genre",
+      "all": "Alle {count} Gitarristen"
+    },
+    "chords": {
+      "heading": "Akkorde",
+      "text": "Griffbilder mit Bund und Finger für jede Saite.",
+      "guitar": "Gitarrenakkorde",
+      "ukulele": "Ukulele-Akkorde",
+      "count": "{count} Griffbilder"
+    },
+    "howItWorks": {
+      "heading": "So funktioniert es",
+      "text": "Starten Sie das Stimmgerät mit dem Mikrofonsymbol und erlauben Sie den Zugriff, wenn der Browser fragt. Das Stimmgerät hört dann den gespielten Ton und zeigt die nächstliegende Note mit der Abweichung in Cent; bis 5 Cent gilt die Saite als gestimmt. Der Klang wird in Ihrem Browser ausgewertet und verlässt Ihr Gerät nicht. Erkannt werden Töne von etwa 50 bis 1200 Hz, gemessen am Kammerton 440 Hz. Mit Stopp schalten Sie das Mikrofon wieder aus. Es gibt nichts zu installieren, und es kostet nichts."
+    }
   },
   "tuner": {
     "title": "Online {instrument} Stimmgerät",
@@ -204,8 +243,8 @@
     }
   },
   "seo": {
-    "homeTitle": "Kostenloses Online-Stimmgerät | Gitarre, Bass, Ukulele & Mehr",
-    "homeDescription": "Kostenloses Online-Stimmgerät für Gitarre, Bass, Ukulele, Violine und mehr. Nutzen Sie Ihr Mikrofon für sofortige Tonerkennung. Mobilfreundlich.",
+    "homeTitle": "Stimmgerät und Stimmgabel online, kostenlos",
+    "homeDescription": "Kammerton A440 spielen oder auf 415, 432, 442 oder 444 Hz wechseln. Das Stimmgerät hört über das Mikrofon und zeigt, ob eine Saite zu hoch oder zu tief ist.",
     "toolsDescription": "Stimmgerät, Stimmgabel und Griffbilder im Browser, kostenlos. Das Stimmgerät hört über das Mikrofon, die Stimmgabel spielt A440 und weitere Referenztöne.",
     "tuningForkHubTitle": "Stimmgabel online – kostenloser Referenzton A 440 Hz",
     "tuningForkHubDescription": "Kostenlose Stimmgabel online. Sie spielt den Kammerton {default}, auf Wunsch auch {others}, und läuft auf Smartphone und Computer.",

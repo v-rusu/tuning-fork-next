@@ -1,0 +1,238 @@
+---
+/**
+ * The body of the home page, shared by `src/pages/index.astro` (en) and
+ * `src/pages/[locale]/index.astro` (es, de, fr): the tuning fork and the tuner
+ * first, then links to the instrument tuners, the reference tones, the artists
+ * and the chord libraries, and how the tuner works.
+ *
+ * The wording is the `home` namespace of the locale files, read here at build
+ * time; a missing key or placeholder value fails the build. `getClientMessages`
+ * leaves `home` out, so the one `home` string an island shows (the fork's pitch
+ * label) is read here and passed on its own. The two islands get only the
+ * namespaces their components read.
+ */
+import { getClientMessages, getLocalizedPath, type Locale } from '@/i18n/utils';
+import { instruments, getDefaultTuning } from '@/lib/data/instruments';
+import { referenceFrequencies } from '@/lib/data/frequencies';
+import { getAllArtists, getAllUsedTunings, getArtistsByGenre, getFeaturedArtists } from '@/lib/data/artists';
+import { genres, type Genre } from '@/lib/data/genres';
+import { getChordsByInstrument } from '@/lib/data/chords';
+import { fill, instrumentParams, optional, required, tuningName } from '@/lib/seo/meta';
+import { HomeTuningFork } from './HomeTuningFork';
+import { HomeTuner } from '@/components/tuner/HomeTuner';
+
+interface Props {
+  locale: Locale;
+}
+
+const { locale } = Astro.props;
+
+type Params = Record<string, string | number>;
+
+const t = (key: string, params: Params = {}) => fill(required(locale, 'home', key), params);
+const countOf = (key: string, count: number) => t(`${key}.${count === 1 ? 'one' : 'other'}`, { count });
+/** A `home` sentence split around its `{link}` placeholder. */
+function aroundLink(key: string) {
+  const [before, after = ''] = required(locale, 'home', key).split('{link}');
+  return { before, after };
+}
+const capitalize = (text: string) => text.charAt(0).toLocaleUpperCase(locale) + text.slice(1);
+const noteName = (note: string) => optional(locale, 'seo', `noteNames.${note}`) ?? note;
+const genreName = (genre: Genre) => capitalize(optional(locale, 'seo', `genreNames.${genre.id}`) ?? genre.name);
+
+const clientMessages = getClientMessages(locale);
+const forkMessages = {
+  tuningFork: clientMessages.tuningFork,
+  home: { fork: { pitchLabel: t('fork.pitchLabel') } },
+};
+const tunerMessages = {
+  tuner: clientMessages.tuner,
+  tunings: clientMessages.tunings,
+  instruments: clientMessages.instruments,
+};
+
+const pitches = [...referenceFrequencies]
+  .sort((a, b) => a.frequency - b.frequency)
+  .map((frequency) => ({
+    href: getLocalizedPath(`/tools/tuning-fork/${frequency.slug}`, locale),
+    hz: `${frequency.frequency} Hz`,
+    name: t('tones.name', { frequency: frequency.frequency }),
+    line: t(`tones.items.${frequency.id}`),
+  }));
+/** "415 Hz, 432 Hz ... and 444 Hz" in the page's language; `element` parts become links. */
+const pitchListParts = new Intl.ListFormat(locale, { style: 'long', type: 'conjunction' })
+  .formatToParts(pitches.map((pitch) => pitch.hz))
+  .map((part) => ({ ...part, pitch: pitches.find((pitch) => pitch.hz === part.value) }));
+
+const instrumentCards = instruments.map((instrument) => {
+  const tuning = getDefaultTuning(instrument);
+  // Strings are listed from string 1; the conventional order starts from the last string.
+  const notes = [...tuning.strings].reverse().map((string) => noteName(string.note)).join(' ');
+  return {
+    href: getLocalizedPath(`/tools/tuner/${instrument.slug}`, locale),
+    title: capitalize(t('instruments.title', instrumentParams(locale, instrument.id, instrument.name))),
+    count: countOf('instruments.count', instrument.tunings.length),
+    notes: t('instruments.notes', { tuning: tuningName(locale, tuning), notes }),
+  };
+});
+
+const featuredArtists = getFeaturedArtists(6).map((artist) => ({
+  href: getLocalizedPath(`/artists/${artist.slug}`, locale),
+  name: artist.name,
+  band: artist.band,
+  tuning: artist.primaryAppTuning ? tuningName(locale, artist.primaryAppTuning) : artist.primaryTunings[0],
+  genre: genreName(artist.genre),
+  gauge: artist.stringGauge,
+  songs: countOf('artists.songs', artist.songs.length),
+}));
+const tuningLinks = getAllUsedTunings().map((tuning) => ({
+  href: getLocalizedPath(`/browse/tuning/${tuning.slug}`, locale),
+  name: tuningName(locale, tuning),
+}));
+const genreLinks = genres.map((genre) => ({
+  href: getLocalizedPath(`/browse/genre/${genre.slug}`, locale),
+  name: genreName(genre),
+  count: getArtistsByGenre(genre.id).length,
+}));
+const artistCount = getAllArtists().length;
+
+const chordLinks = (['guitar', 'ukulele'] as const).map((instrument) => ({
+  href: getLocalizedPath(`/tools/chords/${instrument}`, locale),
+  name: t(`chords.${instrument}`),
+  count: t('chords.count', { count: getChordsByInstrument(instrument).length }),
+}));
+
+const instrumentsText = aroundLink('instruments.text');
+const tonesText = aroundLink('tones.text');
+
+const sectionHeading = 'text-2xl font-semibold text-white mb-3';
+const toolHeading = 'text-xl font-semibold text-white';
+const textLink = 'text-primary-500 hover:text-primary-400 underline underline-offset-2';
+const cardLink = 'group block bg-tuner-card rounded-lg p-4 hover:bg-tuner-faded transition-colors';
+const cardTitle = 'font-semibold text-white group-hover:text-primary-500 transition-colors';
+const chip = 'px-4 py-2 bg-tuner-card rounded-lg hover:bg-tuner-faded transition-colors text-text-secondary hover:text-white';
+---
+<div class="container mx-auto px-4 py-6 sm:py-10">
+  <header class="text-center mb-8">
+    <h1 class="text-3xl sm:text-4xl lg:text-5xl font-bold text-white mb-3">{t('heading')}</h1>
+    <p class="text-text-secondary sm:text-lg max-w-2xl mx-auto">{t('intro')}</p>
+  </header>
+
+  <div class="grid gap-6 lg:grid-cols-2 mb-12">
+    <section class="card sm:p-6">
+      <h2 class={toolHeading}>{t('fork.heading')}</h2>
+      <p class="text-sm text-text-secondary mt-1 mb-6">{t('fork.text')}</p>
+      <HomeTuningFork client:load messages={forkMessages} />
+      <p class="text-sm text-text-secondary mt-6">
+        {t('fork.pages')}{' '}
+        {pitchListParts.map((part) =>
+          part.pitch ? <a href={part.pitch.href} class={`${textLink} whitespace-nowrap`}>{part.value}</a> : part.value
+        )}.
+      </p>
+    </section>
+
+    <section class="card sm:p-6">
+      <h2 class={toolHeading}>{t('tuner.heading')}</h2>
+      <p class="text-sm text-text-secondary mt-1 mb-6">{t('tuner.text')}</p>
+      <HomeTuner client:load messages={tunerMessages} />
+    </section>
+  </div>
+
+  <section class="mb-12">
+    <h2 class={sectionHeading}>{t('instruments.heading')}</h2>
+    <p class="text-text-secondary max-w-3xl mb-6">
+      {instrumentsText.before}<a href={getLocalizedPath('/tools/tuner', locale)} class={textLink}>{t('instruments.link')}</a>{instrumentsText.after}
+    </p>
+    <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-4">
+      {instrumentCards.map((card) => (
+        <a href={card.href} class={cardLink}>
+          <h3 class={cardTitle}>{card.title}</h3>
+          <p class="text-sm text-primary-400 mt-1">{card.count}</p>
+          <p class="text-xs text-text-secondary mt-2">{card.notes}</p>
+        </a>
+      ))}
+    </div>
+  </section>
+
+  <section class="mb-12">
+    <h2 class={sectionHeading}>{t('tones.heading')}</h2>
+    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4 mb-6">
+      {pitches.map((pitch) => (
+        <a href={pitch.href} class={cardLink}>
+          <h3 class={cardTitle}>{pitch.name}</h3>
+          <p class="text-sm text-text-secondary mt-1">{pitch.line}</p>
+        </a>
+      ))}
+    </div>
+    <p class="text-text-secondary max-w-3xl">
+      {tonesText.before}<a href={getLocalizedPath('/tools/tuning-fork', locale)} class={textLink}>{t('tones.link')}</a>{tonesText.after}
+    </p>
+  </section>
+
+  <section class="mb-12">
+    <h2 class={sectionHeading}>{t('artists.heading')}</h2>
+    <p class="text-text-secondary max-w-3xl mb-6">{t('artists.text')}</p>
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 mb-8">
+      {featuredArtists.map((artist) => (
+        <a href={artist.href} class={cardLink}>
+          <div class="flex flex-col h-full">
+            <h3 class={`text-lg ${cardTitle}`}>{artist.name}</h3>
+            {artist.band && <p class="text-sm text-text-secondary mt-0.5">{artist.band}</p>}
+            <div class="mt-3 flex flex-wrap gap-2">
+              <span class="inline-flex items-center px-2 py-0.5 rounded text-xs bg-primary-500/20 text-primary-400">
+                {artist.tuning}
+              </span>
+              <span class="inline-flex items-center px-2 py-0.5 rounded text-xs bg-tuner-faded text-text-secondary">
+                {artist.genre}
+              </span>
+            </div>
+            <p class="mt-3 text-sm text-text-secondary line-clamp-2 flex-grow">{artist.gauge}</p>
+            <p class="mt-3 text-xs text-text-secondary">{artist.songs}</p>
+          </div>
+        </a>
+      ))}
+    </div>
+
+    <h3 class="text-lg font-semibold text-white mb-3">{t('artists.byTuning')}</h3>
+    <div class="flex flex-wrap gap-3 mb-8">
+      {tuningLinks.map((tuning) => <a href={tuning.href} class={chip}>{tuning.name}</a>)}
+    </div>
+
+    <h3 class="text-lg font-semibold text-white mb-3">{t('artists.byGenre')}</h3>
+    <div class="flex flex-wrap gap-3 mb-8">
+      {genreLinks.map((genre) => (
+        <a href={genre.href} class={chip}>
+          {genre.name} <span class="text-sm">({genre.count})</span>
+        </a>
+      ))}
+    </div>
+
+    <a
+      href={getLocalizedPath('/artists', locale)}
+      class="inline-flex items-center gap-2 px-6 py-3 border-2 border-accent text-accent hover:bg-accent hover:text-black rounded-lg font-medium transition-colors"
+    >
+      {t('artists.all', { count: artistCount })}
+      <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" />
+      </svg>
+    </a>
+  </section>
+
+  <section class="mb-12">
+    <h2 class={sectionHeading}>{t('chords.heading')}</h2>
+    <p class="text-text-secondary max-w-3xl mb-6">{t('chords.text')}</p>
+    <div class="grid sm:grid-cols-2 gap-4">
+      {chordLinks.map((chords) => (
+        <a href={chords.href} class={cardLink}>
+          <h3 class={cardTitle}>{chords.name}</h3>
+          <p class="text-sm text-text-secondary mt-1">{chords.count}</p>
+        </a>
+      ))}
+    </div>
+  </section>
+
+  <section class="mb-4 max-w-3xl">
+    <h2 class={sectionHeading}>{t('howItWorks.heading')}</h2>
+    <p class="text-text-secondary leading-relaxed">{t('howItWorks.text')}</p>
+  </section>
+</div>

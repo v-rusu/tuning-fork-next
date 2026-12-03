@@ -20,25 +20,64 @@
     "chords": "Acordes"
   },
   "home": {
-    "title": "Afinador de Instrumentos Gratuito",
-    "description": "Afina tu guitarra, bajo, ukelele, violín y más con nuestro afinador gratuito. Usa tu micrófono para detección de tono instantánea o reproduce tonos de referencia.",
-    "startTuning": "Comenzar Afinación",
-    "playTone": "Reproducir Tono",
-    "viewChords": "Biblioteca de Acordes",
-    "chooseInstrument": "Elige Tu Instrumento",
-    "tuningsCount": "{count} afinaciones",
-    "features": "Características",
-    "microphoneTuningTitle": "Afinación por Micrófono",
-    "microphoneTuningDesc": "Usa el micrófono de tu dispositivo para detección de tono instantánea y precisa. Sin necesidad de descargar aplicaciones.",
-    "referenceTonesTitle": "Tonos de Referencia",
-    "referenceTonesDesc": "Reproduce tonos de referencia a 440Hz, 432Hz o frecuencias personalizadas. Afina de oído con precisión.",
-    "mobileFriendlyTitle": "Optimizado para Móviles",
-    "mobileFriendlyDesc": "Optimizado para dispositivos móviles. Afina en cualquier lugar con una interfaz táctil y responsive.",
-    "quickLinks": "Enlaces Rápidos",
-    "dropDTuning": "Afinación Drop D",
-    "a440TuningFork": "Diapasón A440",
-    "hz432Tuning": "Afinación 432Hz",
-    "guitarChords": "Acordes de Guitarra"
+    "heading": "Afinador y diapasón online",
+    "intro": "Haz sonar el La 440 u otras cuatro frecuencias de referencia, o afina tu instrumento cuerda a cuerda con el micrófono.",
+    "fork": {
+      "heading": "Diapasón",
+      "text": "Un tono senoidal que suena hasta que lo paras. Afina con él la cuerda de La y luego las demás a partir de ella. En la guitarra, el La al aire suena dos octavas más grave, así que toca el armónico del quinto traste de esa cuerda: cuando está afinada, el armónico suena igual que el diapasón.",
+      "pitchLabel": "La de referencia",
+      "pages": "Cada frecuencia tiene también su propia página:"
+    },
+    "tuner": {
+      "heading": "Afinador",
+      "text": "Pulsa el botón del micrófono y toca las cuerdas de una en una. Cuando el punto se queda en el centro y se pone verde, la cuerda está afinada."
+    },
+    "instruments": {
+      "heading": "Afina tu instrumento",
+      "text": "Cada página de afinador tiene las cuerdas y afinaciones de un instrumento. Si el tuyo no está en la lista, el {link} te muestra cualquier nota que oiga.",
+      "link": "afinador cromático",
+      "title": "Afinador de {instrumentLower}",
+      "count": {
+        "one": "1 afinación",
+        "other": "{count} afinaciones"
+      },
+      "notes": "{tuning}: {notes}"
+    },
+    "tones": {
+      "heading": "Tonos de referencia",
+      "name": "La = {frequency} Hz",
+      "items": {
+        "a415": "Diapasón barroco, casi un semitono exacto por debajo de 440. Es el que usan los grupos con instrumentos de época.",
+        "a432": "Se le suele llamar diapasón de Verdi. Queda unos 32 cents por debajo de 440.",
+        "a440": "El diapasón de concierto estándar y el que traen de serie casi todos los afinadores electrónicos.",
+        "a442": "Unos 8 cents por encima de 440. Muchas orquestas europeas afinan así.",
+        "a444": "La frecuencia más alta de la lista, unos 16 cents por encima de 440."
+      },
+      "text": "En la página del {link} están las mismas frecuencias, con varias formas de onda y un botón para cada cuerda de la guitarra.",
+      "link": "diapasón online"
+    },
+    "artists": {
+      "heading": "Cómo afinan los guitarristas",
+      "text": "La afinación y el calibre de cuerdas de cada guitarrista, con sus canciones ordenadas por afinación.",
+      "songs": {
+        "one": "1 canción",
+        "other": "{count} canciones"
+      },
+      "byTuning": "Por afinación",
+      "byGenre": "Por género",
+      "all": "Ver los {count} guitarristas"
+    },
+    "chords": {
+      "heading": "Acordes",
+      "text": "Diagramas con el traste y el dedo de cada cuerda.",
+      "guitar": "Acordes de guitarra",
+      "ukulele": "Acordes de ukelele",
+      "count": "{count} diagramas"
+    },
+    "howItWorks": {
+      "heading": "Cómo funciona",
+      "text": "Pulsa el botón del micrófono y da permiso cuando el navegador te lo pida. A partir de ahí, el afinador escucha la nota que tocas y te muestra la más cercana y cuántos cents estás alto o bajo; a menos de 5 cents se considera afinada. El sonido se analiza en tu navegador y no sale de tu dispositivo. Reconoce notas de unos 50 a 1200 Hz, con el La a 440 Hz como referencia. Al pulsar Detener, el micrófono se apaga. No hay nada que instalar y es gratis."
+    }
   },
   "tuner": {
     "title": "Afinador de {instrument} Online",
@@ -204,8 +243,8 @@
     }
   },
   "seo": {
-    "homeTitle": "Afinador de Instrumentos Gratuito | Guitarra, Bajo, Ukelele y Más",
-    "homeDescription": "Afinador online gratuito para guitarra, bajo, ukelele, violín y más. Usa tu micrófono para detección de tono instantánea. Compatible con móviles.",
+    "homeTitle": "Afinador y diapasón online gratis",
+    "homeDescription": "Haz sonar el La 440 o cambia a 415, 432, 442 o 444 Hz. El afinador te escucha por el micrófono y te dice si cada cuerda está alta o baja.",
     "toolsDescription": "Afinador, diapasón y acordes en el navegador, gratis. El afinador te escucha por el micro y el diapasón da el La 440 y otras referencias.",
     "tuningForkHubTitle": "Diapasón online gratis – tono de referencia La 440 Hz",
     "tuningForkHubDescription": "Un diapasón online y gratis. Suena en {default} por defecto y también tiene {others}. Funciona igual en el móvil que en el ordenador.",
