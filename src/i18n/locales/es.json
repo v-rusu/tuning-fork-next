@@ -76,7 +76,7 @@
     },
     "howItWorks": {
       "heading": "Cómo funciona",
-      "text": "Pulsa el botón del micrófono y da permiso cuando el navegador te lo pida. A partir de ahí, el afinador escucha la nota que tocas y te muestra la más cercana y cuántos cents estás alto o bajo; a menos de 5 cents se considera afinada. El sonido se analiza en tu navegador y no sale de tu dispositivo. Reconoce notas de unos 50 a 1200 Hz, con el La a 440 Hz como referencia. Al pulsar Detener, el micrófono se apaga. No hay nada que instalar y es gratis."
+      "text": "Pulsa el botón del micrófono y da permiso cuando el navegador te lo pida. A partir de ahí, el afinador escucha la nota que tocas y te muestra la más cercana y cuántos cents estás alto o bajo; a menos de 5 cents se considera afinada. El sonido se analiza en tu navegador y no sale de tu dispositivo. Reconoce notas de unos 30 a 1300 Hz, con el La a 440 Hz como referencia. Al pulsar Detener, el micrófono se apaga. No hay nada que instalar y es gratis."
     }
   },
   "tuner": {

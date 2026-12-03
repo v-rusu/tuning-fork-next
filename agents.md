@@ -6,7 +6,7 @@ Notes for coding agents and developers. Everything here was checked against the 
 
 - Static site in four languages: online tuner, tuning fork, chord charts and artist tuning pages. Astro 5, React 18 components hydrated as islands (`client:load`), Tailwind 3. Import alias `@/*` = `src/*` (`tsconfig.json`).
 - `astro.config.mjs` sets `site: 'https://tuningfork.co'`, `output: 'static'` and `build.format: 'directory'`. Each page builds to `dist/<path>/index.html` and is served at `/<path>/`.
-- Deploy: `.github/workflows/deploy.yml` runs on every push to `main` (and by hand). The `build` job runs `npm ci` and `npm run build` on Node 20, `deploy` publishes `dist/` to GitHub Pages, then `indexnow` announces new pages (see IndexNow below). There is no server.
+- Deploy: `.github/workflows/deploy.yml` runs on every push to `main` (and by hand). The `build` job runs `npm ci`, `npm test` and `npm run build` on Node 20 (a failing test stops the deployment), `deploy` publishes `dist/` to GitHub Pages, then `indexnow` announces new pages (see IndexNow below). There is no server.
 - Tailwind's `content` is `./src/**/*.{astro,html,js,jsx,ts,tsx}`: a word in those files that is a Tailwind class, even in a comment (`visible`, `hidden`), adds its rule to the CSS.
 
 ## i18n
@@ -167,20 +167,32 @@ Then build, read the built pages' `<title>`, description and JSON-LD in at least
 
 ## Data: `src/lib/data/`
 
-- `instruments.ts`: instruments and their tunings. Each tuning lists its strings from string 1 (guitar: high `E4`) to the last string (guitar: low `E2`); `TuningTunerPageIsland` numbers them `index + 1`. Keep that order. `createString(note, octave)` looks the frequency up in `NOTE_FREQUENCIES` (C2 to A5) and throws on a note that is not in the table, which fails the build.
+- `instruments.ts`: instruments and their tunings. Each tuning lists its strings from string 1 (guitar: high `E4`) to the last string (guitar: low `E2`); `TuningTunerPageIsland` numbers them `index + 1`. Keep that order. `createString(note, octave)` looks the frequency up in `NOTE_FREQUENCIES` (every semitone from B0 to A5, equal temperament, A4 = 440 Hz, to 0.01 Hz) and throws on a note that is not in the table, which fails the build. Notes are spelled with sharps (flat tunings too). Bass strings sit at their real pitch: 4-string standard is G2 D2 A1 E1, the 5-string's low B is B0 (30.87 Hz). `tests/data/instruments.test.ts` checks the table, the string order (re-entrant strings, such as the ukulele's high G and the banjo's 5th string, are listed there by name) and the bass tunings.
 - `chords.ts` (guitar and ukulele chords), `frequencies.ts` (tuning-fork reference frequencies), `genres.ts`.
 - `artists.ts` reads `artists_guitar_data.json` at the repo root; `artistSlugs.ts` makes artist slugs; `tuningMappings.ts` maps artists' tuning names to app tuning slugs.
 
-## Verify a change
+## Tuner: `src/lib/tuner/`
 
-There is no test suite. Run:
+- `src/hooks/useTuner.ts` owns the microphone (`getUserMedia` with echo cancellation, noise suppression and auto gain off), the `AnalyserNode` and the React state. Its return value and `TunerResult` are what the islands in `src/components/pages/` and `src/components/tuner/` use; keep them stable. Every 50 ms (`ANALYSIS_INTERVAL_MS`, on the animation frame, so 20 times a second on a 60 Hz screen) it reads the analyser's most recent `fftSize` samples and calls the pure code below.
+- `pitch-detector.ts`: `detectPitch(samples, sampleRate)` returns `{ frequency, clarity }` or null (silence, noise, a window that a note only partly fills, or a pitch outside 28 to 1300 Hz). No browser API. McLeod's normalised square difference function: a coarse search over every lag on the window low-passed and decimated to 11-16 kHz, the period chosen on full-rate peak heights (the first key maximum within 0.9 of the highest: not the octave below, and not the octave above when the fundamental is weak, as through a phone microphone), then a precision step on a multiple of the period with the signal low-passed at six times the fundamental. The window is the last 165 ms; `analysisSize(sampleRate)` gives the analyser's `fftSize` (8192 at 44.1 and 48 kHz). The header comment of the file explains the choices.
+- `pitch-tracker.ts`: what is shown between analyses. An octave jump is shown only when the next analysis confirms it; without a detection the last pitch stays 300 ms (`HOLD_MS`), then clears.
+- `notes.ts`: `frequencyToNote` (sharps, scientific octave numbers, whole cents against A4 = 440 Hz; the display counts within 5 cents as in tune), `noteFrequency`, `centsBetween`.
+- `tone-generator.ts` is not part of the tuner: it plays the reference tones (`src/hooks/useToneGenerator.ts`).
+- The home page's `home.howItWorks` text states the range ("about 30 to 1300 Hz"). If `MIN_FREQUENCY` or `MAX_FREQUENCY` changes, change that sentence in the four locale files.
+
+## Verify a change
 
 ```bash
 npm ci
+npm test         # vitest run: tests/, about 15 s, Node 20 or later, no browser
 npm run build    # astro build, writes dist/
 ```
 
-Then inspect `dist/`, for example:
+- Tests live in `tests/` (outside `src/`, so Tailwind and Astro never read them). `npx vitest run tests/tuner/notes.test.ts` runs one file; `npx vitest` watches.
+- `tests/tuner/pitch-detector.test.ts` synthesises a tone for every string of every tuning in `instruments.ts` (pure sine, harmonic-rich, harmonic-rich with the fundamental 30 dB down, and with white noise at 20 dB SNR; in tune and detuned by -30, -10, +10 and +30 cents) at 44.1 and 48 kHz and expects the note, the octave and the offset within 1.5 cents; also 16 kHz, the range limits, silence and noise. `plucked-string.test.ts` analyses decaying plucks with stretched overtones every 50 ms and expects the right note and octave every time. `note-on-off.test.ts` replays silence, a tone and silence through the detector and the tracker as the hook does and checks every reading shown. `regression.test.ts` runs the old detector, kept unchanged in `tests/tuner/reference/old-detector.ts`, next to the new one and fails if the old one is right where the new one is not. The signals come from `tests/tuner/signals.ts` (seeded, so a failure reproduces).
+- A new tuning in `instruments.ts` is tested automatically; a re-entrant string must be added to `RE_ENTRANT` in `tests/data/instruments.test.ts`.
+
+After the build, inspect `dist/`, for example:
 - page and head: `grep -o '<link rel="canonical"[^>]*>' dist/es/tools/tuner/index.html`
 - sitemap size: `grep -o '<loc>' dist/sitemap-0.xml | wc -l` (476 at the time of writing: 119 paths in 4 locales)
 - no stub in the sitemap: `grep -oE 'tuningfork.co/((es|de|fr)/)?(tuner|chords|tuning-fork)/' dist/sitemap-0.xml` prints nothing
@@ -198,5 +210,4 @@ Then inspect `dist/`, for example:
 
 ## Known issues
 
-- Bass tunings in `instruments.ts` have the low strings an octave too high (standard bass lists `A2` and `E2`; the real strings are A1 and E1), and `src/hooks/useTuner.ts` ignores pitches below 50 Hz. Fix both together; `NOTE_FREQUENCIES` will also need the lower notes.
 - The build writes a stray NUL byte, just before a non-ASCII letter, into `de/tools/tuning-fork/`, `de/tools/chords/guitar/d-7/` and `fr/tools/chords/guitar/c-maj7/`; the source files contain none and the cause is unknown. `grep` treats those pages as binary and skips them unless given `-a`.

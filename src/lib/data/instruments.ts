@@ -22,8 +22,21 @@ export interface Instrument {
   librarySupported: boolean;
 }
 
-// Standard A440 frequencies for common notes
-const NOTE_FREQUENCIES: Record<string, number> = {
+// Equal-tempered frequencies (A4 = 440 Hz) from B0 to A5, rounded to 0.01 Hz
+export const NOTE_FREQUENCIES: Record<string, number> = {
+  B0: 30.87,
+  C1: 32.7,
+  'C#1': 34.65,
+  D1: 36.71,
+  'D#1': 38.89,
+  E1: 41.2,
+  F1: 43.65,
+  'F#1': 46.25,
+  G1: 49.0,
+  'G#1': 51.91,
+  A1: 55.0,
+  'A#1': 58.27,
+  B1: 61.74,
   C2: 65.41,
   'C#2': 69.3,
   D2: 73.42,
@@ -72,7 +85,7 @@ const NOTE_FREQUENCIES: Record<string, number> = {
   A5: 880.0,
 };
 
-function createString(note: string, octave: number): StringDefinition {
+export function createString(note: string, octave: number): StringDefinition {
   const key = `${note}${octave}`;
   const frequency = NOTE_FREQUENCIES[key];
   if (frequency === undefined) {
@@ -250,8 +263,8 @@ const bassTunings: Tuning[] = [
     strings: [
       createString('G', 2),
       createString('D', 2),
-      createString('A', 2),
-      createString('E', 2),
+      createString('A', 1),
+      createString('E', 1),
     ],
     description: 'Standard 4-string bass tuning',
     keywords: ['standard bass', 'EADG', 'bass tuning'],
@@ -263,8 +276,8 @@ const bassTunings: Tuning[] = [
     strings: [
       createString('G', 2),
       createString('D', 2),
-      createString('A', 2),
-      createString('D', 2),
+      createString('A', 1),
+      createString('D', 1),
     ],
     description: 'Drop D bass tuning',
     keywords: ['drop d bass', 'DADG'],
@@ -276,8 +289,8 @@ const bassTunings: Tuning[] = [
     strings: [
       createString('F#', 2),
       createString('C#', 2),
-      createString('G#', 2),
-      createString('D#', 2),
+      createString('G#', 1),
+      createString('D#', 1),
     ],
     description: 'Half step down bass tuning',
     keywords: ['bass eb tuning', 'flat bass'],
@@ -289,8 +302,8 @@ const bassTunings: Tuning[] = [
     strings: [
       createString('F', 2),
       createString('C', 2),
-      createString('G', 2),
-      createString('D', 2),
+      createString('G', 1),
+      createString('D', 1),
     ],
     description: 'Full step down bass tuning (D standard)',
     keywords: ['bass d standard', 'DGCF'],
@@ -306,9 +319,9 @@ const bass5Tunings: Tuning[] = [
     strings: [
       createString('G', 2),
       createString('D', 2),
-      createString('A', 2),
-      createString('E', 2),
-      createString('B', 2),
+      createString('A', 1),
+      createString('E', 1),
+      createString('B', 0),
     ],
     description: 'Standard 5-string bass tuning',
     keywords: ['5 string bass', 'BEADG'],
@@ -321,8 +334,8 @@ const bass5Tunings: Tuning[] = [
       createString('C', 3),
       createString('G', 2),
       createString('D', 2),
-      createString('A', 2),
-      createString('E', 2),
+      createString('A', 1),
+      createString('E', 1),
     ],
     description: '5-string bass tenor tuning',
     keywords: ['tenor bass', 'EADGC'],
