@@ -74,10 +74,16 @@ const NOTE_FREQUENCIES: Record<string, number> = {
 
 function createString(note: string, octave: number): StringDefinition {
   const key = `${note}${octave}`;
+  const frequency = NOTE_FREQUENCIES[key];
+  if (frequency === undefined) {
+    throw new Error(
+      `createString: note "${key}" is not in NOTE_FREQUENCIES; add its frequency to the table`
+    );
+  }
   return {
     note,
     octave,
-    frequency: NOTE_FREQUENCIES[key] || 440,
+    frequency,
   };
 }
 

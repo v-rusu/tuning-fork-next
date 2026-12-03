@@ -7,5 +7,5 @@ export function getStaticPaths() {
 }
 
 const { instrument } = Astro.params;
-return Astro.redirect(`/tools/chords/${instrument}`, 301);
+return Astro.redirect(`/tools/chords/${instrument}/`, 301);
 ---

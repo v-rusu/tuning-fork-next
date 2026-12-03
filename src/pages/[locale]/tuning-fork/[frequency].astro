@@ -10,5 +10,5 @@ export const getStaticPaths: GetStaticPaths = () => {
 };
 
 const { locale, frequency } = Astro.params;
-return Astro.redirect(`/${locale}/tools/tuning-fork/${frequency}`, 301);
+return Astro.redirect(`/${locale}/tools/tuning-fork/${frequency}/`, 301);
 ---

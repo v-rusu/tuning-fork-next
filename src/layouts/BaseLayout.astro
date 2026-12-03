@@ -6,28 +6,56 @@ import '@fontsource/inter/700.css';
 import '../styles/globals.css';
 import { Header } from '@/components/layout/Header';
 import { Footer } from '@/components/layout/Footer';
-import type { Locale } from '@/i18n/utils';
-import { getMessages } from '@/i18n/utils';
+import { getMessages, locales, type Locale } from '@/i18n/utils';
+import { getAlternateLinks, ogLocales, type AlternateLink } from '@/lib/seo/alternates';
 
 interface Props {
   title: string;
   description?: string;
   locale: Locale;
+  /** Path to use for the canonical URL instead of the page's own, locale prefix included (e.g. '/es/tools/tuner'). */
   canonicalPath?: string;
   ogTitle?: string;
   ogDescription?: string;
+  /** Keep the page out of search results: emits robots noindex and omits the canonical, hreflang and og:url. */
+  noindex?: boolean;
 }
 
-const { title, description, locale, canonicalPath, ogTitle, ogDescription } = Astro.props;
+const {
+  title,
+  description,
+  locale,
+  canonicalPath,
+  ogTitle,
+  ogDescription,
+  noindex = false,
+} = Astro.props;
 const messages = getMessages(locale);
-// Absolute URL on `site` (astro.config.mjs), always ending in '/', so it
-// matches the sitemap <loc> for the page (GitHub Pages serves dist/x/index.html at /x/).
 if (!Astro.site) {
   throw new Error('BaseLayout: `site` must be set in astro.config.mjs to build canonical URLs.');
 }
-const canonical = new URL(canonicalPath || Astro.url.pathname, Astro.site);
-if (!canonical.pathname.endsWith('/')) canonical.pathname += '/';
-const canonicalUrl = canonical.href;
+
+let canonicalUrl: string | undefined;
+let alternates: AlternateLink[] = [];
+if (!noindex) {
+  // Absolute URL on `site` (astro.config.mjs), always ending in '/', so it
+  // matches the sitemap <loc> for the page (GitHub Pages serves dist/x/index.html at /x/).
+  const canonical = new URL(canonicalPath || Astro.url.pathname, Astro.site);
+  if (!canonical.pathname.endsWith('/')) canonical.pathname += '/';
+  canonicalUrl = canonical.href;
+  // Every language version of the page, derived from the canonical path.
+  alternates = getAlternateLinks(canonical.pathname, Astro.site);
+  const ownAlternate = alternates.find((link) => link.hreflang === locale)?.href;
+  if (ownAlternate !== canonicalUrl) {
+    throw new Error(
+      `BaseLayout: the hreflang="${locale}" alternate ${ownAlternate} must equal the canonical URL ${canonicalUrl}; ` +
+        "the canonical path's locale prefix must match the `locale` prop.",
+    );
+  }
+}
+
+const ogLocaleAlternates = locales.filter((other) => other !== locale).map((other) => ogLocales[other]);
+const ogDescriptionContent = ogDescription || description;
 ---
 
 <!doctype html>
@@ -38,10 +66,17 @@ const canonicalUrl = canonical.href;
     <meta name="theme-color" content="#111111" />
     <title>{title}</title>
     {description && <meta name="description" content={description} />}
-    {ogTitle && <meta property="og:title" content={ogTitle} />}
-    {ogDescription && <meta property="og:description" content={ogDescription} />}
+    {noindex && <meta name="robots" content="noindex" />}
+    {canonicalUrl && <link rel="canonical" href={canonicalUrl} />}
+    {alternates.map(({ hreflang, href }) => <link rel="alternate" hreflang={hreflang} href={href} />)}
+    <meta property="og:title" content={ogTitle || title} />
+    {ogDescriptionContent && <meta property="og:description" content={ogDescriptionContent} />}
+    {canonicalUrl && <meta property="og:url" content={canonicalUrl} />}
+    <meta property="og:site_name" content="TuningFork" />
     <meta property="og:type" content="website" />
-    <link rel="canonical" href={canonicalUrl} />
+    <meta property="og:locale" content={ogLocales[locale]} />
+    {ogLocaleAlternates.map((ogLocale) => <meta property="og:locale:alternate" content={ogLocale} />)}
+    <meta name="twitter:card" content="summary" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="manifest" href="/manifest.json" />
   </head>

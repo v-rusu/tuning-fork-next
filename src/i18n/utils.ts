@@ -57,7 +57,10 @@ export function getLocaleFromUrl(url: URL | string): Locale {
   return defaultLocale;
 }
 
-/** Get pathname without locale prefix: /es/artists → /artists, /artists → /artists */
+/**
+ * Get pathname without locale prefix, keeping any trailing slash:
+ * /es/artists/ → /artists/, /es/ → /, /artists/ → /artists/
+ */
 export function getPathnameWithoutLocale(pathname: string): string {
   for (const loc of locales) {
     if (loc === defaultLocale) continue;
@@ -72,8 +75,28 @@ export function getPathnameWithoutLocale(pathname: string): string {
   return pathname;
 }
 
-/** Build a localized path: getLocalizedPath('/artists', 'es') → '/es/artists' */
+/**
+ * Append '/' to a page path. The site is built with build.format 'directory'
+ * (dist/<path>/index.html) and GitHub Pages answers /<path> with a 301 to
+ * /<path>/, so internal links must already end in '/'. A path that already
+ * ends in '/', or carries a query string, a hash or a file extension, is
+ * returned unchanged.
+ */
+function withTrailingSlash(path: string): string {
+  if (path.endsWith('/') || /[?#]/.test(path)) return path;
+  const lastSegment = path.slice(path.lastIndexOf('/') + 1);
+  if (/\.[A-Za-z0-9]+$/.test(lastSegment)) return path;
+  return `${path}/`;
+}
+
+/**
+ * Build a localized page path that ends in '/':
+ * getLocalizedPath('/artists', 'es') → '/es/artists/',
+ * getLocalizedPath('/', 'en') → '/', getLocalizedPath('/', 'es') → '/es/'.
+ * Runs both at build time and in the browser (React islands), so it must stay
+ * a pure function of its arguments.
+ */
 export function getLocalizedPath(path: string, locale: Locale): string {
-  if (locale === defaultLocale) return path;
-  return `/${locale}${path}`;
+  const localized = locale === defaultLocale ? path : `/${locale}${path}`;
+  return withTrailingSlash(localized);
 }
