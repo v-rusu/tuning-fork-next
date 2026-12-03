@@ -406,7 +406,7 @@
       "one": "{tuning}: 1 Song",
       "other": "{tuning}: {count} Songs"
     },
-    "tuneTo": "Auf {tuning} stimmen",
+    "tunerLink": "Stimmgerät für {tuning}",
     "stringSetup": "Saiten und Setup",
     "brandAndGauge": "Marke und Saitenstärke",
     "gearNotes": "Anmerkungen zum Setup",

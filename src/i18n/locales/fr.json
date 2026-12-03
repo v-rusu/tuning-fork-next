@@ -406,7 +406,7 @@
       "one": "{tuning} : 1 morceau",
       "other": "{tuning} : {count} morceaux"
     },
-    "tuneTo": "Accorder en {tuning}",
+    "tunerLink": "Accordeur en {tuning}",
     "stringSetup": "Cordes et matériel",
     "brandAndGauge": "Marque et tirant",
     "gearNotes": "Notes sur le matériel",

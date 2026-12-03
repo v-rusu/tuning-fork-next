@@ -46,7 +46,7 @@ const tuningGroups = Array.from(groupSongsByTuning(artist).entries()).map(([labe
   return {
     heading: count('tuningGroup', songs.length, { tuning: data.tuningLabel(label) }),
     songs,
-    tuner: appTuning && { href: tunerPath(appTuning.slug), text: t('tuneTo', { tuning: tuningName(locale, appTuning) }) },
+    tuner: appTuning && { href: tunerPath(appTuning.slug), text: t('tunerLink', { tuning: tuningName(locale, appTuning) }) },
   };
 });
 

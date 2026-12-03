@@ -367,7 +367,7 @@
       "one": "{tuning}: 1 song",
       "other": "{tuning}: {count} songs"
     },
-    "tuneTo": "Tune to {tuning}",
+    "tunerLink": "{tuning} tuner",
     "stringSetup": "Strings and setup",
     "brandAndGauge": "Brand and gauge",
     "gearNotes": "Setup notes",
@@ -390,7 +390,7 @@
     "chordsDesc": "Learn guitar and ukulele chords with diagrams"
   },
   "browse": {
-    "openTuner": "Open the tuner in {tuning}",
+    "openTuner": "Open the {tuning} tuner",
     "tuningArtists": "Guitarists with songs in {tuning} tuning",
     "empty": "No guitarists listed.",
     "genreDescriptions": {

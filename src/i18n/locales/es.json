@@ -406,7 +406,7 @@
       "one": "{tuning}: 1 canción",
       "other": "{tuning}: {count} canciones"
     },
-    "tuneTo": "Afinar en {tuning}",
+    "tunerLink": "Afinador en {tuning}",
     "stringSetup": "Cuerdas y equipo",
     "brandAndGauge": "Marca y calibre",
     "gearNotes": "Notas sobre el equipo",
