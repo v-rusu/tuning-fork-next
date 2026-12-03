@@ -6,8 +6,10 @@ interface FooterProps {
 }
 
 export function Footer({ locale, messages }: FooterProps) {
+  /** A `footer` string; a key missing from the locale file fails the build, which renders this component. */
   const t = (key: string, params?: Record<string, string | number>) => {
-    const value = messages.footer[key] ?? key;
+    const value = messages.footer[key];
+    if (value === undefined) throw new Error(`Footer: missing "footer.${key}" in the ${locale} locale file`);
     if (params) {
       return value.replace(/\{(\w+)\}/g, (_, k) =>
         params[k] !== undefined ? String(params[k]) : `{${k}}`
@@ -77,6 +79,14 @@ export function Footer({ locale, messages }: FooterProps) {
                   {t('a440TuningFork')}
                 </a>
               </li>
+              <li>
+                <a
+                  href={getLocalizedPath('/tools/tone-generator', locale)}
+                  className="text-text-secondary hover:text-white text-sm"
+                >
+                  {t('toneGenerator')}
+                </a>
+              </li>
             </ul>
           </div>
 
@@ -97,6 +107,14 @@ export function Footer({ locale, messages }: FooterProps) {
                   className="text-text-secondary hover:text-white text-sm"
                 >
                   {t('ukuleleChords')}
+                </a>
+              </li>
+              <li>
+                <a
+                  href={getLocalizedPath('/notes', locale)}
+                  className="text-text-secondary hover:text-white text-sm"
+                >
+                  {t('notes')}
                 </a>
               </li>
             </ul>

@@ -19,6 +19,7 @@ import {
   NOTES,
   spellingLabel,
 } from '@/lib/seo/notes';
+import { TONE_GENERATOR_PATH } from '@/lib/seo/toneGenerator';
 import { referenceFrequencies } from '@/lib/data/frequencies';
 import { isReferenceNote, shownEnharmonics, tuningForkOrder } from '@/lib/notes/display';
 import { factsFor, sourcesFor, type Source } from '@/lib/notes/facts';
@@ -65,6 +66,30 @@ function noteParams(locale: Locale, note: Note) {
   };
 }
 
+/** A sentence with one link: the text around it, the address and the link text. */
+export interface LinkedSentence {
+  before: string;
+  after: string;
+  href: string;
+  text: string;
+}
+
+/**
+ * The sentence under the player and under the index list: the tone generator
+ * plays any other frequency. `generator.text` is cut at its `{link}`; the build
+ * fails unless it is there exactly once.
+ */
+function generatorSentence(locale: Locale): LinkedSentence {
+  const parts = required(locale, NOTES, 'generator.text').split('{link}');
+  if (parts.length !== 2) throw new Error(`notes: generator.text in the ${locale} notes.json must contain {link} once`);
+  return {
+    before: parts[0],
+    after: parts[1],
+    href: getLocalizedPath(TONE_GENERATOR_PATH, locale),
+    text: required(locale, NOTES, 'generator.link'),
+  };
+}
+
 export interface NoteLink {
   label: string;
   frequency: string;
@@ -86,6 +111,8 @@ export interface NotePageModel {
   names: { label: string; value: string }[];
   facts: string[];
   player: { frequency: number; text: NotePlayerText };
+  /** Under the player: the tone generator, for any other frequency. */
+  generator: LinkedSentence;
   numbers: { label: string; value: string; note?: string }[];
   /** Every note but A4: the note's frequency at each reference pitch. A4: links to the tuning-fork pages. */
   reference:
@@ -158,6 +185,7 @@ export function notePageModel(locale: Locale, note: Note): NotePageModel {
     names: naming.rows,
     facts: factsFor(note.name, locale).map((fact) => t(`facts.${fact.id}`, factParams(fact.id))),
     player: { frequency, text: { play: t('player.play'), stop: t('player.stop') } },
+    generator: generatorSentence(locale),
     numbers: [
       { label: t('numbers.midi'), value: String(note.midi) },
       { label: t('numbers.pianoKey'), value: key === null ? t('numbers.offPiano') : t('numbers.pianoKeyValue', { key }) },
@@ -233,6 +261,8 @@ export interface NotesIndexModel {
   heading: string;
   intro: string;
   notes: (NoteLink & { href: string; guitarString?: string })[];
+  /** Under the list: the tone generator, for any other frequency. */
+  generator: LinkedSentence;
 }
 
 /** The content of `/notes/` in `locale`: every published note, low to high. */
@@ -249,5 +279,6 @@ export function notesIndexModel(locale: Locale): NotesIndexModel {
         guitarString: open ? notesText(locale, 'index.guitarString', { string: open.string }) : undefined,
       };
     }),
+    generator: generatorSentence(locale),
   };
 }

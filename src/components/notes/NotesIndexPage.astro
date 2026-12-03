@@ -35,6 +35,10 @@ const jsonLd = notesIndexJsonLd(Astro.site, locale);
           </li>
         ))}
       </ul>
+
+      <p class="mt-8 text-sm text-text-secondary">
+        {page.generator.before}<a href={page.generator.href} class="text-primary-500 hover:text-primary-400 underline underline-offset-2">{page.generator.text}</a>{page.generator.after}
+      </p>
     </div>
   </div>
 </BaseLayout>

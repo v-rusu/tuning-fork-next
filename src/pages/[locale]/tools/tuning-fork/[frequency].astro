@@ -6,6 +6,10 @@ import { referenceFrequencies, getFrequencyBySlug, frequencyNeighbours, pitchPar
 import { FrequencyPageIsland, type FrequencyText } from '@/components/pages/FrequencyPageIsland';
 import { fill, required, tuningForkFrequencyMeta } from '@/lib/seo/meta';
 import { tuningForkFrequencyJsonLd } from '@/lib/seo/structured-data';
+import { TONE_GENERATOR_PATH } from '@/lib/seo/toneGenerator';
+import { noteNaming, notePath } from '@/lib/seo/notes';
+import { A4_MIDI, noteFromMidi, STANDARD_A4 } from '@/lib/notes/pitch';
+import { isPublished } from '@/lib/notes/published';
 
 export const getStaticPaths: GetStaticPaths = () => {
   const locales = ['es', 'de', 'fr'] as const;
@@ -44,6 +48,24 @@ const neighbours = frequencyNeighbours(freq).map((other) => ({
 }));
 const howToSteps = ['step1', 'step2', 'step3', 'step4'].map((step) => t(`howToSteps.${step}`));
 const textLink = 'text-primary-500 hover:text-primary-400 underline underline-offset-2';
+
+/** A `forkPages` sentence cut at its one `{link}`; the build fails unless it is there exactly once. */
+function aroundLink(key: string) {
+  const parts = required(locale, 'tools', `forkPages.${key}`).split('{link}');
+  if (parts.length !== 2) throw new Error(`tools.forkPages.${key} in the ${locale} locale file must contain {link} once`);
+  return { before: parts[0], after: parts[1] };
+}
+/** Every pitch page: the tone generator, for a frequency that is not a reference pitch. */
+const notListed = { ...aroundLink('notListed'), href: getLocalizedPath(TONE_GENERATOR_PATH, locale), text: t('generatorLink') };
+/** The standard pitch only: the page of the note A4, which links back to every pitch page. */
+const a4 = noteFromMidi(A4_MIDI)!;
+if (freq.frequency === STANDARD_A4 && !isPublished(a4)) {
+  throw new Error(`The ${STANDARD_A4} Hz page links to the A4 note page, which is not published (src/lib/notes/published.ts)`);
+}
+const a4Note =
+  freq.frequency === STANDARD_A4
+    ? { ...aroundLink('a4Note'), href: getLocalizedPath(notePath(a4), locale), text: noteNaming(locale, a4).label }
+    : undefined;
 ---
 <BaseLayout title={title} description={description} locale={locale} jsonLd={jsonLd}>
   <FrequencyPageIsland
@@ -60,6 +82,11 @@ const textLink = 'text-primary-500 hover:text-primary-400 underline underline-of
         <h2 class="text-lg font-semibold text-white mb-4">{t('aboutPitch')}</h2>
         <p class="text-text-secondary text-sm">{t(`pitchInfo.${freq.id}`)}</p>
         <p class="text-text-secondary text-sm mt-3">{t(`pitchHistory.${freq.id}`)}</p>
+        {a4Note && (
+          <p class="text-text-secondary text-sm mt-3">
+            {a4Note.before}<a href={a4Note.href} class={textLink}>{a4Note.text}</a>{a4Note.after}
+          </p>
+        )}
         <h3 class="text-sm font-semibold text-white mt-4 mb-2">{t('sourcesHeading')}</h3>
         <ul class="text-sm text-text-secondary space-y-2">
           {sources.map((source) => (
@@ -86,6 +113,9 @@ const textLink = 'text-primary-500 hover:text-primary-400 underline underline-of
         <a href={getLocalizedPath('/tools/tuning-fork', locale)} class={`text-sm ${textLink}`}>
           {t('allPitches', { count: referenceFrequencies.length })}
         </a>
+        <p class="text-text-secondary text-sm mt-3">
+          {notListed.before}<a href={notListed.href} class={textLink}>{notListed.text}</a>{notListed.after}
+        </p>
       </section>
 
       <section class="mt-8 text-text-secondary text-sm">

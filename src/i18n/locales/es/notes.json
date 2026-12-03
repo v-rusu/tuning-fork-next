@@ -107,5 +107,9 @@
   },
   "sources": {
     "heading": "Fuentes"
+  },
+  "generator": {
+    "text": "Para escuchar cualquier otra frecuencia, usa el {link}.",
+    "link": "generador de tonos"
   }
 }
