@@ -23,6 +23,7 @@ Notes for coding agents and developers. Everything here was checked against the 
 - Page templates exist twice: `src/pages/<path>.astro` (English, `const locale = 'en' as const`) and `src/pages/[locale]/<path>.astro` (es/de/fr; `getStaticPaths` lists the three locales and `locale` comes from `Astro.params.locale`). A change to a page almost always needs both files.
 - Apart from `getStaticPaths` and `locale`, the copies differ today only in unused imports and one HTML comment. Keep it that way: diff the pair after editing.
 - Only `src/pages/404.astro` (English, `noindex`) and `src/pages/robots.txt.ts` have a single copy.
+- The home pages (`src/pages/index.astro`, `src/pages/[locale]/index.astro`) only set the title, description and JSON-LD; both render `src/components/home/HomePage.astro`: the tuning fork (`src/components/home/HomeTuningFork.tsx`) and the microphone tuner (`src/components/tuner/HomeTuner.tsx`) as islands, then links to the instrument tuners, tone pages, artists and chord libraries. Its wording is the `home` namespace; a missing key fails the build. The two islands get only the namespaces their components read, so `common` (with its "Loading...") stays out of the page. `getClientMessages` includes `home`, so the tool pages, whose islands get all client messages, carry it too: a wording change in `home` changes their HTML as well.
 
 ## Legal pages
 
@@ -51,7 +52,7 @@ Every page renders inside `BaseLayout`. Props: `title` and `locale` (required), 
 
 ## Titles and descriptions: `src/lib/seo/meta.ts`
 
-- Every page except the home pages and `404.astro` gets its `title` and `description` from one function of `meta.ts` per page type (`toolsHubMeta`, `tuningTunerMeta`, `artistMeta`, ...), called by both trees. The home pages use `artists.title` + ` | TuningFork` and `artists.description`; `404.astro` hard-codes its title.
+- Every page except `404.astro` gets its `title` and `description` from one function of `meta.ts` per page type (`homeMeta`, `toolsHubMeta`, `tuningTunerMeta`, `artistMeta`, ...), called by both trees. `404.astro` hard-codes its title.
 - The wording is in the `seo` namespace of the locale files. A missing template or label, a `{placeholder}` without a value, or no template within the length rules (title at most 70 characters, ` | TuningFork` added only if the result stays within 60; description 70 to 160) throws, so the build fails instead of publishing a raw key. Translated names (instruments, tunings, notes, genres, pitch labels) fall back to the English data.
 
 ## Structured data: `src/lib/seo/structured-data.ts`
