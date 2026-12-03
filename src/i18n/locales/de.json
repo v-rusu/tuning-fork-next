@@ -441,7 +441,7 @@
     "tuningFork": "Stimmgabel",
     "tuningForkDesc": "Spielt A mit 440 Hz oder einen anderen Stimmton, bis Sie ihn stoppen.",
     "metronome": "Metronom",
-    "metronomeDesc": "Gibt das Tempo von 30 bis 250 Schlägen pro Minute vor, mit einem Pendel, das zeigt, wann der nächste Klick kommt.",
+    "metronomeDesc": "Gibt das Tempo von {min} bis {max} Schlägen pro Minute vor, mit einem Pendel, das zeigt, wann der nächste Klick kommt.",
     "chords": "Griffbilder",
     "chordsDesc": "Gitarren- und Ukulele-Akkorde mit Fingersatz.",
     "toneGenerator": "Tongenerator",

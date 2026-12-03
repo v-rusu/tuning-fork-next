@@ -409,7 +409,7 @@
     "tuningFork": "Tuning fork",
     "tuningForkDesc": "Plays A at 440 Hz or another reference pitch until you stop it.",
     "metronome": "Metronome",
-    "metronomeDesc": "Keeps time from 30 to 250 beats per minute, with a pendulum that shows when the next click lands.",
+    "metronomeDesc": "Keeps time from {min} to {max} beats per minute, with a pendulum that shows when the next click lands.",
     "chords": "Chord charts",
     "chordsDesc": "Fingering charts for guitar and ukulele chords.",
     "toneGenerator": "Tone generator",

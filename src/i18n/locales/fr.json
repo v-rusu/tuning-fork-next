@@ -441,7 +441,7 @@
     "tuningFork": "Diapason",
     "tuningForkDesc": "Donne le La à 440 Hz ou un autre diapason, jusqu'à ce que vous l'arrêtiez.",
     "metronome": "Métronome",
-    "metronomeDesc": "Donne le tempo de 30 à 250 battements par minute, avec un balancier qui montre quand tombe le prochain clic.",
+    "metronomeDesc": "Donne le tempo de {min} à {max} battements par minute, avec un balancier qui montre quand tombe le prochain clic.",
     "chords": "Diagrammes d'accords",
     "chordsDesc": "Doigtés d'accords pour guitare et ukulélé.",
     "toneGenerator": "Générateur de fréquence",

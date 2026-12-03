@@ -4,6 +4,7 @@ import { getLocalizedPath } from '@/i18n/utils';
 import { fill, required, toolsHubMeta } from '@/lib/seo/meta';
 import { toolsHubJsonLd } from '@/lib/seo/structured-data';
 import { generatorParams, TONE_GENERATOR_PATH } from '@/lib/seo/toneGenerator';
+import { MAX_BPM, MIN_BPM } from '@/lib/metronome/scale';
 
 const locale = 'en' as const;
 const t = (key: string, params: Record<string, string | number> = {}) => fill(required(locale, 'tools', key), params);
@@ -75,7 +76,7 @@ const jsonLd = toolsHubJsonLd(Astro.site, locale);
           </div>
           <div>
             <h2 class="text-lg font-semibold text-white">{t('metronome')}</h2>
-            <p class="text-sm text-text-secondary mt-1">{t('metronomeDesc')}</p>
+            <p class="text-sm text-text-secondary mt-1">{t('metronomeDesc', { min: MIN_BPM, max: MAX_BPM })}</p>
           </div>
         </div>
       </a>
