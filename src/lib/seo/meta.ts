@@ -47,12 +47,12 @@ function lookup(locale: Locale, namespace: string, key: string): unknown {
 }
 
 /** A string that may be absent: translated data (genre names, pitch notes) falls back to the English data. */
-function optional(locale: Locale, namespace: string, key: string): string | undefined {
+export function optional(locale: Locale, namespace: string, key: string): string | undefined {
   const value = lookup(locale, namespace, key);
   return typeof value === 'string' ? value : undefined;
 }
 
-function required(locale: Locale, namespace: string, key: string): string {
+export function required(locale: Locale, namespace: string, key: string): string {
   const value = optional(locale, namespace, key);
   if (value === undefined) throw new Error(`seo meta: missing "${namespace}.${key}" in the ${locale} locale file`);
   return value;
@@ -66,7 +66,7 @@ function templates(locale: Locale, key: string): string[] {
   throw new Error(`seo meta: missing "seo.${key}" in the ${locale} locale file`);
 }
 
-function fill(template: string, params: Params): string {
+export function fill(template: string, params: Params): string {
   return template.replace(/\{(\w+)\}/g, (_, name: string) => {
     if (params[name] === undefined) throw new Error(`seo meta: no value for {${name}} in "${template}"`);
     return String(params[name]);
@@ -106,12 +106,12 @@ const descriptionFrom = (locale: Locale, key: string, params: Params = {}) =>
 
 const lower = (text: string, locale: Locale) => text.toLocaleLowerCase(locale);
 
-function instrumentParams(locale: Locale, id: string, fallback: string): Params {
+export function instrumentParams(locale: Locale, id: string, fallback: string): Params {
   const instrument = optional(locale, 'instruments', id) ?? fallback;
   return { instrument, instrumentLower: lower(instrument, locale) };
 }
 
-const tuningName = (locale: Locale, tuning: Tuning) => optional(locale, 'tunings', tuning.id) ?? tuning.name;
+export const tuningName = (locale: Locale, tuning: Tuning) => optional(locale, 'tunings', tuning.id) ?? tuning.name;
 
 const noteName = (locale: Locale, note: string) => optional(locale, 'seo', `noteNames.${note}`) ?? note;
 
@@ -278,7 +278,7 @@ const CHORD_SYMBOL_SUFFIX: Record<ChordQuality, string> = {
 };
 
 /** "C Major" (en), "Do mayor (C)" (es), "C-Dur" (de), "Si7 (B7)" (fr); the data name if the quality has no template. */
-function chordName(locale: Locale, chord: Chord): string {
+export function chordName(locale: Locale, chord: Chord): string {
   const template = optional(locale, 'seo', `chordNames.${chord.quality}`);
   if (template === undefined) return chord.name;
   const root = noteName(locale, chord.root);

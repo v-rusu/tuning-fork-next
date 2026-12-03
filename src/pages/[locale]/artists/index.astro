@@ -5,6 +5,7 @@ import { type Locale, getMessages, useTranslations, getLocalizedPath } from '@/i
 import { getAllArtists, getArtistsByGenre } from '@/lib/data/artists';
 import { genres } from '@/lib/data/genres';
 import { artistsIndexMeta } from '@/lib/seo/meta';
+import { artistsIndexJsonLd } from '@/lib/seo/structured-data';
 
 export const getStaticPaths: GetStaticPaths = () => {
   return [
@@ -18,8 +19,13 @@ const locale = Astro.params.locale as Locale;
 const t = useTranslations(locale, 'artists');
 const artists = getAllArtists();
 const { title, description } = artistsIndexMeta(locale, artists);
+const jsonLd = artistsIndexJsonLd(
+  Astro.site,
+  locale,
+  genres.flatMap((genre) => getArtistsByGenre(genre.id)),
+);
 ---
-<BaseLayout title={title} description={description} locale={locale}>
+<BaseLayout title={title} description={description} locale={locale} jsonLd={jsonLd}>
   <div class="container mx-auto px-4 py-6 sm:py-10">
     <!-- Header -->
     <header class="text-center mb-10">
