@@ -1,5 +1,4 @@
 {
-  "noteNames": ["C", "C#", "D", "D#", "E", "F", "F#", "G", "G#", "A", "A#", "B"],
   "breadcrumb": "Tone generator",
   "generator": {
     "title": [
@@ -12,12 +11,15 @@
     "heading": "Online tone generator",
     "intro": "Type a frequency or set it with the slider, then press play. The tone keeps sounding until you stop it, and if you change the frequency while it plays, the pitch slides to the new value without a click.",
     "slider": "The slider is logarithmic, so every octave takes up the same distance on it. The buttons move the frequency by {small} or {large} Hz.",
-    "cents": "The nearest note is worked out in equal temperament with A4 = {a4}, which divides the octave into 12 equal semitones, and the offset is given in cents, 100 to the semitone.",
+    "cents": "The nearest note is worked out in equal temperament with {a4Name} = {a4}, which divides the octave into 12 equal semitones, and the offset is given in cents, 100 to the semitone.",
     "cautionHeading": "Very low and very high tones",
     "cautionLow": "Small speakers often do not reproduce low notes, so a very low tone can be silent on a phone or a laptop. Do not turn the volume up to make up for it.",
     "cautionHigh": "Hearing loses sensitivity to high frequencies with age, and measured thresholds climb abruptly between 16,000 and 20,000 Hz, so a very high tone may be inaudible. Do not turn the volume up to make up for it.",
     "testTonesHeading": "Test tones",
     "testTonesIntro": "Pages for single frequencies, each with what is known about it and where that comes from.",
+    "related": "Some notes have {notes}, and the reference pitches for tuning are on the {fork} page.",
+    "relatedNotes": "a page of their own",
+    "relatedFork": "tuning fork",
     "sourcesHeading": "Sources"
   },
   "controls": {
@@ -26,14 +28,14 @@
     "slider": "Frequency slider",
     "lower": "{step} lower",
     "higher": "{step} higher",
-    "nearestNote": "Nearest note (A4 = {a4})",
+    "nearestNote": "Nearest note ({a4Name} = {a4})",
     "cents": { "one": "{n} cent", "other": "{n} cents" },
     "invalid": "Type a frequency from {min} to {max} Hz.",
     "noAudio": "This browser cannot play sound with the Web Audio API."
   },
   "page": {
     "pitchHeading": "Pitch and wavelength",
-    "nearestNote": "Nearest note (A4 = {a4})",
+    "nearestNote": "Nearest note ({a4Name} = {a4})",
     "offset": "Offset from that note",
     "wavelength": "Wavelength in air at 20 °C",
     "period": "Length of one cycle",

@@ -8,7 +8,8 @@ import {
   roundSignificant,
   roundTo,
 } from '../../src/lib/tones/format';
-import { SPEED_OF_SOUND_20C, wavelengthInAir } from '../../src/lib/tones/wavelength';
+import { SPEED_OF_SOUND_20C } from '../../src/lib/notes/pitch';
+import { wavelengthInAir } from '../../src/lib/tones/wavelength';
 
 const NBSP = ' ';
 const NNBSP = ' ';

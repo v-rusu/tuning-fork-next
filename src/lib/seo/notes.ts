@@ -6,7 +6,8 @@
  * locale files (read only), as on the chord pages; the few spellings that
  * list lacks (Fb, Cb, E#, B#) from `notes.extraNoteNames`.
  *
- * How each language writes a note (see `src/lib/notes/naming.ts`):
+ * How each language writes a note is `localNoteName` and `nameInText` in
+ * `src/lib/notes/naming.ts`, the rule the tone pages use too:
  * en `A4` (scientific); es `La4`, scientific index, with the Franco-Belgian
  * `La3` beside it; fr `La3`, Franco-Belgian; de `a′`, Helmholtz, spoken
  * `eingestrichenes a`. es, fr and de show the scientific `A4` too.
@@ -14,8 +15,8 @@
 import type { Locale } from '@/i18n/utils';
 import { fill, optional, pickDescription, pickTitle, required, templates, type PageMeta, type Params } from '@/lib/seo/meta-core';
 import { breadcrumbList, homeTrail, itemList, type JsonLdNode, type PageRef } from '@/lib/seo/structured-data-core';
-import { francoBelgianOctave, germanSpokenName, helmholtzName } from '@/lib/notes/naming';
-import { noteFrequency, spellingKey, spellingName, type Note, type Spelling } from '@/lib/notes/pitch';
+import { francoBelgianOctave, germanSpokenName, localNoteName, nameInText } from '@/lib/notes/naming';
+import { noteFrequency, spellingKey, type Note, type Spelling } from '@/lib/notes/pitch';
 import { publishedNotes } from '@/lib/notes/published';
 import { noteSlug } from '@/lib/notes/slugs';
 
@@ -27,8 +28,12 @@ const capitalise = (text: string) => text.charAt(0).toUpperCase() + text.slice(1
 /** A string of the notes namespace (`key` may be a dot path) with its placeholders filled; throws if missing. */
 export const notesText = (locale: Locale, key: string, params: Params = {}) => fill(required(locale, NOTES, key), params);
 
-/** A pitch class (`C#`, `Bb`, `Fb`) in the language: `seo.noteNames`, then `notes.extraNoteNames`, then the letters. */
-function pitchClassName(locale: Locale, key: string): string {
+/**
+ * A pitch class (`C#`, `Bb`, `Fb`) in the language: `seo.noteNames`, then
+ * `notes.extraNoteNames`, then the letters (English). The tone pages take
+ * their pitch-class names from here too.
+ */
+export function pitchClassName(locale: Locale, key: string): string {
   return optional(locale, 'seo', `noteNames.${key}`) ?? optional(locale, NOTES, `extraNoteNames.${key}`) ?? key;
 }
 
@@ -58,24 +63,8 @@ export function formatWavelength(locale: Locale, metres: number): { value: strin
  * Helmholtz (`fes′`).
  */
 export function spellingLabel(locale: Locale, spelling: Spelling): string {
-  const pitchClass = pitchClassName(locale, spellingKey(spelling));
-  switch (locale) {
-    case 'en':
-      return spellingName(spelling);
-    case 'es':
-      return `${pitchClass}${spelling.octave}`;
-    case 'fr': {
-      const octave = francoBelgianOctave(spelling.octave);
-      return octave === null ? pitchClass : `${pitchClass}${octave}`;
-    }
-    case 'de':
-      return helmholtzName(pitchClass, spelling.octave);
-  }
+  return localNoteName(locale, pitchClassName(locale, spellingKey(spelling)), spelling.octave);
 }
-
-/** Running-text form of a name: es and fr write note names in lower case in a sentence (el la4, le la3). */
-const lowerInText = (locale: Locale, name: string) =>
-  locale === 'es' || locale === 'fr' ? name.toLocaleLowerCase(locale) : name;
 
 export interface NoteNaming {
   /** The name in the language, as a label writes it: `A4`, `La4`, `La3`, `a′`. */
@@ -109,7 +98,7 @@ export function noteNaming(locale: Locale, note: Note): NoteNaming {
   const nickname = optional(locale, NOTES, `nicknames.${note.name}`);
   const params: Params = {
     name,
-    nameLower: lowerInText(locale, name),
+    nameLower: nameInText(locale, name),
     scientific,
     spoken,
     Spoken: capitalise(spoken),
@@ -128,7 +117,7 @@ export function noteNaming(locale: Locale, note: Note): NoteNaming {
   if (locale !== 'en') rows.push({ label: notesText(locale, 'names.scientific'), value: scientific });
   return {
     name,
-    nameLower: lowerInText(locale, name),
+    nameLower: nameInText(locale, name),
     scientific,
     spoken,
     francoBelgian,

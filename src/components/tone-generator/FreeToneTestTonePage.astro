@@ -1,7 +1,8 @@
 ---
 /**
  * `/tools/tone-generator/{n}-hz/` in one language: the player set to the
- * tone, its nearest note, cents, wavelength and period (computed), what the
+ * tone, its nearest note (linked to its note page if it has one), cents,
+ * wavelength and period (computed), what the
  * frequency is known for (sourced), a caution where it applies, links to the
  * neighbouring tones and the generator, and the sources. Both page trees
  * render this component.
@@ -58,7 +59,7 @@ const { tuningFork } = getClientMessages(locale);
             <div>
               <dt class="text-xs text-text-secondary">{row.label}</dt>
               <dd class="text-lg font-semibold text-white">
-                {row.value}<FreeToneRefs refs={row.refs} />
+                {row.href ? <a href={row.href} class="text-primary-500 hover:text-primary-400 underline underline-offset-2">{row.value}</a> : row.value}{row.after}<FreeToneRefs refs={row.refs} />
               </dd>
             </div>
           ))}

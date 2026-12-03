@@ -8,6 +8,11 @@
  * (piano key, wavelength, octave neighbours, spellings) is derived from that,
  * never typed in. The note table in `src/lib/data/instruments.ts` only covers
  * B0 to A5; nothing here depends on it.
+ *
+ * The tone generator and the test-tone pages (`src/lib/tones/`) take the
+ * pitch classes, A4, the frequency of a MIDI number, its octave and the speed
+ * of sound from here too, for frequencies beyond C0 to C8, so every page
+ * computes a note and a wavelength the same way.
  */
 
 /** The seven letter names, in scale order from C. */
@@ -41,7 +46,15 @@ export const A4_MIDI = 69;
 /** The standard reference pitch, A4 = 440 Hz. */
 export const STANDARD_A4 = 440;
 
-/** Speed of sound in air at 20 °C, in metres per second: the one value the wavelengths come from. */
+/**
+ * Speed of sound in dry air at 20 °C, in metres per second: the one value
+ * every wavelength on the site comes from, on the note pages and the
+ * test-tone pages. HyperPhysics (Georgia State University), "Sound Speed in
+ * Gases": "For the specific example of dry air at 20°C, the speed of sound in
+ * air is 343 m/s". Both kinds of page list that page among their sources
+ * (`SPEED_OF_SOUND_SOURCES` in `facts.ts`, `wavelengthSource` in
+ * `src/lib/data/testTones.ts`).
+ */
 export const SPEED_OF_SOUND_20C = 343;
 
 /** First and last key of a standard 88-key piano, as MIDI numbers (A0 and C8). */
@@ -59,6 +72,14 @@ export interface Note {
   name: string;
   spelling: Spelling;
 }
+
+/** Equal-tempered frequency in hertz of MIDI note `midi` (any whole number), with A4 at `a4` (440 Hz by default). */
+export function midiFrequency(midi: number, a4: number = STANDARD_A4): number {
+  return a4 * 2 ** ((midi - A4_MIDI) / 12);
+}
+
+/** Octave of MIDI note `midi` in scientific pitch notation: 60 (C4) and 71 (B4) are in octave 4. */
+export const midiOctave = (midi: number) => Math.floor(midi / 12) - 1;
 
 /** The MIDI number of a spelling: B#3 and C4 are both 60. */
 export function spellingMidi(spelling: Spelling): number {
@@ -79,7 +100,7 @@ export function spellingName(spelling: Spelling): string {
 export function noteFromMidi(midi: number): Note | undefined {
   if (!Number.isInteger(midi) || midi < MIN_MIDI || midi > MAX_MIDI) return undefined;
   const pitchClass = PITCH_CLASSES[midi % 12];
-  const octave = Math.floor(midi / 12) - 1;
+  const octave = midiOctave(midi);
   const spelling: Spelling = {
     letter: pitchClass[0] as Letter,
     accidental: pitchClass.length > 1 ? 1 : 0,
@@ -120,7 +141,7 @@ export function noteFromString(string: { note: string; octave: number }): Note {
 
 /** Equal-tempered frequency in hertz, with A4 at `a4` (440 Hz by default). */
 export function noteFrequency(note: Note, a4: number = STANDARD_A4): number {
-  return a4 * 2 ** ((note.midi - A4_MIDI) / 12);
+  return midiFrequency(note.midi, a4);
 }
 
 /** Key number on a standard 88-key piano (A0 = 1, A4 = 49, C8 = 88), or null for a note the piano does not have. */

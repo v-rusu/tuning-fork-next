@@ -1,12 +1,10 @@
 // Wavelength of a tone in air. Pure functions: no browser API.
-
-/**
- * Speed of sound in air at 20 °C, in metres per second. HyperPhysics (Georgia
- * State University), "Sound Speed in Gases": "For the specific example of dry
- * air at 20°C, the speed of sound in air is 343 m/s". The test-tone pages list
- * that page among their sources.
- */
-export const SPEED_OF_SOUND_20C = 343;
+//
+// The speed of sound is `SPEED_OF_SOUND_20C` of `src/lib/notes/pitch.ts`
+// (343 m/s in dry air at 20 °C, from HyperPhysics), the value the note pages'
+// wavelengths come from too. The test-tone pages cite that page as
+// `wavelengthSource` (`src/lib/data/testTones.ts`).
+import { SPEED_OF_SOUND_20C } from '../notes/pitch';
 
 /** Wavelength in metres of a tone of `frequency` Hz in air at 20 °C. */
 export function wavelengthInAir(frequency: number): number {

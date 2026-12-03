@@ -4,7 +4,9 @@ import type { WaveformType } from '@/lib/tuner/tone-generator';
 import { WaveformSelector } from '@/components/tone-generator/WaveformSelector';
 import { VolumeSlider } from '@/components/tone-generator/VolumeSlider';
 import { FreeToneEngine, webAudioSupported } from '@/components/tone-generator/FreeToneEngine';
+import { writtenNote } from '@/lib/notes/naming';
 import { formatFrequency, formatSignedCents, MINUS } from '@/lib/tones/format';
+import { nearestNotePage } from '@/lib/tones/notePages';
 import { nearestNote, wholeCents } from '@/lib/tones/pitch';
 import {
   FREQUENCY_STEPS,
@@ -30,15 +32,19 @@ export interface FreeToneControlsText {
   /** Accessible names of the step buttons, with `{step}` ("1 Hz"). */
   lower: string;
   higher: string;
-  /** Label of the nearest-note readout. */
+  /** Label of the nearest-note readout, with the reference A named as the language names it: "Nearest note (La3 = 440 Hz)". */
   nearestNote: string;
   /** Cents with `{n}`, singular and plural, picked with `Intl.PluralRules`. */
   centsOne: string;
   centsOther: string;
   /** Shown when the typed text is not a frequency in range. */
   invalid: string;
-  /** The twelve note names of the language from C. */
-  noteNames: string[];
+  /**
+   * The twelve pitch-class names of the language from C, with sharps
+   * (`seo.noteNames`): `writtenNote` writes the readout's note with them, as
+   * the note pages and the test-tone pages write it.
+   */
+  pitchClassNames: string[];
 }
 
 /** Exactly the strings the island shows: the page builds it from `toneGenerator.json`. */
@@ -56,6 +62,12 @@ interface FreeToneGeneratorProps {
   text: FreeToneText;
   /** The labels the reused waveform and volume components and the play button read: `tuningFork`. */
   messages: { tuningFork: Record<string, any> };
+  /**
+   * The note pages that exist, by scientific name, with their path in the
+   * page's language (`{ A4: '/es/notes/a4/' }`): the readout links a note
+   * that has one. Only with `text.controls`.
+   */
+  notePages?: Record<string, string>;
 }
 
 const fillStep = (template: string, step: string) => template.replace('{step}', step);
@@ -66,7 +78,7 @@ const fillStep = (template: string, step: string) => template.replace('{step}', 
  * render and the first client render are the same; nothing touches the audio
  * hardware before the play button is pressed.
  */
-export function FreeToneGenerator({ locale, initialFrequency, text, messages }: FreeToneGeneratorProps) {
+export function FreeToneGenerator({ locale, initialFrequency, text, messages, notePages = {} }: FreeToneGeneratorProps) {
   const controls = text.controls;
   const [frequency, setFrequency] = useState(initialFrequency);
   const [position, setPosition] = useState(() => sliderPosition(initialFrequency));
@@ -162,6 +174,7 @@ export function FreeToneGenerator({ locale, initialFrequency, text, messages }: 
           <FrequencyControls
             locale={locale}
             controls={controls}
+            notePages={notePages}
             frequency={frequency}
             position={position}
             fieldText={fieldText}
@@ -188,6 +201,7 @@ export function FreeToneGenerator({ locale, initialFrequency, text, messages }: 
 interface FrequencyControlsProps {
   locale: Locale;
   controls: FreeToneControlsText;
+  notePages: Record<string, string>;
   frequency: number;
   position: number;
   fieldText: string;
@@ -202,6 +216,7 @@ interface FrequencyControlsProps {
 function FrequencyControls({
   locale,
   controls,
+  notePages,
   frequency,
   position,
   fieldText,
@@ -212,6 +227,8 @@ function FrequencyControls({
   onStep,
 }: FrequencyControlsProps) {
   const note = nearestNote(frequency);
+  const written = writtenNote(locale, controls.pitchClassNames, note.midi);
+  const notePage = nearestNotePage(frequency, notePages);
   const cents = wholeCents(note.cents);
   const plural = new Intl.PluralRules(locale).select(Math.abs(cents)) === 'one' ? controls.centsOne : controls.centsOther;
   const centsLabel = plural.replace('{n}', formatSignedCents(cents));
@@ -292,7 +309,13 @@ function FrequencyControls({
       <div className="text-center">
         <p className="text-sm text-text-secondary">{controls.nearestNote}</p>
         <p className="text-white">
-          <span className="text-2xl font-bold">{`${controls.noteNames[note.index]}${note.octave}`}</span>{' '}
+          {notePage ? (
+            <a href={notePage} className="text-2xl font-bold text-primary-500 hover:text-primary-400 underline underline-offset-2">
+              {written.label}
+            </a>
+          ) : (
+            <span className="text-2xl font-bold">{written.label}</span>
+          )}{' '}
           <span className="text-text-secondary">{centsLabel}</span>
         </p>
       </div>

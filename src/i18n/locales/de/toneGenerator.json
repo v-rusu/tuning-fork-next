@@ -1,5 +1,4 @@
 {
-  "noteNames": ["C", "Cis", "D", "Dis", "E", "F", "Fis", "G", "Gis", "A", "Ais", "H"],
   "breadcrumb": "Tongenerator",
   "generator": {
     "title": [
@@ -12,12 +11,15 @@
     "heading": "Tongenerator online",
     "intro": "Geben Sie eine Frequenz ein oder stellen Sie sie am Schieberegler ein und klicken Sie auf „Ton abspielen“. Der Ton klingt, bis Sie ihn stoppen. Ändern Sie die Frequenz, während er klingt, gleitet die Tonhöhe ohne Knacken zum neuen Wert.",
     "slider": "Der Schieberegler ist logarithmisch: Jede Oktave nimmt darauf dieselbe Strecke ein. Die Tasten verschieben die Frequenz um {small} oder {large} Hz.",
-    "cents": "Die nächstliegende Note wird in gleichstufiger Stimmung mit A4 = {a4} berechnet, die die Oktave in 12 gleiche Halbtöne teilt; die Abweichung steht in Cent, 100 je Halbton.",
+    "cents": "Die nächstliegende Note wird in gleichstufiger Stimmung mit {a4Name} = {a4} berechnet, die die Oktave in 12 gleiche Halbtöne teilt; die Abweichung steht in Cent, 100 je Halbton.",
     "cautionHeading": "Sehr tiefe und sehr hohe Töne",
     "cautionLow": "Kleine Lautsprecher geben tiefe Töne oft nicht wieder, auf dem Handy oder Laptop kann ein sehr tiefer Ton also stumm bleiben. Drehen Sie die Lautstärke nicht hoch, um das auszugleichen.",
     "cautionHigh": "Mit dem Alter lässt die Empfindlichkeit für hohe Frequenzen nach, und gemessene Hörschwellen steigen zwischen 16.000 und 20.000 Hz sprunghaft an. Ein sehr hoher Ton kann daher unhörbar sein. Drehen Sie die Lautstärke nicht hoch, um das auszugleichen.",
     "testTonesHeading": "Testtöne",
     "testTonesIntro": "Seiten zu einzelnen Frequenzen, jeweils mit dem, was über sie bekannt ist, und den Quellen dazu.",
+    "related": "Einige Töne haben {notes}, und die Stimmtöne stehen auf der Seite der {fork}.",
+    "relatedNotes": "eine eigene Seite",
+    "relatedFork": "Stimmgabel",
     "sourcesHeading": "Quellen (auf Englisch)"
   },
   "controls": {
@@ -26,14 +28,14 @@
     "slider": "Frequenzregler",
     "lower": "{step} tiefer",
     "higher": "{step} höher",
-    "nearestNote": "Nächstliegende Note (A4 = {a4})",
+    "nearestNote": "Nächstliegende Note ({a4Name} = {a4})",
     "cents": { "one": "{n} Cent", "other": "{n} Cent" },
     "invalid": "Geben Sie eine Frequenz von {min} bis {max} Hz ein.",
     "noAudio": "Dieser Browser kann über die Web Audio API keinen Ton abspielen."
   },
   "page": {
     "pitchHeading": "Tonhöhe und Wellenlänge",
-    "nearestNote": "Nächstliegende Note (A4 = {a4})",
+    "nearestNote": "Nächstliegende Note ({a4Name} = {a4})",
     "offset": "Abweichung von dieser Note",
     "wavelength": "Wellenlänge in Luft bei 20 °C",
     "period": "Dauer einer Schwingung",
@@ -78,7 +80,8 @@
         "{hz}-Hz-Brummen: die Netzfrequenz Europas und Ostjapans"
       ],
       "description": [
-        "Hören Sie {hz} Hz, die Netzfrequenz Europas und Ostjapans, deren Brummen in einer Aufnahme Forensikern die Datierung erlaubt. Nächstliegende Note: {note}."
+        "Hören Sie {hz} Hz, die Netzfrequenz Europas und Ostjapans, deren Brummen in einer Aufnahme Forensikern die Datierung erlaubt. Nächstliegende Note: {note}.",
+        "Hören Sie {hz} Hz, die Netzfrequenz Europas und Ostjapans, deren Brummen in einer Aufnahme Forensikern die Datierung erlaubt. Nächstliegende Note: {noteName}."
       ],
       "heading": "{hz}-Hz-Ton, die Netzfrequenz Europas und Ostjapans",
       "intro": "„Ton abspielen“ startet einen gleichmäßigen {hz}-Hz-Ton. Mit dieser Frequenz wechselt der Netzstrom in Europa und im Osten Japans.",
@@ -93,7 +96,8 @@
         "{hz}-Hz-Brummen: die Netzfrequenz Nordamerikas"
       ],
       "description": [
-        "Hören Sie {hz} Hz, die Netzfrequenz Nordamerikas und Westjapans und die Tonhöhe des Brummens, das sie im Audiosignal hinterlässt. Nächstliegende Note: {note}."
+        "Hören Sie {hz} Hz, die Netzfrequenz Nordamerikas und Westjapans und die Tonhöhe des Brummens, das sie im Audiosignal hinterlässt. Nächstliegende Note: {note}.",
+        "Hören Sie {hz} Hz, die Netzfrequenz Nordamerikas und Westjapans und die Tonhöhe des Brummens, das sie im Audiosignal hinterlässt. Nächstliegende Note: {noteName}."
       ],
       "heading": "{hz}-Hz-Ton, die Netzfrequenz Nordamerikas",
       "intro": "„Ton abspielen“ startet einen gleichmäßigen {hz}-Hz-Ton. In Nordamerika liegt das Netzbrummen auf dieser Frequenz und ihren Harmonischen.",
@@ -109,7 +113,8 @@
         "{hz}-Hz-Ton: das Trafobrummen in 50-Hz-Netzen"
       ],
       "description": [
-        "Hören Sie {hz} Hz, die doppelte 50-Hz-Netzfrequenz und die Tonhöhe, auf der ein Transformator in solchen Netzen brummt. Nächstliegende Note: {note}."
+        "Hören Sie {hz} Hz, die doppelte 50-Hz-Netzfrequenz und die Tonhöhe, auf der ein Transformator in solchen Netzen brummt. Nächstliegende Note: {note}.",
+        "Hören Sie {hz} Hz, die doppelte 50-Hz-Netzfrequenz und die Tonhöhe, auf der ein Transformator in solchen Netzen brummt. Nächstliegende Note: {noteName}."
       ],
       "heading": "{hz}-Hz-Ton, die doppelte Netzfrequenz",
       "intro": "„Ton abspielen“ startet einen gleichmäßigen {hz}-Hz-Ton. Ein Transformator an einem 50-Hz-Netz brummt auf dieser Tonhöhe.",
@@ -121,10 +126,12 @@
     },
     "hz528": {
       "title": [
-        "{hz}-Hz-Ton: {cents} über {note}"
+        "{hz}-Hz-Ton: {cents} über {note}",
+        "{hz}-Hz-Ton: {cents} über {noteName}"
       ],
       "description": [
-        "Ein gleichmäßiger {hz}-Hz-Ton, {cents} über {note}. Für die Heilwirkungen, die 528 Hz zugeschrieben werden, etwa DNA-Reparatur, gibt es keine Belege."
+        "Ein gleichmäßiger {hz}-Hz-Ton, {cents} über {note}. Für die Heilwirkungen, die 528 Hz zugeschrieben werden, etwa DNA-Reparatur, gibt es keine Belege.",
+        "Ein gleichmäßiger {hz}-Hz-Ton, {cents} über {noteName}. Für die Heilwirkungen, die 528 Hz zugeschrieben werden, etwa DNA-Reparatur, gibt es keine Belege."
       ],
       "heading": "{hz}-Hz-Ton, {cents} über {note}",
       "intro": "„Ton abspielen“ startet einen gleichmäßigen {hz}-Hz-Ton. Hier steht, wo er zwischen den Noten liegt und was über die Behauptungen zu ihm bekannt ist.",
@@ -140,7 +147,8 @@
         "{hz}-Hz-Testton: der 1-kHz-Bezugston"
       ],
       "description": [
-        "Ein gleichmäßiger {hz}-Hz-Sinus, die Frequenz des EBU-Pegeltons und die Bezugsfrequenz von Schallpegel und Lautstärke. Nächstliegende Note: {note}."
+        "Ein gleichmäßiger {hz}-Hz-Sinus, die Frequenz des EBU-Pegeltons und die Bezugsfrequenz von Schallpegel und Lautstärke. Nächstliegende Note: {note}.",
+        "Ein gleichmäßiger {hz}-Hz-Sinus, die Frequenz des EBU-Pegeltons und die Bezugsfrequenz von Schallpegel und Lautstärke. Nächstliegende Note: {noteName}."
       ],
       "heading": "{hz}-Hz-Testton",
       "intro": "„Ton abspielen“ startet einen gleichmäßigen 1-kHz-Ton. Sendeanstalten pegeln ihre Geräte damit ein, und Schallpegel und Lautstärke beziehen sich auf ihn.",
@@ -157,7 +165,8 @@
         "{hz}-Hz-Ton: wo das Gehör am empfindlichsten ist"
       ],
       "description": [
-        "Ein gleichmäßiger {hz}-Hz-Ton im empfindlichsten Bereich des Gehörs, bei der Frequenz der Senke, die Lärm im Audiogramm hinterlässt. Nächstliegende Note: {note}."
+        "Ein gleichmäßiger {hz}-Hz-Ton im empfindlichsten Bereich des Gehörs, bei der Frequenz der Senke, die Lärm im Audiogramm hinterlässt. Nächstliegende Note: {note}.",
+        "Ein gleichmäßiger {hz}-Hz-Ton im empfindlichsten Bereich des Gehörs, bei der Frequenz der Senke, die Lärm im Audiogramm hinterlässt. Nächstliegende Note: {noteName}."
       ],
       "heading": "{hz}-Hz-Ton im empfindlichsten Bereich des Gehörs",
       "intro": "„Ton abspielen“ startet einen gleichmäßigen {hz}-Hz-Ton. Beginnen Sie leise: Er liegt dort, wo das Gehör am empfindlichsten ist.",

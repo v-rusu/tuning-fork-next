@@ -2,27 +2,23 @@
 // Pure functions: no browser API, so the tests run them in Node.
 //
 // One definition for every note and cents figure on the tone generator and
-// the test-tone pages: twelve-tone equal temperament, A4 = 440 Hz, octave
-// numbers in scientific pitch notation (C4 is middle C), 100 cents to the
-// semitone.
+// the test-tone pages: twelve-tone equal temperament, A4 = 440 Hz, 100 cents
+// to the semitone. The pitch classes, A4, the frequency of a MIDI number and
+// its octave come from `src/lib/notes/pitch.ts`, which the note pages use, so
+// both kinds of page compute a note the same way. A note is identified here
+// by its MIDI number and scientific octave; how each language writes it
+// (`La4 (A4)`, `La3 (A4)`, `a′ (A4)`) is `writtenNote` in
+// `src/lib/notes/naming.ts`.
+import { A4_MIDI, midiFrequency, midiOctave, PITCH_CLASSES, STANDARD_A4, type PitchClass } from '../notes/pitch';
 
-/** Frequency of A4, the reference of every note. */
-export const A4_FREQUENCY = 440;
-
-/** MIDI number of A4. */
-const A4_MIDI = 69;
-
-/** The twelve notes of an octave from C, spelled with sharps. Index 0 is C, 9 is A. */
-export const PITCH_CLASSES = ['C', 'C#', 'D', 'D#', 'E', 'F', 'F#', 'G', 'G#', 'A', 'A#', 'B'] as const;
-
-export type PitchClass = (typeof PITCH_CLASSES)[number];
+export { midiFrequency, PITCH_CLASSES, type PitchClass };
 
 export interface NearestNote {
   /** Letter name with a sharp where needed, as in `PITCH_CLASSES`. */
   pitchClass: PitchClass;
   /** Position in `PITCH_CLASSES`: 0 is C, 11 is B. */
   index: number;
-  /** Octave number in scientific pitch notation: A4 is 440 Hz, C4 is middle C. */
+  /** Octave number in scientific pitch notation: A4 is 440 Hz, C4 is middle C. Pages write it per language with `writtenNote`. */
   octave: number;
   /** MIDI note number: A4 is 69. */
   midi: number;
@@ -43,14 +39,9 @@ export interface NearestNote {
  */
 const SEMITONE_GRID = 1e9;
 
-/** Equal-tempered frequency of a MIDI note number. */
-export function midiFrequency(midi: number): number {
-  return A4_FREQUENCY * 2 ** ((midi - A4_MIDI) / 12);
-}
-
 /** Exact interval from A4 to `frequency`, in semitones (negative below A4). */
 export function semitonesFromA4(frequency: number): number {
-  return 12 * Math.log2(frequency / A4_FREQUENCY);
+  return 12 * Math.log2(frequency / STANDARD_A4);
 }
 
 /** The nearest equal-tempered note to `frequency` (in Hz, above 0) and how far off it is. */
@@ -66,7 +57,7 @@ export function nearestNote(frequency: number): NearestNote {
   return {
     pitchClass: PITCH_CLASSES[index],
     index,
-    octave: Math.floor(midi / 12) - 1,
+    octave: midiOctave(midi),
     midi,
     noteFrequency: midiFrequency(midi),
     cents: (semitones - fromA4) * 100,
