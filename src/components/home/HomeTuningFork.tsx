@@ -1,10 +1,10 @@
 import { useToneGenerator } from '@/hooks/useToneGenerator';
 import { TonePlayer } from '@/components/tone-generator/TonePlayer';
 import { VolumeSlider } from '@/components/tone-generator/VolumeSlider';
-import { getDefaultFrequency, referenceFrequencies } from '@/lib/data/frequencies';
+import { featuredFrequencies, getDefaultFrequency } from '@/lib/data/frequencies';
 
-/** The reference pitches of `frequencies.ts`, lowest first. */
-const pitches = [...referenceFrequencies].sort((a, b) => a.frequency - b.frequency);
+/** The featured reference pitches of `frequencies.ts`, lowest first. */
+const pitches = [...featuredFrequencies].sort((a, b) => a.frequency - b.frequency);
 
 interface HomeTuningForkProps {
   messages: {
@@ -14,8 +14,8 @@ interface HomeTuningForkProps {
 }
 
 /**
- * The tuning fork of the home page: play and stop, the five reference pitches
- * and the volume. The state starts from constants (A440, not playing), so the
+ * The tuning fork of the home page: play and stop, the featured reference
+ * pitches and the volume. The state starts from constants (A440, not playing), so the
  * server render and the first client render are the same. Nothing touches the
  * audio hardware before the play button is clicked: `ToneGenerator` creates
  * its AudioContext in `start()`.

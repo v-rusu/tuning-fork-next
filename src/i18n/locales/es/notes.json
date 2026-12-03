@@ -1,0 +1,115 @@
+{
+  "section": "Notas",
+  "index": {
+    "title": [
+      "Frecuencia de las notas en Hz: cuerdas de guitarra, do central y La4",
+      "Frecuencia de las notas en Hz"
+    ],
+    "description": [
+      "Frecuencia en hercios de las cuerdas al aire de la guitarra en afinación estándar, del do central y del La4, con número MIDI y tecla del piano."
+    ],
+    "heading": "Frecuencia de las notas",
+    "intro": "La página de cada nota da su frecuencia con el La4 a 440 Hz y a otras frecuencias de referencia, su número MIDI y su tecla en el piano, dónde está en la guitarra, el bajo y el ukelele, y un botón para escucharla.",
+    "frequency": "{frequency} Hz",
+    "guitarString": "Guitarra: cuerda {string} al aire"
+  },
+  "note": {
+    "label": "{name} ({scientific})",
+    "labelNickname": "{Nickname} ({name}, {scientific})",
+    "heading": "{label}: {frequency} Hz",
+    "title": [
+      "Frecuencia de la nota {name}: {frequency} Hz, MIDI {midi}",
+      "Nota {name}: {frequency} Hz"
+    ],
+    "titleNickname": [
+      "Frecuencia del {nickname} ({name}): {frequency} Hz, MIDI {midi}",
+      "{Nickname} ({name}): {frequency} Hz"
+    ],
+    "description": [
+      "{name} ({scientific}): {frequency} Hz con el La4 a 440 Hz, nota MIDI {midi}. Frecuencia con el la a 415, 432 y 442 Hz, longitud de onda y posiciones en guitarra, bajo y ukelele.",
+      "{name} ({scientific}): {frequency} Hz con el La4 a 440 Hz, nota MIDI {midi}. Frecuencia con el la a 415, 432 y 442 Hz, longitud de onda y posiciones en el mástil."
+    ],
+    "descriptionNickname": [
+      "{Nickname} ({name}): {frequency} Hz con el La4 a 440 Hz, nota MIDI {midi}. Frecuencia con el la a 415, 432 y 442 Hz, longitud de onda y posiciones en el mástil."
+    ],
+    "descriptionFor": {
+      "A4": [
+        "La4 (A4): 440 Hz, el la de referencia para afinar, nota MIDI 69. Longitud de onda, posiciones en el mástil y el diapasón a otras frecuencias."
+      ]
+    }
+  },
+  "nicknames": {
+    "C4": "do central"
+  },
+  "extraNoteNames": {
+    "Fb": "Fab",
+    "Cb": "Dob",
+    "E#": "Mi#",
+    "B#": "Si#"
+  },
+  "names": {
+    "scientificIndex": "Índice acústico científico",
+    "francoBelgian": "Índice franco-belga",
+    "scientific": "Notación anglosajona"
+  },
+  "player": {
+    "play": "Escuchar el {nameLower}",
+    "stop": "Parar"
+  },
+  "numbers": {
+    "midi": "Número de nota MIDI",
+    "pianoKey": "Tecla del piano",
+    "pianoKeyValue": "{key} de 88",
+    "offPiano": "No está en un piano de 88 teclas",
+    "wavelength": "Longitud de onda en el aire a 20 °C",
+    "wavelengthValue": "{value} {unit}",
+    "speed": "A esa temperatura el sonido viaja a {speed} m/s.",
+    "enharmonic": "Nota enarmónica"
+  },
+  "reference": {
+    "heading": "Frecuencia según el la de referencia",
+    "intro": "La frecuencia de esta nota con el La4 afinado a cada uno de estos valores.",
+    "pitch": "{a4} = {frequency} Hz",
+    "value": "{frequency} Hz",
+    "forkHeading": "Diapasón a cada frecuencia de referencia",
+    "forkIntro": "Cada enlace abre el diapasón del sitio con el La4 a esa frecuencia y un botón para escucharlo."
+  },
+  "fretboard": {
+    "heading": "En la guitarra, el bajo y el ukelele",
+    "intro": "Cuerda y traste, de la cuerda al aire al traste 15. Las cuerdas se numeran como en el afinador, con la nota de la cuerda al aire entre paréntesis.",
+    "tuning": "{instrument} en afinación estándar",
+    "position": "Cuerda {string} ({open}): {fret}",
+    "fret": "traste {fret}",
+    "open": "al aire",
+    "none": "No se puede tocar entre las cuerdas al aire y el traste 15."
+  },
+  "openStrings": {
+    "heading": "Cuerdas al aire afinadas en {name}",
+    "intro": "Las afinaciones del sitio con una cuerda al aire que da exactamente el {nameLower}. Cada enlace abre el afinador de esa afinación.",
+    "string": "cuerda {string}",
+    "none": "Ninguna afinación del sitio tiene una cuerda al aire que dé exactamente el {nameLower}."
+  },
+  "octaves": {
+    "heading": "Octavas",
+    "below": "Una octava más grave",
+    "above": "Una octava más aguda",
+    "value": "{label}, {frequency} Hz"
+  },
+  "naming": {
+    "heading": "Cómo se numeran las octavas",
+    "note": "Las octavas se numeran de dos maneras. En el índice acústico científico, el la de 440 Hz es el La4 y el do central, el Do4. En el índice franco-belga son el La3 y el Do3. Esta página da el científico y, al lado, el franco-belga y la notación anglosajona."
+  },
+  "facts": {
+    "iso16": "El la de 440 Hz es el patrón de referencia para afinar: la ISO lo adoptó en 1955 y lo reafirmó en 1975 como norma ISO 16.",
+    "middleC": "Es el do central, el do del piano más cercano al centro del teclado.",
+    "lowestGuitarString": "Es la cuerda {string} de la guitarra al aire en afinación estándar, la nota más grave de esa afinación.",
+    "guitarWritten": "La guitarra suena una octava más grave de lo que está escrito: el {nameLower} se escribe como {writtenLower} en el pentagrama."
+  },
+  "sources": {
+    "heading": "Fuentes"
+  },
+  "generator": {
+    "text": "Para escuchar cualquier otra frecuencia, usa el {link}.",
+    "link": "generador de tonos"
+  }
+}

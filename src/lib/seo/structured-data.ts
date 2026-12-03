@@ -41,6 +41,7 @@ import type { Instrument, Tuning } from '@/lib/data/instruments';
 import type { ReferenceFrequency } from '@/lib/data/frequencies';
 import type { Artist } from '@/lib/data/artists';
 import type { Genre } from '@/lib/data/genres';
+import { TONE_GENERATOR_PATH } from '@/lib/seo/toneGenerator';
 
 // Moved to `structured-data-core.ts`; still exported here for BaseLayout, which
 // imports them from this module.
@@ -134,14 +135,21 @@ export function homeJsonLd(site: URL | undefined, locale: Locale): JsonLdNode[] 
   return [{ '@type': 'WebSite', name: SITE_NAME, url: pageUrl(site, locale, '/'), inLanguage: locale }];
 }
 
-/** `/tools/`: lists the three tools it links to, under their headings on the page. */
+/**
+ * `/tools/`: an `ItemList` of the pages its cards link to (the tools and the
+ * note pages), in the cards' order, which is also the order of `toolLinks` in
+ * the mobile menu, each named by its card's heading.
+ */
 export function toolsHubJsonLd(site: URL | undefined, locale: Locale): JsonLdNode[] {
   return [
     breadcrumbList(site, locale, toolsTrail(locale)),
     itemList(site, locale, [
       { name: required(locale, 'tools', 'tuner'), path: '/tools/tuner' },
       { name: required(locale, 'tools', 'tuningFork'), path: '/tools/tuning-fork' },
+      { name: required(locale, 'tools', 'metronome'), path: '/tools/metronome' },
+      { name: required(locale, 'tools', 'toneGenerator'), path: TONE_GENERATOR_PATH },
       { name: required(locale, 'tools', 'chords'), path: '/tools/chords' },
+      { name: required(locale, 'tools', 'notes'), path: '/notes' },
     ]),
   ];
 }
