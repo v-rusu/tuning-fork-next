@@ -4,14 +4,20 @@
  * `/tools/tone-generator/{n}-hz/`. The wording is the `toneGenerator`
  * namespace (`src/i18n/locales/<locale>/toneGenerator.json`); the numbers in
  * it (the frequency, nearest note, cents, ratio) are computed here from
- * `src/lib/tones/`, never typed. Build-time only: islands must not import it.
+ * `src/lib/tones/`, never typed. Notes are written as the note pages write
+ * them, by `writtenNote` (`src/lib/notes/naming.ts`) with the pitch-class
+ * names of `seo.noteNames`. Build-time only: islands must not import it.
  */
-import type { Locale } from '@/i18n/utils';
+import { getLocalizedPath, type Locale } from '@/i18n/utils';
 import { testTones, type TestTone } from '@/lib/data/testTones';
-import { descriptionFrom, fill, required, templates, titleFrom, type PageMeta, type Params } from '@/lib/seo/meta-core';
+import { descriptionFrom, fill, required, titleFrom, type PageMeta, type Params } from '@/lib/seo/meta-core';
 import { breadcrumbList, toolsTrail, webApplication, type JsonLdNode, type PageRef } from '@/lib/seo/structured-data-core';
+import { notePath, pitchClassName } from '@/lib/seo/notes';
+import { writtenNote, type WrittenNote } from '@/lib/notes/naming';
+import { A4_MIDI, PITCH_CLASSES, STANDARD_A4 } from '@/lib/notes/pitch';
+import { publishedNotes } from '@/lib/notes/published';
 import { formatFrequency, formatNumber } from '@/lib/tones/format';
-import { A4_FREQUENCY, nearestNote, wholeCents } from '@/lib/tones/pitch';
+import { nearestNote, wholeCents } from '@/lib/tones/pitch';
 import { FREQUENCY_STEPS, MAX_FREQUENCY, MIN_FREQUENCY } from '@/lib/tones/range';
 
 /** The feature's namespace: `src/i18n/locales/<locale>/toneGenerator.json`. */
@@ -26,12 +32,23 @@ export const testTonePath = (tone: TestTone) => `${TONE_GENERATOR_PATH}/${tone.s
 /** A string of the namespace that must exist. */
 export const toneText = (locale: Locale, key: string) => required(locale, NAMESPACE, key);
 
-/** The twelve note names of the language from C, with sharps (`noteNames`). */
-export function noteNames(locale: Locale): string[] {
-  const names = templates(locale, NAMESPACE, 'noteNames');
-  if (names.length !== 12) throw new Error(`toneGenerator: ${locale} noteNames must list 12 notes, not ${names.length}`);
-  return names;
-}
+/** The twelve pitch-class names of the language from C, with sharps: `seo.noteNames`, as on the note pages (letters in English). */
+export const pitchClassNames = (locale: Locale): string[] => PITCH_CLASSES.map((key) => pitchClassName(locale, key));
+
+/** The note nearest to `frequency`, written as the note pages write it: `La4 (A4)`, `La3 (A4)`, `a′ (A4)`, `A4`. */
+export const nearestWrittenNote = (locale: Locale, frequency: number): WrittenNote =>
+  writtenNote(locale, pitchClassNames(locale), nearestNote(frequency).midi);
+
+/** The reference A as the language names it: `A4`, `La4`, `La3`, `a′`. */
+export const referenceName = (locale: Locale) => writtenNote(locale, pitchClassNames(locale), A4_MIDI).name;
+
+/**
+ * The note pages that exist (`publishedNotes`), by scientific name, with the
+ * path of the page in `locale`: `{ A4: '/es/notes/a4/' }`. The generator
+ * island gets this as a prop to link its readout.
+ */
+export const notePagePaths = (locale: Locale): Record<string, string> =>
+  Object.fromEntries(publishedNotes().map((note) => [note.name, getLocalizedPath(notePath(note), locale)]));
 
 /** A number of cents with its unit, in the plural form the language needs: "1 cent", "16 cents", "16 Cent". */
 export function centsText(locale: Locale, cents: number): string {
@@ -39,13 +56,14 @@ export function centsText(locale: Locale, cents: number): string {
   return fill(toneText(locale, `controls.cents.${form}`), { n: Math.abs(cents) });
 }
 
-/** The values the generator's strings use: the range, A4 and the step sizes. */
+/** The values the generator's strings use: the range, A4 (`a4Name` = `a4`) and the step sizes. */
 export function generatorParams(locale: Locale): Params {
   const steps = [...new Set(FREQUENCY_STEPS.map(Math.abs))].sort((a, b) => a - b);
   return {
     min: formatNumber(MIN_FREQUENCY, locale, { maxDecimals: 2 }),
     max: formatNumber(MAX_FREQUENCY, locale, { maxDecimals: 2 }),
-    a4: formatFrequency(A4_FREQUENCY, locale),
+    a4: formatFrequency(STANDARD_A4, locale),
+    a4Name: referenceName(locale),
     small: formatNumber(steps[0], locale, { maxDecimals: 2 }),
     large: formatNumber(steps[steps.length - 1], locale, { maxDecimals: 2 }),
   };
@@ -53,24 +71,31 @@ export function generatorParams(locale: Locale): Params {
 
 /**
  * The values a test tone's strings use, all computed from its frequency:
- * `hz` (the number), `note` (nearest note and octave in the language's
- * names), `cents` (the whole-cent offset with its unit, without a sign),
- * `noteFrequency`, and for a tone with a just ratio to A4, `ratio`,
- * `justCents` and `temperedCents`.
+ * `hz` (the number); the nearest note as `note` (label: `La4 (A4)`),
+ * `noteInText` (in a sentence: `la4 (A4)`), `noteName` and `noteNameInText`
+ * (the language's name alone, for a title or description that the brackets
+ * would make too long); `cents` (the whole-cent offset with its unit, without
+ * a sign); `noteFrequency`; `a4` and `a4Name` (`La4` = `440 Hz`); and for a
+ * tone with a just ratio to A4, `ratio`, `justCents` and `temperedCents`.
  */
 export function testToneParams(locale: Locale, tone: TestTone): Params {
   const note = nearestNote(tone.frequency);
+  const written = nearestWrittenNote(locale, tone.frequency);
   const params: Params = {
     hz: formatNumber(tone.frequency, locale, { maxDecimals: 2 }),
-    note: `${noteNames(locale)[note.index]}${note.octave}`,
+    note: written.label,
+    noteInText: written.labelInText,
+    noteName: written.name,
+    noteNameInText: written.nameInText,
     cents: centsText(locale, wholeCents(note.cents)),
     noteFrequency: formatFrequency(note.noteFrequency, locale),
-    a4: formatFrequency(A4_FREQUENCY, locale),
+    a4: formatFrequency(STANDARD_A4, locale),
+    a4Name: referenceName(locale),
   };
   if (tone.justRatioToA4) {
     const [numerator, denominator] = tone.justRatioToA4;
-    if (Math.abs((A4_FREQUENCY * numerator) / denominator - tone.frequency) > 1e-9) {
-      throw new Error(`testTones: ${tone.id} is not ${numerator}/${denominator} of ${A4_FREQUENCY} Hz`);
+    if (Math.abs((STANDARD_A4 * numerator) / denominator - tone.frequency) > 1e-9) {
+      throw new Error(`testTones: ${tone.id} is not ${numerator}/${denominator} of ${STANDARD_A4} Hz`);
     }
     const ratio = numerator / denominator;
     params.ratio = `${numerator}:${denominator}`;

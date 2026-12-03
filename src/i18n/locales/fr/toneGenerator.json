@@ -1,5 +1,4 @@
 {
-  "noteNames": ["Do", "Do#", "Ré", "Ré#", "Mi", "Fa", "Fa#", "Sol", "Sol#", "La", "La#", "Si"],
   "breadcrumb": "Générateur de fréquence",
   "generator": {
     "title": [
@@ -11,12 +10,15 @@
     "heading": "Générateur de fréquence en ligne",
     "intro": "Tapez une fréquence ou réglez-la au curseur, puis appuyez sur Écouter. Le son tient jusqu'à ce que vous l'arrêtiez, et si vous changez de fréquence pendant qu'il joue, la hauteur glisse vers la nouvelle valeur sans clic.",
     "slider": "Le curseur est logarithmique : chaque octave y occupe la même distance. Les boutons déplacent la fréquence de {small} ou {large} Hz.",
-    "cents": "La note la plus proche est calculée en tempérament égal avec La4 = {a4}, qui divise l'octave en 12 demi-tons égaux, et l'écart est donné en cents, 100 par demi-ton.",
+    "cents": "La note la plus proche est calculée en tempérament égal avec {a4Name} = {a4}, qui divise l'octave en 12 demi-tons égaux, et l'écart est donné en cents, 100 par demi-ton.",
     "cautionHeading": "Sons très graves et très aigus",
     "cautionLow": "Les petits haut-parleurs ne restituent souvent pas les notes graves : sur un téléphone ou un ordinateur portable, un son très grave peut rester muet. N'augmentez pas le volume pour compenser.",
     "cautionHigh": "Avec l'âge, l'oreille perd de sa sensibilité aux aigus, et les seuils d'audition mesurés montent brusquement entre 16\u202f000 et 20\u202f000 Hz : un son très aigu peut donc être inaudible. N'augmentez pas le volume pour compenser.",
     "testTonesHeading": "Fréquences de test",
     "testTonesIntro": "Des pages consacrées à une seule fréquence, avec ce que l'on en sait et d'où cela vient.",
+    "related": "Certaines notes ont {notes}, et le {fork} joue les fréquences de référence pour s'accorder.",
+    "relatedNotes": "leur propre page",
+    "relatedFork": "diapason",
     "sourcesHeading": "Sources (en anglais)"
   },
   "controls": {
@@ -25,14 +27,14 @@
     "slider": "Curseur de fréquence",
     "lower": "{step} de moins",
     "higher": "{step} de plus",
-    "nearestNote": "Note la plus proche (La4 = {a4})",
+    "nearestNote": "Note la plus proche ({a4Name} = {a4})",
     "cents": { "one": "{n} cent", "other": "{n} cents" },
     "invalid": "Tapez une fréquence de {min} à {max} Hz.",
     "noAudio": "Ce navigateur ne peut pas jouer de son avec la Web Audio API."
   },
   "page": {
     "pitchHeading": "Hauteur et longueur d'onde",
-    "nearestNote": "Note la plus proche (La4 = {a4})",
+    "nearestNote": "Note la plus proche ({a4Name} = {a4})",
     "offset": "Écart par rapport à cette note",
     "wavelength": "Longueur d'onde dans l'air à 20 °C",
     "period": "Durée d'un cycle",
@@ -108,7 +110,8 @@
         "Son de {hz} Hz : le ronflement des transformateurs à 50 Hz"
       ],
       "description": [
-        "Écoutez {hz} Hz, le double de la fréquence du secteur à 50 Hz et la hauteur à laquelle ronfle un transformateur sur ces réseaux. Note la plus proche : {note}."
+        "Écoutez {hz} Hz, le double de la fréquence du secteur à 50 Hz et la hauteur à laquelle ronfle un transformateur sur ces réseaux. Note la plus proche : {note}.",
+        "Écoutez {hz} Hz, le double de la fréquence du secteur à 50 Hz et la hauteur à laquelle ronfle un transformateur sur ces réseaux. Note la plus proche : {noteName}."
       ],
       "heading": "Son de {hz} Hz, le double de la fréquence du secteur",
       "intro": "Appuyez sur Écouter pour un son continu de {hz} Hz. Un transformateur branché sur un réseau à 50 Hz ronfle à cette hauteur.",
@@ -120,15 +123,17 @@
     },
     "hz528": {
       "title": [
-        "Son de {hz} Hz : {cents} au-dessus de {note}"
+        "Son de {hz} Hz : {cents} au-dessus du {noteInText}",
+        "Son de {hz} Hz : {cents} au-dessus du {noteNameInText}"
       ],
       "description": [
-        "Un son continu de {hz} Hz, {cents} au-dessus de {note}. Les vertus prêtées au 528 Hz, comme réparer l'ADN, n'ont aucun appui scientifique."
+        "Un son continu de {hz} Hz, {cents} au-dessus du {noteInText}. Les vertus prêtées au 528 Hz, comme réparer l'ADN, n'ont aucun appui scientifique.",
+        "Un son continu de {hz} Hz, {cents} au-dessus du {noteNameInText}. Les vertus prêtées au 528 Hz, comme réparer l'ADN, n'ont aucun appui scientifique."
       ],
-      "heading": "Son de {hz} Hz, {cents} au-dessus de {note}",
+      "heading": "Son de {hz} Hz, {cents} au-dessus du {noteInText}",
       "intro": "Appuyez sur Écouter pour un son continu de {hz} Hz. Voici sa place parmi les notes et ce que l'on sait des vertus qu'on lui prête.",
       "facts": {
-        "interval": "528 Hz et 440 Hz sont dans le rapport {ratio}, celui d'une tierce mineure juste ({justCents} cents). La tierce mineure tempérée fait {temperedCents} cents : c'est pourquoi 528 Hz se trouve {cents} au-dessus de {note}.",
+        "interval": "528 Hz et 440 Hz sont dans le rapport {ratio}, celui d'une tierce mineure juste ({justCents} cents). La tierce mineure tempérée fait {temperedCents} cents : c'est pourquoi 528 Hz se trouve {cents} au-dessus du {noteInText}.",
         "claims": "Le 528 Hz fait partie des fréquences dites Solfeggio. Ses promoteurs l'appellent la «\u00a0fréquence de l'amour\u00a0» et affirment qu'il répare l'ADN.",
         "evidence": "Rien ne montre qu'un son musical puisse réparer l'ADN, et les vertus curatives prêtées à ces fréquences n'ont aucun appui scientifique."
       }

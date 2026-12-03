@@ -9,6 +9,7 @@
  * ("Note pages") says how to add one.
  */
 import type { Locale } from '@/i18n/utils';
+import { toneSources } from '../data/testTones';
 
 export interface Source {
   url: string;
@@ -42,10 +43,14 @@ export const SOURCES = {
   frGuitare: { url: 'https://fr.wikipedia.org/wiki/Guitare', title: 'Guitare', lang: 'fr' },
   deGitarre: { url: 'https://de.wikipedia.org/wiki/Gitarre', title: 'Gitarre', lang: 'de' },
   enBNote: { url: 'https://en.wikipedia.org/wiki/B_(musical_note)', title: 'B (musical note)', lang: 'en' },
-  enSpeed: { url: 'https://en.wikipedia.org/wiki/Speed_of_sound', title: 'Speed of sound', lang: 'en' },
-  esSpeed: { url: 'https://es.wikipedia.org/wiki/Velocidad_del_sonido', title: 'Velocidad del sonido', lang: 'es' },
-  frSpeed: { url: 'https://fr.wikipedia.org/wiki/Vitesse_du_son', title: 'Vitesse du son', lang: 'fr' },
-  deSpeed: { url: 'https://de.wikipedia.org/wiki/Schallgeschwindigkeit', title: 'Schallgeschwindigkeit', lang: 'de' },
+  // The speed of sound (343 m/s in dry air at 20 °C, `SPEED_OF_SOUND_20C` in `pitch.ts`): the HyperPhysics page the
+  // test-tone pages cite for their wavelengths, the same document in every language. It is in English, which the
+  // page marks with `hreflang` and `lang` on the item.
+  hyperphysicsSoundSpeed: {
+    url: toneSources.hyperphysicsSoundSpeed.url,
+    title: toneSources.hyperphysicsSoundSpeed.title,
+    lang: 'en',
+  },
 } satisfies Record<string, Source>;
 
 export type SourceId = keyof typeof SOURCES;
@@ -103,12 +108,12 @@ export const NAMING_SOURCES: Partial<Record<Locale, SourceId[]>> = {
   de: ['deOktave'],
 };
 
-/** Source of the speed of sound the wavelength is computed from, shown on every note page. */
+/** Source of the speed of sound the wavelength is computed from, shown on every note page: one document for every language. */
 export const SPEED_OF_SOUND_SOURCES: Record<Locale, SourceId[]> = {
-  en: ['enSpeed'],
-  es: ['esSpeed'],
-  fr: ['frSpeed'],
-  de: ['deSpeed'],
+  en: ['hyperphysicsSoundSpeed'],
+  es: ['hyperphysicsSoundSpeed'],
+  fr: ['hyperphysicsSoundSpeed'],
+  de: ['hyperphysicsSoundSpeed'],
 };
 
 /** The facts a note's page states in `locale`, in the order above. */

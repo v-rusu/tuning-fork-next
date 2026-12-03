@@ -1,5 +1,4 @@
 {
-  "noteNames": ["Do", "Do#", "Re", "Re#", "Mi", "Fa", "Fa#", "Sol", "Sol#", "La", "La#", "Si"],
   "breadcrumb": "Generador de tonos",
   "generator": {
     "title": [
@@ -12,12 +11,15 @@
     "heading": "Generador de tonos online",
     "intro": "Escribe una frecuencia o ajústala con el deslizador y pulsa Reproducir. El tono suena hasta que lo paras, y si cambias la frecuencia mientras suena, pasa a la nueva sin chasquidos.",
     "slider": "El deslizador es logarítmico: cada octava ocupa en él la misma distancia. Los botones suben o bajan la frecuencia {small} o {large} Hz.",
-    "cents": "La nota más cercana se calcula en temperamento igual con La4 = {a4}, que divide la octava en 12 semitonos iguales, y la desviación se da en cents, 100 por semitono.",
+    "cents": "La nota más cercana se calcula en temperamento igual con {a4Name} = {a4}, que divide la octava en 12 semitonos iguales, y la desviación se da en cents, 100 por semitono.",
     "cautionHeading": "Tonos muy graves y muy agudos",
     "cautionLow": "Los altavoces pequeños a menudo no reproducen las notas graves, así que en un móvil o un portátil un tono muy grave puede no oírse. No subas el volumen para compensarlo.",
     "cautionHigh": "Con la edad, el oído pierde sensibilidad en los agudos, y los umbrales de audición medidos suben de golpe entre 16.000 y 20.000 Hz, así que un tono muy agudo puede no oírse. No subas el volumen para compensarlo.",
     "testTonesHeading": "Tonos de prueba",
     "testTonesIntro": "Páginas dedicadas a una sola frecuencia, con lo que se sabe de ella y de dónde sale.",
+    "related": "Algunas notas tienen {notes}, y el {fork} reproduce las frecuencias de referencia para afinar.",
+    "relatedNotes": "página propia",
+    "relatedFork": "diapasón",
     "sourcesHeading": "Fuentes (en inglés)"
   },
   "controls": {
@@ -26,14 +28,14 @@
     "slider": "Deslizador de frecuencia",
     "lower": "{step} menos",
     "higher": "{step} más",
-    "nearestNote": "Nota más cercana (La4 = {a4})",
+    "nearestNote": "Nota más cercana ({a4Name} = {a4})",
     "cents": { "one": "{n} cent", "other": "{n} cents" },
     "invalid": "Escribe una frecuencia de {min} a {max} Hz.",
     "noAudio": "Este navegador no puede reproducir sonido con la Web Audio API."
   },
   "page": {
     "pitchHeading": "Altura y longitud de onda",
-    "nearestNote": "Nota más cercana (La4 = {a4})",
+    "nearestNote": "Nota más cercana ({a4Name} = {a4})",
     "offset": "Desviación respecto a esa nota",
     "wavelength": "Longitud de onda en el aire a 20 °C",
     "period": "Duración de un ciclo",
@@ -78,7 +80,8 @@
         "Zumbido de {hz} Hz: la frecuencia de red de Europa y el este de Japón"
       ],
       "description": [
-        "Escucha {hz} Hz, la frecuencia de red de Europa y del este de Japón, cuyo zumbido en una grabación permite fecharla. Su nota más cercana es {note}."
+        "Escucha {hz} Hz, la frecuencia de red de Europa y del este de Japón, cuyo zumbido en una grabación permite fecharla. Su nota más cercana es el {noteInText}.",
+        "Escucha {hz} Hz, la frecuencia de red de Europa y del este de Japón, cuyo zumbido en una grabación permite fecharla. Su nota más cercana es el {noteNameInText}."
       ],
       "heading": "Tono de {hz} Hz, la frecuencia de red de Europa y del este de Japón",
       "intro": "Pulsa Reproducir y sonará un tono continuo de {hz} Hz, la frecuencia de la red eléctrica en Europa y en el este de Japón.",
@@ -93,7 +96,8 @@
         "Zumbido de {hz} Hz: la frecuencia de red de Norteamérica"
       ],
       "description": [
-        "Escucha {hz} Hz, la frecuencia de red de Norteamérica y del oeste de Japón, y la altura del zumbido que deja en el audio. Su nota más cercana es {note}."
+        "Escucha {hz} Hz, la frecuencia de red de Norteamérica y del oeste de Japón, y la altura del zumbido que deja en el audio. Su nota más cercana es el {noteInText}.",
+        "Escucha {hz} Hz, la frecuencia de red de Norteamérica y del oeste de Japón, y la altura del zumbido que deja en el audio. Su nota más cercana es el {noteNameInText}."
       ],
       "heading": "Tono de {hz} Hz, la frecuencia de red de Norteamérica",
       "intro": "Pulsa Reproducir y sonará un tono continuo de {hz} Hz. En Norteamérica, el zumbido que llega de la red eléctrica está en esta frecuencia y en sus armónicos.",
@@ -109,7 +113,8 @@
         "Tono de {hz} Hz: el zumbido de los transformadores a 50 Hz"
       ],
       "description": [
-        "Escucha {hz} Hz, el doble de la frecuencia de red de 50 Hz y la altura a la que zumba un transformador en esas redes. Su nota más cercana es {note}."
+        "Escucha {hz} Hz, el doble de la frecuencia de red de 50 Hz y la altura a la que zumba un transformador en esas redes. Su nota más cercana es el {noteInText}.",
+        "Escucha {hz} Hz, el doble de la frecuencia de red de 50 Hz y la altura a la que zumba un transformador en esas redes. Su nota más cercana es el {noteNameInText}."
       ],
       "heading": "Tono de {hz} Hz, el doble de la frecuencia de red",
       "intro": "Pulsa Reproducir y sonará un tono continuo de {hz} Hz. Un transformador conectado a una red de 50 Hz zumba a esta altura.",
@@ -121,15 +126,17 @@
     },
     "hz528": {
       "title": [
-        "Tono de {hz} Hz: {cents} por encima de {note}"
+        "Tono de {hz} Hz: {cents} por encima del {noteInText}",
+        "Tono de {hz} Hz: {cents} por encima del {noteNameInText}"
       ],
       "description": [
-        "Un tono continuo de {hz} Hz, {cents} por encima de {note}. Lo que se atribuye a los 528 Hz, como reparar el ADN, no tiene apoyo científico."
+        "Un tono continuo de {hz} Hz, {cents} por encima del {noteInText}. Lo que se atribuye a los 528 Hz, como reparar el ADN, no tiene apoyo científico.",
+        "Un tono continuo de {hz} Hz, {cents} por encima del {noteNameInText}. Lo que se atribuye a los 528 Hz, como reparar el ADN, no tiene apoyo científico."
       ],
-      "heading": "Tono de {hz} Hz, {cents} por encima de {note}",
+      "heading": "Tono de {hz} Hz, {cents} por encima del {noteInText}",
       "intro": "Pulsa Reproducir y sonará un tono continuo de {hz} Hz. Aquí tienes dónde cae entre las notas y qué se sabe de lo que se le atribuye.",
       "facts": {
-        "interval": "528 Hz y 440 Hz están en relación {ratio}, la de una tercera menor justa ({justCents} cents). La tercera menor temperada mide {temperedCents} cents, y por eso 528 Hz queda {cents} por encima de {note}.",
+        "interval": "528 Hz y 440 Hz están en relación {ratio}, la de una tercera menor justa ({justCents} cents). La tercera menor temperada mide {temperedCents} cents, y por eso 528 Hz queda {cents} por encima del {noteInText}.",
         "claims": "528 Hz es una de las llamadas frecuencias Solfeggio. Quienes la promueven la llaman «frecuencia del amor» y dicen que repara el ADN.",
         "evidence": "No hay pruebas de que un tono musical pueda reparar el ADN, y los poderes curativos que se atribuyen a estas frecuencias no tienen apoyo científico."
       }
@@ -139,7 +146,8 @@
         "Tono de prueba de {hz} Hz: el tono de referencia de 1 kHz"
       ],
       "description": [
-        "Una senoidal continua de {hz} Hz, la frecuencia del tono de alineación de la UER y la de referencia del nivel sonoro y la sonoridad. Su nota más cercana es {note}."
+        "Una senoidal continua de {hz} Hz, la frecuencia del tono de alineación de la UER y la de referencia del nivel sonoro y la sonoridad. Nota más cercana: {note}.",
+        "Una senoidal continua de {hz} Hz, la frecuencia del tono de alineación de la UER y la de referencia del nivel sonoro y la sonoridad. Nota más cercana: {noteName}."
       ],
       "heading": "Tono de prueba de {hz} Hz",
       "intro": "Pulsa Reproducir y sonará un tono continuo de 1 kHz. Con él se alinean los equipos de emisión, y a él se refieren el nivel sonoro y la sonoridad.",

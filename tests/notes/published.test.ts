@@ -1,6 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { instruments } from '../../src/lib/data/instruments';
-import { FACTS, factsFor, NAMING_SOURCES, SOURCES, sourcesFor } from '../../src/lib/notes/facts';
+import { toneSources, wavelengthSource } from '../../src/lib/data/testTones';
+import { FACTS, factsFor, NAMING_SOURCES, SOURCES, SPEED_OF_SOUND_SOURCES, sourcesFor } from '../../src/lib/notes/facts';
 import { findTuning, openStrings } from '../../src/lib/notes/fretboard';
 import { noteFromName, noteFromString } from '../../src/lib/notes/pitch';
 import { isPublished, PUBLISHED_NOTES, publishedNotes } from '../../src/lib/notes/published';
@@ -32,8 +33,27 @@ describe('facts', () => {
         for (const id of ids!) expect(SOURCES).toHaveProperty(id);
       }
     }
-    for (const source of Object.values(SOURCES)) expect(source.url).toMatch(/^https:\/\/[a-z]{2}\.wikipedia\.org\/wiki\//);
+    for (const [id, source] of Object.entries(SOURCES)) {
+      if (id === 'hyperphysicsSoundSpeed') continue;
+      expect(source.url).toMatch(/^https:\/\/[a-z]{2}\.wikipedia\.org\/wiki\//);
+    }
     for (const ids of Object.values(NAMING_SOURCES)) for (const id of ids!) expect(SOURCES).toHaveProperty(id);
+  });
+
+  it('cite for the speed of sound the one page the test-tone pages cite, in every language', () => {
+    for (const ids of Object.values(SPEED_OF_SOUND_SOURCES)) expect(ids).toEqual(['hyperphysicsSoundSpeed']);
+    const source = SOURCES.hyperphysicsSoundSpeed;
+    expect(source.url).toBe('https://hyperphysics.gsu.edu/hbase/Sound/souspe3.html');
+    expect(source.url).toBe(toneSources[wavelengthSource].url);
+    expect(source.title).toBe(toneSources[wavelengthSource].title);
+    // An English document: the page marks it with `hreflang` and `lang`, as on the es, de and fr pages.
+    expect(source.lang).toBe('en');
+    for (const name of PUBLISHED_NOTES) {
+      for (const locale of ['en', 'es', 'de', 'fr'] as const) {
+        expect(sourcesFor(name, locale).at(-1)!.id).toBe('hyperphysicsSoundSpeed');
+        expect(sourcesFor(name, locale).some((s) => /wikipedia\.org\/wiki\/(Speed_of_sound|Velocidad_del_sonido|Vitesse_du_son|Schallgeschwindigkeit)/.test(s.url))).toBe(false);
+      }
+    }
   });
 
   it('match the data they describe', () => {
@@ -51,8 +71,8 @@ describe('facts', () => {
     expect(factsFor('C4', 'fr')).toEqual([]);
     expect(factsFor('B3', 'de').map((f) => f.id)).toEqual(['guitarWritten', 'germanH']);
     expect(factsFor('B3', 'es').map((f) => f.id)).toEqual(['guitarWritten']);
-    expect(sourcesFor('B3', 'de').map((s) => s.id)).toEqual(['deOktave', 'deGitarre', 'enBNote', 'deSpeed']);
-    expect(sourcesFor('A4', 'en').map((s) => s.id)).toEqual(['enA440', 'enSpeed']);
+    expect(sourcesFor('B3', 'de').map((s) => s.id)).toEqual(['deOktave', 'deGitarre', 'enBNote', 'hyperphysicsSoundSpeed']);
+    expect(sourcesFor('A4', 'en').map((s) => s.id)).toEqual(['enA440', 'hyperphysicsSoundSpeed']);
     for (const name of PUBLISHED_NOTES) {
       for (const locale of ['en', 'es', 'de', 'fr'] as const) {
         const ids = sourcesFor(name, locale).map((s) => s.id);

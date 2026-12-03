@@ -14,6 +14,7 @@ import {
   toneSources,
   type TestTone,
   type ToneCaution,
+  type ToneSource,
   type ToneSourceId,
   wavelengthSource,
 } from '@/lib/data/testTones';
@@ -21,7 +22,9 @@ import { fill } from '@/lib/seo/meta-core';
 import { navLabel } from '@/lib/seo/structured-data-core';
 import {
   generatorParams,
-  noteNames,
+  nearestWrittenNote,
+  notePagePaths,
+  pitchClassNames,
   testToneHeading,
   testToneLabel,
   testToneParams,
@@ -30,6 +33,7 @@ import {
   toneText,
 } from '@/lib/seo/toneGenerator';
 import { formatFrequency, formatPeriod, formatSignedCents, formatWavelength } from '@/lib/tones/format';
+import { nearestNotePage } from '@/lib/tones/notePages';
 import { nearestNote, wholeCents } from '@/lib/tones/pitch';
 import { wavelengthInAir } from '@/lib/tones/wavelength';
 import type { FreeToneText } from '@/components/tone-generator/FreeToneGenerator';
@@ -67,7 +71,7 @@ export interface Breadcrumb {
 function citer(locale: Locale, ids: ToneSourceId[]) {
   return {
     sources: ids.map((id): SourceItem => {
-      const source = toneSources[id];
+      const source: ToneSource = toneSources[id];
       return source.lang ? { ...source, languageNote: toneText(locale, `sources.language.${source.lang}`) } : { ...source };
     }),
     refs: (cited: readonly ToneSourceId[]) => cited.map((id) => ids.indexOf(id) + 1),
@@ -89,10 +93,30 @@ function signedCents(locale: Locale, cents: number): string {
   return fill(toneText(locale, `controls.cents.${form}`), { n: formatSignedCents(cents) });
 }
 
-/** "B5" in letters, "Si5" in Spanish and French, "H5" in German. */
-function noteLabel(locale: Locale, frequency: number): string {
-  const note = nearestNote(frequency);
-  return `${noteNames(locale)[note.index]}${note.octave}`;
+/** A piece of a sentence, a link when it has an `href`. */
+export interface TextPart {
+  text: string;
+  href?: string;
+}
+
+/**
+ * A sentence with links, from one template: the text around each
+ * `{placeholder}` stays as written and the placeholder becomes its link.
+ * Throws if a placeholder has no link or a link no placeholder.
+ */
+function linkedSentence(template: string, links: Record<string, LinkItem>): TextPart[] {
+  const used = new Set<string>();
+  const parts = template.split(/(\{\w+\})/).flatMap((piece): TextPart[] => {
+    const key = /^\{(\w+)\}$/.exec(piece)?.[1];
+    if (key === undefined) return piece ? [{ text: piece }] : [];
+    const link = links[key];
+    if (!link) throw new Error(`toneGenerator: no link for {${key}} in "${template}"`);
+    used.add(key);
+    return [{ text: link.text, href: link.href }];
+  });
+  const unused = Object.keys(links).filter((key) => !used.has(key));
+  if (unused.length > 0) throw new Error(`toneGenerator: "${template}" has no {${unused.join('}, {')}}`);
+  return parts;
 }
 
 /** The strings the island shows: with the frequency controls on the generator, without on a test-tone page. */
@@ -111,7 +135,7 @@ export function islandText(locale: Locale, withControls: boolean): FreeToneText 
       centsOne: toneText(locale, 'controls.cents.one'),
       centsOther: toneText(locale, 'controls.cents.other'),
       invalid: t('invalid'),
-      noteNames: noteNames(locale),
+      pitchClassNames: pitchClassNames(locale),
     };
   }
   return text;
@@ -121,7 +145,12 @@ const toolsLink = (locale: Locale): LinkItem => ({ href: getLocalizedPath('/tool
 
 /** A test tone as the generator page lists it: frequency, nearest note and cents. */
 export interface ToneLink extends LinkItem {
+  /** The nearest note: `Si5 (B5)`. */
   note: string;
+  /** The page of that note, if it has one. */
+  noteHref?: string;
+  /** The offset from it: `+21 cents`. */
+  cents: string;
 }
 
 /** `/tools/tone-generator/` */
@@ -129,14 +158,14 @@ export function generatorPageCopy(locale: Locale) {
   const params = generatorParams(locale);
   const t = (key: string) => fill(toneText(locale, `generator.${key}`), params);
   const { sources, refs } = citer(locale, generatorSources);
-  const tones: ToneLink[] = testTones.map((tone) => {
-    const note = nearestNote(tone.frequency);
-    return {
-      href: getLocalizedPath(testTonePath(tone), locale),
-      text: formatFrequency(tone.frequency, locale),
-      note: `${noteLabel(locale, tone.frequency)}, ${signedCents(locale, wholeCents(note.cents))}`,
-    };
-  });
+  const notePages = notePagePaths(locale);
+  const tones: ToneLink[] = testTones.map((tone) => ({
+    href: getLocalizedPath(testTonePath(tone), locale),
+    text: formatFrequency(tone.frequency, locale),
+    note: nearestWrittenNote(locale, tone.frequency).label,
+    noteHref: nearestNotePage(tone.frequency, notePages),
+    cents: signedCents(locale, wholeCents(nearestNote(tone.frequency).cents)),
+  }));
   return {
     breadcrumb: { links: [toolsLink(locale)], current: toneText(locale, 'breadcrumb') } satisfies Breadcrumb,
     heading: t('heading'),
@@ -151,6 +180,10 @@ export function generatorPageCopy(locale: Locale) {
     testTonesHeading: t('testTonesHeading'),
     testTonesIntro: t('testTonesIntro'),
     tones,
+    related: linkedSentence(toneText(locale, 'generator.related'), {
+      notes: { href: getLocalizedPath('/notes', locale), text: toneText(locale, 'generator.relatedNotes') },
+      fork: { href: getLocalizedPath('/tools/tuning-fork', locale), text: toneText(locale, 'generator.relatedFork') },
+    }),
     sourcesHeading: sourcesHeading(locale, t('sourcesHeading'), sources),
     sources,
   };
@@ -160,6 +193,10 @@ export function generatorPageCopy(locale: Locale) {
 export interface PitchRow {
   label: string;
   value: string;
+  /** The page of the note `value` names, if it has one: `value` links to it. */
+  href?: string;
+  /** Text after `value`, outside the link: ", 987.77 Hz". */
+  after?: string;
   /** The sources the row rests on, for the wavelength (the speed of sound). */
   refs: number[];
 }
@@ -176,7 +213,13 @@ export function testTonePageCopy(locale: Locale, tone: TestTone) {
   const caution = (kind: ToneCaution | undefined): CitedText | undefined =>
     kind && { text: t(`page.caution.${kind}`), refs: refs(cautionSources[kind]) };
   const pitch: PitchRow[] = [
-    { label: t('page.nearestNote'), value: `${params.note} (${params.noteFrequency})`, refs: [] },
+    {
+      label: t('page.nearestNote'),
+      value: String(params.note),
+      href: nearestNotePage(tone.frequency, notePagePaths(locale)),
+      after: `, ${params.noteFrequency}`,
+      refs: [],
+    },
     { label: t('page.offset'), value: signedCents(locale, wholeCents(note.cents)), refs: [] },
     {
       label: t('page.wavelength'),
