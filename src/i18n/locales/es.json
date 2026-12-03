@@ -409,7 +409,7 @@
     "title": "Afinador, diapasón y acordes",
     "description": "Los tres funcionan en el navegador, sin instalar nada.",
     "tuner": "Afinador cromático",
-    "tunerDesc": "Muestra la nota que tocas ante el micrófono y cuántos cents estás alto o bajo.",
+    "tunerDesc": "Te escucha por el micrófono y muestra la nota que tocas y cuántos cents estás alto o bajo.",
     "tuningFork": "Diapasón",
     "tuningForkDesc": "Da el La a 440 Hz u otra frecuencia de referencia hasta que lo paras.",
     "chords": "Diagramas de acordes",

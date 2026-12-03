@@ -413,7 +413,7 @@
     "tuningFork": "Stimmgabel",
     "tuningForkDesc": "Spielt A mit 440 Hz oder einen anderen Stimmton, bis Sie ihn stoppen.",
     "chords": "Griffbilder",
-    "chordsDesc": "Griffbilder für Gitarren- und Ukulele-Akkorde.",
+    "chordsDesc": "Gitarren- und Ukulele-Akkorde mit Fingersatz.",
     "decimalSeparator": ",",
     "tunerPages": {
       "hubHeading": "Chromatisches Stimmgerät",
@@ -447,7 +447,7 @@
       "hubHeading": "Stimmgabel online: Kammerton 440 Hz und weitere Stimmtöne",
       "hubIntro": "Wählen Sie einen Stimmton und eine Wellenform und klicken Sie auf „Ton abspielen“. Der Ton klingt, bis Sie ihn stoppen.",
       "toneHeading": "Stimmgabel online mit {frequency} Hz",
-      "toneIntro": "Ein Klick auf „Ton abspielen“ startet ein gleichmäßiges A mit {frequency} Hz, als Sinuston, wenn Sie keine andere Wellenform wählen. Über einen Handylautsprecher sind Dreieck und Sägezahn besser zu hören als der Sinus.",
+      "toneIntro": "„Ton abspielen“ startet ein gleichmäßiges A mit {frequency} Hz, standardmäßig als Sinuston. Über einen Handylautsprecher sind Dreieck und Sägezahn besser zu hören als der Sinus.",
       "aboutPitch": "Der Stimmton {frequency} Hz",
       "otherPitches": "Weitere Stimmtöne",
       "howToHeading": "So stimmen Sie mit der Stimmgabel",
