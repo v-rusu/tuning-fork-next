@@ -3,7 +3,9 @@
 // ToneGenerator on the fake AudioContext, with fake timers. "Sounding" means
 // an oscillator started and not stopped; "lit" is the rule of
 // StringToneButtons: playing, and the shown frequency within 1 Hz of the
-// string's. Every test also checks the page's audio session claim.
+// string's. Every test also checks the page's audio session claim, which a
+// stopped tone gives back when its faded voice ends: advance() moves the
+// timers and the fake audio clock on together, 10 ms at a time.
 
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import { pageAudioSession } from '../../src/lib/audio/audio-session';
@@ -35,7 +37,18 @@ afterEach(() => {
 
 /** Lets pending promises settle. */
 const settle = () => vi.advanceTimersByTimeAsync(0);
-const advance = (ms: number) => vi.advanceTimersByTimeAsync(ms);
+
+/** Moves the timers and every context's audio clock on by `ms`, 10 ms at a time. */
+async function advance(ms: number) {
+  for (let left = ms; left > 0; left -= 10) {
+    const step = Math.min(10, left);
+    await vi.advanceTimersByTimeAsync(step);
+    for (const context of FakeAudioContext.created) context.advance(step / 1000);
+  }
+}
+
+/** How long a stopped tone takes to fade out and end, in ms: ToneGenerator stops the oscillator 120 ms after the fade-out starts. */
+const FADE_MS = 130;
 
 /** A player at `pitch`, as the hook makes it, recording every view it is sent. */
 function player(pitch = 440) {
@@ -78,8 +91,11 @@ describe('a string pressed with nothing sounding', () => {
     expect(p.sounding()).toEqual([]);
     expect(p.controls.view).toEqual({ isPlaying: false, frequency: 440 });
     expect(p.lit()).toEqual([]);
-    // The stop fades out: the oscillator ends later on the audio clock, not at once.
+    // The stop fades out: the oscillator ends later on the audio clock, and the page stays on playback until then.
     expect(p.oscillators()[0].stopAt).toBeGreaterThan(FakeAudioContext.created[0].currentTime);
+    expect(fake.writes).toEqual(['playback']);
+    await advance(FADE_MS);
+    expect(p.oscillators()[0].ended).toBe(true);
     expect(fake.writes).toEqual(['playback', 'auto']);
     // The next Play plays the fork pitch, not the string's.
     await p.controls.toggle();
@@ -108,6 +124,7 @@ describe('a string pressed during another string\'s two seconds', () => {
     await advance(1);
     expect(p.sounding()).toEqual([]);
     expect(p.controls.view).toEqual({ isPlaying: false, frequency: 440 });
+    await advance(FADE_MS);
     expect(fake.writes).toEqual(['playback', 'auto']);
     p.dispose();
   });
@@ -128,6 +145,8 @@ describe('a string pressed during another string\'s two seconds', () => {
     await advance(1);
     expect(p.sounding()).toEqual([]);
     expect(p.controls.view).toEqual({ isPlaying: false, frequency: 432 });
+    expect(fake.writes).toEqual(['playback']);
+    await advance(FADE_MS);
     expect(fake.writes).toEqual(['playback', 'auto']);
     p.dispose();
   });
@@ -151,6 +170,8 @@ describe('a string pressed while Play\'s tone sounds', () => {
     await p.controls.toggle();
     expect(p.sounding()).toEqual([]);
     expect(p.controls.view).toEqual({ isPlaying: false, frequency: 432 });
+    expect(fake.writes).toEqual(['playback']);
+    await advance(FADE_MS);
     expect(fake.writes).toEqual(['playback', 'auto']);
     await p.controls.toggle();
     expect(p.sounding()).toEqual([432]);
@@ -171,6 +192,8 @@ describe('Play or Stop during a string\'s two seconds', () => {
     expect(vi.getTimerCount()).toBe(0);
     const views = p.views.length;
     const [oscillator] = p.oscillators();
+    await advance(FADE_MS);
+    expect(fake.writes).toEqual(['playback', 'auto']);
     await advance(3000);
     expect(p.views).toHaveLength(views);
     expect(p.oscillators()).toHaveLength(1);
@@ -191,9 +214,11 @@ describe('Play or Stop during a string\'s two seconds', () => {
     expect(p.lit()).toEqual([]);
     await advance(3000);
     expect(p.sounding()).toEqual([440]);
+    // E2 was stopped at 500 ms and its fade had ended by 1000 ms: auto between the two tones.
     expect(fake.writes).toEqual(['playback', 'auto', 'playback']);
     await p.controls.toggle();
     expect(p.sounding()).toEqual([]);
+    await advance(FADE_MS);
     expect(fake.writes).toEqual(['playback', 'auto', 'playback', 'auto']);
     p.dispose();
   });
@@ -208,6 +233,7 @@ describe('Play or Stop during a string\'s two seconds', () => {
     expect(p.sounding()).toEqual([440]);
     expect(p.controls.view).toEqual({ isPlaying: true, frequency: 440 });
     p.controls.stop();
+    await advance(FADE_MS);
     expect(fake.writes).toEqual(['playback', 'auto']);
     p.dispose();
   });
@@ -223,6 +249,7 @@ describe('the pitch select', () => {
     expect(p.controls.view).toEqual({ isPlaying: true, frequency: E2 });
     await advance(STRING_TONE_MS);
     expect(p.controls.view).toEqual({ isPlaying: false, frequency: 432 });
+    await advance(FADE_MS);
     await p.controls.toggle();
     expect(p.sounding()).toEqual([432]);
     p.dispose();
@@ -257,22 +284,26 @@ describe('the pitch select', () => {
 });
 
 describe('fades and the claim', () => {
-  it('a string pressed while the last tone fades out is not cut by it', async () => {
+  it('a string pressed while the last tone fades out is not cut by it, and the page stays on playback', async () => {
     const p = player(440);
     void p.controls.playString(E2);
     await advance(STRING_TONE_MS);
     const [fading] = p.oscillators();
+    expect(fading.stopAt).not.toBeNull();
+    expect(fading.ended).toBe(false);
     void p.controls.playString(A2);
     await settle();
     expect(p.sounding()).toEqual([A2]);
-    fading.end();
+    await advance(FADE_MS);
+    expect(fading.ended).toBe(true);
     const [, next] = p.oscillators();
     expect(next.running).toBe(true);
     expect(next.disconnected).toBe(false);
-    expect(fake.writes).toEqual(['playback', 'auto', 'playback']);
+    expect(fake.writes).toEqual(['playback']);
     await advance(STRING_TONE_MS);
     expect(p.sounding()).toEqual([]);
-    expect(fake.writes).toEqual(['playback', 'auto', 'playback', 'auto']);
+    await advance(FADE_MS);
+    expect(fake.writes).toEqual(['playback', 'auto']);
     p.dispose();
   });
 
@@ -294,6 +325,8 @@ describe('fades and the claim', () => {
     await q.controls.toggle();
     expect(q.oscillators()).toHaveLength(1);
     expect(q.sounding()).toEqual([]);
+    await advance(FADE_MS);
+    expect(fake.writes).toEqual(['playback', 'auto', 'playback', 'auto']);
     q.dispose();
   });
 
@@ -319,6 +352,8 @@ describe('unmount (dispose)', () => {
     const views = p.views.length;
     p.dispose();
     expect(vi.getTimerCount()).toBe(0);
+    // Given back at once: the context is closed.
+    expect(fake.writes).toEqual(['playback', 'auto']);
     await advance(3000);
     expect(p.views).toHaveLength(views);
     expect(p.oscillators()[0].stops).toBe(1);

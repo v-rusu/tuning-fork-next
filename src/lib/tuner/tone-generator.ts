@@ -26,9 +26,17 @@
 // While a tone sounds the generator holds a playback claim on the page's
 // audio session (src/lib/audio/audio-session.ts), so that an iPhone set to
 // silent plays it; the page stays on auto while the microphone is in use. The
-// claim is taken in start(), before the context resumes, and given back by
-// stop() (as the fade-out begins), by dispose() and by a start() whose
-// context does not resume. A frequency, waveform or volume change keeps it.
+// claim is taken in start(), before the context resumes, and held while a
+// tone is asked for, sounds or fades out: it is given back on the `ended` of
+// the last voice to fade out, when that voice has fallen silent, so the switch
+// back to auto cannot mute a tone still at full level. A tone started while another fades keeps the one
+// claim, with no auto in between. If the browser suspends the context during
+// a fade, `ended` waits with it, and the claim too; nothing sounds meanwhile.
+// With no voice fading, a stop() before any voice exists (a start overtaken
+// while the context resumes) and a start() whose context does not resume give
+// it back at once; dispose() always does, fading voices included, as their
+// context is closed and their `ended` may never come. A frequency, waveform
+// or volume change keeps it.
 //
 // ToneControls, below, is what the player's buttons do (Play/Stop, the pitch
 // select, and the string buttons with their two seconds); the hook drives it.
@@ -62,9 +70,11 @@ export class ToneGenerator {
   private audioContext: AudioContext | null = null;
   /** The tone that sounds. A stopped one fades out and ends on its own, and is no longer here. */
   private voice: Voice | null = null;
+  /** Stopped voices still fading out, until their `ended`. */
+  private readonly fading = new Set<Voice>();
   /** Whether the visitor last asked for a tone (start) or for silence (stop, dispose). */
   private wanted = false;
-  /** The playback claim on the page's audio session, held from start() until the tone ends. */
+  /** The playback claim on the page's audio session, held from start() until the last tone has faded out. */
   private releaseSession: Release | null = null;
 
   private frequency = 440;
@@ -109,8 +119,11 @@ export class ToneGenerator {
       this.voice = this.startVoice(context);
     } catch (error) {
       // No tone: the context did not resume. A voice that sounds all the same
-      // (another start() got through) keeps the claim.
-      if (!this.voice) this.giveSessionBack();
+      // (another start() got through) keeps the claim, and so does one fading out.
+      if (!this.voice) {
+        this.wanted = false;
+        this.giveSessionBackIfSilent();
+      }
       throw error;
     }
   }
@@ -120,7 +133,8 @@ export class ToneGenerator {
     const voice = this.voice;
     this.voice = null;
     if (voice && this.audioContext) this.releaseVoice(voice, this.audioContext);
-    this.giveSessionBack();
+    // Given back now only if no voice fades out; else on the last one's `ended`.
+    this.giveSessionBackIfSilent();
   }
 
   setFrequency(frequency: number): void {
@@ -173,6 +187,11 @@ export class ToneGenerator {
     this.releaseSession = null;
   }
 
+  /** Gives the claim back once no tone is asked for, sounds or fades out. */
+  private giveSessionBackIfSilent(): void {
+    if (!this.wanted && !this.voice && this.fading.size === 0) this.giveSessionBack();
+  }
+
   /** A new voice at the current settings, faded in from silence. */
   private startVoice(context: AudioContext): Voice {
     const now = context.currentTime;
@@ -188,20 +207,30 @@ export class ToneGenerator {
     return { oscillator, gain };
   }
 
-  /** Fades a voice out from the gain it has; it stops itself and lets go of its own two nodes. */
-  private releaseVoice({ oscillator, gain }: Voice, context: AudioContext): void {
+  /**
+   * Fades a voice out from the gain it has. It stops itself, and on its
+   * `ended` lets go of its own two nodes and, if it was the last sound, of the claim.
+   */
+  private releaseVoice(voice: Voice, context: AudioContext): void {
+    const { oscillator, gain } = voice;
     const now = context.currentTime;
+    this.fading.add(voice);
     gain.gain.setTargetAtTime(0, now, FADE_OUT_TIME_CONSTANT);
     oscillator.addEventListener('ended', () => {
       oscillator.disconnect();
       gain.disconnect();
+      this.fading.delete(voice);
+      this.giveSessionBackIfSilent();
     });
     oscillator.stop(now + STOP_AFTER);
   }
 
   dispose(): void {
-    // stop() also gives back the claim of a start() still waiting for the context.
     this.stop();
+    // The context closes, so a fading voice may never reach its `ended`: the
+    // claim is given back now (a late `ended` finds nothing more to give back).
+    this.fading.clear();
+    this.giveSessionBack();
     const context = this.audioContext;
     this.audioContext = null;
     if (context && context.state !== 'closed') void context.close().catch(() => undefined);

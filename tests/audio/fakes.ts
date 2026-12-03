@@ -68,6 +68,8 @@ export class FakeOscillator extends FakeNode {
   stopAt: number | null = null;
   /** How many times `stop` was called. */
   stops = 0;
+  /** Whether `ended` has fired. */
+  ended = false;
   private listeners: (() => void)[] = [];
   start() {
     this.started = true;
@@ -83,8 +85,10 @@ export class FakeOscillator extends FakeNode {
   addEventListener(_type: 'ended', listener: () => void) {
     this.listeners.push(listener);
   }
-  /** What the audio thread does when the stop time is reached. */
+  /** What the audio thread does when the stop time is reached: `ended`, once. */
   end() {
+    if (this.ended) return;
+    this.ended = true;
     for (const listener of this.listeners) listener();
   }
 }
@@ -125,6 +129,14 @@ export class FakeAudioContext {
         resolve();
       });
     });
+  }
+
+  /** Moves the audio clock on: every oscillator whose stop time is reached fires `ended`, once. */
+  advance(seconds: number) {
+    this.currentTime += seconds;
+    for (const oscillator of this.oscillators) {
+      if (oscillator.stopAt !== null && oscillator.stopAt <= this.currentTime) oscillator.end();
+    }
   }
 
   /** Lets the pending `resume()` calls finish. */
