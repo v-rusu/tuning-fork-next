@@ -95,16 +95,11 @@
   },
   "index": {
     "heading": "Accordages de guitare par morceau",
-    "intro": "Les morceaux qui ont leur propre page, classés par groupe, chacun avec les accordages des parties de guitare présentées sur sa page. La page de chaque morceau indique qui a joué chaque partie et cite les sources.",
-    "title": {
-      "one": [
-        "Accordages de guitare de {count} morceau"
-      ],
-      "other": [
-        "Accordages de guitare de {count} morceaux, par groupe",
-        "Accordages de guitare de {count} morceaux"
-      ]
-    },
+    "intro": "La page de chaque morceau indique quel guitariste l'a joué et dans quel accordage, donne les notes du grave à l'aigu et précise d'où vient chaque information. Les morceaux sont classés par groupe.",
+    "title": [
+      "Accordages de guitare par morceau, classés par groupe",
+      "Accordages de guitare par morceau"
+    ],
     "description": {
       "one": [
         "Les accordages des parties de guitare de {count} morceau. Sur sa page : qui a joué chaque partie, les notes du grave à l'aigu et les sources."

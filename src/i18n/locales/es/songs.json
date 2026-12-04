@@ -95,16 +95,11 @@
   },
   "index": {
     "heading": "Afinaciones de guitarra por canción",
-    "intro": "Canciones con página propia, ordenadas por grupo, cada una con las afinaciones de las partes de guitarra que figuran en su página. La página de cada canción dice quién tocó cada parte y cita las fuentes.",
-    "title": {
-      "one": [
-        "Afinaciones de guitarra de {count} canción"
-      ],
-      "other": [
-        "Afinaciones de guitarra de {count} canciones, por grupo",
-        "Afinaciones de guitarra de {count} canciones"
-      ]
-    },
+    "intro": "La página de cada canción dice qué guitarrista la tocó y con qué afinación, da las notas de grave a agudo e indica de dónde sale cada dato. Las canciones van ordenadas por grupo.",
+    "title": [
+      "Afinaciones de guitarra por canción, ordenadas por grupo",
+      "Afinaciones de guitarra por canción"
+    ],
     "description": {
       "one": [
         "Las afinaciones de las partes de guitarra de {count} canción. En su página: quién tocó cada parte, las notas de grave a agudo y las fuentes."

@@ -95,16 +95,11 @@
   },
   "index": {
     "heading": "Songs und ihre Gitarrenstimmungen",
-    "intro": "Songs mit eigener Seite, nach Band geordnet, jeweils mit den Stimmungen der dort aufgeführten Gitarrenparts. Auf der Seite eines Songs steht, wer welchen Part gespielt hat, mit Quellenangaben.",
-    "title": {
-      "one": [
-        "Gitarrenstimmungen von {count} Song"
-      ],
-      "other": [
-        "Gitarrenstimmungen von {count} Songs, nach Band sortiert",
-        "Gitarrenstimmungen von {count} Songs"
-      ]
-    },
+    "intro": "Auf der Seite eines Songs steht, welcher Gitarrist ihn in welcher Stimmung gespielt hat, dazu die Töne von tief nach hoch und woher jede Angabe stammt. Die Songs sind nach Band geordnet.",
+    "title": [
+      "Songs und ihre Gitarrenstimmungen, nach Band sortiert",
+      "Songs und ihre Gitarrenstimmungen"
+    ],
     "description": {
       "one": [
         "Die Stimmungen der Gitarrenparts von {count} Song. Auf seiner Seite: wer welchen Part spielte, die Töne von tief nach hoch und die Quellen."

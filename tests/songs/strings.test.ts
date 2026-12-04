@@ -31,7 +31,6 @@ const PLURAL = [
   'description.tuner',
   'description.someTuner',
   'description.noTuner',
-  'index.title',
   'index.description',
 ];
 

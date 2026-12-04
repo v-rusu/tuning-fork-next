@@ -12,7 +12,7 @@
  * (`.one`, `.other`, or another `Intl.PluralRules` category if the file has
  * it): the heading by the song's number of tunings, the `oneTuning` lead by
  * its number of guitarists, the description by the number of sources the
- * page lists, the index by its number of songs.
+ * page lists, the index's description by its number of songs.
  */
 import type { Locale } from '@/i18n/utils';
 import { refName } from '@/components/artists/artistText';
@@ -151,11 +151,11 @@ export function songMeta(locale: Locale, song: Song): PageMeta {
   };
 }
 
-/** `/songs/`, by the number of songs it lists. */
+/** `/songs/`: a title without a count, led by the words of its `<h1>`; a description by the number of songs it lists. */
 export function songsIndexMeta(locale: Locale): PageMeta {
   const count = getAllSongs().length;
   return {
-    title: titleFrom(locale, SONGS, pluralKey(locale, 'index.title', count), { count }),
+    title: titleFrom(locale, SONGS, 'index.title'),
     description: descriptionFrom(locale, SONGS, pluralKey(locale, 'index.description', count), { count }),
   };
 }
