@@ -133,7 +133,7 @@
       "sources": ["gw-brighten", "gw-facelift"]
     },
     {
-      "tuning": { "label": "C#G#C#FG#C#", "notes": ["C#", "G#", "C#", "F", "G#", "C#"] },
+      "tuning": { "label": "C#G#C#FG#C#", "notes": ["C#2", "G#2", "C#3", "F3", "G#3", "C#4"] },
       "note": {
         "en": "Open D tuned down a half step, as Hal Leonard writes it for Nothin' Song. In 2021 he named four songs he had recorded in it and said he likes the hypnotic drone it gives.",
         "es": "Re abierto bajado medio tono, como lo escribe Hal Leonard para Nothin' Song. En 2021 nombró cuatro canciones que había grabado con ella y dijo que le gusta el bordón hipnótico que da.",
@@ -220,7 +220,7 @@
     },
     {
       "title": "Over Now",
-      "tuning": { "label": "C#G#C#FG#C#", "notes": ["C#", "G#", "C#", "F", "G#", "C#"] },
+      "tuning": { "label": "C#G#C#FG#C#", "notes": ["C#2", "G#2", "C#3", "F3", "G#3", "C#4"] },
       "note": {
         "en": "In his own words, one of the songs he recorded in this tuning.",
         "es": "Según él mismo, una de las canciones que grabó con esta afinación.",
@@ -231,7 +231,7 @@
     },
     {
       "title": "Nothin' Song",
-      "tuning": { "label": "C#G#C#FG#C#", "notes": ["C#", "G#", "C#", "F", "G#", "C#"] },
+      "tuning": { "label": "C#G#C#FG#C#", "notes": ["C#2", "G#2", "C#3", "F3", "G#3", "C#4"] },
       "note": {
         "en": "Hal Leonard writes it as open D tuned down a half step, and he names it among his songs in this tuning.",
         "es": "Hal Leonard la escribe como Re abierto bajado medio tono, y él la nombra entre sus canciones con esta afinación.",
@@ -242,7 +242,7 @@
     },
     {
       "title": "Hurt a Long Time",
-      "tuning": { "label": "C#G#C#FG#C#", "notes": ["C#", "G#", "C#", "F", "G#", "C#"] },
+      "tuning": { "label": "C#G#C#FG#C#", "notes": ["C#2", "G#2", "C#3", "F3", "G#3", "C#4"] },
       "note": {
         "en": "In his own words, one of the songs he recorded in this tuning.",
         "es": "Según él mismo, una de las canciones que grabó con esta afinación.",
@@ -253,7 +253,7 @@
     },
     {
       "title": "Atone",
-      "tuning": { "label": "C#G#C#FG#C#", "notes": ["C#", "G#", "C#", "F", "G#", "C#"] },
+      "tuning": { "label": "C#G#C#FG#C#", "notes": ["C#2", "G#2", "C#3", "F3", "G#3", "C#4"] },
       "note": {
         "en": "From his solo album Brighten. He said the tuning almost puts you in a trance, which is what he was going for.",
         "es": "De su disco en solitario Brighten. Dijo que la afinación casi te pone en trance, que era justo lo que buscaba.",
