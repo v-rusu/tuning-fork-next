@@ -122,12 +122,12 @@
     {
       "tuning": "halfStepDown",
       "note": {
-        "en": "In 2006 he called it D# and said it was the tuning of everything from Hell Awaits through Divine Intervention, and of four songs on Christ Illusion.",
-        "es": "En 2006 la llamaba Re# y dijo que era la afinación de todo lo que va de Hell Awaits a Divine Intervention, y de cuatro canciones de Christ Illusion.",
-        "de": "2006 nannte er sie Dis und sagte, alles von Hell Awaits bis Divine Intervention sei in dieser Stimmung, dazu vier Songs auf Christ Illusion.",
-        "fr": "En 2006, il l'appelait Ré# et disait que c'était l'accordage de tout ce qui va de Hell Awaits à Divine Intervention, et de quatre morceaux de Christ Illusion."
+        "en": "In 2006 he called it D# and said it was the tuning of everything from Hell Awaits through Divine Intervention, and of four songs on Christ Illusion. Hal Leonard transcribes the songs below in it, and names the album only for Raining Blood and South of Heaven.",
+        "es": "En 2006 la llamaba Re# y dijo que era la afinación de todo lo que va de Hell Awaits a Divine Intervention, y de cuatro canciones de Christ Illusion. Hal Leonard transcribe en ella las canciones de abajo, y solo indica el disco en Raining Blood y South of Heaven.",
+        "de": "2006 nannte er sie Dis und sagte, alles von Hell Awaits bis Divine Intervention sei in dieser Stimmung, dazu vier Songs auf Christ Illusion. Hal Leonard transkribiert die Songs darunter einen Halbton tiefer und nennt nur bei Raining Blood und South of Heaven das Album.",
+        "fr": "En 2006, il l'appelait Ré# et disait que c'était l'accordage de tout ce qui va de Hell Awaits à Divine Intervention, et de quatre morceaux de Christ Illusion. Hal Leonard transcrit les morceaux ci-dessous dans cet accordage, et ne précise l'album que pour Raining Blood et South of Heaven."
       },
-      "sources": ["gw-2006", "pg-2024"]
+      "sources": ["gw-2006", "pg-2024", "hl-raining-blood", "hl-raining-blood-single", "hl-angel-of-death", "hl-south-of-heaven", "hl-seasons", "hl-dead-skin-mask", "hl-war-ensemble", "hl-postmortem", "hl-piece-by-piece"]
     },
     {
       "tuning": "cSharpStandard",
@@ -176,10 +176,10 @@
       "title": "Angel of Death",
       "tuning": "halfStepDown",
       "note": {
-        "en": "From Reign in Blood. Hal Leonard's transcription does not name the recording.",
-        "es": "Del disco Reign in Blood. La transcripción de Hal Leonard no indica de qué grabación es.",
-        "de": "Aus Reign in Blood. Die Transkription von Hal Leonard nennt die Aufnahme nicht.",
-        "fr": "Extrait de Reign in Blood. La transcription de Hal Leonard ne précise pas l'enregistrement."
+        "en": "From Reign in Blood.",
+        "es": "Del disco Reign in Blood.",
+        "de": "Aus Reign in Blood.",
+        "fr": "Extrait de Reign in Blood."
       },
       "sources": ["hl-angel-of-death", "gw-2006"]
     },
@@ -197,56 +197,32 @@
     {
       "title": "Seasons in the Abyss",
       "tuning": "halfStepDown",
-      "note": {
-        "en": "Hal Leonard's transcription does not name the recording.",
-        "es": "La transcripción de Hal Leonard no indica de qué grabación es.",
-        "de": "Die Transkription von Hal Leonard nennt die Aufnahme nicht.",
-        "fr": "La transcription de Hal Leonard ne précise pas l'enregistrement."
-      },
       "sources": ["hl-seasons"]
     },
     {
       "title": "Dead Skin Mask",
       "tuning": "halfStepDown",
       "note": {
-        "en": "Hal Leonard's transcription does not name the recording. On the 2013 tour he played the intro with the Sustainiac in the neck of his B.C. Rich V.",
-        "es": "La transcripción de Hal Leonard no indica de qué grabación es. En la gira de 2013 tocaba la intro con el Sustainiac de la pastilla del mástil de su B.C. Rich V.",
-        "de": "Die Transkription von Hal Leonard nennt die Aufnahme nicht. Auf der Tour 2013 spielte er das Intro mit dem Sustainiac am Hals seiner B.C. Rich V.",
-        "fr": "La transcription de Hal Leonard ne précise pas l'enregistrement. Sur la tournée de 2013, il jouait l'intro avec le Sustainiac en position manche de sa B.C. Rich V."
+        "en": "On the 2013 tour he played the intro with the Sustainiac in the neck of his B.C. Rich V.",
+        "es": "En la gira de 2013 tocaba la intro con el Sustainiac de la pastilla del mástil de su B.C. Rich V.",
+        "de": "Auf der Tour 2013 spielte er das Intro mit dem Sustainiac am Hals seiner B.C. Rich V.",
+        "fr": "Sur la tournée de 2013, il jouait l'intro avec le Sustainiac en position manche de sa B.C. Rich V."
       },
       "sources": ["hl-dead-skin-mask", "pg-rr-2013"]
     },
     {
       "title": "War Ensemble",
       "tuning": "halfStepDown",
-      "note": {
-        "en": "Hal Leonard's transcription does not name the recording.",
-        "es": "La transcripción de Hal Leonard no indica de qué grabación es.",
-        "de": "Die Transkription von Hal Leonard nennt die Aufnahme nicht.",
-        "fr": "La transcription de Hal Leonard ne précise pas l'enregistrement."
-      },
       "sources": ["hl-war-ensemble"]
     },
     {
       "title": "Postmortem",
       "tuning": "halfStepDown",
-      "note": {
-        "en": "Hal Leonard's transcription does not name the recording.",
-        "es": "La transcripción de Hal Leonard no indica de qué grabación es.",
-        "de": "Die Transkription von Hal Leonard nennt die Aufnahme nicht.",
-        "fr": "La transcription de Hal Leonard ne précise pas l'enregistrement."
-      },
       "sources": ["hl-postmortem"]
     },
     {
       "title": "Piece by Piece",
       "tuning": "halfStepDown",
-      "note": {
-        "en": "Hal Leonard's transcription does not name the recording.",
-        "es": "La transcripción de Hal Leonard no indica de qué grabación es.",
-        "de": "Die Transkription von Hal Leonard nennt die Aufnahme nicht.",
-        "fr": "La transcription de Hal Leonard ne précise pas l'enregistrement."
-      },
       "sources": ["hl-piece-by-piece"]
     }
   ],
@@ -254,13 +230,12 @@
     {
       "brand": "Dunlop",
       "set": "String Lab Kerry King",
-      "gauges": [0.01, 0.052],
-      "range": true,
+      "gauges": [0.01, 0.013, 0.017, 0.026, 0.036, 0.046],
       "note": {
-        "en": "In his gear list for From Hell I Rise, his first solo album, in 2024. Dunlop's set is .010 .013 .017 .026 .036 .046 with an extra .052 for drop tunings.",
-        "es": "En la lista de su equipo para From Hell I Rise, su primer disco en solitario, en 2024. El juego de Dunlop trae .010 .013 .017 .026 .036 .046 y una .052 de más para afinaciones drop.",
-        "de": "In seiner Ausrüstungsliste für From Hell I Rise, sein erstes Soloalbum, 2024. Der Satz von Dunlop hat .010 .013 .017 .026 .036 .046 und zusätzlich eine .052 für Drop-Stimmungen.",
-        "fr": "Dans la liste de son matériel pour From Hell I Rise, son premier album solo, en 2024. Le jeu de Dunlop comprend .010 .013 .017 .026 .036 .046, plus une .052 pour les accordages drop."
+        "en": "Dunlop's pack adds a .052 for drop tunings. Premier Guitar's 2024 gear list for From Hell I Rise, his first solo album, gives the set as .010-.052.",
+        "es": "El juego de Dunlop trae además una .052 para afinaciones drop. En la lista de su equipo para From Hell I Rise, su primer disco en solitario, Premier Guitar lo daba en 2024 como .010-.052.",
+        "de": "Dunlop legt eine zusätzliche .052 für Drop-Stimmungen bei. In seiner Ausrüstungsliste für From Hell I Rise, sein erstes Soloalbum, führte Premier Guitar den Satz 2024 als .010-.052.",
+        "fr": "Dunlop ajoute une .052 pour les accordages drop. Dans la liste de son matériel pour From Hell I Rise, son premier album solo, Premier Guitar le notait en 2024 en .010-.052."
       },
       "sources": ["pg-2024", "dunlop-kk"]
     },
@@ -327,11 +302,11 @@
   ],
   "text": {
     "summary": {
-      "en": "Kerry King said Slayer tuned a half step down on everything from Hell Awaits (1985) through Divine Intervention (1994), and Hal Leonard transcribes Raining Blood, Angel of Death, South of Heaven and Seasons in the Abyss in that tuning. Diabolus in Musica (1998) was almost all in C# standard, and Christ Illusion (2006) mixed half step down, C# standard and drop B. In 2013 he used Dunlop sets of .009-.042 for half step down, .010-.046 for C# standard and .010-.056 for B, and in 2024 his Dunlop String Lab set, .010-.052.",
-      "es": "Kerry King contó que Slayer afinaba medio tono abajo en todo lo que va de Hell Awaits (1985) a Divine Intervention (1994), y Hal Leonard transcribe Raining Blood, Angel of Death, South of Heaven y Seasons in the Abyss en esa afinación. Diabolus in Musica (1998) fue casi entero en Do# estándar, y Christ Illusion (2006) combinó medio tono abajo, Do# estándar y drop B. En 2013 usaba juegos Dunlop de .009-.042 para medio tono abajo, .010-.046 para Do# estándar y .010-.056 para Si, y en 2024 su juego Dunlop String Lab, .010-.052.",
-      "de": "Kerry King sagte, Slayer habe alles von Hell Awaits (1985) bis Divine Intervention (1994) einen Halbton tiefer gespielt, und Hal Leonard transkribiert Raining Blood, Angel of Death, South of Heaven und Seasons in the Abyss in dieser Stimmung. Diabolus in Musica (1998) war fast ganz in C#-Standard, und Christ Illusion (2006) verband die Stimmung einen Halbton tiefer mit C#-Standard und Drop B. 2013 spielte er Dunlop-Sätze mit .009-.042 für einen Halbton tiefer, .010-.046 für C#-Standard und .010-.056 für H, 2024 seinen Dunlop-String-Lab-Satz mit .010-.052.",
-      "fr": "Kerry King a raconté que Slayer accordait un demi-ton plus bas sur tout ce qui va de Hell Awaits (1985) à Divine Intervention (1994), et Hal Leonard transcrit Raining Blood, Angel of Death, South of Heaven et Seasons in the Abyss dans cet accordage. Diabolus in Musica (1998) était presque entièrement en C# standard, et Christ Illusion (2006) mêlait un demi-ton plus bas, C# standard et drop B. En 2013, il jouait des jeux Dunlop en .009-.042 pour un demi-ton plus bas, en .010-.046 pour le C# standard et en .010-.056 pour le Si, et en 2024 son jeu Dunlop String Lab, en .010-.052.",
-      "sources": ["gw-2006", "pg-2024", "hl-raining-blood", "hl-raining-blood-single", "hl-angel-of-death", "hl-south-of-heaven", "hl-seasons", "pg-rr-2013"]
+      "en": "Kerry King said Slayer tuned a half step down on everything from Hell Awaits (1985) through Divine Intervention (1994), and Hal Leonard transcribes Raining Blood, Angel of Death, South of Heaven and Seasons in the Abyss in that tuning. Diabolus in Musica (1998) was almost all in C# standard, and Christ Illusion (2006) mixed half step down, C# standard and drop B. In 2013 he used Dunlop sets of .009-.042 for half step down, .010-.046 for C# standard and .010-.056 for B, and in 2024 his Dunlop String Lab set, .010-.046 with a .052 for drop tunings.",
+      "es": "Kerry King contó que Slayer afinaba medio tono abajo en todo lo que va de Hell Awaits (1985) a Divine Intervention (1994), y Hal Leonard transcribe Raining Blood, Angel of Death, South of Heaven y Seasons in the Abyss en esa afinación. Diabolus in Musica (1998) fue casi entero en Do# estándar, y Christ Illusion (2006) combinó medio tono abajo, Do# estándar y drop B. En 2013 usaba juegos Dunlop de .009-.042 para medio tono abajo, .010-.046 para Do# estándar y .010-.056 para Si, y en 2024 su juego Dunlop String Lab, .010-.046 con una .052 para afinaciones drop.",
+      "de": "Kerry King sagte, Slayer habe alles von Hell Awaits (1985) bis Divine Intervention (1994) einen Halbton tiefer gespielt, und Hal Leonard transkribiert Raining Blood, Angel of Death, South of Heaven und Seasons in the Abyss in dieser Stimmung. Diabolus in Musica (1998) war fast ganz in C#-Standard, und Christ Illusion (2006) verband die Stimmung einen Halbton tiefer mit C#-Standard und Drop B. 2013 spielte er Dunlop-Sätze mit .009-.042 für einen Halbton tiefer, .010-.046 für C#-Standard und .010-.056 für H, 2024 seinen Dunlop-String-Lab-Satz mit .010-.046 und einer .052 für Drop-Stimmungen.",
+      "fr": "Kerry King a raconté que Slayer accordait un demi-ton plus bas sur tout ce qui va de Hell Awaits (1985) à Divine Intervention (1994), et Hal Leonard transcrit Raining Blood, Angel of Death, South of Heaven et Seasons in the Abyss dans cet accordage. Diabolus in Musica (1998) était presque entièrement en C# standard, et Christ Illusion (2006) mêlait un demi-ton plus bas, C# standard et drop B. En 2013, il jouait des jeux Dunlop en .009-.042 pour un demi-ton plus bas, en .010-.046 pour le C# standard et en .010-.056 pour le Si, et en 2024 son jeu Dunlop String Lab, en .010-.046 avec une .052 pour les accordages drop.",
+      "sources": ["gw-2006", "pg-2024", "hl-raining-blood", "hl-raining-blood-single", "hl-angel-of-death", "hl-south-of-heaven", "hl-seasons", "pg-rr-2013", "dunlop-kk"]
     },
     "setup": [
       {
