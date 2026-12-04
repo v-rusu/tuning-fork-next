@@ -2,83 +2,295 @@
   "name": "Tom Morello",
   "bands": ["Rage Against the Machine"],
   "genre": "grunge_alt_rock",
-  "checked": "2026-01-21",
-  "status": "legacy",
+  "checked": "2026-12-04",
+  "status": "sourced",
   "sources": [
     {
-      "id": "s1",
-      "url": "https://www.ultimate-guitar.com/news/general_music_news/tom_morello_i_recorded_every_song_i_made_in_drop-d_on_this_one_guitar.html"
+      "id": "mr-ratm-guitars",
+      "url": "https://www.musicradar.com/news/tom-morello-shows-us-his-rage-against-the-machine-guitars",
+      "title": "Tom Morello shows us his Rage Against The Machine guitars",
+      "publisher": "MusicRadar",
+      "read": "2026-12-04"
     },
     {
-      "id": "s2",
-      "url": "https://www.guitareo.com/riff/5-top-rage-against-the-machine-riffs/"
+      "id": "pg-interview",
+      "url": "https://www.premierguitar.com/artists/tom-morello-interview",
+      "title": "Tom Morello Interview",
+      "publisher": "Premier Guitar",
+      "read": "2026-12-04"
     },
     {
-      "id": "s3",
-      "url": "https://www.reddit.com/r/todayilearned/comments/kbgu2k/til_that_the_iconic_riff_to_rage_against_the/"
+      "id": "gw-science-friction",
+      "url": "https://www.guitarworld.com/features/tom-morello-science-friction",
+      "title": "Tom Morello: Science Friction",
+      "publisher": "Guitar World",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "mr-fight-back",
+      "url": "https://www.musicradar.com/news/tom-morello-the-idea-was-to-fight-back-against-this-world-of-radio-with-no-electric-guitar-anymore",
+      "title": "Tom Morello: \"The idea was to fight back against this world of radio with no electric guitar anymore\"",
+      "publisher": "MusicRadar",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "pg-rr",
+      "url": "https://www.premierguitar.com/videos/rig-rundown/tom-morello",
+      "title": "Rig Rundown: Tom Morello",
+      "publisher": "Premier Guitar",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "eb-regular",
+      "url": "https://www.ernieball.com/guitar-strings/electric-guitar-strings/slinky-nickel-wound-electric-guitar-strings/6-string/P02221",
+      "title": "Regular Slinky Nickel Wound Electric Guitar Strings 10-46 Gauge",
+      "publisher": "Ernie Ball",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "eb-hybrid",
+      "url": "https://www.ernieball.com/guitar-strings/electric-guitar-strings/slinky-nickel-wound-electric-guitar-strings/6-string/P02222",
+      "title": "Hybrid Slinky Nickel Wound Electric Guitar Strings 9-46 Gauge",
+      "publisher": "Ernie Ball",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "gw-limitations",
+      "url": "https://www.guitarworld.com/features/tom-morello-i-enjoy-embracing-limitations-ive-had-the-same-guitar-setup-for-the-entirety-of-my-career",
+      "title": "Tom Morello: “I enjoy embracing limitations. I’ve had the same guitar setup for the entirety of my career“",
+      "publisher": "Guitar World",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "rs-kitn",
+      "url": "https://www.rollingstone.com/music/music-features/rage-killing-in-the-name-song-tom-morello-1042814/",
+      "title": "How Rage Against the Machine Created ‘Killing in the Name’",
+      "publisher": "Rolling Stone",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "hl-killing-in-the-name",
+      "url": "https://www.sheetmusicdirect.com/en-US/se/ID_No/416435/Product.aspx",
+      "title": "Killing in the Name, single-guitar tab transcription, page 1",
+      "publisher": "Hal Leonard (Sheet Music Direct)",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "mn-freedom",
+      "url": "https://www.musicnotes.com/sheetmusic/rage-against-the-machine/freedom/MN0136921",
+      "title": "Freedom, guitar tab transcription, page 1",
+      "publisher": "Musicnotes",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "mn-take-the-power-back",
+      "url": "https://www.musicnotes.com/sheetmusic/rage-against-the-machine/take-the-power-back/MN0136922",
+      "title": "Take the Power Back, guitar tab transcription, page 1",
+      "publisher": "Musicnotes",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "mn-wake-up",
+      "url": "https://www.musicnotes.com/sheetmusic/rage-against-the-machine/wake-up/MN0136920",
+      "title": "Wake Up, guitar tab transcription, page 1",
+      "publisher": "Musicnotes",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "hl-testify",
+      "url": "https://www.sheetmusicdirect.com/en-US/se/ID_No/73839/Product.aspx",
+      "title": "Testify, guitar tab transcription, page 1",
+      "publisher": "Hal Leonard (Sheet Music Direct)",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "mn-show-me-how-to-live",
+      "url": "https://www.musicnotes.com/sheetmusic/audioslave/show-me-how-to-live/MN0114900",
+      "title": "Show Me How To Live, guitar tab transcription, page 1",
+      "publisher": "Musicnotes",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "pg-fully-equipped",
+      "url": "https://www.premierguitar.com/features/gear-features/tom-and-roman-morello-fully-equipped",
+      "title": "Tom and Roman Morello: Fully Equipped",
+      "publisher": "Premier Guitar",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "hl-bulls-on-parade",
+      "url": "https://www.sheetmusicdirect.com/en-US/se/ID_No/68897/Product.aspx",
+      "title": "Bulls on Parade, guitar tab transcription, page 1",
+      "publisher": "Hal Leonard (Sheet Music Direct)",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "mr-bulls-story",
+      "url": "https://www.musicradar.com/news/rage-against-the-machine-bulls-on-parade-guitar-story",
+      "title": "The story of Rage Against The Machine's Bulls On Parade",
+      "publisher": "MusicRadar",
+      "read": "2026-12-04"
     }
   ],
   "tunings": [
     {
       "tuning": "dropD",
-      "asWritten": "Drop D"
+      "note": {
+        "en": "He plays the songs in drop D on his 1982 Telecaster, Sendero Luminoso, by his account in 2006, 2018 and 2022.",
+        "es": "Toca las canciones en drop D con su Telecaster de 1982, Sendero Luminoso, según contó en 2006, 2018 y 2022.",
+        "de": "Die Songs in Drop D spielt er auf seiner Telecaster von 1982, Sendero Luminoso, wie er 2006, 2018 und 2022 erzählte.",
+        "fr": "Il joue les morceaux en drop D sur sa Telecaster de 1982, Sendero Luminoso, d'après ce qu'il racontait en 2006, 2018 et 2022."
+      },
+      "sources": ["gw-science-friction", "mr-fight-back", "mr-ratm-guitars"]
     },
     {
       "tuning": "standard",
-      "asWritten": "E Standard"
+      "note": {
+        "en": "He calls it E. In 2022 his Arm the Homeless guitar was for the songs in E, and in 2006 he said he used it and his Soul Power guitar for songs at A440.",
+        "es": "Él la llama Mi. En 2022 su guitarra Arm the Homeless era para las canciones en Mi, y en 2006 dijo que la usaba, junto con su guitarra Soul Power, para las canciones a La 440.",
+        "de": "Er nennt sie E. 2022 war seine Arm-the-Homeless-Gitarre für die Songs in E da, und 2006 sagte er, er nehme sie und seine Soul-Power-Gitarre für die Songs auf A440.",
+        "fr": "Il l'appelle Mi. En 2022, sa guitare Arm the Homeless servait aux morceaux en Mi, et en 2006 il disait l'utiliser, avec sa guitare Soul Power, pour les morceaux au La 440."
+      },
+      "sources": ["mr-ratm-guitars", "gw-science-friction"]
     },
     {
-      "tuning": "dropCSharp",
-      "asWritten": "Drop Db"
+      "tuning": "halfStepDown",
+      "sources": ["hl-bulls-on-parade"]
     }
   ],
   "songs": [
     {
       "title": "Killing in the Name",
       "tuning": "dropD",
-      "asWritten": "Drop D"
+      "note": {
+        "en": "By his account in 2020, the riff was the first thing he played while showing a guitar student drop D.",
+        "es": "Según contó en 2020, el riff fue lo primero que tocó mientras le enseñaba el drop D a un alumno de guitarra.",
+        "de": "Nach seiner Erzählung von 2020 war das Riff das Erste, was er spielte, als er einem Gitarrenschüler Drop D zeigte.",
+        "fr": "D'après son récit de 2020, le riff est la première chose qu'il a jouée en montrant le drop D à un élève guitariste."
+      },
+      "sources": ["hl-killing-in-the-name", "rs-kitn"]
     },
     {
-      "title": "Bulls on Parade",
+      "title": "Freedom",
       "tuning": "dropD",
-      "asWritten": "Drop D"
+      "sources": ["mn-freedom"]
     },
     {
-      "title": "Guerrilla Radio",
+      "title": "Take the Power Back",
       "tuning": "dropD",
-      "asWritten": "Drop D"
-    },
-    {
-      "title": "Bombtrack",
-      "tuning": "dropD",
-      "asWritten": "Drop D"
-    },
-    {
-      "title": "Know Your Enemy",
-      "tuning": "dropD",
-      "asWritten": "Drop D"
-    },
-    {
-      "title": "Sleep Now in the Fire",
-      "tuning": "dropD",
-      "asWritten": "Drop D"
-    },
-    {
-      "title": "Testify",
-      "tuning": "dropD",
-      "asWritten": "Drop D"
+      "sources": ["mn-take-the-power-back"]
     },
     {
       "title": "Wake Up",
       "tuning": "dropD",
-      "asWritten": "Drop D"
+      "sources": ["mn-wake-up"]
+    },
+    {
+      "title": "Testify",
+      "tuning": "dropD",
+      "sources": ["hl-testify"]
+    },
+    {
+      "title": "Show Me How to Live",
+      "tuning": "dropD",
+      "note": {
+        "en": "With Audioslave, from the band's self-titled album.",
+        "es": "Con Audioslave, del disco que lleva el nombre del grupo.",
+        "de": "Mit Audioslave, vom gleichnamigen Album der Band.",
+        "fr": "Avec Audioslave, extrait de l'album éponyme du groupe."
+      },
+      "sources": ["mn-show-me-how-to-live"]
+    },
+    {
+      "title": "Adjourn It",
+      "tuning": "dropD",
+      "note": {
+        "en": "From Everyone Gets Everything They Want, played on the black Arm the Homeless.",
+        "es": "Del disco Everyone Gets Everything They Want, tocada con la Arm the Homeless negra.",
+        "de": "Aus Everyone Gets Everything They Want, gespielt auf der schwarzen Arm the Homeless.",
+        "fr": "Extrait d'Everyone Gets Everything They Want, joué sur l'Arm the Homeless noire."
+      },
+      "sources": ["pg-fully-equipped"]
+    },
+    {
+      "title": "Everyone Gets Everything They Want",
+      "tuning": "standard",
+      "note": {
+        "en": "The title track. He said the song is in E, and his son Roman Morello plays the solo.",
+        "es": "El tema que da título al disco. Él dijo que la canción va en Mi, y su hijo Roman Morello toca el solo.",
+        "de": "Der Titelsong des Albums. Laut Morello steht der Song in E, und sein Sohn Roman Morello spielt das Solo.",
+        "fr": "Le morceau-titre de l'album. Il disait que le morceau est en Mi, et son fils Roman Morello joue le solo."
+      },
+      "sources": ["pg-fully-equipped"]
+    },
+    {
+      "title": "Bulls on Parade",
+      "tuning": "halfStepDown",
+      "note": {
+        "en": "In Hal Leonard's transcription, which does not name the recording. MusicRadar wrote in 2022 that the reunited band tunes to F# for the song live and that Morello remembered F as the key of the recording.",
+        "es": "Según la transcripción de Hal Leonard, que no dice de qué grabación se trata. MusicRadar escribió en 2022 que el grupo, ya reunido, afina en Fa# para tocarla en directo y que Morello recordaba Fa como la tonalidad de la grabación.",
+        "de": "Laut der Transkription von Hal Leonard, die keine Aufnahme nennt. MusicRadar schrieb 2022, die wiedervereinte Band stimme den Song live auf Fis, und Morello erinnere sich an F als Tonart der Aufnahme.",
+        "fr": "D'après la transcription de Hal Leonard, qui ne précise pas l'enregistrement. MusicRadar écrivait en 2022 que le groupe reformé s'accorde en Fa# pour le jouer en concert et que Morello se souvenait de Fa comme tonalité de l'enregistrement."
+      },
+      "sources": ["hl-bulls-on-parade", "mr-bulls-story"]
     }
   ],
-  "strings": [],
-  "legacy": {
-    "bio": "Thomas Baptist Morello (born 1964) redefined what the electric guitar could do in Rage Against the Machine. A Harvard political science graduate, Morello created DJ-like scratching, turntable effects, and electronic sounds using only a guitar, amp, and pedals - no samples. His arsenal of unconventional techniques (using the toggle switch, rubbing cables against pickups, feedback manipulation) influenced hip-hop producers and guitarists alike. After RATM, he co-founded Audioslave and Prophets of Rage. A vocal activist, Morello has used music as political protest throughout his career.",
-    "gearNotes": "Morello's famous 'Arm the Homeless' guitar (a custom parts Stratocaster) and his signature 'Soul Power' Telecaster are both set up with standard .010-.046 strings in Drop D. His innovations come from technique and pedals, not specialized setups. The Digitech Whammy pedal is essential to his sound, creating synth-like pitch shifts. Morello's approach proves that radical sounds can come from conventional equipment used unconventionally. His killswitch (toggle switch) technique creates rhythmic stuttering effects. The story goes that 'Killing in the Name''s riff was invented while teaching a student Drop D tuning.",
-    "stringBrand": "Ernie Ball",
-    "stringGauge": ".010-.046"
+  "strings": [
+    {
+      "brand": "Ernie Ball",
+      "set": "Regular Slinky",
+      "gauges": [0.01, 0.013, 0.017, 0.026, 0.036, 0.046],
+      "note": {
+        "en": "On the Telecaster, for a string tension like that of the Arm the Homeless, in Premier Guitar's 2019 Rig Rundown.",
+        "es": "En la Telecaster, para una tensión de cuerdas parecida a la de la Arm the Homeless, en el Rig Rundown de Premier Guitar de 2019.",
+        "de": "Auf der Telecaster, für eine ähnliche Saitenspannung wie auf der Arm the Homeless, im Rig Rundown von Premier Guitar von 2019.",
+        "fr": "Sur la Telecaster, pour une tension de cordes proche de celle de l'Arm the Homeless, dans le Rig Rundown de Premier Guitar de 2019."
+      },
+      "sources": ["pg-rr", "eb-regular"]
+    },
+    {
+      "brand": "Ernie Ball",
+      "set": "Hybrid Slinky",
+      "gauges": [0.009, 0.011, 0.016, 0.026, 0.036, 0.046],
+      "note": {
+        "en": "On the Arm the Homeless and his other guitars with a vibrato, in the same Rig Rundown.",
+        "es": "En la Arm the Homeless y en sus otras guitarras con trémolo, en el mismo Rig Rundown.",
+        "de": "Auf der Arm the Homeless und seinen anderen Gitarren mit Vibrato, im selben Rig Rundown.",
+        "fr": "Sur l'Arm the Homeless et ses autres guitares à vibrato, dans le même Rig Rundown."
+      },
+      "sources": ["pg-rr", "eb-hybrid"]
+    }
+  ],
+  "text": {
+    "summary": {
+      "en": "Tom Morello's Rage Against the Machine songs Killing in the Name, Freedom, Take the Power Back, Wake Up and Testify are in drop D, as is Audioslave's Show Me How to Live, and Hal Leonard transcribes Bulls on Parade a half step down. By his account in 2022, his 1982 Telecaster is for the songs in drop D and his Arm the Homeless guitar for those in E, standard tuning. In Premier Guitar's 2019 Rig Rundown the Telecaster had Ernie Ball Regular Slinky strings, .010-.046, and his guitars with a vibrato Hybrid Slinky, .009-.046.",
+      "es": "Killing in the Name, Freedom, Take the Power Back, Wake Up y Testify, canciones de Tom Morello con Rage Against the Machine, van en drop D, igual que Show Me How to Live de Audioslave, y Hal Leonard transcribe Bulls on Parade medio tono abajo. Según contó en 2022, su Telecaster de 1982 es para las canciones en drop D y su guitarra Arm the Homeless para las que van en Mi, en afinación estándar. En el Rig Rundown de Premier Guitar de 2019, la Telecaster llevaba cuerdas Ernie Ball Regular Slinky de .010-.046, y sus guitarras con trémolo Hybrid Slinky de .009-.046.",
+      "de": "Killing in the Name, Freedom, Take the Power Back, Wake Up und Testify, Tom Morellos Songs mit Rage Against the Machine, stehen in Drop D, ebenso Show Me How to Live von Audioslave, und Hal Leonard transkribiert Bulls on Parade einen Halbton tiefer. Nach seinen Worten von 2022 ist seine Telecaster von 1982 für die Songs in Drop D da und seine Arm-the-Homeless-Gitarre für die in E, also in Standardstimmung. Im Rig Rundown von Premier Guitar von 2019 hatte die Telecaster Saiten von Ernie Ball (Regular Slinky, .010-.046) und seine Gitarren mit Vibrato Hybrid Slinky (.009-.046).",
+      "fr": "Killing in the Name, Freedom, Take the Power Back, Wake Up et Testify, des morceaux de Tom Morello avec Rage Against the Machine, sont en drop D, tout comme Show Me How to Live d'Audioslave, et Hal Leonard transcrit Bulls on Parade un demi-ton plus bas. D'après ce qu'il disait en 2022, sa Telecaster de 1982 sert aux morceaux en drop D et sa guitare Arm the Homeless à ceux en Mi, en accordage standard. Dans le Rig Rundown de Premier Guitar de 2019, la Telecaster était montée en cordes Ernie Ball Regular Slinky en .010-.046, et ses guitares à vibrato en Hybrid Slinky en .009-.046.",
+      "sources": ["hl-killing-in-the-name", "mn-freedom", "mn-take-the-power-back", "mn-wake-up", "hl-testify", "mn-show-me-how-to-live", "hl-bulls-on-parade", "mr-ratm-guitars", "pg-rr", "eb-regular", "eb-hybrid"]
+    },
+    "setup": [
+      {
+        "en": "Maynard James Keenan of Tool taught him drop D. His only other guitar, the Arm the Homeless, had a locking nut and could not take the tuning, so he traded a spare Marshall head for his roommate's 1982 Telecaster, which Premier Guitar found stock apart from the stickers in 2019. In 2022 he said ten Rage Against the Machine and Audioslave radio songs were recorded on it, on the neck pickup.",
+        "es": "Fue Maynard James Keenan, de Tool, quien le enseñó el drop D. Su otra guitarra, la Arm the Homeless, tenía cejuela con bloqueo y no admitía esa afinación, así que le cambió un cabezal Marshall que le sobraba a su compañero de piso por su Telecaster de 1982, que en 2019 Premier Guitar encontró de serie salvo por las pegatinas. En 2022 dijo que con ella, y con la pastilla del mástil, se grabaron diez canciones de radio de Rage Against the Machine y Audioslave.",
+        "de": "Maynard James Keenan von Tool brachte ihm Drop D bei. Seine einzige andere Gitarre, die Arm the Homeless, hatte einen Klemmsattel und ließ die Stimmung nicht zu, also tauschte er ein übriges Marshall-Topteil gegen die Telecaster von 1982 seines Mitbewohners, die Premier Guitar 2019 bis auf die Aufkleber im Originalzustand vorfand. 2022 sagte er, zehn Radiosongs von Rage Against the Machine und Audioslave seien auf ihr eingespielt, mit dem Halstonabnehmer.",
+        "fr": "C'est Maynard James Keenan, de Tool, qui lui a appris le drop D. Son autre guitare, l'Arm the Homeless, avait un sillet à blocage et ne permettait pas cet accordage, alors il a échangé une tête Marshall en trop contre la Telecaster de 1982 de son colocataire, que Premier Guitar trouvait d'origine en 2019, autocollants mis à part. En 2022, il disait que dix morceaux de Rage Against the Machine et d'Audioslave passés à la radio avaient été enregistrés avec elle, sur le micro manche.",
+        "sources": ["mr-ratm-guitars", "pg-interview", "pg-rr"]
+      },
+      {
+        "en": "For the first Rage Against the Machine record he bought a Les Paul to double his main guitars. It rarely stayed in tune, but it became his main overdub guitar for every drop D song from then on, including Killing in the Name and the ends of Freedom and Take the Power Back.",
+        "es": "Para el primer disco de Rage Against the Machine se compró una Les Paul para doblar sus guitarras principales. Casi nunca se mantenía afinada, pero desde entonces fue su guitarra principal para los dobles de todas las canciones en drop D, entre ellas Killing in the Name y los finales de Freedom y Take the Power Back.",
+        "de": "Für die erste Platte von Rage Against the Machine kaufte er eine Les Paul, um seine Hauptgitarren zu doppeln. Sie hielt kaum die Stimmung, wurde aber von da an seine wichtigste Gitarre für die Overdubs aller Songs in Drop D, darunter Killing in the Name und die Schlussteile von Freedom und Take the Power Back.",
+        "fr": "Pour le premier disque de Rage Against the Machine, il a acheté une Les Paul pour doubler ses guitares principales. Elle tenait rarement l'accord, mais elle est devenue dès lors sa principale guitare de doublage pour tous les morceaux en drop D, dont Killing in the Name et les fins de Freedom et de Take the Power Back.",
+        "sources": ["gw-limitations"]
+      },
+      {
+        "en": "In 2026 his gear list had a blue Fender Arm the Homeless in standard tuning and a black one in drop D. He says that having his drop D guitar in black helps him keep them straight.",
+        "es": "En 2026 su lista de equipo tenía una Fender Arm the Homeless azul en afinación estándar y una negra en drop D. Según dice, tener en negro la guitarra de drop D le ayuda a no confundirlas.",
+        "de": "2026 standen in seiner Ausrüstungsliste eine blaue Fender Arm the Homeless in Standardstimmung und eine schwarze in Drop D. Dass seine Drop-D-Gitarre schwarz ist, hilft ihm nach eigenen Worten, sie auseinanderzuhalten.",
+        "fr": "En 2026, la liste de son matériel comptait une Fender Arm the Homeless bleue en accordage standard et une noire en drop D. Avoir sa guitare de drop D en noir l'aide, dit-il, à ne pas les confondre.",
+        "sources": ["pg-fully-equipped"]
+      }
+    ]
   }
 }

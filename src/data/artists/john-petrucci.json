@@ -2,105 +2,424 @@
   "name": "John Petrucci",
   "bands": ["Dream Theater"],
   "genre": "metal",
-  "checked": "2026-01-21",
-  "status": "legacy",
+  "checked": "2026-12-04",
+  "status": "sourced",
   "sources": [
     {
-      "id": "s1",
-      "url": "https://www.reddit.com/r/Dreamtheater/comments/1jt6x1o/jps_strings/"
+      "id": "gw-parasomnia",
+      "url": "https://www.guitarworld.com/artists/guitarists/dream-theater-john-petrucci-parasomnia",
+      "title": "With the return of Mike Portnoy, Dream Theater are fully reborn – and John Petrucci's still not done exploring new guitar frontiers",
+      "publisher": "Guitar World",
+      "read": "2026-12-04"
     },
     {
-      "id": "s2",
-      "url": "https://www.premierguitar.com/gear/rig-rundown-dream-theaters-john-petrucci"
+      "id": "pg-2025",
+      "url": "https://www.premierguitar.com/features/artist-features/john-petrucci-still-living-the-dream",
+      "title": "40 Years Later, John Petrucci Is Still Living the Dream",
+      "publisher": "Premier Guitar",
+      "read": "2026-12-04"
     },
     {
-      "id": "s3",
-      "url": "https://johnpetrucci.com/gear/picks-strings/"
+      "id": "hl-as-i-am",
+      "url": "https://www.sheetmusicdirect.com/en-US/se/ID_No/153222/Product.aspx",
+      "title": "As I Am, guitar tab transcription, page 1",
+      "publisher": "Hal Leonard (Sheet Music Direct)",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "hl-home",
+      "url": "https://www.sheetmusicdirect.com/en-US/se/ID_No/155205/Product.aspx",
+      "title": "Scene Six: Home, guitar tab transcription, page 1",
+      "publisher": "Hal Leonard (Sheet Music Direct)",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "hl-in-the-name-of-god",
+      "url": "https://www.sheetmusicdirect.com/en-US/se/ID_No/153223/Product.aspx",
+      "title": "In the Name of God, guitar tab transcription, page 1",
+      "publisher": "Hal Leonard (Sheet Music Direct)",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "hl-honor-thy-father",
+      "url": "https://www.sheetmusicdirect.com/en-US/se/ID_No/153219/Product.aspx",
+      "title": "Honor Thy Father, guitar tab transcription, page 1",
+      "publisher": "Hal Leonard (Sheet Music Direct)",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "hl-endless-sacrifice",
+      "url": "https://www.sheetmusicdirect.com/en-US/se/ID_No/153228/Product.aspx",
+      "title": "Endless Sacrifice, guitar tab transcription, page 1",
+      "publisher": "Hal Leonard (Sheet Music Direct)",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "hl-stream-of-consciousness",
+      "url": "https://www.sheetmusicdirect.com/en-US/se/ID_No/153208/Product.aspx",
+      "title": "Stream of Consciousness, guitar tab transcription, page 1",
+      "publisher": "Hal Leonard (Sheet Music Direct)",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "hl-this-dying-soul",
+      "url": "https://www.sheetmusicdirect.com/en-US/se/ID_No/153215/Product.aspx",
+      "title": "This Dying Soul, guitar tab transcription, page 1",
+      "publisher": "Hal Leonard (Sheet Music Direct)",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "hl-glass-prison",
+      "url": "https://www.sheetmusicdirect.com/en-US/se/ID_No/155198/Product.aspx",
+      "title": "The Glass Prison, guitar tab transcription, page 1",
+      "publisher": "Hal Leonard (Sheet Music Direct)",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "hl-dance-of-eternity",
+      "url": "https://www.sheetmusicdirect.com/en-US/se/ID_No/155127/Product.aspx",
+      "title": "Scene Seven: I. The Dance of Eternity, guitar tab transcription, page 1",
+      "publisher": "Hal Leonard (Sheet Music Direct)",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "mr-tg-2013",
+      "url": "https://www.musicradar.com/news/guitars/dream-theaters-john-petrucci-the-total-guitar-interview-584217",
+      "title": "Dream Theater's John Petrucci: the Total Guitar interview",
+      "publisher": "Total Guitar (MusicRadar)",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "mp-too-many",
+      "url": "https://musicplayers.com/2007/06/john-petrucci-too-many-guitars/",
+      "title": "John Petrucci: Too Many Guitars",
+      "publisher": "MusicPlayers.com",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "pg-rr-2019",
+      "url": "https://www.premierguitar.com/gear/rig-rundown-dream-theaters-john-petrucci-and-john-myung-2019",
+      "title": "Rig Rundown: Dream Theater’s John Petrucci and John Myung [2019]",
+      "publisher": "Premier Guitar",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "mr-rig-tour",
+      "url": "https://www.musicradar.com/news/rig-tour-dream-theater",
+      "title": "Rig tour: Dream Theater's John Petrucci",
+      "publisher": "MusicRadar",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "pg-rr-old",
+      "url": "https://www.premierguitar.com/gear/rig-rundown-dream-theaters-john-petrucci",
+      "title": "Rig Rundown - Dream Theater's John Petrucci",
+      "publisher": "Premier Guitar",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "mr-live-rig",
+      "url": "https://www.musicradar.com/news/guitars/john-petrucci-reveals-his-almighty-live-rig-and-the-key-to-astonishing-solos-638762",
+      "title": "John Petrucci reveals his almighty live rig and the key to astonishing solos",
+      "publisher": "MusicRadar",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "eb-maddi",
+      "url": "https://www.ernieball.com/strikingachord/maddi-schieferstein",
+      "title": "Maddi Schieferstein — Striking a Chord",
+      "publisher": "Ernie Ball",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "gw-top-world",
+      "url": "https://www.guitarworld.com/features/john-petrucci-dream-theater-view-from-the-top-of-the-world",
+      "title": "John Petrucci: “When you solo, you’re the vocalist in the band... In that way, I’ve always been influenced by guys like David Gilmour, Neal Schon and Gary Moore”",
+      "publisher": "Guitar World",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "topguitar-pl",
+      "url": "https://web.archive.org/web/20250210160102/https://topguitar.pl/artysci/artysci-wywiady/john-petrucci-dream-theater/",
+      "title": "John Petrucci (Dream Theater)",
+      "publisher": "TopGuitar.pl (Internet Archive copy)",
+      "read": "2026-12-04",
+      "language": "pl"
+    },
+    {
+      "id": "gw-prog-whisperer",
+      "url": "https://www.guitarworld.com/features/john-petrucci-prog-whisperer",
+      "title": "John Petrucci: The Prog Whisperer",
+      "publisher": "Guitar World",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "jp-strings",
+      "url": "https://johnpetrucci.com/gear/picks-strings/",
+      "title": "Picks & Strings",
+      "publisher": "johnpetrucci.com",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "eb-rps-regular",
+      "url": "https://www.ernieball.com/guitar-strings/electric-guitar-strings/slinky-rps-nickel-wound-electric-guitar-strings/P02240",
+      "title": "Regular Slinky RPS Nickel Wound Electric Guitar Strings 10-46 Gauge",
+      "publisher": "Ernie Ball",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "eb-7-regular",
+      "url": "https://www.ernieball.com/guitar-strings/electric-guitar-strings/slinky-nickel-wound-electric-guitar-strings/7-string/P02621",
+      "title": "Regular Slinky Nickel Wound 7-String Electric Guitar Strings 10-56 Gauge",
+      "publisher": "Ernie Ball",
+      "read": "2026-12-04"
     }
   ],
   "tunings": [
     {
       "tuning": "standard",
+      "sources": ["gw-parasomnia", "mr-live-rig", "mr-rig-tour", "eb-maddi"]
+    },
+    {
+      "tuning": { "label": "BEADGBE", "notes": ["B1", "E2", "A2", "D3", "G3", "B3", "E4"] },
       "note": {
-        "en": "6-string"
+        "en": "He has played seven-string guitars since Dream Theater's Awake (1994).",
+        "es": "Toca guitarras de siete cuerdas desde Awake (1994), de Dream Theater.",
+        "de": "Er spielt Siebensaiter seit dem Dream-Theater-Album Awake (1994).",
+        "fr": "Il joue des sept-cordes depuis Awake (1994), l'album de Dream Theater."
       },
-      "asWritten": "E Standard (6-string)"
+      "sources": ["mp-too-many", "pg-rr-2019", "mr-live-rig", "mr-rig-tour", "hl-glass-prison", "hl-this-dying-soul", "hl-dance-of-eternity"]
     },
     {
-      "tuning": {
-        "label": "B Standard (7-string)",
-        "notes": ["B", "E", "A", "D", "G", "B", "E"]
-      },
-      "asWritten": "B Standard (7-string)"
+      "tuning": "dropD",
+      "sources": ["hl-home", "mr-live-rig", "mp-too-many", "eb-maddi"]
     },
     {
-      "tuning": {
-        "unresolved": "Various extended range"
+      "tuning": "halfStepDown",
+      "note": {
+        "en": "In 2017 he toured with a six-string and a seven-string tuned to E♭.",
+        "es": "En 2017 salió de gira con una guitarra de seis cuerdas y otra de siete afinadas en Mi♭.",
+        "de": "2017 hatte er auf Tour eine Sechssaiter und eine Siebensaiter dabei, die auf Es gestimmt waren.",
+        "fr": "En 2017, il tournait avec une six-cordes et une sept-cordes accordées en Mi♭."
       },
-      "asWritten": "Various extended range"
+      "sources": ["mr-rig-tour", "mp-too-many", "hl-stream-of-consciousness"]
+    },
+    {
+      "tuning": "fullStepDown",
+      "note": {
+        "en": "Premier Guitar's 2011 Rig Rundown has an aluminum-top JP guitar tuned down to D.",
+        "es": "El Rig Rundown de Premier Guitar de 2011 incluye una guitarra JP con tapa de aluminio afinada en Re.",
+        "de": "Im Rig Rundown von Premier Guitar von 2011 steht eine JP-Gitarre mit Aluminiumdecke, die auf D heruntergestimmt ist.",
+        "fr": "Le Rig Rundown de Premier Guitar de 2011 comprend une guitare JP à table en aluminium accordée en Ré."
+      },
+      "sources": ["gw-parasomnia", "pg-rr-old", "mp-too-many", "eb-maddi", "hl-endless-sacrifice"]
+    },
+    {
+      "tuning": { "label": "CFA#D#GC", "notes": ["C2", "F2", "A#2", "D#3", "G3", "C4"] },
+      "note": {
+        "en": "C standard, two whole steps below standard tuning.",
+        "es": "Do estándar, dos tonos por debajo de la afinación estándar.",
+        "de": "C-Standard, zwei Ganztöne unter der Standardstimmung.",
+        "fr": "C standard, deux tons sous l'accordage standard."
+      },
+      "sources": ["hl-as-i-am", "gw-parasomnia", "mp-too-many", "eb-maddi", "hl-in-the-name-of-god", "hl-honor-thy-father"]
+    },
+    {
+      "tuning": { "label": "A#FA#D#GC", "notes": ["A#1", "F2", "A#2", "D#3", "G3", "C4"] },
+      "note": {
+        "en": "Drop B♭: C standard with the low string down to B♭, as he describes it.",
+        "es": "Drop B♭: Do estándar con la sexta cuerda bajada a Si♭, tal como él la describe.",
+        "de": "Drop B♭: C-Standard mit der tiefen Saite auf B♭, so wie er es beschreibt.",
+        "fr": "Drop B♭ : C standard avec la corde grave descendue en Si♭, comme il le décrit."
+      },
+      "sources": ["gw-parasomnia"]
+    },
+    {
+      "tuning": { "label": "ADGCFAD", "notes": ["A1", "D2", "G2", "C3", "F3", "A3", "D4"] },
+      "note": {
+        "en": "His seven-string tuned down a whole step, to A.",
+        "es": "Su guitarra de siete cuerdas afinada un tono abajo, en La.",
+        "de": "Seine Siebensaiter einen Ganzton tiefer, auf A.",
+        "fr": "Sa sept-cordes accordée un ton plus bas, en La."
+      },
+      "sources": ["mr-tg-2013"]
     }
   ],
   "songs": [
     {
-      "title": "Pull Me Under",
+      "title": "Night Terror",
       "tuning": "standard",
-      "asWritten": "E Standard"
+      "sources": ["gw-parasomnia"]
     },
     {
-      "title": "Metropolis Pt. 1",
+      "title": "Bend the Clock",
       "tuning": "standard",
-      "asWritten": "E Standard"
-    },
-    {
-      "title": "The Spirit Carries On",
-      "tuning": "standard",
-      "asWritten": "E Standard"
-    },
-    {
-      "title": "Panic Attack",
-      "tuning": "dropD",
-      "note": {
-        "en": "6-string"
-      },
-      "asWritten": "Drop D (6-string)"
+      "sources": ["gw-parasomnia"]
     },
     {
       "title": "The Glass Prison",
-      "tuning": {
-        "label": "B Standard (7-string)",
-        "notes": ["B", "E", "A", "D", "G", "B", "E"]
-      },
-      "asWritten": "B Standard (7-string)"
+      "tuning": { "label": "BEADGBE", "notes": ["B1", "E2", "A2", "D3", "G3", "B3", "E4"] },
+      "sources": ["hl-glass-prison"]
+    },
+    {
+      "title": "This Dying Soul",
+      "tuning": { "label": "BEADGBE", "notes": ["B1", "E2", "A2", "D3", "G3", "B3", "E4"] },
+      "sources": ["hl-this-dying-soul"]
+    },
+    {
+      "title": "Scene Seven: I. The Dance of Eternity",
+      "tuning": { "label": "BEADGBE", "notes": ["B1", "E2", "A2", "D3", "G3", "B3", "E4"] },
+      "sources": ["hl-dance-of-eternity"]
+    },
+    {
+      "title": "Scene Six: Home",
+      "tuning": "dropD",
+      "sources": ["hl-home"]
     },
     {
       "title": "Stream of Consciousness",
-      "tuning": "standard",
-      "asWritten": "E Standard"
+      "tuning": "halfStepDown",
+      "sources": ["hl-stream-of-consciousness"]
+    },
+    {
+      "title": "A Broken Man",
+      "tuning": "fullStepDown",
+      "sources": ["gw-parasomnia"]
+    },
+    {
+      "title": "Endless Sacrifice",
+      "tuning": "fullStepDown",
+      "sources": ["hl-endless-sacrifice"]
+    },
+    {
+      "title": "As I Am",
+      "tuning": { "label": "CFA#D#GC", "notes": ["C2", "F2", "A#2", "D#3", "G3", "C4"] },
+      "sources": ["hl-as-i-am"]
+    },
+    {
+      "title": "Honor Thy Father",
+      "tuning": { "label": "CFA#D#GC", "notes": ["C2", "F2", "A#2", "D#3", "G3", "C4"] },
+      "sources": ["hl-honor-thy-father"]
     },
     {
       "title": "In the Name of God",
-      "tuning": {
-        "label": "Drop A (7-string)",
-        "notes": ["A", "E", "A", "D", "G", "B", "E"]
+      "tuning": { "label": "CFA#D#GC", "notes": ["C2", "F2", "A#2", "D#3", "G3", "C4"] },
+      "sources": ["hl-in-the-name-of-god"]
+    },
+    {
+      "title": "Midnight Messiah",
+      "tuning": { "label": "CFA#D#GC", "notes": ["C2", "F2", "A#2", "D#3", "G3", "C4"] },
+      "sources": ["gw-parasomnia"]
+    },
+    {
+      "title": "Dead Asleep",
+      "tuning": { "label": "A#FA#D#GC", "notes": ["A#1", "F2", "A#2", "D#3", "G3", "C4"] },
+      "note": {
+        "en": "Inspired by Zakk Wylde, who joined him at his Guitar Universe camp.",
+        "es": "Inspirada por Zakk Wylde, que se unió a él en su campamento Guitar Universe.",
+        "de": "Inspiriert von Zakk Wylde, der zu ihm in sein Guitar Universe Camp kam.",
+        "fr": "Inspiré par Zakk Wylde, venu le rejoindre à son stage Guitar Universe."
       },
-      "asWritten": "Drop A (7-string)"
+      "sources": ["gw-parasomnia"]
     },
     {
-      "title": "The Dance of Eternity",
-      "tuning": "standard",
-      "asWritten": "E Standard"
-    },
-    {
-      "title": "Fatal Tragedy",
-      "tuning": "standard",
-      "asWritten": "E Standard"
+      "title": "False Awakening Suite",
+      "tuning": { "label": "ADGCFAD", "notes": ["A1", "D2", "G2", "C3", "F3", "A3", "D4"] },
+      "note": {
+        "en": "The opening track of Dream Theater's self-titled album (2013), one of its two songs with the seven-string in this tuning.",
+        "es": "El tema que abre el disco homónimo de Dream Theater (2013), una de sus dos canciones con la guitarra de siete cuerdas en esta afinación.",
+        "de": "Der Eröffnungstrack des gleichnamigen Albums von Dream Theater (2013), einer von zwei Songs darauf mit der Siebensaiter in dieser Stimmung.",
+        "fr": "Le morceau d'ouverture de l'album éponyme de Dream Theater (2013), l'un de ses deux morceaux avec la sept-cordes dans cet accordage."
+      },
+      "sources": ["mr-tg-2013"]
     }
   ],
-  "strings": [],
-  "legacy": {
-    "bio": "John Peter Petrucci (born 1967) is Dream Theater's founder and guitarist, widely considered one of the most technically accomplished rock guitarists ever. His playing spans metal, progressive rock, and jazz fusion with equal facility. Petrucci co-founded the Berklee-spawned Dream Theater in 1985, and the band has led progressive metal ever since. His signature Music Man guitars and Mesa Boogie amplifiers became industry standards. Beyond Dream Theater, Petrucci has released solo albums, collaborated with Joe Satriani, and teaches through instructional materials. His work ethic and continuous improvement are legendary in guitar circles.",
-    "gearNotes": "Petrucci's custom string gauges vary depending on the guitar - his 6-strings use .010-.046 with a heavier wound G (.024), while his 7-strings use .009-.056. The heavier wound G string improves intonation for his precise playing. He changes string gauges throughout tours as his fingers toughen. His Music Man Majesty guitars feature floating tremolos requiring careful string tension balance. Petrucci's technique demands consistent response - he practices scales and exercises for hours daily even after decades of professional playing. His signature Ernie Ball strings are available in his exact specifications.",
-    "stringBrand": "Ernie Ball (Custom gauges)",
-    "stringGauge": ".010, .012, .016, .024, .036, .046 (6-string), .009-.056 (7-string)"
+  "strings": [
+    {
+      "brand": "Ernie Ball",
+      "set": "Regular Slinky RPS",
+      "gauges": [0.01, 0.013, 0.017, 0.026, 0.036, 0.046],
+      "note": {
+        "en": "For standard tuning, in a podcast with his tech about 2020. His own site lists Ernie Ball Reinforced Slinky strings.",
+        "es": "Para la afinación estándar, en un pódcast con su técnico hacia 2020. Su propia web menciona cuerdas Ernie Ball Reinforced Slinky.",
+        "de": "Für die Standardstimmung, in einem Podcast mit seinem Techniker um 2020. Seine eigene Website nennt Saiten von Ernie Ball (Reinforced Slinky).",
+        "fr": "Pour l'accordage standard, dans un podcast avec son technicien vers 2020. Son propre site mentionne des cordes Ernie Ball Reinforced Slinky."
+      },
+      "sources": ["eb-maddi", "jp-strings", "eb-rps-regular"]
+    },
+    {
+      "brand": "Ernie Ball",
+      "set": "7-String Regular Slinky",
+      "gauges": [0.01, 0.013, 0.017, 0.026, 0.036, 0.046, 0.056],
+      "note": {
+        "en": "The seven-string set from the same podcast, which his site also lists.",
+        "es": "El juego para la guitarra de siete cuerdas del mismo pódcast, que su web también menciona.",
+        "de": "Der Satz für die Siebensaiter aus demselben Podcast, den auch seine Website nennt.",
+        "fr": "Le jeu de la sept-cordes cité dans le même podcast, que son site mentionne aussi."
+      },
+      "sources": ["eb-maddi", "jp-strings", "eb-7-regular"]
+    },
+    {
+      "brand": "Ernie Ball",
+      "gauges": [0.011, 0.048],
+      "range": true,
+      "note": {
+        "en": "Used a whole step down, by the same account.",
+        "es": "Se usa un tono abajo, según el mismo relato.",
+        "de": "Wird laut derselben Quelle einen Ganzton tiefer verwendet.",
+        "fr": "Utilisé un ton plus bas, selon le même témoignage."
+      },
+      "sources": ["eb-maddi"]
+    },
+    {
+      "brand": "Ernie Ball",
+      "gauges": [0.01, 0.012, 0.016, 0.024, 0.036, 0.046],
+      "note": {
+        "en": "A custom set, in Premier Guitar's 2011 Rig Rundown.",
+        "es": "Un juego a medida, en el Rig Rundown de Premier Guitar de 2011.",
+        "de": "Ein individueller Satz, im Rig Rundown von Premier Guitar von 2011.",
+        "fr": "Un jeu sur mesure, dans le Rig Rundown de Premier Guitar de 2011."
+      },
+      "sources": ["pg-rr-old"]
+    }
+  ],
+  "text": {
+    "summary": {
+      "en": "On Dream Theater's Parasomnia (2025), John Petrucci played Night Terror and Bend the Clock in standard tuning, A Broken Man a whole step down, Midnight Messiah in C standard and Dead Asleep in drop B♭. Hal Leonard transcribes As I Am and In the Name of God in C standard, Stream of Consciousness a half step down, and The Glass Prison and This Dying Soul on seven-string guitars in standard tuning. About 2020 his guitar tech, Maddi Schieferstein, used Ernie Ball Regular Slinky RPS strings, .010-.046, for standard tuning and 7-String Regular Slinky, .010-.056, on the seven-string.",
+      "es": "En Parasomnia (2025), de Dream Theater, John Petrucci tocó Night Terror y Bend the Clock en afinación estándar, A Broken Man un tono abajo, Midnight Messiah en Do estándar y Dead Asleep en drop B♭. Hal Leonard transcribe As I Am e In the Name of God en Do estándar, Stream of Consciousness medio tono abajo, y The Glass Prison y This Dying Soul con guitarras de siete cuerdas en afinación estándar. Hacia 2020 su técnico de guitarras, Maddi Schieferstein, usaba cuerdas Ernie Ball Regular Slinky RPS de .010-.046 para la afinación estándar y 7-String Regular Slinky de .010-.056 en la de siete cuerdas.",
+      "de": "Auf dem Dream-Theater-Album Parasomnia (2025) spielte John Petrucci Night Terror und Bend the Clock in Standardstimmung, A Broken Man einen Ganzton tiefer, Midnight Messiah in C-Standard und Dead Asleep in Drop B♭. Hal Leonard transkribiert As I Am und In the Name of God in C-Standard, Stream of Consciousness einen Halbton tiefer und The Glass Prison und This Dying Soul auf Siebensaitern in Standardstimmung. Um 2020 verwendete sein Gitarrentechniker Maddi Schieferstein Saiten von Ernie Ball, Regular Slinky RPS (.010-.046) für die Standardstimmung und 7-String Regular Slinky (.010-.056) auf der Siebensaiter.",
+      "fr": "Sur Parasomnia (2025), l'album de Dream Theater, John Petrucci a joué Night Terror et Bend the Clock en accordage standard, A Broken Man un ton plus bas, Midnight Messiah en C standard et Dead Asleep en drop B♭. Hal Leonard transcrit As I Am et In the Name of God en C standard, Stream of Consciousness un demi-ton plus bas, et The Glass Prison et This Dying Soul sur des sept-cordes en accordage standard. Vers 2020, son technicien guitare, Maddi Schieferstein, montait des cordes Ernie Ball Regular Slinky RPS en .010-.046 pour l'accordage standard et 7-String Regular Slinky en .010-.056 sur la sept-cordes.",
+      "sources": ["gw-parasomnia", "hl-as-i-am", "hl-in-the-name-of-god", "hl-stream-of-consciousness", "hl-glass-prison", "hl-this-dying-soul", "eb-maddi", "eb-rps-regular", "eb-7-regular"]
+    },
+    "setup": [
+      {
+        "en": "In 2007 he listed his tour tunings as seven-string in standard, drop D, a whole step down, a half step down and C standard. On the 2016 tour his guitar tech, Maddi Schieferstein, named a six-string and a seven-string in standard and a drop D guitar for one song. About 2020 Schieferstein listed tour guitars in C standard, a whole step down and drop D, and a baritone in B♭.",
+        "es": "En 2007 enumeró así sus afinaciones de gira: siete cuerdas en estándar, drop D, un tono abajo, medio tono abajo y Do estándar. En la gira de 2016 su técnico de guitarras, Maddi Schieferstein, citaba una guitarra de seis y otra de siete cuerdas en estándar y una en drop D para una canción. Hacia 2020 Schieferstein enumeraba guitarras de gira en Do estándar, un tono abajo y drop D, y una guitarra barítono en Si♭.",
+        "de": "2007 zählte er als Tourstimmungen Siebensaiter in Standardstimmung, Drop D, einen Ganzton tiefer, einen Halbton tiefer und C-Standard auf. Auf der Tour 2016 nannte sein Gitarrentechniker Maddi Schieferstein eine Sechssaiter und eine Siebensaiter in Standardstimmung und eine Gitarre in Drop D für einen Song. Um 2020 zählte Schieferstein Tourgitarren in C-Standard, einen Ganzton tiefer und in Drop D sowie eine Baritongitarre in B♭ auf.",
+        "fr": "En 2007, il citait comme accordages de tournée la sept-cordes en standard, le drop D, un ton plus bas, un demi-ton plus bas et le C standard. Sur la tournée de 2016, son technicien guitare, Maddi Schieferstein, citait une six-cordes et une sept-cordes en standard et une guitare en drop D pour un morceau. Vers 2020, Schieferstein énumérait des guitares de tournée en C standard, un ton plus bas et en drop D, ainsi qu'une guitare baryton en Si♭.",
+        "sources": ["mp-too-many", "mr-live-rig", "pg-rr-old", "eb-maddi"]
+      },
+      {
+        "en": "He first played an eight-string on Awaken the Master (2021). On Parasomnia he played six-string guitars in several tunings, a seven-string on The Shadow Man Incident and an eight-string on In the Arms of Morpheus.",
+        "es": "Tocó por primera vez una guitarra de ocho cuerdas en Awaken the Master (2021). En Parasomnia usó guitarras de seis cuerdas en varias afinaciones, una de siete en The Shadow Man Incident y una de ocho en In the Arms of Morpheus.",
+        "de": "Eine Achtsaiter spielte er zum ersten Mal auf Awaken the Master (2021). Auf Parasomnia spielte er Sechssaiter in mehreren Stimmungen, eine Siebensaiter auf The Shadow Man Incident und eine Achtsaiter auf In the Arms of Morpheus.",
+        "fr": "Il a joué une huit-cordes pour la première fois sur Awaken the Master (2021). Sur Parasomnia, il a joué des six-cordes dans plusieurs accordages, une sept-cordes sur The Shadow Man Incident et une huit-cordes sur In the Arms of Morpheus.",
+        "sources": ["gw-top-world", "gw-parasomnia", "pg-2025"]
+      },
+      {
+        "en": "Talking about Octavarium in 2005, he said the low guitar on These Walls was a Music Man Silhouette bass with baritone strings, tuned to A, and that Panic Attack also has a baritone guitar. He played the solo on Wither on a baritone tuned down to B♭ (2009). When he became interested in tunings such as B and A, he decided baritones suited his playing best, and in 2019 they were the lead instrument on Paralyzed and Out of Reach, from Distance Over Time.",
+        "es": "Hablando de Octavarium en 2005, contó que la guitarra grave de These Walls era un bajo Music Man Silhouette con cuerdas de barítono, afinado en La, y que en Panic Attack también hay una guitarra barítono. Grabó el solo de Wither con una guitarra barítono afinada en Si♭ (2009). Cuando empezó a interesarse por afinaciones como Si y La, decidió que las guitarras barítono eran las que mejor se adaptaban a su forma de tocar, y en 2019 eran el instrumento solista en Paralyzed y Out of Reach, de Distance Over Time.",
+        "de": "Als er 2005 über Octavarium sprach, erzählte er, die tiefe Gitarre auf These Walls sei ein Music-Man-Silhouette-Bass mit Baritonsaiten, auf A gestimmt, und auch auf Panic Attack sei eine Baritongitarre zu hören. Das Solo auf Wither spielte er auf einer Baritongitarre in B♭ (2009). Als er sich für Stimmungen wie H und A zu interessieren begann, entschied er, dass Baritongitarren am besten zu seinem Spiel passen, und 2019 führten sie auf Paralyzed und Out of Reach von Distance Over Time.",
+        "fr": "En parlant d'Octavarium en 2005, il expliquait que la guitare grave de These Walls était une basse Music Man Silhouette montée en cordes de baryton, accordée en La, et que Panic Attack comporte aussi une guitare baryton. Il a joué le solo de Wither sur une guitare baryton accordée en Si♭ (2009). Quand il s'est intéressé à des accordages comme Si et La, il a jugé que les guitares baryton convenaient le mieux à son jeu, et en 2019 elles menaient Paralyzed et Out of Reach, sur Distance Over Time.",
+        "sources": ["topguitar-pl", "gw-prog-whisperer", "pg-rr-2019"]
+      },
+      {
+        "en": "In 2007 he said he used .009s on his standard, drop D and half step down guitars, .010s a whole step down and .011s for C standard. About 2020 his tech gave the drop D set as .010-.046 with a .048 in place of the .046. For C standard the tech described a custom set that Ernie Ball worked out so that it still feels like a set of tens, and gave its gauges, unsure, as .012, .015, .020, .034, .046 and .054. On stage the action is .040 inch at the 12th fret, and the tech sets it slightly higher in the studio. Premier Guitar's 2025 gear list has Ernie Ball sets of .010 gauge.",
+        "es": "En 2007 dijo que usaba cuerdas de .009 en sus guitarras en estándar, drop D y medio tono abajo, de .010 para un tono abajo y de .011 para Do estándar. Hacia 2020 su técnico describía el juego para drop D como un .010-.046 con una .048 en lugar de la .046. Para Do estándar el técnico habló de un juego a medida que Ernie Ball calculó para que siga sintiéndose como un juego de .010, y daba sus calibres, sin estar seguro, como .012, .015, .020, .034, .046 y .054. En directo la acción es de .040 pulgadas en el traste 12, y en el estudio el técnico la ajusta algo más alta. La lista de equipo de Premier Guitar de 2025 incluye juegos Ernie Ball de calibre .010.",
+        "de": "2007 sagte er, er spiele .009er-Sätze auf seinen Gitarren in Standardstimmung, Drop D und einen Halbton tiefer, .010er einen Ganzton tiefer und .011er für C-Standard. Um 2020 beschrieb sein Techniker den Satz für Drop D als .010-.046 mit einer .048 statt der .046. Für C-Standard nannte der Techniker eine Sonderanfertigung, die Ernie Ball so berechnet hat, dass sie sich noch wie ein .010er-Satz anfühlt, und gab die Stärken, ohne sicher zu sein, mit .012, .015, .020, .034, .046 und .054 an. Auf der Bühne liegt die Saitenlage bei .040 Zoll am 12. Bund, im Studio stellt der Techniker sie etwas höher ein. Die Ausrüstungsliste von Premier Guitar von 2025 führt Ernie-Ball-Sätze in .010.",
+        "fr": "En 2007, il disait monter du .009 sur ses guitares en standard, en drop D et un demi-ton plus bas, du .010 pour un ton plus bas et du .011 pour le C standard. Vers 2020, son technicien décrivait le jeu du drop D comme un .010-.046 avec une .048 à la place de la .046. Pour le C standard, le technicien parlait d'un jeu sur mesure qu'Ernie Ball a calculé pour qu'il donne encore la sensation d'un tirant .010, et en donnait les tirants sans en être sûr : .012, .015, .020, .034, .046 et .054. Sur scène, l'action est de .040 pouce à la 12e case, et le technicien la règle un peu plus haut en studio. La liste du matériel de Premier Guitar de 2025 indique des jeux Ernie Ball en tirant .010.",
+        "sources": ["mp-too-many", "eb-maddi", "pg-2025"]
+      }
+    ]
   }
 }
