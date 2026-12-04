@@ -1,93 +1,416 @@
 {
   "name": "James Hetfield",
-  "bands": ["Metallica"],
+  "bands": [
+    "Metallica"
+  ],
   "genre": "metal",
-  "checked": "2026-01-21",
-  "status": "legacy",
+  "checked": "2026-12-04",
+  "status": "sourced",
   "sources": [
     {
-      "id": "s1",
-      "url": "https://www.ernieball.com/guitar-strings/electric-guitar-strings/papa-hets-signature-guitar-strings"
+      "id": "gw-death-magnetic",
+      "url": "https://www.guitarworld.com/features/james-hetfield-death-magnetic-2008",
+      "title": "James Hetfield: “I’m on this eternal quest to get the best guitar sound in the world, but my vision of what is ‘the best’ changes every time I go into the studio”",
+      "publisher": "Guitar World",
+      "read": "2026-12-04"
     },
     {
-      "id": "s2",
-      "url": "https://www.stringsandbeyond.com/blog/the-guitar-strings-used-by-metallica/"
+      "id": "gp-hardwired",
+      "url": "https://www.guitarplayer.com/players/metallicas-james-hetfield-and-kirk-hammett-talk-axe-fx-rigs-censored-songs-and-making-hardwired",
+      "title": "Metallica's James Hetfield and Kirk Hammett Talk Axe-Fx Rigs, Censored Songs and Making Hardwired...",
+      "publisher": "Guitar Player",
+      "read": "2026-12-04"
     },
     {
-      "id": "s3",
-      "url": "https://www.guitarworld.com/news/james-hetfield-ernie-ball-signature-strings"
+      "id": "mr-hardwired",
+      "url": "https://www.musicradar.com/news/guitars/metallicas-james-hetfield-and-kirk-hammett-on-their-tonal-evolution-the-art-of-the-riff-and-justice-for-lars-646024",
+      "title": "Interview: Metallica's James Hetfield and Kirk Hammett on their tonal evolution, the art of the riff and justice for Lars",
+      "publisher": "MusicRadar",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "gw-black-album",
+      "url": "https://www.guitarworld.com/features/metallica-the-black-album",
+      "title": "Metallica’s James Hetfield and Kirk Hammett look back on 30 years of The Black Album",
+      "publisher": "Guitar World",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "gw-master-lesson",
+      "url": "https://www.guitarworld.com/lessons/how-to-play-master-of-puppets-on-guitar",
+      "title": "How to play Master of Puppets on guitar",
+      "publisher": "Guitar World",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "gw-sad-but-true",
+      "url": "https://www.guitarworld.com/gear/secrets-behind-metallica-sad-but-true",
+      "title": "The secrets behind James Hetfield's guitar sound on Metallica's Sad But True",
+      "publisher": "Guitar World",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "mn-sad-but-true",
+      "url": "https://www.musicnotes.com/sheetmusic/metallica/sad-but-true/MN0076579",
+      "title": "Sad But True, guitar tab, page 1 (publisher's preview)",
+      "publisher": "Musicnotes",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "gw-bob-rock",
+      "url": "https://www.guitarworld.com/news/bob-rock-recalls-the-first-time-he-asked-metallica-to-tune-down-james-hetfield-looked-like-he-wanted-to-kill-me",
+      "title": "Bob Rock recalls the first time he asked Metallica to tune down",
+      "publisher": "Guitar World",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "mn-dream-no-more",
+      "url": "https://www.musicnotes.com/sheetmusic/metallica/dream-no-more/MN0170387",
+      "title": "Dream No More, guitar tab, page 1 (publisher's preview)",
+      "publisher": "Musicnotes",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "gw-load",
+      "url": "https://www.guitarworld.com/gw-archive/archive-metallicas-james-hetfield-and-kirk-hammett-discuss-their-1996-album-load",
+      "title": "From the Archive: Metallica's James Hetfield and Kirk Hammett Discuss Their 1996 Album, 'Load'",
+      "publisher": "Guitar World",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "gw-zaemisch",
+      "url": "https://www.guitarworld.com/features/metallica-chad-zaemisch-72-seasons-live-guitar-rig",
+      "title": "James Hetfield guitar tech Chad Zaemisch shows you his 72 Seasons live rig",
+      "publisher": "Guitar World",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "mn-until-it-sleeps",
+      "url": "https://www.musicnotes.com/sheetmusic/metallica/until-it-sleeps/MN0074651",
+      "title": "Until It Sleeps, piano, vocal and guitar sheet music, page 1 (publisher's preview)",
+      "publisher": "Musicnotes",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "mn-king-nothing",
+      "url": "https://www.musicnotes.com/sheetmusic/metallica/king-nothing/MN0186098",
+      "title": "King Nothing, guitar tab, page 1 (publisher's preview)",
+      "publisher": "Musicnotes",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "mn-fuel",
+      "url": "https://www.musicnotes.com/sheetmusic/metallica/fuel/MN0186096",
+      "title": "Fuel, guitar tab, page 1 (publisher's preview)",
+      "publisher": "Musicnotes",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "mn-st-anger",
+      "url": "https://www.musicnotes.com/sheetmusic/metallica/st-anger/MN0064890",
+      "title": "St. Anger, guitar tab, page 1 (publisher's preview)",
+      "publisher": "Musicnotes",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "hl-frantic",
+      "url": "https://www.sheetmusicdirect.com/en-US/se/ID_No/253912/Product.aspx",
+      "title": "Frantic, guitar tab transcription, page 1",
+      "publisher": "Hal Leonard (Sheet Music Direct)",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "eb-papa-het",
+      "url": "https://www.ernieball.com/guitar-strings/electric-guitar-strings/papa-hets-signature-guitar-strings",
+      "title": "Papa Het's Hardwired Master Cores Signature Strings 11-50 Gauge",
+      "publisher": "Ernie Ball",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "gw-papa-het",
+      "url": "https://www.guitarworld.com/news/james-hetfield-ernie-ball-signature-strings",
+      "title": "James Hetfield launches his first-ever signature guitar strings with Ernie Ball",
+      "publisher": "Guitar World",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "eb-stringtheory",
+      "url": "https://www.ernieball.com/stringtheory/kirk-hammett",
+      "title": "Kirk Hammett, String Theory",
+      "publisher": "Ernie Ball",
+      "read": "2026-12-04"
     }
   ],
   "tunings": [
     {
       "tuning": "standard",
-      "asWritten": "E Standard"
-    },
-    {
-      "tuning": "halfStepDown",
-      "asWritten": "Eb Standard"
+      "note": {
+        "en": "Death Magnetic (2008) is in standard tuning apart from two songs, at Rick Rubin's request. Hardwired... to Self-Destruct stays in standard on many songs, which Hetfield said took the band back to the tuning of Kill 'Em All.",
+        "es": "Death Magnetic (2008) está en afinación estándar salvo dos canciones, porque así lo pidió Rick Rubin. Hardwired... to Self-Destruct sigue en estándar en muchas canciones; según Hetfield, eso devolvió al grupo a la afinación de Kill 'Em All.",
+        "de": "Death Magnetic (2008) ist bis auf zwei Songs in Standardstimmung, auf Wunsch von Rick Rubin. Auch auf Hardwired... to Self-Destruct bleiben viele Songs in Standard; Hetfield zufolge war die Band damit wieder bei der Stimmung von Kill 'Em All.",
+        "fr": "Death Magnetic (2008) est en accordage standard, sauf deux morceaux, à la demande de Rick Rubin. Hardwired... to Self-Destruct reste en standard sur beaucoup de morceaux, ce qui, selon Hetfield, ramenait le groupe à l'accordage de Kill 'Em All."
+      },
+      "sources": [
+        "gw-death-magnetic",
+        "gp-hardwired",
+        "mr-hardwired"
+      ]
     },
     {
       "tuning": "fullStepDown",
-      "asWritten": "D Standard"
+      "sources": [
+        "gw-sad-but-true",
+        "mn-sad-but-true",
+        "gw-bob-rock",
+        "mn-dream-no-more",
+        "mr-hardwired"
+      ]
+    },
+    {
+      "tuning": "halfStepDown",
+      "note": {
+        "en": "All of Load (1996). It is also the band's normal tuning live, which his guitar tech Chad Zaemisch calls D#.",
+        "es": "Todo Load (1996). Es también la afinación habitual del grupo en directo, la que su técnico de guitarras, Chad Zaemisch, llama Re#.",
+        "de": "Das ganze Album Load (1996). Live ist es auch die normale Stimmung der Band, die sein Gitarrentechniker Chad Zaemisch „Dis“ nennt.",
+        "fr": "Tout l'album Load (1996). C'est aussi l'accordage habituel du groupe en concert, que son technicien guitare, Chad Zaemisch, appelle Ré#."
+      },
+      "sources": [
+        "gw-load",
+        "gw-zaemisch",
+        "gp-hardwired"
+      ]
+    },
+    {
+      "tuning": "dropC",
+      "note": {
+        "en": "St. Anger (2003).",
+        "es": "St. Anger (2003).",
+        "de": "St. Anger (2003).",
+        "fr": "St. Anger (2003)."
+      },
+      "sources": [
+        "gw-death-magnetic",
+        "mn-st-anger",
+        "hl-frantic"
+      ]
     },
     {
       "tuning": "dropD",
-      "asWritten": "Drop D"
+      "note": {
+        "en": "Two songs on Death Magnetic (2008), by Hetfield's account. He did not say which.",
+        "es": "Dos canciones de Death Magnetic (2008), según Hetfield. No dijo cuáles.",
+        "de": "Zwei Songs auf Death Magnetic (2008), nach Hetfields Aussage. Welche, sagte er nicht.",
+        "fr": "Deux morceaux de Death Magnetic (2008), d'après Hetfield. Il n'a pas dit lesquels."
+      },
+      "sources": [
+        "gw-death-magnetic"
+      ]
     }
   ],
   "songs": [
     {
-      "title": "Master of Puppets",
-      "tuning": "standard",
-      "asWritten": "E Standard"
-    },
-    {
       "title": "Enter Sandman",
       "tuning": "standard",
-      "asWritten": "E Standard"
+      "note": {
+        "en": "Kirk Hammett, who wrote the main riff, says he was in standard tuning, not drop D, when he came up with it.",
+        "es": "Kirk Hammett, autor del riff principal, cuenta que lo compuso en afinación estándar, no en drop D.",
+        "de": "Kirk Hammett, von dem das Hauptriff stammt, sagt, er sei beim Schreiben in Standardstimmung gewesen, nicht in Drop D.",
+        "fr": "Kirk Hammett, qui a écrit le riff principal, dit qu'il était en accordage standard, pas en drop D, quand il l'a trouvé."
+      },
+      "sources": [
+        "gw-black-album"
+      ]
     },
     {
-      "title": "One",
+      "title": "Master of Puppets",
       "tuning": "standard",
-      "asWritten": "E Standard"
-    },
-    {
-      "title": "Fade to Black",
-      "tuning": "standard",
-      "asWritten": "E Standard"
-    },
-    {
-      "title": "Battery",
-      "tuning": "standard",
-      "asWritten": "E Standard"
-    },
-    {
-      "title": "The God That Failed",
-      "tuning": "halfStepDown",
-      "asWritten": "Eb Standard"
+      "note": {
+        "en": "Guitar World's lesson teaches the riff in standard tuning.",
+        "es": "La lección de Guitar World enseña el riff en afinación estándar.",
+        "de": "Die Lektion von Guitar World bringt das Riff in Standardstimmung bei.",
+        "fr": "La leçon de Guitar World enseigne le riff en accordage standard."
+      },
+      "sources": [
+        "gw-master-lesson"
+      ]
     },
     {
       "title": "Sad But True",
       "tuning": "fullStepDown",
-      "asWritten": "D Standard"
+      "note": {
+        "en": "Guitar World's gear list for the recording and the published tab both give D G C F A D. After producer Bob Rock asked why everything was in E, the band tuned down to D, and the next song was this one.",
+        "es": "La lista de equipo de Guitar World para la grabación y la tablatura publicada dan Re Sol Do Fa La Re. Después de que el productor Bob Rock preguntara por qué todo estaba en Mi, el grupo bajó a Re, y la siguiente canción fue esta.",
+        "de": "Die Equipment-Liste von Guitar World zur Aufnahme und die veröffentlichte Tabulatur nennen beide D G C F A D. Nachdem Produzent Bob Rock gefragt hatte, warum alles in E sei, stimmte die Band auf D herunter, und der nächste Song war dieser.",
+        "fr": "La liste du matériel de l'enregistrement publiée par Guitar World et la tablature éditée donnent toutes deux Ré Sol Do Fa La Ré. Après que le producteur Bob Rock a demandé pourquoi tout était en Mi, le groupe est descendu en Ré, et le morceau suivant a été celui-ci."
+      },
+      "sources": [
+        "gw-sad-but-true",
+        "mn-sad-but-true",
+        "gw-bob-rock"
+      ]
     },
     {
-      "title": "All Nightmare Long",
-      "tuning": "dropD",
-      "asWritten": "Drop D"
+      "title": "Dream No More",
+      "tuning": "fullStepDown",
+      "note": {
+        "en": "The one tuned-down song on Hardwired... to Self-Destruct. Kirk Hammett says it is in D tuning, like Sad But True.",
+        "es": "La única canción con la afinación bajada en Hardwired... to Self-Destruct. Kirk Hammett dice que está afinada en Re, como Sad But True.",
+        "de": "Der einzige tiefer gestimmte Song auf Hardwired... to Self-Destruct. Laut Kirk Hammett steht er wie Sad But True in D-Stimmung.",
+        "fr": "Le seul morceau accordé plus bas sur Hardwired... to Self-Destruct. Kirk Hammett dit qu'il est accordé en Ré, comme Sad But True."
+      },
+      "sources": [
+        "gp-hardwired",
+        "mr-hardwired",
+        "mn-dream-no-more"
+      ]
     },
     {
-      "title": "Nothing Else Matters",
-      "tuning": "standard",
-      "asWritten": "E Standard"
+      "title": "Until It Sleeps",
+      "tuning": "halfStepDown",
+      "note": {
+        "en": "The published sheet music is written in A minor and notes that the song was recorded a half step lower.",
+        "es": "La partitura publicada está escrita en La menor e indica que la canción se grabó medio tono más abajo.",
+        "de": "Die veröffentlichten Noten stehen in a-Moll und vermerken, dass der Song einen Halbton tiefer aufgenommen wurde.",
+        "fr": "La partition publiée est écrite en La mineur et précise que le morceau a été enregistré un demi-ton plus bas."
+      },
+      "sources": [
+        "mn-until-it-sleeps"
+      ]
+    },
+    {
+      "title": "King Nothing",
+      "tuning": "halfStepDown",
+      "sources": [
+        "mn-king-nothing"
+      ]
+    },
+    {
+      "title": "Fuel",
+      "tuning": "halfStepDown",
+      "sources": [
+        "mn-fuel"
+      ]
+    },
+    {
+      "title": "St. Anger",
+      "tuning": "dropC",
+      "note": {
+        "en": "The published tab puts all guitars in drop D tuned a whole step down: C G C F A D.",
+        "es": "La tablatura publicada pone todas las guitarras en drop D un tono más abajo: Do Sol Do Fa La Re.",
+        "de": "Die veröffentlichte Tabulatur notiert alle Gitarren in Drop D, einen Ganzton tiefer: C G C F A D.",
+        "fr": "La tablature éditée met toutes les guitares en drop D un ton plus bas : Do Sol Do Fa La Ré."
+      },
+      "sources": [
+        "mn-st-anger"
+      ]
+    },
+    {
+      "title": "Frantic",
+      "tuning": "dropC",
+      "sources": [
+        "hl-frantic"
+      ]
     }
   ],
-  "strings": [],
-  "legacy": {
-    "bio": "James Alan Hetfield (born 1963) is the rhythm guitarist, co-founder, and lead vocalist of Metallica, the best-selling thrash metal band of all time. His right-hand downpicking technique became the template for metal rhythm guitar. Hetfield's riffs on albums like Master of Puppets and Ride the Lightning defined the thrash metal sound. Beyond metal, his songwriting encompasses ballads, country influences, and progressive elements. Metallica has sold over 125 million albums worldwide. Hetfield has battled addiction publicly, becoming an advocate for recovery. His precision and aggression set the standard for metal rhythm playing.",
-    "gearNotes": "Hetfield's signature string set (.011-.050) was developed over a decade with Ernie Ball, using thicker core wire for stability under aggressive downpicking. He typically uses medium gauge strings for standard tuning, going heavier for dropped tunings. His ESP/LTD signature guitars feature EMG pickups for high output. Hetfield's legendary downpicking endurance comes from years of practice - he rarely alternate picks rhythm parts. The 'black album' era saw Metallica begin experimenting with lower tunings. His Mesa Boogie amplifiers (and now his own signature Mesa heads) define the modern metal tone.",
-    "stringBrand": "Ernie Ball (Papa Het's Hardwired Master Cores)",
-    "stringGauge": ".011, .014, .018p, .028, .038, .050 (Signature set)"
+  "strings": [
+    {
+      "brand": "Ernie Ball",
+      "set": "Papa Het's Hardwired Master Cores",
+      "gauges": [
+        0.011,
+        0.014,
+        0.018,
+        0.028,
+        0.038,
+        0.05
+      ],
+      "note": {
+        "en": "His signature set. Ernie Ball calls the 11-50 gauge combination his own and says it was worked out with him for the tension and feel he needs. Neither Ernie Ball nor Guitar World says on which records or tours he has used it.",
+        "es": "Su juego signature. Ernie Ball presenta la combinación de calibres 11-50 como suya y dice que se desarrolló con él para la tensión y el tacto que necesita. Ni Ernie Ball ni Guitar World dicen en qué discos o giras la ha usado.",
+        "de": "Sein Signature-Satz. Ernie Ball nennt die Kombination der Stärken 11-50 seine eigene und schreibt, sie sei mit ihm zusammen auf die Spannung und das Spielgefühl abgestimmt worden, die er braucht. Auf welchen Platten oder Tourneen er sie gespielt hat, sagen weder Ernie Ball noch Guitar World.",
+        "fr": "Son jeu signature. Ernie Ball présente la combinaison de tirants 11-50 comme la sienne et dit qu'elle a été mise au point avec lui pour la tension et le toucher dont il a besoin. Ni Ernie Ball ni Guitar World ne disent sur quels disques ou quelles tournées il l'a utilisée."
+      },
+      "sources": [
+        "eb-papa-het",
+        "gw-papa-het"
+      ]
+    },
+    {
+      "brand": "Ernie Ball",
+      "set": "Power Slinky",
+      "gauges": [
+        0.011,
+        0.048
+      ],
+      "range": true,
+      "note": {
+        "en": "On the recording of Sad But True, in Guitar World's gear list for that track. The magazine says it can cover only part of his setup there and has to speculate on some of it.",
+        "es": "En la grabación de Sad But True, según la lista de equipo de Guitar World para esa canción. La revista advierte que solo puede cubrir parte de su equipo y que en algunos puntos especula.",
+        "de": "Bei der Aufnahme von Sad But True, laut der Equipment-Liste von Guitar World zu diesem Song. Das Magazin schreibt, es könne nur einen Teil seines Setups abdecken und müsse bei manchem spekulieren.",
+        "fr": "Sur l'enregistrement de Sad But True, d'après la liste du matériel de Guitar World pour ce morceau. Le magazine précise qu'il ne peut couvrir qu'une partie de son matériel et qu'il doit en supposer une partie."
+      },
+      "sources": [
+        "gw-sad-but-true"
+      ]
+    }
+  ],
+  "text": {
+    "summary": {
+      "en": "James Hetfield has recorded with Metallica in standard tuning, a whole step down (Sad But True, Dream No More), a half step down (all of Load, and Fuel) and drop C (St. Anger). On stage the band tunes a half step down. His Ernie Ball signature set, Papa Het's Hardwired Master Cores, runs .011 to .050.",
+      "es": "James Hetfield ha grabado con Metallica en afinación estándar, un tono abajo (Sad But True, Dream No More), medio tono abajo (todo Load, y Fuel) y drop C (St. Anger). En directo el grupo afina medio tono abajo. Su juego signature de Ernie Ball, Papa Het's Hardwired Master Cores, va del .011 al .050.",
+      "de": "James Hetfield hat mit Metallica in Standardstimmung aufgenommen, einen Ganzton tiefer (Sad But True, Dream No More), einen Halbton tiefer (das ganze Album Load, dazu Fuel) und in Drop C (St. Anger). Live stimmt die Band einen Halbton tiefer. Sein Signature-Satz von Ernie Ball, Papa Het's Hardwired Master Cores, reicht von .011 bis .050.",
+      "fr": "James Hetfield a enregistré avec Metallica en accordage standard, un ton plus bas (Sad But True, Dream No More), un demi-ton plus bas (tout l'album Load, plus Fuel) et en drop C (St. Anger). En concert, le groupe s'accorde un demi-ton plus bas. Son jeu signature Ernie Ball, Papa Het's Hardwired Master Cores, va du .011 au .050.",
+      "sources": [
+        "gw-death-magnetic",
+        "gp-hardwired",
+        "gw-sad-but-true",
+        "mn-dream-no-more",
+        "gw-load",
+        "mn-fuel",
+        "mn-st-anger",
+        "gw-zaemisch",
+        "eb-papa-het"
+      ]
+    },
+    "setup": [
+      {
+        "en": "Load (1996) was the band's first album tuned a half step down. Hetfield said it made the bends in the riffs easier and extended the apparent range of his voice. Riffing a whole step down was more fun, he said, but it sounded too muddy.",
+        "es": "Load (1996) fue el primer disco del grupo con todo medio tono abajo. Hetfield contó que así los bendings de los riffs salían mejor y su voz parecía tener más registro. Riffear un tono abajo era más divertido, dijo, pero sonaba demasiado embarrado.",
+        "de": "Load (1996) war das erste Album der Band, das komplett einen Halbton tiefer gestimmt ist. Laut Hetfield gingen die Bendings in den Riffs dadurch leichter, und seine Stimme wirkte, als hätte sie mehr Umfang. Einen Ganzton tiefer zu riffen mache mehr Spaß, sagte er, klinge aber zu matschig.",
+        "fr": "Load (1996) a été le premier album du groupe entièrement accordé un demi-ton plus bas. Selon Hetfield, cela facilitait les tirés dans les riffs et donnait à sa voix plus d'étendue apparente. Jouer des riffs un ton plus bas était plus amusant, disait-il, mais le son devenait trop boueux.",
+        "sources": [
+          "gw-load"
+        ]
+      },
+      {
+        "en": "During the sessions for the 1991 album Metallica, producer Bob Rock asked why everything was in E, and Hetfield answered that it was the lowest note. The band then tuned down to D, and the next song was Sad But True. On the record, a Jerry Jones baritone tuned an octave below the guitar is overdubbed.",
+        "es": "En las sesiones del disco Metallica de 1991, el productor Bob Rock preguntó por qué todo estaba en Mi, y Hetfield respondió que era la nota más grave. Entonces el grupo bajó a Re, y la siguiente canción fue Sad But True. En el disco se grabó encima una guitarra barítono Jerry Jones, afinada una octava por debajo de la guitarra.",
+        "de": "Bei den Aufnahmen zum Album Metallica von 1991 fragte Produzent Bob Rock, warum alles in E sei, und Hetfield antwortete, das sei eben der tiefste Ton. Daraufhin stimmte die Band auf D herunter, und der nächste Song war Sad But True. Auf der Platte wurde zusätzlich eine Baritongitarre von Jerry Jones darübergelegt, eine Oktave tiefer gestimmt als die Gitarre.",
+        "fr": "Pendant les sessions de l'album Metallica de 1991, le producteur Bob Rock a demandé pourquoi tout était en Mi, et Hetfield a répondu que c'était la note la plus grave. Le groupe est alors descendu en Ré, et le morceau suivant a été Sad But True. Sur le disque, une guitare baryton Jerry Jones, accordée une octave sous la guitare, a été enregistrée par-dessus.",
+        "sources": [
+          "gw-bob-rock",
+          "gw-sad-but-true"
+        ]
+      },
+      {
+        "en": "Live, the guitars are tuned a half step down. His guitar tech Chad Zaemisch sets up the amp sounds in that tuning and focuses above all on the low note. For The Unforgiven and Fade to Black he hands Hetfield a Line 6 Variax 700, which is switched to that tuning by a program change. Once, during Fade to Black, the change did not reach the guitar, so it stayed in E and sounded a half step above the intro tape.",
+        "es": "En directo las guitarras van medio tono abajo. Su técnico, Chad Zaemisch, ajusta los sonidos del amplificador en esa afinación y se fija sobre todo en la nota grave. Para The Unforgiven y Fade to Black le da a Hetfield una Line 6 Variax 700, que pasa a esa afinación con un cambio de programa. Una vez, en Fade to Black, el cambio no llegó a la guitarra, que se quedó en Mi y sonó medio tono por encima de la cinta de introducción.",
+        "de": "Live sind die Gitarren einen Halbton tiefer gestimmt. Sein Gitarrentechniker Chad Zaemisch stellt die Amp-Sounds in dieser Stimmung ein und achtet vor allem auf den tiefen Ton. Für The Unforgiven und Fade to Black reicht er Hetfield eine Line 6 Variax 700, die per Programmwechsel auf diese Stimmung umgeschaltet wird. Einmal, bei Fade to Black, kam der Wechsel nicht an, die Gitarre blieb in E und klang einen Halbton höher als das Intro-Band.",
+        "fr": "En concert, les guitares sont accordées un demi-ton plus bas. Son technicien guitare, Chad Zaemisch, règle les sons d'ampli dans cet accordage en écoutant surtout la note grave. Pour The Unforgiven et Fade to Black, il lui tend une Line 6 Variax 700, que l'on passe dans cet accordage par un changement de programme. Une fois, sur Fade to Black, le changement n'est pas arrivé jusqu'à la guitare, restée en Mi, un demi-ton au-dessus de la bande d'intro.",
+        "sources": [
+          "gw-zaemisch"
+        ]
+      },
+      {
+        "en": "On the albums before Load, Hetfield played all the rhythm guitars himself. On almost all of Load he and Kirk Hammett play contrasting rhythm parts, Hetfield on the left side of the mix. Hammett, who plays the leads, takes his top three strings from a .010 set, because with .011s his hand tires over a tour.",
+        "es": "En los discos anteriores a Load, Hetfield grababa él solo todas las guitarras rítmicas. En casi todo Load, él y Kirk Hammett tocan partes rítmicas distintas, Hetfield en el lado izquierdo de la mezcla. Hammett, que hace los solos, saca sus tres cuerdas agudas de un juego del .010, porque con las del .011 se le cansa la mano a lo largo de una gira.",
+        "de": "Auf den Alben vor Load spielte Hetfield alle Rhythmusgitarren selbst. Auf fast allen Songs von Load spielen er und Kirk Hammett gegensätzliche Rhythmusparts, Hetfield auf der linken Seite des Mixes. Hammett, der die Soli spielt, nimmt seine drei hohen Saiten aus einem .010er-Satz, weil ihm mit .011ern über eine Tour die Hand ermüdet.",
+        "fr": "Sur les albums d'avant Load, Hetfield jouait lui-même toutes les guitares rythmiques. Sur presque tout Load, Kirk Hammett et lui jouent des parties rythmiques différentes, Hetfield à gauche dans le mix. Hammett, qui joue les solos, prend ses trois cordes aiguës dans un jeu de .010, parce qu'avec des .011 sa main se fatigue au fil d'une tournée.",
+        "sources": [
+          "gw-load",
+          "eb-stringtheory"
+        ]
+      }
+    ]
   }
 }
