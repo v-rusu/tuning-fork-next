@@ -1,0 +1,80 @@
+{
+  "name": "Jimi Hendrix",
+  "bands": [],
+  "genre": "classic_rock",
+  "checked": "2026-01-21",
+  "status": "legacy",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://stringjoy.com/jimi-hendrixs-guitar-string-gauges/"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.guitarworld.com/features/secrets-of-jimi-hendrixs-guitar-setup-roger-mayer-interview"
+    },
+    {
+      "id": "s3",
+      "url": "https://www.fender.com/products/jimi-hendrix-voodoo-child-electric-guitar-strings"
+    }
+  ],
+  "tunings": [
+    {
+      "tuning": "halfStepDown",
+      "asWritten": "Eb Standard (Half-step down)"
+    },
+    {
+      "tuning": "standard",
+      "asWritten": "E Standard"
+    }
+  ],
+  "songs": [
+    {
+      "title": "Purple Haze",
+      "tuning": "standard",
+      "asWritten": "E Standard"
+    },
+    {
+      "title": "Hey Joe",
+      "tuning": "standard",
+      "asWritten": "E Standard"
+    },
+    {
+      "title": "Foxy Lady",
+      "tuning": "standard",
+      "asWritten": "E Standard"
+    },
+    {
+      "title": "The Wind Cries Mary",
+      "tuning": "standard",
+      "asWritten": "E Standard"
+    },
+    {
+      "title": "Voodoo Child (Slight Return)",
+      "tuning": "halfStepDown",
+      "asWritten": "Eb Standard"
+    },
+    {
+      "title": "Little Wing",
+      "tuning": "halfStepDown",
+      "asWritten": "Eb Standard"
+    },
+    {
+      "title": "Red House",
+      "tuning": "halfStepDown",
+      "asWritten": "Eb Standard"
+    },
+    {
+      "title": "All Along the Watchtower",
+      "tuning": "halfStepDown",
+      "asWritten": "Eb Standard"
+    }
+  ],
+  "strings": [],
+  "legacy": {
+    "bio": "James Marshall Hendrix (1942-1970) revolutionized electric guitar playing in ways that still influence musicians today. A left-handed player who played right-handed guitars flipped upside down, Hendrix pioneered the use of feedback, distortion, and wah-wah pedals as musical elements. His innovative approach to the Stratocaster, combined with Marshall amplifiers, created tones never heard before. Despite a career spanning only four years before his death at 27, Hendrix recorded three landmark studio albums and became the highest-paid performer at Woodstock 1969. His influence extends beyond rock into funk, metal, and experimental music.",
+    "gearNotes": "Hendrix tuned down a half-step to Eb for easier bending and to better match his vocal range. His unusual string setup (heavy high strings, light low strings) was the opposite of conventional wisdom, allowing for thick rhythm tones while maintaining easy lead bending. He famously played right-handed Stratocasters flipped upside down, which affected the string break angle over the nut and bridge, contributing to his unique tone. Roger Mayer, his effects guru, custom-built string sets for him.",
+    "stringBrand": "Fender Rock 'n' Roll 150 (Custom gauges built by Roger Mayer)",
+    "stringGauge": ".010, .013, .015, .026, .032, .038 (Heavy-high, light-low setup)"
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "name": "J Mascis",
+  "bands": ["Dinosaur Jr"],
+  "genre": "grunge_alt_rock",
+  "checked": "2026-01-21",
+  "status": "legacy",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.fender.com/articles/fender-performances/j-mascis"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.thomann.de/intl/squier_j_mascis_jazzmaster.htm"
+    },
+    {
+      "id": "s3",
+      "url": "https://www.sweetwater.com/store/detail/JazzMstIJM--squier-j-mascis-signature-jazzmaster-vintage-white-with-indian-laurel-fingerboard"
+    }
+  ],
+  "tunings": [
+    {
+      "tuning": "standard",
+      "asWritten": "E Standard"
+    }
+  ],
+  "songs": [
+    {
+      "title": "Freak Scene",
+      "tuning": "standard",
+      "asWritten": "E Standard"
+    },
+    {
+      "title": "Feel the Pain",
+      "tuning": "standard",
+      "asWritten": "E Standard"
+    },
+    {
+      "title": "Start Choppin",
+      "tuning": "standard",
+      "asWritten": "E Standard"
+    },
+    {
+      "title": "The Wagon",
+      "tuning": "standard",
+      "asWritten": "E Standard"
+    },
+    {
+      "title": "Little Fury Things",
+      "tuning": "standard",
+      "asWritten": "E Standard"
+    },
+    {
+      "title": "Out There",
+      "tuning": "standard",
+      "asWritten": "E Standard"
+    },
+    {
+      "title": "Just Like Heaven",
+      "tuning": "standard",
+      "asWritten": "E Standard"
+    },
+    {
+      "title": "Get Me",
+      "tuning": "standard",
+      "asWritten": "E Standard"
+    }
+  ],
+  "strings": [],
+  "legacy": {
+    "bio": "Joseph Donald Mascis Jr. (born 1965) pioneered the loud-quiet-loud dynamic that influenced Nirvana and countless others. Dinosaur Jr's combination of Neil Young-inspired solos, punk energy, and noise-pop melody was hugely influential. Mascis's extreme volume - reportedly the loudest band in rock - became their trademark. His languid vocal delivery contrasts with aggressive guitar work. After the band's breakup in 1997, Mascis pursued solo work and reformed Dinosaur Jr in 2005. His playing combines blues-based soloing with walls of feedback and fuzz, created through stacked amplifiers at crushing volumes.",
+    "gearNotes": "Mascis uses standard E tuning and medium gauge strings - his signature sound comes from volume and effects, not alternate setups. His Jazzmaster guitars (now a Squier signature model) feature the offset body and floating tremolo that contributes to his surfy-yet-heavy tone. Mascis runs multiple amplifiers simultaneously, creating his famous wall of sound. His pedalboard features numerous fuzz and distortion pedals layered together. The standard tuning and gauges prove that extreme sounds can come from conventional setups when combined with high volume and creative playing.",
+    "stringBrand": "D'Addario (or equivalent)",
+    "stringGauge": ".010-.046"
+  }
+}

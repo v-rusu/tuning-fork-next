@@ -1,0 +1,93 @@
+{
+  "name": "Billy Corgan",
+  "bands": ["Smashing Pumpkins"],
+  "genre": "grunge_alt_rock",
+  "checked": "2026-01-21",
+  "status": "legacy",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.reddit.com/r/SmashingPumpkins/comments/1e9vyhe/billy_corgan_guitar_bends/"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.guitarguitar.co.uk/news/140740/"
+    },
+    {
+      "id": "s3",
+      "url": "https://equipboard.com/pros/billy-corgan"
+    }
+  ],
+  "tunings": [
+    {
+      "tuning": "halfStepDown",
+      "asWritten": "Eb Standard"
+    },
+    {
+      "tuning": "standard",
+      "asWritten": "E Standard"
+    },
+    {
+      "tuning": "dropD",
+      "asWritten": "Drop D"
+    },
+    {
+      "tuning": "cSharpStandard",
+      "asWritten": "C# Standard"
+    }
+  ],
+  "songs": [
+    {
+      "title": "1979",
+      "tuning": "halfStepDown",
+      "asWritten": "Eb Standard"
+    },
+    {
+      "title": "Bullet with Butterfly Wings",
+      "tuning": "halfStepDown",
+      "asWritten": "Eb Standard"
+    },
+    {
+      "title": "Today",
+      "tuning": "halfStepDown",
+      "asWritten": "Eb Standard"
+    },
+    {
+      "title": "Cherub Rock",
+      "tuning": "halfStepDown",
+      "asWritten": "Eb Standard"
+    },
+    {
+      "title": "Zero",
+      "tuning": "halfStepDown",
+      "asWritten": "Eb Standard"
+    },
+    {
+      "title": "Disarm",
+      "tuning": "halfStepDown",
+      "asWritten": "Eb Standard"
+    },
+    {
+      "title": "Tonight, Tonight",
+      "tuning": "halfStepDown",
+      "asWritten": "Eb Standard"
+    },
+    {
+      "title": "Mayonaise",
+      "tuning": "halfStepDown",
+      "asWritten": "Eb Standard"
+    },
+    {
+      "title": "Rhinoceros",
+      "tuning": "standard",
+      "asWritten": "E Standard"
+    }
+  ],
+  "strings": [],
+  "legacy": {
+    "bio": "William Patrick Corgan (born 1967) founded the Smashing Pumpkins in 1988, creating a sound that merged heavy metal riffs with dream-pop atmospherics. His layered guitar approach - often recording dozens of guitar tracks - created the dense 'wall of sound' on albums like Siamese Dream and Mellon Collie. A perfectionist notorious for recording most guitar and bass parts himself, Corgan's sonic vision dominated the '90s alternative scene. The band has sold over 30 million albums. Despite lineup changes and breakups, Corgan continues to lead various incarnations of the Pumpkins.",
+    "gearNotes": "Corgan's use of Eb tuning allowed for heavier tones while maintaining playability with light .009 gauge strings. His signature sound comes from layering multiple guitar parts with different tones - clean, distorted, with various effects - rather than from string choice. The Big Muff distortion pedal is essential to his sound. Corgan's Reverend signature guitar features his preferred specifications. He's meticulous about changing strings frequently, as the sweat from performances quickly degrades tone. His 'Gish' Strat and various Les Pauls feature throughout SP's catalog.",
+    "stringBrand": "Ernie Ball",
+    "stringGauge": ".009-.042"
+  }
+}

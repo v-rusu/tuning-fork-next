@@ -1,0 +1,104 @@
+{
+  "name": "Jimmy Page",
+  "bands": ["Led Zeppelin"],
+  "genre": "classic_rock",
+  "checked": "2026-01-21",
+  "status": "legacy",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://stringjoy.com/jimmy-page-guitars/"
+    },
+    {
+      "id": "s2",
+      "url": "https://forums.ledzeppelin.com/topic/12575-what-gauge-is-jimmys-high-e-string/"
+    },
+    {
+      "id": "s3",
+      "url": "https://skippedonshuffle.com/led-zeppelin-guitar-tunings/"
+    }
+  ],
+  "tunings": [
+    {
+      "tuning": "standard",
+      "asWritten": "E Standard"
+    },
+    {
+      "tuning": "dadgad",
+      "asWritten": "DADGAD (Celtic)"
+    },
+    {
+      "tuning": "openG",
+      "asWritten": "Open G"
+    },
+    {
+      "tuning": "dropD",
+      "asWritten": "Drop D"
+    }
+  ],
+  "songs": [
+    {
+      "title": "Stairway to Heaven",
+      "tuning": "standard",
+      "asWritten": "E Standard"
+    },
+    {
+      "title": "Kashmir",
+      "tuning": "dadgad",
+      "asWritten": "DADGAD"
+    },
+    {
+      "title": "Black Dog",
+      "tuning": "standard",
+      "asWritten": "E Standard"
+    },
+    {
+      "title": "Whole Lotta Love",
+      "tuning": "standard",
+      "asWritten": "E Standard"
+    },
+    {
+      "title": "The Rain Song",
+      "tuning": {
+        "label": "Gsus4",
+        "notes": ["D", "G", "C", "G", "C", "D"]
+      },
+      "asWritten": "Gsus4 (DGCGCD)"
+    },
+    {
+      "title": "In My Time of Dying",
+      "tuning": "openA",
+      "asWritten": "Open A"
+    },
+    {
+      "title": "Ten Years Gone",
+      "tuning": "dropD",
+      "asWritten": "Drop D"
+    },
+    {
+      "title": "Going to California",
+      "tuning": "doubleDropD",
+      "asWritten": "Double Drop D (DADGBD)"
+    },
+    {
+      "title": "Friends",
+      "tuning": {
+        "label": "Open C6",
+        "notes": ["C", "A", "C", "G", "C", "E"]
+      },
+      "asWritten": "Open C6 (CACGCE)"
+    },
+    {
+      "title": "White Summer/Black Mountain Side",
+      "tuning": "dadgad",
+      "asWritten": "DADGAD"
+    }
+  ],
+  "strings": [],
+  "legacy": {
+    "bio": "James Patrick Page (born 1944) is one of rock's most influential guitarists and producers. Before Led Zeppelin, he was one of London's most sought-after session guitarists, playing on recordings by The Who, The Kinks, and countless others. As Led Zeppelin's guitarist and producer, he pioneered multi-tracking, reverse echo, and created some of rock's most iconic riffs. Page was innovative in his use of alternate tunings, violin bows, and studio techniques. Led Zeppelin sold over 300 million albums, making them one of the best-selling bands ever.",
+    "gearNotes": "Page is famous for using extremely light gauge strings (.008 on his high E during the Zeppelin era), which enabled his signature wide bends and expressive vibrato. He pioneered the use of DADGAD tuning in rock music, borrowing from folk traditions. His use of a violin bow on the guitar became a trademark live effect. Page often tuned multiple guitars to different tunings for live shows to accommodate songs like Kashmir and The Rain Song without retuning between songs.",
+    "stringBrand": "Ernie Ball Super Slinky (Electric), Ernie Ball Earthwood (Acoustic)",
+    "stringGauge": ".009-.042 (Electric), .010-.050 Extra Light (Acoustic)"
+  }
+}

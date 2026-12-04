@@ -1,0 +1,177 @@
+---
+/**
+ * The main column of a `sourced` artist page (`ArtistPage.astro`): the
+ * summary; "Tunings and songs", each of the artist's tunings in the file's
+ * order with the songs in it; the strings; the setup notes; the numbered
+ * Sources list. Every statement cites the numbers of its sources
+ * (`Cite.astro`); the loader refuses a sourced file with a statement without
+ * one. Texts are the artist file's, in the page's language.
+ *
+ * A site tuning is named in the page's language, shows its notes and links to
+ * its tuner page; a described tuning shows its label and notes and no link.
+ * Notes are written in letters with their octaves, as the tuner pages write
+ * them, in every language (`notesText`). No tuning is labelled the main one.
+ */
+import { getLocalizedPath, type Locale } from '@/i18n/utils';
+import { tuningsWithSongs, type Artist } from '@/lib/data/artists';
+import { tuningName } from '@/lib/i18n/names';
+import { dateText, formatGauge, languageName, localized, noteText, notesText, refName, stringsName } from './artistText';
+import { CORRECTIONS_EMAIL, pageCopy } from './copy';
+import Cite from './Cite.astro';
+
+interface Props {
+  locale: Locale;
+  artist: Artist;
+}
+
+const { locale, artist } = Astro.props;
+const { t, around } = pageCopy(locale, 'artists');
+const text = artist.text;
+if (!text) throw new Error(`artist pages: ${artist.file} is sourced but has no text`);
+const where = (field: string) => `${artist.file} ${field}`;
+const tunerPath = (slug: string) => getLocalizedPath(`/tools/tuner/guitar/${slug}`, locale);
+
+const summary = { text: localized(text.summary.text, locale, where('text.summary')), sources: text.summary.sources };
+
+/** Each tuning with its notes, its note, the tuner link of a site tuning, and the songs in it. */
+const tunings = tuningsWithSongs(artist).map(({ tuning, songs }) => {
+  const index = artist.tunings.indexOf(tuning);
+  const notes = notesText(tuning.ref);
+  return {
+    name: refName(locale, tuning.ref),
+    notes: notes ? t('notesFromLow', { notes }) : undefined,
+    note: noteText(artist, tuning.note, locale, `tunings[${index}].note`),
+    tuner:
+      tuning.ref.kind === 'site'
+        ? { href: tunerPath(tuning.ref.tuning.slug), text: t('tunerLink', { tuning: tuningName(locale, tuning.ref.tuning) }) }
+        : undefined,
+    sources: tuning.sources,
+    songs: songs.map((song) => ({
+      title: song.title,
+      note: noteText(artist, song.note, locale, `songs[${artist.songs.indexOf(song)}].note`),
+      sources: song.sources,
+    })),
+  };
+});
+
+const strings = artist.strings.map((entry, index) => ({
+  name: stringsName(entry),
+  gauges: entry.range
+    ? t('gaugeRange', { thinnest: formatGauge(entry.gauges[0]), thickest: formatGauge(entry.gauges[1]) })
+    : t('gauges', { gauges: entry.gauges.map(formatGauge).join(' ') }),
+  note: noteText(artist, entry.note, locale, `strings[${index}].note`),
+  sources: entry.sources,
+}));
+
+const setup = text.setup.map((paragraph, index) => ({
+  text: localized(paragraph.text, locale, where(`text.setup[${index}]`)),
+  sources: paragraph.sources,
+}));
+
+const sources = artist.sources.map((source) => ({
+  number: source.number,
+  href: source.url,
+  title: source.title,
+  publisher: source.publisher,
+  language: source.language && t('sourceLanguage', { language: languageName(locale, source.language) }),
+}));
+
+const corrections = around('corrections', 'email');
+---
+<!-- Summary -->
+<section>
+  <p class="text-lg text-white leading-relaxed">{summary.text}<Cite locale={locale} artist={artist} sources={summary.sources} /></p>
+</section>
+
+<!-- Tunings and songs -->
+<section>
+  <h2 class="text-xl font-semibold text-white mb-4">{t('tuningsAndSongs')}</h2>
+  <ul class="space-y-4">
+    {tunings.map((tuning) => (
+      <li class="bg-tuner-card rounded-lg p-5">
+        <div class="flex flex-wrap items-baseline gap-x-3 gap-y-1">
+          <h3 class="font-semibold text-white">
+            {tuning.name}<Cite locale={locale} artist={artist} sources={tuning.sources} />
+          </h3>
+          {tuning.tuner && (
+            <a href={tuning.tuner.href} class="text-sm text-primary-500 hover:text-primary-400">
+              {tuning.tuner.text} &rarr;
+            </a>
+          )}
+        </div>
+        {tuning.notes && <p class="mt-1 text-sm text-text-secondary font-mono">{tuning.notes}</p>}
+        {tuning.note && <p class="mt-1 text-sm text-text-secondary">{tuning.note}</p>}
+        {tuning.songs.length > 0 && (
+          <ul class="mt-4 pt-4 border-t border-tuner-faded/30 space-y-2">
+            {tuning.songs.map((song) => (
+              <li class="text-text-secondary">
+                <span class="text-white">{song.title}</span><Cite locale={locale} artist={artist} sources={song.sources} />
+                {song.note && <span class="block text-sm">{song.note}</span>}
+              </li>
+            ))}
+          </ul>
+        )}
+      </li>
+    ))}
+  </ul>
+</section>
+
+<!-- Strings and setup -->
+{(strings.length > 0 || setup.length > 0) && (
+  <section>
+    <h2 class="text-xl font-semibold text-white mb-4">{t('stringSetup')}</h2>
+    <div class="bg-tuner-card rounded-lg p-5 space-y-4">
+      {strings.length > 0 && (
+        <div>
+          <h3 class="text-sm font-medium text-text-secondary uppercase tracking-wide mb-2">
+            {t('brandAndGauge')}
+          </h3>
+          <ul class="space-y-3">
+            {strings.map((entry) => (
+              <li>
+                <p class="text-white font-medium">{entry.name}<Cite locale={locale} artist={artist} sources={entry.sources} /></p>
+                <p class="text-text-secondary text-sm">{entry.gauges}</p>
+                {entry.note && <p class="text-text-secondary text-sm">{entry.note}</p>}
+              </li>
+            ))}
+          </ul>
+        </div>
+      )}
+      {setup.length > 0 && (
+        <div>
+          <h3 class="text-sm font-medium text-text-secondary uppercase tracking-wide mb-2">
+            {t('gearNotes')}
+          </h3>
+          <div class="space-y-3">
+            {setup.map((paragraph) => (
+              <p class="text-text-secondary text-sm leading-relaxed">{paragraph.text}<Cite locale={locale} artist={artist} sources={paragraph.sources} /></p>
+            ))}
+          </div>
+        </div>
+      )}
+    </div>
+  </section>
+)}
+
+<!-- Sources -->
+<section>
+  <h2 class="text-xl font-semibold text-white mb-4">{t('sources')}</h2>
+  <ol class="space-y-2 list-decimal pl-6 text-sm text-text-secondary">
+    {sources.map((source) => (
+      <li id={`source-${source.number}`} class="break-words">
+        <a href={source.href} target="_blank" rel="noopener noreferrer" class="text-primary-500 hover:text-primary-400">{source.title}</a>, {source.publisher}{source.language && <> {source.language}</>}
+      </li>
+    ))}
+  </ol>
+</section>
+
+<!-- Footer -->
+<footer class="border-t border-tuner-faded/30 pt-6 text-sm text-text-secondary">
+  <p>{t('lastChecked', { date: dateText(locale, artist.checked) })}</p>
+  <p class="mt-1">
+    {corrections.before}<a
+      href={`mailto:${CORRECTIONS_EMAIL}`}
+      class="text-primary-500 hover:text-primary-400 underline underline-offset-2"
+    >{CORRECTIONS_EMAIL}</a>{corrections.after}
+  </p>
+</footer>

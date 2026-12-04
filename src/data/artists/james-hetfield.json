@@ -1,0 +1,93 @@
+{
+  "name": "James Hetfield",
+  "bands": ["Metallica"],
+  "genre": "metal",
+  "checked": "2026-01-21",
+  "status": "legacy",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.ernieball.com/guitar-strings/electric-guitar-strings/papa-hets-signature-guitar-strings"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.stringsandbeyond.com/blog/the-guitar-strings-used-by-metallica/"
+    },
+    {
+      "id": "s3",
+      "url": "https://www.guitarworld.com/news/james-hetfield-ernie-ball-signature-strings"
+    }
+  ],
+  "tunings": [
+    {
+      "tuning": "standard",
+      "asWritten": "E Standard"
+    },
+    {
+      "tuning": "halfStepDown",
+      "asWritten": "Eb Standard"
+    },
+    {
+      "tuning": "fullStepDown",
+      "asWritten": "D Standard"
+    },
+    {
+      "tuning": "dropD",
+      "asWritten": "Drop D"
+    }
+  ],
+  "songs": [
+    {
+      "title": "Master of Puppets",
+      "tuning": "standard",
+      "asWritten": "E Standard"
+    },
+    {
+      "title": "Enter Sandman",
+      "tuning": "standard",
+      "asWritten": "E Standard"
+    },
+    {
+      "title": "One",
+      "tuning": "standard",
+      "asWritten": "E Standard"
+    },
+    {
+      "title": "Fade to Black",
+      "tuning": "standard",
+      "asWritten": "E Standard"
+    },
+    {
+      "title": "Battery",
+      "tuning": "standard",
+      "asWritten": "E Standard"
+    },
+    {
+      "title": "The God That Failed",
+      "tuning": "halfStepDown",
+      "asWritten": "Eb Standard"
+    },
+    {
+      "title": "Sad But True",
+      "tuning": "fullStepDown",
+      "asWritten": "D Standard"
+    },
+    {
+      "title": "All Nightmare Long",
+      "tuning": "dropD",
+      "asWritten": "Drop D"
+    },
+    {
+      "title": "Nothing Else Matters",
+      "tuning": "standard",
+      "asWritten": "E Standard"
+    }
+  ],
+  "strings": [],
+  "legacy": {
+    "bio": "James Alan Hetfield (born 1963) is the rhythm guitarist, co-founder, and lead vocalist of Metallica, the best-selling thrash metal band of all time. His right-hand downpicking technique became the template for metal rhythm guitar. Hetfield's riffs on albums like Master of Puppets and Ride the Lightning defined the thrash metal sound. Beyond metal, his songwriting encompasses ballads, country influences, and progressive elements. Metallica has sold over 125 million albums worldwide. Hetfield has battled addiction publicly, becoming an advocate for recovery. His precision and aggression set the standard for metal rhythm playing.",
+    "gearNotes": "Hetfield's signature string set (.011-.050) was developed over a decade with Ernie Ball, using thicker core wire for stability under aggressive downpicking. He typically uses medium gauge strings for standard tuning, going heavier for dropped tunings. His ESP/LTD signature guitars feature EMG pickups for high output. Hetfield's legendary downpicking endurance comes from years of practice - he rarely alternate picks rhythm parts. The 'black album' era saw Metallica begin experimenting with lower tunings. His Mesa Boogie amplifiers (and now his own signature Mesa heads) define the modern metal tone.",
+    "stringBrand": "Ernie Ball (Papa Het's Hardwired Master Cores)",
+    "stringGauge": ".011, .014, .018p, .028, .038, .050 (Signature set)"
+  }
+}

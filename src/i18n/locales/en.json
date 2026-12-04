@@ -131,6 +131,10 @@
     "halfStepDown": "Half Step Down",
     "fullStepDown": "Full Step Down",
     "dropC": "Drop C",
+    "dropCSharp": "Drop C#",
+    "cSharpStandard": "C# Standard",
+    "dropB": "Drop B",
+    "doubleDropD": "Double Drop D",
     "lowG": "Low G",
     "dTuning": "D Tuning",
     "baritone": "Baritone",
@@ -149,7 +153,11 @@
       "fullStepDown": "Every string a whole step below standard, also called D standard. Chord shapes stay the same and sound a whole step lower.",
       "dropC": "D standard with string 6 lowered another whole step, to C.",
       "openE": "Strummed open, the strings sound an E major chord. From standard, raise strings 5 and 4 a whole step and string 3 a half step.",
-      "openA": "Strummed open, the strings sound an A major chord. From standard, raise strings 4, 3 and 2 a whole step."
+      "openA": "Strummed open, the strings sound an A major chord. From standard, raise strings 4, 3 and 2 a whole step.",
+      "dropCSharp": "Drop D with every string a half step lower, also called Drop D♭. Played open, the three lowest strings make a C# power chord.",
+      "cSharpStandard": "Every string a step and a half below standard, also called D♭ standard. Chord shapes stay the same and sound a step and a half lower.",
+      "dropB": "C# standard with string 6 lowered another whole step, to B. Played open, the three lowest strings make a B power chord.",
+      "doubleDropD": "Drop D with the high E string also tuned a whole step down, to D. Played open, the three lowest strings make a D power chord."
     },
     "bass": {
       "standard": "The usual four-string tuning, E A D G: the same notes as the four lowest strings of a guitar.",
@@ -334,6 +342,33 @@
         "{name}'s main tuning: {tuning}. Strings: {gauge}. Songs sorted by tuning."
       ]
     },
+    "artistTuningsLead": {
+      "one": "{name}'s tuning: {tunings}",
+      "other": "{name}'s tunings: {tunings}"
+    },
+    "artistTuningsMore": {
+      "one": "1 more",
+      "other": "{count} more"
+    },
+    "artistSourcedDescription": {
+      "preset": [
+        "{lead}. Strings: {gauge}. Songs sorted by tuning, each with its source, and a tuner set up to match.",
+        "{lead}. Strings: {gauge}. Songs by tuning, with sources and a matching tuner.",
+        "{lead}. Strings: {gauge}. Songs by tuning, with sources."
+      ],
+      "noPreset": [
+        "{lead}. Strings: {gauge}. Songs sorted by tuning, each with its source.",
+        "{lead}. Strings: {gauge}. Songs by tuning, with sources."
+      ],
+      "presetNoStrings": [
+        "{lead}. Songs sorted by tuning, each with its source, and a tuner set up to match.",
+        "{lead}. Songs by tuning, with sources and a matching tuner."
+      ],
+      "noPresetNoStrings": [
+        "{lead}. Songs sorted by tuning, each with the source it comes from.",
+        "{lead}. Songs by tuning, with sources."
+      ]
+    },
     "artistHeading": "{name} Tuning, Strings & Guitar Setup",
     "browseTuningTitle": "Songs and Guitarists in {tuning} Tuning",
     "browseTuningDescription": {
@@ -400,7 +435,14 @@
     "tunerHeading": "Main tuning: {tuning}",
     "openTuner": "Open the tuner",
     "otherTunings": "Other tunings",
-    "similarArtists": "Similar guitarists"
+    "similarArtists": "Similar guitarists",
+    "tuningsAndSongs": "Tunings and songs",
+    "notesFromLow": "Low to high: {notes}",
+    "lastChecked": "Last checked: {date}",
+    "sourceLanguage": "(in {language})",
+    "sourceRef": "Source {number}",
+    "gauges": "Gauges, thinnest first: {gauges}",
+    "gaugeRange": "Gauges: {thinnest} to {thickest} (the source gives only these two)"
   },
   "tools": {
     "title": "Tuner, metronome, reference tones and chord charts",
@@ -432,6 +474,10 @@
         "halfStepDown": "Half step down {instrumentLower} tuner",
         "fullStepDown": "Full step down {instrumentLower} tuner",
         "dropC": "Drop C {instrumentLower} tuner",
+        "dropCSharp": "Drop C# {instrumentLower} tuner",
+        "cSharpStandard": "C# standard {instrumentLower} tuner",
+        "dropB": "Drop B {instrumentLower} tuner",
+        "doubleDropD": "Double drop D {instrumentLower} tuner",
         "lowG": "Low G {instrumentLower} tuner",
         "dTuning": "{instrumentLower} tuner in D tuning",
         "baritone": "Baritone {instrumentLower} tuner",

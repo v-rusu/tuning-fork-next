@@ -1,0 +1,121 @@
+{
+  "name": "Keith Richards",
+  "bands": ["Rolling Stones"],
+  "genre": "classic_rock",
+  "checked": "2026-01-21",
+  "status": "legacy",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.fundamental-changes.com/how-keith-richards-plays-in-open-g-tuning/"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.fachords.com/blog2014/guitar-video-lesson-keith-richards-rhythm-style/"
+    },
+    {
+      "id": "s3",
+      "url": "https://iorr.org/talk/read.php?1,2599940,2600899"
+    }
+  ],
+  "tunings": [
+    {
+      "tuning": {
+        "label": "Open G (5-string)",
+        "notes": ["G", "D", "G", "B", "D"]
+      },
+      "asWritten": "Open G (G-D-G-B-D, 5-string)"
+    },
+    {
+      "tuning": "standard",
+      "asWritten": "E Standard"
+    },
+    {
+      "tuning": "openD",
+      "asWritten": "Open D"
+    },
+    {
+      "tuning": "openE",
+      "asWritten": "Open E"
+    }
+  ],
+  "songs": [
+    {
+      "title": "Start Me Up",
+      "tuning": {
+        "label": "Open G (5-string)",
+        "notes": ["G", "D", "G", "B", "D"]
+      },
+      "asWritten": "Open G (5-string)"
+    },
+    {
+      "title": "Brown Sugar",
+      "tuning": {
+        "label": "Open G (5-string)",
+        "notes": ["G", "D", "G", "B", "D"]
+      },
+      "asWritten": "Open G (5-string)"
+    },
+    {
+      "title": "Honky Tonk Women",
+      "tuning": {
+        "label": "Open G (5-string)",
+        "notes": ["G", "D", "G", "B", "D"]
+      },
+      "asWritten": "Open G (5-string)"
+    },
+    {
+      "title": "Tumbling Dice",
+      "tuning": {
+        "label": "Open G (5-string)",
+        "notes": ["G", "D", "G", "B", "D"]
+      },
+      "asWritten": "Open G (5-string)"
+    },
+    {
+      "title": "Wild Horses",
+      "tuning": {
+        "label": "Open G (5-string)",
+        "notes": ["G", "D", "G", "B", "D"]
+      },
+      "asWritten": "Open G (5-string)"
+    },
+    {
+      "title": "Jumpin' Jack Flash",
+      "tuning": {
+        "unresolved": "E Standard/Open E"
+      },
+      "asWritten": "E Standard/Open E"
+    },
+    {
+      "title": "Satisfaction",
+      "tuning": "standard",
+      "asWritten": "E Standard"
+    },
+    {
+      "title": "Gimme Shelter",
+      "tuning": "openE",
+      "asWritten": "Open E"
+    },
+    {
+      "title": "Street Fighting Man",
+      "tuning": "openD",
+      "note": {
+        "en": "acoustic"
+      },
+      "asWritten": "Open D (acoustic)"
+    },
+    {
+      "title": "Can't You Hear Me Knocking",
+      "tuning": "openG",
+      "asWritten": "Open G"
+    }
+  ],
+  "strings": [],
+  "legacy": {
+    "bio": "Keith Richards (born 1943) is the rhythm guitar architect of the Rolling Stones. His interlocking guitar parts with Ronnie Wood (and previously Mick Taylor and Brian Jones) created the 'two guitars as one' approach that defined the Stones' sound. Richards learned Open G tuning from Ry Cooder in 1968 and made it his signature. His rhythm playing is deceptively complex - what sounds like simple riffs are actually sophisticated combinations of bass lines, chords, and lead fills played simultaneously. Beyond music, Richards' survival of legendary excess made him a rock icon.",
+    "gearNotes": "Keith's famous 5-string open G tuning (removing the low E string) was inspired by banjo and bottleneck blues players. The removed string simplifies fingering and prevents the droning low E from muddying the open G chord. He tunes D-G-D-G-B-D and often capos at various frets. His Telecasters (especially 'Micawber') are his primary instruments, modified with humbucker pickups. Richards uses medium gauge strings to balance the open tuning's tension requirements. His '5-string weaving' technique creates rhythm parts that function as both bass and melody.",
+    "stringBrand": "Ernie Ball",
+    "stringGauge": ".011-.048 (typical)"
+  }
+}

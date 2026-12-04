@@ -1,0 +1,97 @@
+{
+  "name": "Kim Thayil",
+  "bands": ["Soundgarden"],
+  "genre": "grunge_alt_rock",
+  "checked": "2026-01-21",
+  "status": "legacy",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.premierguitar.com/rig-rundown-soundgardens-kim-thayil-chris-cornell-and-ben-shepherd"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.guitarworld.com/features/interview-soundgardens-kim-thayil-alternate-tunings-king-animal-and-more"
+    },
+    {
+      "id": "s3",
+      "url": "https://www.ultimate-guitar.com/news/general_music_news/kim_thayil_names_one_thing_guitarists_get_wrong_with_soundgarden_songs_i_know_some_people_took_offense_at_that.html"
+    }
+  ],
+  "tunings": [
+    {
+      "tuning": "dropD",
+      "asWritten": "Drop D"
+    },
+    {
+      "tuning": {
+        "unresolved": "Various alternate tunings (8+ different tunings per album)"
+      },
+      "asWritten": "Various alternate tunings (8+ different tunings per album)"
+    }
+  ],
+  "songs": [
+    {
+      "title": "Jesus Christ Pose",
+      "tuning": "dropD",
+      "asWritten": "Drop D"
+    },
+    {
+      "title": "4th of July",
+      "tuning": {
+        "label": "CGCGGE",
+        "notes": ["C", "G", "C", "G", "G", "E"]
+      },
+      "asWritten": "CGCGGE"
+    },
+    {
+      "title": "Limo Wreck",
+      "tuning": {
+        "label": "EEBBBB",
+        "notes": ["E", "E", "B", "B", "B", "B"]
+      },
+      "asWritten": "EEBBBB"
+    },
+    {
+      "title": "Head Down",
+      "tuning": {
+        "label": "CGDGGC",
+        "notes": ["C", "G", "D", "G", "G", "C"]
+      },
+      "asWritten": "CGDGGC"
+    },
+    {
+      "title": "Mailman",
+      "tuning": {
+        "label": "BADGBE",
+        "notes": ["B", "A", "D", "G", "B", "E"]
+      },
+      "asWritten": "BADGBE"
+    },
+    {
+      "title": "Fell on Black Days",
+      "tuning": "dropD",
+      "asWritten": "DADGBE"
+    },
+    {
+      "title": "Black Hole Sun",
+      "tuning": "dropD",
+      "asWritten": "Drop D"
+    },
+    {
+      "title": "Boot Camp",
+      "tuning": {
+        "label": "CGCGGE",
+        "notes": ["C", "G", "C", "G", "G", "E"]
+      },
+      "asWritten": "CGCGGE"
+    }
+  ],
+  "strings": [],
+  "legacy": {
+    "bio": "Kim Anand Thayil (born 1960) brought an experimental approach to heavy metal guitar that influenced countless alternative and metal guitarists. As Soundgarden's lead guitarist, he explored unconventional tunings, dissonant harmonies, and feedback as compositional elements. His style combined Black Sabbath heaviness with punk attitude and art-rock intellectualism. Thayil's trademark Guild and Gibson SG guitars through Marshall amplifiers created Soundgarden's thick, churning guitar tone. He was often criticized by purists for his 'sloppy' style, but his unpredictable playing added to Soundgarden's unsettling atmosphere.",
+    "gearNotes": "Thayil used approximately eight different tunings on Superunknown alone, requiring multiple guitars at shows. His approach to alternate tunings was to 'throw patterns and scales out the window' and find new voicings. The band embraced Drop D before it became ubiquitous in metal, and Thayil defended the tuning against purists who called it 'cheating.' His Guild S-100 guitars became associated with his sound. For lower tunings, he uses heavier gauge strings to maintain tension. Thayil's intentionally loose approach to playing - letting notes buzz and sustain unpredictably - contributed to Soundgarden's dark atmosphere.",
+    "stringBrand": "GHS",
+    "stringGauge": ".009-.046 (heavier strings for lower tunings)"
+  }
+}

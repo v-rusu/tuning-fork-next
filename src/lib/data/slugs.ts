@@ -109,6 +109,30 @@ export const tuningSlugs: Record<string, Record<Locale, string>> = {
     de: 'open-a',
     fr: 'la-ouvert',
   },
+  'drop-c-sharp': {
+    en: 'drop-c-sharp',
+    es: 'drop-c-sharp',
+    de: 'drop-c-sharp',
+    fr: 'drop-c-sharp',
+  },
+  'c-sharp-standard': {
+    en: 'c-sharp-standard',
+    es: 'do-sostenido-estandar',
+    de: 'cis-standard',
+    fr: 'do-diese-standard',
+  },
+  'drop-b': {
+    en: 'drop-b',
+    es: 'drop-b',
+    de: 'drop-b',
+    fr: 'drop-b',
+  },
+  'double-drop-d': {
+    en: 'double-drop-d',
+    es: 'double-drop-d',
+    de: 'double-drop-d',
+    fr: 'double-drop-d',
+  },
   'low-g': {
     en: 'low-g',
     es: 'sol-bajo',

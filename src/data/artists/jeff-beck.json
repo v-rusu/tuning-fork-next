@@ -1,0 +1,76 @@
+{
+  "name": "Jeff Beck",
+  "bands": [],
+  "genre": "classic_rock",
+  "checked": "2026-01-21",
+  "status": "legacy",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.ultimate-guitar.com/forum/showthread.php?t=1294858"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.groundguitar.com/jeff-beck-guitars-and-gear/"
+    },
+    {
+      "id": "s3",
+      "url": "https://www.guitarguitar.co.uk/news/142212/"
+    }
+  ],
+  "tunings": [
+    {
+      "tuning": "standard",
+      "asWritten": "E Standard"
+    }
+  ],
+  "songs": [
+    {
+      "title": "Cause We've Ended as Lovers",
+      "tuning": "standard",
+      "asWritten": "E Standard"
+    },
+    {
+      "title": "Beck's Bolero",
+      "tuning": "standard",
+      "asWritten": "E Standard"
+    },
+    {
+      "title": "Freeway Jam",
+      "tuning": "standard",
+      "asWritten": "E Standard"
+    },
+    {
+      "title": "Blue Wind",
+      "tuning": "standard",
+      "asWritten": "E Standard"
+    },
+    {
+      "title": "Where Were You",
+      "tuning": "standard",
+      "asWritten": "E Standard"
+    },
+    {
+      "title": "People Get Ready",
+      "tuning": "standard",
+      "asWritten": "E Standard"
+    },
+    {
+      "title": "Brush With the Blues",
+      "tuning": "standard",
+      "asWritten": "E Standard"
+    },
+    {
+      "title": "A Day in the Life",
+      "tuning": "standard",
+      "asWritten": "E Standard"
+    }
+  ],
+  "strings": [],
+  "legacy": {
+    "bio": "Geoffrey Arnold Beck (1944-2023) was one of the most technically accomplished and innovative rock guitarists. After the Yardbirds, he formed the Jeff Beck Group (featuring Rod Stewart and Ronnie Wood), then pursued an instrumental career that defied categorization. Beck abandoned picks entirely in the 1980s, developing a fingers-only technique that gave him unprecedented control over dynamics and expression. His use of the tremolo arm was revolutionary - treating it as an essential part of his technique rather than an effect. Beck won eight Grammy Awards and was inducted into the Rock Hall of Fame twice.",
+    "gearNotes": "Beck was known for changing string gauges throughout tours, starting lighter and gradually moving heavier as his fingers toughened. His pickless technique required specific string response - he relied on finger attack variations for dynamics. Beck's extensive use of the Stratocaster tremolo arm required careful setup, and his tech maintained extremely precise spring tension. He often started tours with .009-.042 and ended with .011-.049. His use of volume swells, harmonics, and tremolo arm created sounds often mistaken for synthesizers.",
+    "stringBrand": "Ernie Ball",
+    "stringGauge": "Variable: .009-.042 to .011-.049 (changed throughout tours)"
+  }
+}

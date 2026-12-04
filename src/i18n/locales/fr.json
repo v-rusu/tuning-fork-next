@@ -131,6 +131,10 @@
     "halfStepDown": "Un demi-ton plus bas",
     "fullStepDown": "Un ton plus bas",
     "dropC": "Drop C",
+    "dropCSharp": "Drop C#",
+    "cSharpStandard": "C# standard",
+    "dropB": "Drop B",
+    "doubleDropD": "Double drop D",
     "lowG": "Sol grave",
     "dTuning": "Ré",
     "baritone": "Baryton",
@@ -149,7 +153,11 @@
       "fullStepDown": "Toutes les cordes un ton sous le standard, aussi appelé D standard. Les positions ne changent pas et sonnent un ton plus bas.",
       "dropC": "Un ton plus bas, avec la corde 6 descendue d'un ton de plus, en Do.",
       "openE": "À vide, les cordes sonnent comme un accord de Mi majeur. Depuis le standard, montez d'un ton les cordes 5 et 4, et d'un demi-ton la corde 3.",
-      "openA": "À vide, les cordes sonnent comme un accord de La majeur. Depuis le standard, montez d'un ton les cordes 4, 3 et 2."
+      "openA": "À vide, les cordes sonnent comme un accord de La majeur. Depuis le standard, montez d'un ton les cordes 4, 3 et 2.",
+      "dropCSharp": "L'accordage Drop D avec toutes les cordes descendues d'un demi-ton, aussi appelé Drop D♭. À vide, les trois cordes graves forment un power chord de Do#.",
+      "cSharpStandard": "Toutes les cordes un ton et demi sous le standard, aussi appelé D♭ standard. Les positions ne changent pas et sonnent un ton et demi plus bas.",
+      "dropB": "Le C# standard, avec la corde 6 descendue d'un ton de plus, en Si. À vide, les trois cordes graves forment un power chord de Si.",
+      "doubleDropD": "L'accordage Drop D avec la corde de Mi aigu descendue elle aussi d'un ton, en Ré. À vide, les trois cordes graves forment un power chord de Ré."
     },
     "bass": {
       "standard": "L'accordage habituel de la basse 4 cordes, Mi La Ré Sol : les mêmes notes que les quatre cordes graves de la guitare.",
@@ -358,6 +366,33 @@
         "Chez {name}, accordage principal : {tuning}. Cordes : {gauge}. Les morceaux classés par accordage."
       ]
     },
+    "artistTuningsLead": {
+      "one": "Accordage de {name} : {tunings}",
+      "other": "Accordages de {name} : {tunings}"
+    },
+    "artistTuningsMore": {
+      "one": "un autre",
+      "other": "{count} autres"
+    },
+    "artistSourcedDescription": {
+      "preset": [
+        "{lead}. Cordes : {gauge}. Les morceaux classés par accordage, chacun avec sa source, et un accordeur déjà réglé.",
+        "{lead}. Cordes : {gauge}. Morceaux par accordage, sources et accordeur réglé.",
+        "{lead}. Cordes : {gauge}. Morceaux par accordage, avec leurs sources."
+      ],
+      "noPreset": [
+        "{lead}. Cordes : {gauge}. Les morceaux classés par accordage, chacun avec sa source.",
+        "{lead}. Cordes : {gauge}. Morceaux par accordage, avec leurs sources."
+      ],
+      "presetNoStrings": [
+        "{lead}. Les morceaux classés par accordage, chacun avec sa source, et un accordeur déjà réglé.",
+        "{lead}. Morceaux par accordage, sources et accordeur réglé."
+      ],
+      "noPresetNoStrings": [
+        "{lead}. Les morceaux classés par accordage, chacun avec la source dont il vient.",
+        "{lead}. Morceaux par accordage, avec leurs sources."
+      ]
+    },
     "artistHeading": "{name} : accordage, cordes et setup guitare",
     "browseTuningTitle": "{tuning} : morceaux et guitaristes",
     "browseTuningDescription": {
@@ -432,7 +467,14 @@
     "tunerHeading": "Accordage principal : {tuning}",
     "openTuner": "Ouvrir l'accordeur",
     "otherTunings": "Autres accordages",
-    "similarArtists": "Guitaristes similaires"
+    "similarArtists": "Guitaristes similaires",
+    "tuningsAndSongs": "Accordages et morceaux",
+    "notesFromLow": "Du grave à l'aigu : {notes}",
+    "lastChecked": "Dernière vérification : {date}",
+    "sourceLanguage": "(en {language})",
+    "sourceRef": "Source {number}",
+    "gauges": "Tirants, du plus fin au plus gros : {gauges}",
+    "gaugeRange": "Tirants : de {thinnest} à {thickest} (la source ne donne que ces deux-là)"
   },
   "tools": {
     "title": "Accordeur, métronome, sons de référence et accords",
@@ -464,6 +506,10 @@
         "halfStepDown": "Accordeur pour {instrumentLower} un demi-ton plus bas",
         "fullStepDown": "Accordeur pour {instrumentLower} un ton plus bas",
         "dropC": "Accordeur pour {instrumentLower} en Drop C",
+        "dropCSharp": "Accordeur pour {instrumentLower} en Drop C#",
+        "cSharpStandard": "Accordeur pour {instrumentLower} en C# standard",
+        "dropB": "Accordeur pour {instrumentLower} en Drop B",
+        "doubleDropD": "Accordeur pour {instrumentLower} en double drop D",
         "lowG": "Accordeur pour {instrumentLower} avec Sol grave",
         "dTuning": "Accordeur pour {instrumentLower} en Ré",
         "baritone": "Accordeur pour {instrumentLower} baryton",

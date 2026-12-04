@@ -1,0 +1,88 @@
+{
+  "name": "Dimebag Darrell",
+  "bands": ["Pantera"],
+  "genre": "metal",
+  "checked": "2026-01-21",
+  "status": "legacy",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.reddit.com/r/Guitar/comments/89ocp3/question_dimebags_strings_in_damageplan/"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.sweetwater.com/insync/picking-the-right-string-gauges-for-detuned-axes/"
+    },
+    {
+      "id": "s3",
+      "url": "https://www.drstrings.com/product-page/dimebag-darrell-pantera"
+    }
+  ],
+  "tunings": [
+    {
+      "tuning": {
+        "unresolved": "D Standard (Quarter-step down from E)"
+      },
+      "asWritten": "D Standard (Quarter-step down from E)"
+    },
+    {
+      "tuning": "cSharpStandard",
+      "asWritten": "C# Standard"
+    },
+    {
+      "tuning": "dropB",
+      "asWritten": "Drop B"
+    }
+  ],
+  "songs": [
+    {
+      "title": "Walk",
+      "tuning": "fullStepDown",
+      "asWritten": "D Standard"
+    },
+    {
+      "title": "Cowboys from Hell",
+      "tuning": {
+        "unresolved": "E Standard (quarter-step down)"
+      },
+      "asWritten": "E Standard (quarter-step down)"
+    },
+    {
+      "title": "Cemetery Gates",
+      "tuning": "fullStepDown",
+      "asWritten": "D Standard"
+    },
+    {
+      "title": "Mouth for War",
+      "tuning": "fullStepDown",
+      "asWritten": "D Standard"
+    },
+    {
+      "title": "5 Minutes Alone",
+      "tuning": "fullStepDown",
+      "asWritten": "D Standard"
+    },
+    {
+      "title": "Domination",
+      "tuning": "fullStepDown",
+      "asWritten": "D Standard"
+    },
+    {
+      "title": "I'm Broken",
+      "tuning": "cSharpStandard",
+      "asWritten": "C# Standard"
+    },
+    {
+      "title": "Floods",
+      "tuning": "fullStepDown",
+      "asWritten": "D Standard"
+    }
+  ],
+  "strings": [],
+  "legacy": {
+    "bio": "Darrell Lance Abbott (1966-2004) transformed metal guitar with Pantera's groove metal sound. His combination of heavy riffs, wild harmonics, and blues-influenced solos created a new template for extreme guitar. 'Dimebag' earned his nickname from selling marijuana for a dime. His signature squealing harmonics and dive-bomb techniques became widely imitated. After Pantera's breakup, he formed Damageplan. Tragically, Dimebag was shot and killed onstage in 2004 by a deranged fan. His influence on metal is incalculable - virtually every modern metal guitarist shows his influence. He's consistently voted among the greatest metal guitarists ever.",
+    "gearNotes": "Dimebag's tuning was unique - quarter-step down from standard (between E and Eb) on early albums, progressing to D standard and lower. He used surprisingly light strings (.009-.042 for standard, .009-.046 for dropped D) considering his heavy sound. His Dean ML guitars featured Floyd Rose tremolos essential for his dive-bomb squeals. The DR Hi-Voltage signature strings are treated for extended life. Dimebag's tone came primarily from his Randall amplifiers and Furman parametric EQ, which he used to sculpt his distinctive cutting midrange. His ability to make light strings sound massive influenced many players.",
+    "stringBrand": "DR Strings (Hi-Voltage Signature Series)",
+    "stringGauge": ".009-.042 (Standard), .009-.046 (Drop D), .009-.050 (D Standard), .011-.050 (C#)"
+  }
+}

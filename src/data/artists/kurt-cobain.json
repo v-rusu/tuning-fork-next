@@ -1,0 +1,232 @@
+{
+  "name": "Kurt Cobain",
+  "bands": ["Nirvana"],
+  "genre": "grunge_alt_rock",
+  "checked": "2026-12-03",
+  "status": "sourced",
+  "sources": [
+    {
+      "id": "gw-grunge",
+      "url": "https://www.guitarworld.com/lessons/deep-video-lesson-grunge",
+      "title": "In Deep Video Lesson: Grunge",
+      "publisher": "Guitar World",
+      "read": "2026-12-03"
+    },
+    {
+      "id": "gw-come-as-you-are",
+      "url": "https://www.guitarworld.com/lessons/how-to-play-come-as-you-are-on-guitar",
+      "title": "How to play Come As You Are on guitar",
+      "publisher": "Guitar World",
+      "read": "2026-12-03"
+    },
+    {
+      "id": "gw-lithium",
+      "url": "https://www.guitarworld.com/lessons/walking-down-the-major-scale-with-contrary-motion",
+      "title": "This compositional trick has been used to great effect by Nirvana, Stone Temple Pilots, The Eagles, Queen and many more",
+      "publisher": "Guitar World",
+      "read": "2026-12-03"
+    },
+    {
+      "id": "gw-slts",
+      "url": "https://www.guitarworld.com/features/the-secrets-behind-kurt-cobains-guitar-tone-on-nirvanas-smells-like-teen-spirit",
+      "title": "The secrets behind Kurt Cobain's guitar tone on Nirvana's Smells Like Teen Spirit",
+      "publisher": "Guitar World",
+      "read": "2026-12-03"
+    },
+    {
+      "id": "mr-frances-farmer",
+      "url": "https://www.musicradar.com/how-to/nirvana-fancis-farmer-will-have-her-revenge-on-seattle-guitar-lesson",
+      "title": "Guitar song lesson: learn how to play Nirvana's Frances Farmer Will Have Her Revenge On Seattle",
+      "publisher": "MusicRadar",
+      "read": "2026-12-03"
+    },
+    {
+      "id": "hl-pennyroyal-tea",
+      "url": "https://www.sheetmusicdirect.com/en-US/se/ID_No/23124/Product.aspx",
+      "title": "Pennyroyal Tea, guitar tab transcription, page 1",
+      "publisher": "Hal Leonard (Sheet Music Direct)",
+      "read": "2026-12-03"
+    },
+    {
+      "id": "hl-heart-shaped-box",
+      "url": "https://www.sheetmusicdirect.com/en-US/se/ID_No/23128/Product.aspx",
+      "title": "Heart Shaped Box, guitar tab transcription, page 1",
+      "publisher": "Hal Leonard (Sheet Music Direct)",
+      "read": "2026-12-03"
+    },
+    {
+      "id": "tg-loony-tunes",
+      "url": "https://www.musicradar.com/totalguitar/loony-tunes-songs-in-different-guitar-tunings-248287",
+      "title": "Loony Tunes: Songs In Different Guitar Tunings",
+      "publisher": "Total Guitar (MusicRadar)",
+      "read": "2026-12-03"
+    },
+    {
+      "id": "fender-learn-nirvana",
+      "url": "https://www.fender.com/articles/songs/learn-nirvana-songs-on-guitar",
+      "title": "Learn How To Play Nirvana & Kurt Cobain Songs on Guitar",
+      "publisher": "Fender",
+      "read": "2026-12-03"
+    },
+    {
+      "id": "fender-play-live",
+      "url": "https://www.fender.com/articles/fender-performances/fender-play-live-dive-into-nirvana",
+      "title": "Fender Play Live: Dive into Nirvana",
+      "publisher": "Fender",
+      "read": "2026-12-03"
+    },
+    {
+      "id": "sw-bleach",
+      "url": "https://www.seattleweekly.com/2009/10/27/bleach-krist-novoselic-interviews-chad-channing/",
+      "title": "Bleach: Krist Novoselic Interviews Chad Channing",
+      "publisher": "Seattle Weekly",
+      "read": "2026-12-03"
+    },
+    {
+      "id": "gw-nevermind",
+      "url": "https://www.guitarworld.com/artists/bands/the-story-of-nirvanas-nevermind",
+      "title": "How Nirvana made Nevermind and reshaped popular culture",
+      "publisher": "Guitar World",
+      "read": "2026-12-03"
+    },
+    {
+      "id": "gw-gear-guide",
+      "url": "https://www.guitarworld.com/features/the-definitive-kurt-cobain-gear-guide",
+      "title": "Kurt Cobain's guitars, amps & pedals: the definitive guide",
+      "publisher": "Guitar World",
+      "read": "2026-12-03"
+    },
+    {
+      "id": "mr-mustangs",
+      "url": "https://www.musicradar.com/news/kurt-cobain-fender-mustang-guitars-nirvana",
+      "title": "The story of Kurt Cobain's Mustangs in Nirvana",
+      "publisher": "MusicRadar",
+      "read": "2026-12-03"
+    },
+    {
+      "id": "gw-1991-interview",
+      "url": "https://www.guitarworld.com/features/kurt-cobain-final-guitar-world-interview",
+      "title": "Nirvana guitarist Kurt Cobain: his final Guitar World interview",
+      "publisher": "Guitar World",
+      "read": "2026-12-03"
+    }
+  ],
+  "tunings": [
+    {
+      "tuning": "fullStepDown",
+      "sources": ["gw-grunge", "gw-come-as-you-are", "gw-lithium"]
+    },
+    {
+      "tuning": "standard",
+      "sources": ["gw-slts"]
+    },
+    {
+      "tuning": "halfStepDown",
+      "sources": ["mr-frances-farmer", "hl-pennyroyal-tea"]
+    },
+    {
+      "tuning": "dropCSharp",
+      "sources": ["hl-heart-shaped-box"]
+    }
+  ],
+  "songs": [
+    {
+      "title": "Come as You Are",
+      "tuning": "fullStepDown",
+      "sources": ["gw-come-as-you-are"]
+    },
+    {
+      "title": "Lithium",
+      "tuning": "fullStepDown",
+      "sources": ["gw-lithium"]
+    },
+    {
+      "title": "Smells Like Teen Spirit",
+      "tuning": "standard",
+      "sources": ["gw-slts"]
+    },
+    {
+      "title": "Frances Farmer Will Have Her Revenge on Seattle",
+      "tuning": "halfStepDown",
+      "sources": ["mr-frances-farmer"]
+    },
+    {
+      "title": "Pennyroyal Tea",
+      "tuning": "halfStepDown",
+      "sources": ["hl-pennyroyal-tea"]
+    },
+    {
+      "title": "Heart-Shaped Box",
+      "tuning": "dropCSharp",
+      "note": {
+        "en": "Hal Leonard's transcription has it in drop D tuned down a half step. Fender's lessons and a Total Guitar feature on tunings give it as plain drop D.",
+        "es": "La transcripción de Hal Leonard la da en drop D con todo medio tono más abajo. Las lecciones de Fender y un artículo de Total Guitar sobre afinaciones la dan en drop D normal.",
+        "de": "Die Transkription von Hal Leonard notiert den Song in Drop D, einen Halbton tiefer gestimmt. Die Lektionen von Fender und ein Artikel von Total Guitar über Stimmungen geben einfaches Drop D an.",
+        "fr": "La transcription de Hal Leonard le donne en drop D accordé un demi-ton plus bas. Les leçons de Fender et un article de Total Guitar sur les accordages l'indiquent en drop D simple."
+      },
+      "sources": ["hl-heart-shaped-box", "fender-learn-nirvana", "fender-play-live", "tg-loony-tunes"]
+    }
+  ],
+  "strings": [
+    {
+      "brand": "Dean Markley",
+      "set": "Nickel Steel",
+      "gauges": [0.01, 0.052],
+      "range": true,
+      "note": {
+        "en": "What he used on Smells Like Teen Spirit, as Guitar World lists the gear for that recording.",
+        "es": "Las que usó en Smells Like Teen Spirit, según la lista de equipo que da Guitar World para esa grabación.",
+        "de": "Diese Saiten nennt Guitar World für die Aufnahme von Smells Like Teen Spirit.",
+        "fr": "Celles qu'il utilisait sur Smells Like Teen Spirit, d'après la liste du matériel de cet enregistrement dressée par Guitar World."
+      },
+      "sources": ["gw-slts"]
+    }
+  ],
+  "text": {
+    "summary": {
+      "en": "Kurt Cobain often tuned a whole step down, D G C F A D from low to high, and that is how Come as You Are and Lithium were played. Smells Like Teen Spirit was recorded in standard tuning, with Dean Markley Nickel Steel strings, .010 to .052. On In Utero, Pennyroyal Tea and Frances Farmer Will Have Her Revenge on Seattle are played a half step down, and Heart-Shaped Box is in drop D tuned a half step lower.",
+      "es": "Kurt Cobain solía bajar la guitarra un tono entero, Re Sol Do Fa La Re de grave a agudo, y así tocaba Come as You Are y Lithium. Smells Like Teen Spirit se grabó con afinación estándar y cuerdas Dean Markley Nickel Steel de .010 a .052. En In Utero, Pennyroyal Tea y Frances Farmer Will Have Her Revenge on Seattle van medio tono abajo, y Heart-Shaped Box va en drop D, todo medio tono más abajo.",
+      "de": "Kurt Cobain stimmte seine Gitarre oft einen Ganzton tiefer, von tief nach hoch D G C F A D, und so spielte er Come as You Are und Lithium. Smells Like Teen Spirit wurde in Standardstimmung aufgenommen, mit Saiten von Dean Markley (Nickel Steel, .010 bis .052). Auf In Utero sind Pennyroyal Tea und Frances Farmer Will Have Her Revenge on Seattle einen Halbton tiefer gestimmt, Heart-Shaped Box steht in Drop D, ebenfalls einen Halbton tiefer.",
+      "fr": "Kurt Cobain accordait souvent sa guitare un ton plus bas, Ré Sol Do Fa La Ré du grave à l'aigu, et c'est ainsi qu'il jouait Come as You Are et Lithium. Smells Like Teen Spirit a été enregistré en accordage standard, avec des cordes Dean Markley Nickel Steel en .010-.052. Sur In Utero, Pennyroyal Tea et Frances Farmer Will Have Her Revenge on Seattle se jouent un demi-ton plus bas, et Heart-Shaped Box est en drop D, lui aussi un demi-ton plus bas.",
+      "sources": [
+        "gw-grunge",
+        "gw-come-as-you-are",
+        "gw-lithium",
+        "gw-slts",
+        "mr-frances-farmer",
+        "hl-pennyroyal-tea",
+        "hl-heart-shaped-box"
+      ]
+    },
+    "setup": [
+      {
+        "en": "For the first day of the Bleach sessions the band tuned the guitars down to D for a heavier sound. Krist Novoselic later recalled that they recorded over most of it with the guitars tuned back up a little. Blew, which he remembered as being in C or thereabouts, is the one song kept from that day.",
+        "es": "El primer día de grabación de Bleach, el grupo bajó las guitarras a Re para conseguir un sonido más pesado. Krist Novoselic contó después que regrabaron casi todo con las guitarras algo más altas. Blew, que según él estaba más o menos en Do, es la única canción que quedó de aquel día.",
+        "de": "Am ersten Aufnahmetag von Bleach stimmte die Band die Gitarren für einen schwereren Sound auf D herunter. Krist Novoselic erinnerte sich später, dass sie das meiste davon mit etwas höher gestimmten Gitarren neu aufnahmen. Blew, seiner Erinnerung nach ungefähr in C, ist der einzige Song, der von diesem Tag übrig blieb.",
+        "fr": "Le premier jour des sessions de Bleach, le groupe a descendu les guitares en Ré pour un son plus lourd. Krist Novoselic a raconté plus tard qu'ils avaient réenregistré presque tout avec les guitares un peu remontées. Blew, en Do ou à peu près selon ses souvenirs, est le seul morceau qui reste de cette journée.",
+        "sources": ["sw-bleach"]
+      },
+      {
+        "en": "Polly was recorded on a cheap five-string acoustic that, by Butch Vig's account, sat about a step and a half below E. Kurt played the same guitar on Something in the Way. Vig said it was not tuned to any standard pitch, which made it hard to get the cello and the bass in tune with it.",
+        "es": "Polly se grabó con una acústica barata de cinco cuerdas que, según Butch Vig, estaba más o menos un tono y medio por debajo de Mi. Kurt tocó la misma guitarra en Something in the Way. Vig contó que no estaba afinada a ninguna altura estándar, así que costó mucho afinar el violonchelo y el bajo con ella.",
+        "de": "Polly entstand auf einer billigen fünfsaitigen Akustikgitarre, die nach Butch Vigs Erinnerung etwa anderthalb Töne unter E gestimmt war. Auf Something in the Way spielte Kurt dieselbe Gitarre. Laut Vig war sie auf keine Standardtonhöhe gestimmt, deshalb ließen sich Cello und Bass nur schwer darauf einstimmen.",
+        "fr": "Polly a été enregistré sur une acoustique bon marché à cinq cordes qui, d'après Butch Vig, était environ un ton et demi sous le Mi. Kurt a joué la même guitare sur Something in the Way. Selon Vig, elle n'était accordée sur aucune hauteur standard, si bien qu'il a été difficile d'accorder le violoncelle et la basse avec elle.",
+        "sources": ["gw-nevermind"]
+      },
+      {
+        "en": "Starting with his 1969 Mustang, his Mustangs had the original bridge swapped for a Tune-O-Matic style bridge. His guitar tech Earnie Bailey also turned the tailpiece around backwards. That disabled the vibrato and kept the guitar in tune better.",
+        "es": "A partir de su Mustang de 1969, sus Mustang llevaron un puente tipo Tune-O-Matic en lugar del original. Su técnico de guitarras, Earnie Bailey, además dio la vuelta al cordal. Así quedaba anulado el vibrato y la guitarra se mantenía mejor afinada.",
+        "de": "Ab seiner Mustang von 1969 bekamen seine Mustangs statt der Originalbrücke eine Brücke im Tune-O-Matic-Stil. Sein Gitarrentechniker Earnie Bailey drehte außerdem den Saitenhalter um. Damit war das Vibrato stillgelegt, und die Gitarre hielt die Stimmung besser.",
+        "fr": "À partir de sa Mustang de 1969, ses Mustang ont reçu un chevalet de type Tune-O-Matic à la place de l'original. Son technicien guitare, Earnie Bailey, retournait aussi le cordier. Le vibrato était ainsi neutralisé et la guitare tenait mieux l'accord.",
+        "sources": ["gw-gear-guide", "mr-mustangs"]
+      },
+      {
+        "en": "Asked by Guitar World in 1991 whether he used the vibrato arm, he said no. He had one on a Japanese Stratocaster but did not use it.",
+        "es": "Cuando Guitar World le preguntó en 1991 si usaba la palanca de vibrato, dijo que no. Tenía una en una Stratocaster japonesa, pero no la usaba.",
+        "de": "Als Guitar World ihn 1991 fragte, ob er den Vibratohebel benutze, verneinte er. Eine japanische Stratocaster von ihm hatte zwar einen, aber er benutzte ihn nicht.",
+        "fr": "Quand Guitar World lui a demandé en 1991 s'il se servait du levier de vibrato, il a répondu que non. Il en avait un sur une Stratocaster japonaise, mais ne l'utilisait pas.",
+        "sources": ["gw-1991-interview"]
+      }
+    ]
+  }
+}

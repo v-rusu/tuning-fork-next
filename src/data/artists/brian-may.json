@@ -1,0 +1,85 @@
+{
+  "name": "Brian May",
+  "bands": ["Queen"],
+  "genre": "classic_rock",
+  "checked": "2026-01-21",
+  "status": "legacy",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.stringsdirect.co.uk/blogs/blog/player-spotlight-brian-may"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.reddit.com/r/todayilearned/comments/wprw0c/til_queen_guitarist_brian_may_uses_banjo_strings/"
+    },
+    {
+      "id": "s3",
+      "url": "https://www.groundguitar.com/brian-may-guitars-and-gear/"
+    }
+  ],
+  "tunings": [
+    {
+      "tuning": "standard",
+      "asWritten": "E Standard"
+    },
+    {
+      "tuning": "dropD",
+      "asWritten": "Drop D"
+    }
+  ],
+  "songs": [
+    {
+      "title": "Bohemian Rhapsody",
+      "tuning": "standard",
+      "asWritten": "E Standard"
+    },
+    {
+      "title": "We Will Rock You",
+      "tuning": "standard",
+      "asWritten": "E Standard"
+    },
+    {
+      "title": "Tie Your Mother Down",
+      "tuning": "dropD",
+      "asWritten": "Drop D"
+    },
+    {
+      "title": "Brighton Rock",
+      "tuning": "standard",
+      "asWritten": "E Standard"
+    },
+    {
+      "title": "Killer Queen",
+      "tuning": "standard",
+      "asWritten": "E Standard"
+    },
+    {
+      "title": "The Show Must Go On",
+      "tuning": "standard",
+      "asWritten": "E Standard"
+    },
+    {
+      "title": "I Want It All",
+      "tuning": "standard",
+      "asWritten": "E Standard"
+    },
+    {
+      "title": "Fat Bottomed Girls",
+      "tuning": "dropD",
+      "asWritten": "Drop D"
+    },
+    {
+      "title": "Somebody to Love",
+      "tuning": "standard",
+      "asWritten": "E Standard"
+    }
+  ],
+  "strings": [],
+  "legacy": {
+    "bio": "Brian Harold May (born 1947) built his iconic 'Red Special' guitar with his father using wood from a Victorian fireplace. This unique instrument, combined with his sixpence coin pick and Vox AC30 amplifiers, created Queen's distinctive multi-layered guitar sound. May earned a PhD in astrophysics and has worked with NASA. His orchestral approach to guitar - layering harmonies and creating 'guitar orchestras' - was innovative and influential. Queen sold over 300 million records, and May's guitar solos consistently rank among rock's greatest. He was knighted in 2023.",
+    "gearNotes": "May originally used banjo strings for his high E (.008 gauge) because standard guitar strings broke too frequently with his aggressive style. The Red Special's unique construction (zero fret, Burns Tri-Sonic pickups, extensive switching options) required specific string tension. His current Optima gold-plated strings reduce finger noise and corrosion. May's technique of playing close to the bridge with a coin (sixpence) produces his characteristic bright, cutting tone. The Red Special's tremolo system is unconventional and required custom string gauges for optimal performance.",
+    "stringBrand": "Optima 24K Gold Plated (Signature Series)",
+    "stringGauge": ".009-.042 (Originally used banjo strings for high E)"
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "name": "Stone Gossard & Mike McCready",
+  "bands": ["Pearl Jam"],
+  "genre": "grunge_alt_rock",
+  "checked": "2026-01-21",
+  "status": "legacy",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.musicradar.com/how-to/pearl-jam-even-flow-guitar-lesson-mike-mcready-stone-gossard"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.uberproaudio.com/who-plays-what/184-pearl-jam-stone-gossard-guitar-gear-rig-and-equipment"
+    },
+    {
+      "id": "s3",
+      "url": "http://fivehorizons.com/archive/articles/musc0792.shtml"
+    }
+  ],
+  "tunings": [
+    {
+      "tuning": "standard",
+      "asWritten": "E Standard"
+    },
+    {
+      "tuning": "halfStepDown",
+      "asWritten": "Eb Standard"
+    },
+    {
+      "tuning": "openG",
+      "asWritten": "Open G"
+    },
+    {
+      "tuning": "dropD",
+      "asWritten": "Drop D"
+    }
+  ],
+  "songs": [
+    {
+      "title": "Alive",
+      "tuning": "standard",
+      "asWritten": "E Standard"
+    },
+    {
+      "title": "Jeremy",
+      "tuning": "standard",
+      "asWritten": "E Standard"
+    },
+    {
+      "title": "Black",
+      "tuning": "halfStepDown",
+      "asWritten": "Eb Standard"
+    },
+    {
+      "title": "Even Flow",
+      "tuning": {
+        "label": "Open Dm",
+        "notes": ["D", "A", "D", "F", "A", "D"]
+      },
+      "asWritten": "Open Dm (DADFAD)"
+    },
+    {
+      "title": "Daughter",
+      "tuning": "openG",
+      "note": {
+        "en": "Gossard"
+      },
+      "asWritten": "Open G (Gossard)"
+    },
+    {
+      "title": "Yellow Ledbetter",
+      "tuning": "halfStepDown",
+      "asWritten": "Eb Standard"
+    },
+    {
+      "title": "Better Man",
+      "tuning": "standard",
+      "asWritten": "E Standard"
+    },
+    {
+      "title": "Corduroy",
+      "tuning": "standard",
+      "asWritten": "E Standard"
+    },
+    {
+      "title": "Rearviewmirror",
+      "tuning": "standard",
+      "asWritten": "E Standard"
+    }
+  ],
+  "strings": [],
+  "legacy": {
+    "bio": "Stone Gossard (born 1966) and Mike McCready (born 1966) form Pearl Jam's guitar tandem since 1990. Gossard, a founding member of Green River and Mother Love Bone, provides rhythm foundation and atmospheric textures. McCready brings Hendrix-influenced lead work and emotional solos. Their interplay - Gossard's chordal complexity against McCready's blues-rock leads - defines Pearl Jam's sound. The band has sold over 85 million albums and maintained artistic integrity while achieving commercial success. Both guitarists have side projects and production credits outside Pearl Jam.",
+    "gearNotes": "Gossard frequently uses open tunings and alternate voicings, influenced by Neil Young and Keith Richards. His textural rhythm parts on songs like 'Even Flow' use unusual tunings that allow open strings to ring sympathetically. McCready's setup is more traditional - Stratocasters with medium gauge strings for blues-influenced bending. The dual guitar approach allows one guitarist to hold down rhythm while the other adds color or leads. Gossard's Guild acoustics feature prominently in Pearl Jam's unplugged moments.",
+    "stringBrand": "Ernie Ball, D'Addario",
+    "stringGauge": ".010-.046 (McCready), .011-.052 (Gossard varies)"
+  }
+}
