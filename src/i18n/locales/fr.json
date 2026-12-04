@@ -357,15 +357,6 @@
         "{name} : accordage et cordes"
       ]
     },
-    "artistDescription": {
-      "preset": [
-        "Chez {name}, accordage principal : {tuning}. Cordes : {gauge}. Les morceaux classés par accordage et un accordeur déjà réglé.",
-        "Chez {name}, accordage principal : {tuning}. Cordes : {gauge}. Morceaux par accordage et accordeur réglé."
-      ],
-      "noPreset": [
-        "Chez {name}, accordage principal : {tuning}. Cordes : {gauge}. Les morceaux classés par accordage."
-      ]
-    },
     "artistTuningsLead": {
       "one": "Accordage {ofName} : {tunings}",
       "other": "Accordages {ofName} : {tunings}",
@@ -467,27 +458,13 @@
       "one": "1 morceau",
       "other": "{count} morceaux"
     },
-    "quickFacts": "En bref",
-    "primaryTuning": "Accordage principal",
-    "stringGauge": "Tirant de cordes",
-    "stringBrand": "Marque de cordes",
-    "genre": "Genre",
-    "about": "Biographie",
-    "songsByTuning": "Morceaux par accordage",
-    "tuningGroup": {
-      "one": "{tuning} : 1 morceau",
-      "other": "{tuning} : {count} morceaux"
-    },
     "tunerLink": "Accordeur : {tuning}",
     "stringSetup": "Cordes et matériel",
     "brandAndGauge": "Marque et tirant",
     "gearNotes": "Notes sur le matériel",
     "sources": "Sources",
-    "lastUpdated": "Dernière mise à jour : {date}",
     "corrections": "Si vous repérez une erreur sur cette page, écrivez-nous à {email}.",
-    "tunerHeading": "Accordage principal : {tuning}",
     "openTuner": "Ouvrir l'accordeur",
-    "otherTunings": "Autres accordages",
     "similarArtists": "Guitaristes similaires",
     "tuningsAndSongs": "Accordages et morceaux",
     "notesFromLow": "Du grave à l'aigu : {notes}",

@@ -357,15 +357,6 @@
         "{name}: Stimmung, Saiten & Setup"
       ]
     },
-    "artistDescription": {
-      "preset": [
-        "Hauptstimmung von {name}: {tuning}. Saiten: {gauge}. Dazu die Songs nach Stimmung und ein fertig eingestelltes Stimmgerät.",
-        "Hauptstimmung von {name}: {tuning}. Saiten: {gauge}. Songs nach Stimmung, Stimmgerät inklusive."
-      ],
-      "noPreset": [
-        "Hauptstimmung von {name}: {tuning}. Saiten: {gauge}. Dazu die Songs nach Stimmung."
-      ]
-    },
     "artistTuningsLead": {
       "one": "Stimmung von {name}: {tunings}",
       "other": "Stimmungen von {name}: {tunings}"
@@ -463,27 +454,13 @@
       "one": "1 Song",
       "other": "{count} Songs"
     },
-    "quickFacts": "Auf einen Blick",
-    "primaryTuning": "Hauptstimmung",
-    "stringGauge": "Saitenstärke",
-    "stringBrand": "Saitenmarke",
-    "genre": "Genre",
-    "about": "Über {name}",
-    "songsByTuning": "Songs nach Stimmung",
-    "tuningGroup": {
-      "one": "{tuning}: 1 Song",
-      "other": "{tuning}: {count} Songs"
-    },
     "tunerLink": "Stimmgerät: {tuning}",
     "stringSetup": "Saiten und Setup",
     "brandAndGauge": "Marke und Saitenstärke",
     "gearNotes": "Anmerkungen zum Setup",
     "sources": "Quellen",
-    "lastUpdated": "Stand: {date}",
     "corrections": "Falls auf dieser Seite etwas nicht stimmt, schreiben Sie uns an {email}.",
-    "tunerHeading": "Hauptstimmung: {tuning}",
     "openTuner": "Stimmgerät öffnen",
-    "otherTunings": "Weitere Stimmungen",
     "similarArtists": "Ähnliche Gitarristen",
     "tuningsAndSongs": "Stimmungen und Songs",
     "notesFromLow": "Von tief nach hoch: {notes}",

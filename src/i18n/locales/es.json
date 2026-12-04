@@ -357,15 +357,6 @@
         "{name}: afinación y cuerdas"
       ]
     },
-    "artistDescription": {
-      "preset": [
-        "Afinación principal de {name}: {tuning}. Cuerdas: {gauge}. Canciones por afinación y un afinador ya ajustado.",
-        "Afinación principal de {name}: {tuning}. Cuerdas: {gauge}. Canciones por afinación y afinador."
-      ],
-      "noPreset": [
-        "Afinación principal de {name}: {tuning}. Cuerdas: {gauge}. Canciones ordenadas por afinación."
-      ]
-    },
     "artistTuningsLead": {
       "one": "Afinación de {name}: {tunings}",
       "other": "Afinaciones de {name}: {tunings}"
@@ -463,27 +454,13 @@
       "one": "1 canción",
       "other": "{count} canciones"
     },
-    "quickFacts": "De un vistazo",
-    "primaryTuning": "Afinación principal",
-    "stringGauge": "Calibre de cuerdas",
-    "stringBrand": "Marca de cuerdas",
-    "genre": "Género",
-    "about": "Sobre {name}",
-    "songsByTuning": "Canciones por afinación",
-    "tuningGroup": {
-      "one": "{tuning}: 1 canción",
-      "other": "{tuning}: {count} canciones"
-    },
     "tunerLink": "Afinador: {tuning}",
     "stringSetup": "Cuerdas y equipo",
     "brandAndGauge": "Marca y calibre",
     "gearNotes": "Notas sobre el equipo",
     "sources": "Fuentes",
-    "lastUpdated": "Última actualización: {date}",
     "corrections": "Si ves algún error en esta página, escríbenos a {email}.",
-    "tunerHeading": "Afinación principal: {tuning}",
     "openTuner": "Abrir el afinador",
-    "otherTunings": "Otras afinaciones",
     "similarArtists": "Guitarristas parecidos",
     "tuningsAndSongs": "Afinaciones y canciones",
     "notesFromLow": "De grave a agudo: {notes}",

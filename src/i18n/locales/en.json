@@ -333,15 +333,6 @@
         "{name} Tuning & String Gauge"
       ]
     },
-    "artistDescription": {
-      "preset": [
-        "{name}'s main tuning: {tuning}. Strings: {gauge}. Songs sorted by tuning, and a tuner set up to match.",
-        "{name}'s main tuning: {tuning}. Strings: {gauge}. Songs by tuning, plus a matching tuner."
-      ],
-      "noPreset": [
-        "{name}'s main tuning: {tuning}. Strings: {gauge}. Songs sorted by tuning."
-      ]
-    },
     "artistTuningsLead": {
       "one": "{name}'s tuning: {tunings}",
       "other": "{name}'s tunings: {tunings}"
@@ -431,27 +422,13 @@
       "one": "1 song",
       "other": "{count} songs"
     },
-    "quickFacts": "At a glance",
-    "primaryTuning": "Main tuning",
-    "stringGauge": "String gauge",
-    "stringBrand": "String brand",
-    "genre": "Genre",
-    "about": "About {name}",
-    "songsByTuning": "Songs by tuning",
-    "tuningGroup": {
-      "one": "{tuning}: 1 song",
-      "other": "{tuning}: {count} songs"
-    },
     "tunerLink": "{tuning} tuner",
     "stringSetup": "Strings and setup",
     "brandAndGauge": "Brand and gauge",
     "gearNotes": "Setup notes",
     "sources": "Sources",
-    "lastUpdated": "Last updated: {date}",
     "corrections": "If you spot a mistake on this page, email us at {email}.",
-    "tunerHeading": "Main tuning: {tuning}",
     "openTuner": "Open the tuner",
-    "otherTunings": "Other tunings",
     "similarArtists": "Similar guitarists",
     "tuningsAndSongs": "Tunings and songs",
     "notesFromLow": "Low to high: {notes}",
