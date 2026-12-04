@@ -5,13 +5,10 @@
  * `src/pages/[locale]/artists/[artist].astro` (es, de, fr), which only set
  * `locale` and find the artist.
  *
- * Two layouts, by the artist's `status` (`src/lib/data/artistModel.ts`):
- * - `sourced`: the summary, the tunings each with its songs, the strings and
- *   the setup notes, every statement citing its numbers in the Sources list
- *   (`SourcedArtistMain.astro`). Texts in the page's language. No tuning is
- *   called the main one: no source has to say which one an artist used most.
- * - `legacy`: the page as it was before the model, from the old English data
- *   (`LegacyArtistMain.astro`), with exact tuner links.
+ * The main column (`SourcedArtistMain.astro`): the summary, the tunings each
+ * with its songs, the strings and the setup notes, every statement citing its
+ * numbers in the Sources list. Texts in the page's language. No tuning is
+ * called the main one: no source has to say which one an artist used most.
  *
  * Chrome: `artists` namespace (`./copy.ts`). App tuning and genre names:
  * `src/lib/i18n/names.ts`. Artist data as text: `./artistText.ts`. Title,
@@ -26,7 +23,6 @@ import { tuningName } from '@/lib/i18n/names';
 import { bandsText, firstTuningName } from './artistText';
 import { pageCopy } from './copy';
 import Cite from './Cite.astro';
-import LegacyArtistMain from './LegacyArtistMain.astro';
 import SourcedArtistMain from './SourcedArtistMain.astro';
 
 interface Props {
@@ -36,9 +32,7 @@ interface Props {
 
 const { locale, artist } = Astro.props;
 const { t } = pageCopy(locale, 'artists');
-const sourced = artist.status === 'sourced';
 const band = bandsText(artist);
-const tunerPath = (slug: string) => getLocalizedPath(`/tools/tuner/guitar/${slug}`, locale);
 
 const similarArtists = getSimilarArtists(artist, 5).map((similar) => ({
   artist: similar,
@@ -48,23 +42,15 @@ const similarArtists = getSimilarArtists(artist, 5).map((similar) => ({
 
 /**
  * The tuner box of the sidebar, shown when the first of `tunings` is a site
- * tuning, as before the model: its name, its notes and the button to its tuner.
- * A legacy page heads it "Main tuning: ..." (the old data's word) and lists the
- * artist's other site tunings there as tuner links. A sourced page heads it
- * with the tuning's name alone and its citations; its "Tunings and songs"
- * section lists and links the rest.
+ * tuning: the tuning's name with its citations, its notes and the button to
+ * its tuner. The "Tunings and songs" section lists and links the others.
  */
 const first = artist.firstTuning;
 const firstSite = first.ref.kind === 'site' ? first.ref.tuning : undefined;
 const tunerBox = firstSite && {
-  heading: sourced ? tuningName(locale, firstSite) : t('tunerHeading', { tuning: tuningName(locale, firstSite) }),
+  heading: tuningName(locale, firstSite),
   notes: firstSite.strings.map((string) => ({ note: string.note, octave: String(string.octave) })),
-  href: tunerPath(firstSite.slug),
-  others: sourced
-    ? []
-    : artist.siteTunings
-        .filter((tuning) => tuning.id !== firstSite.id)
-        .map((tuning) => ({ href: tunerPath(tuning.slug), name: tuningName(locale, tuning) })),
+  href: getLocalizedPath(`/tools/tuner/guitar/${firstSite.slug}`, locale),
 };
 
 const { title, description } = artistMeta(locale, artist);
@@ -93,7 +79,7 @@ const jsonLd = artistJsonLd(Astro.site, locale, artist);
     <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
       <!-- Main content -->
       <div class="lg:col-span-2 space-y-10">
-        {sourced ? <SourcedArtistMain locale={locale} artist={artist} /> : <LegacyArtistMain locale={locale} artist={artist} />}
+        <SourcedArtistMain locale={locale} artist={artist} />
       </div>
 
       <!-- Sidebar -->
@@ -102,7 +88,7 @@ const jsonLd = artistJsonLd(Astro.site, locale, artist);
         {tunerBox && (
           <section class="bg-tuner-card rounded-lg p-5">
             <h2 class="text-lg font-semibold text-white mb-4">
-              {tunerBox.heading}{sourced && <Cite locale={locale} artist={artist} sources={first.sources} />}
+              {tunerBox.heading}<Cite locale={locale} artist={artist} sources={first.sources} />
             </h2>
 
             <!-- Tuning display -->
@@ -125,25 +111,6 @@ const jsonLd = artistJsonLd(Astro.site, locale, artist);
             >
               {t('openTuner')}
             </a>
-
-            <!-- The artist's other tunings, each a link to the tuner -->
-            {tunerBox.others.length > 0 && (
-              <div class="mt-4">
-                <p class="text-xs text-text-secondary uppercase tracking-wide mb-2">{t('otherTunings')}</p>
-                <ul class="flex flex-wrap gap-2">
-                  {tunerBox.others.map((tuning) => (
-                    <li>
-                      <a
-                        href={tuning.href}
-                        class="inline-block px-3 py-1 rounded-lg text-sm bg-tuner-faded text-white hover:text-primary-400 transition-colors"
-                      >
-                        {tuning.name}
-                      </a>
-                    </li>
-                  ))}
-                </ul>
-              </div>
-            )}
           </section>
         )}
 

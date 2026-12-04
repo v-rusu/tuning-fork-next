@@ -11,8 +11,8 @@
  *
  * Rules: a title is at most 70 characters, and gets " | TuningFork" only if
  * the result stays within 60. A description is 70 to 160 characters. When
- * page data (an artist's string gauge, a list of artists) makes a description
- * too long, the data is shortened first, then a shorter template is tried.
+ * page data (a list of artists) makes a description too long, the data is
+ * shortened first, then a shorter template is tried.
  * The rules and the helpers that read and fill the templates are in
  * `meta-core.ts`; a new feature's titles and descriptions go in
  * `src/lib/seo/<feature>.ts`, not here (see "Adding a feature" in agents.md).
@@ -263,62 +263,28 @@ export function artistsIndexMeta(locale: Locale, artists: Artist[]): PageMeta {
 }
 
 /**
- * Shorter forms of a string-gauge text, longest first: as written; each list
- * of three or more gauges as a range (".010, .013, ... .038" to ".010-.038");
- * then only the first set; then that set without its note in parentheses.
- */
-function gaugeVariants(gauge: string): string[] {
-  const asRanges = gauge.replace(/(\.\d+)[a-z]?(?:,\s*\.\d+[a-z]?){2,}/g, (list, first: string) => {
-    const last = list.split(/,\s*/).pop()!.replace(/[a-z]+$/, '');
-    return `${first}-${last}`;
-  });
-  const firstSet = asRanges.match(/^[^()]*\([^)]*\)/)?.[0] ?? asRanges;
-  const bare = firstSet.replace(/\s*\([^)]*\)/g, '').trim();
-  return [...new Set([gauge, asRanges, firstSet, bare].filter(Boolean))];
-}
-
-/**
  * `/artists/{artist}/`, from the artist model. The title is the name and the
- * first band. The description:
- * - a sourced artist: the list of its tunings (names in the page's language),
- *   never a "main" one, and the outer gauges of its first strings entry
- *   (`src/components/artists/sourcedDescription.ts` has the wording and the
- *   rule that cuts a long list);
- * - a legacy artist: its first tuning as the old data's "main tuning", the old
- *   label and the old gauge text as written, so its description stays what it
- *   was.
- * The templates that promise a tuner set up to match are used only when the
- * first tuning is a site tuning.
+ * first band. The description is the list of the artist's tunings (names in
+ * the page's language), never a "main" one, and the outer gauges of its first
+ * strings entry (`src/components/artists/sourcedDescription.ts` has the
+ * wording and the rule that cuts a long list). The templates that promise a
+ * tuner set up to match are used only when the first tuning is a site tuning.
  */
 export function artistMeta(locale: Locale, artist: Artist): PageMeta {
-  const first = artist.firstTuning;
-  const preset = first.ref.kind === 'site';
   const titleParams: Params = artist.band ? { name: artist.name, band: artist.band } : { name: artist.name };
   const title = titleFrom(locale, 'seo', artist.band ? 'artistTitle.band' : 'artistTitle.noBand', titleParams);
-  if (artist.status === 'sourced') {
-    const candidates = sourcedDescriptionCandidates(
-      locale,
-      {
-        name: artist.name,
-        tunings: artist.tunings.map((tuning) => (tuning.ref.kind === 'site' ? tuningName(locale, tuning.ref.tuning) : tuning.ref.label)),
-        gauge: artist.strings.length > 0 ? gaugeSpan(artist.strings[0]) : undefined,
-        preset,
-        hasSongs: artist.songs.length > 0,
-      },
-      { templates: (key) => templates(locale, 'seo', key), fill },
-    );
-    return { title, description: pickDescription(candidates) };
-  }
-  if (!artist.legacy || first.asWritten === undefined) throw new Error(`seo meta: ${artist.file} is legacy without its old texts or tunings[0].asWritten`);
-  const gauges = gaugeVariants(artist.legacy.stringGauge);
-  if (gauges.length === 0) throw new Error(`seo meta: ${artist.file} has no legacy.stringGauge text`);
-  const descriptionTemplates = templates(locale, 'seo', `artistDescription.${preset ? 'preset' : 'noPreset'}`);
-  return {
-    title,
-    description: pickDescription(
-      descriptionTemplates.flatMap((template) => gauges.map((gauge) => fill(template, { name: artist.name, tuning: first.asWritten!, gauge }))),
-    ),
-  };
+  const candidates = sourcedDescriptionCandidates(
+    locale,
+    {
+      name: artist.name,
+      tunings: artist.tunings.map((tuning) => (tuning.ref.kind === 'site' ? tuningName(locale, tuning.ref.tuning) : tuning.ref.label)),
+      gauge: artist.strings.length > 0 ? gaugeSpan(artist.strings[0]) : undefined,
+      preset: artist.firstTuning.ref.kind === 'site',
+      hasSongs: artist.songs.length > 0,
+    },
+    { templates: (key) => templates(locale, 'seo', key), fill },
+  );
+  return { title, description: pickDescription(candidates) };
 }
 
 /** The `<h1>` of `/artists/{artist}/`. */

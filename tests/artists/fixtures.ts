@@ -1,7 +1,7 @@
 /**
- * Fixtures for the artist validation tests: a valid `sourced` file, a valid
- * `legacy` file, the context the loader gets in the build, and one broken
- * fixture per validation rule with the exact error line it must produce.
+ * Fixtures for the artist validation tests: a valid file, the context the
+ * loader gets in the build, and one broken fixture per validation rule with
+ * the exact error line it must produce.
  */
 import { instruments } from '../../src/lib/data/instruments';
 import { genres } from '../../src/lib/data/genres';
@@ -50,27 +50,6 @@ export function validSourced(): any {
   };
 }
 
-export function validLegacy(): any {
-  return {
-    name: 'Test Player',
-    bands: ['Test Band'],
-    genre: 'metal',
-    checked: '2026-01-21',
-    status: 'legacy',
-    sources: [{ id: 's1', url: 'https://example.com/old' }],
-    tunings: [
-      { tuning: 'halfStepDown', asWritten: 'Eb Standard' },
-      { tuning: { unresolved: 'Various extended range' }, asWritten: 'Various extended range' },
-    ],
-    songs: [
-      { title: 'Song one', tuning: 'halfStepDown', note: { en: 'Ozzy' }, asWritten: 'Eb Standard (Ozzy)' },
-      { title: 'Song two', tuning: { label: 'Open Dm', notes: ['D', 'A', 'D', 'F', 'A', 'D'] }, asWritten: 'Open Dm (DADFAD)' },
-    ],
-    strings: [],
-    legacy: { bio: 'Bio.', gearNotes: 'Gear notes.', stringBrand: 'Brand', stringGauge: '.010-.046' },
-  };
-}
-
 export interface RuleCase {
   /** The rule of the bead (item 2) or of agents.md the case breaks. */
   rule: string;
@@ -85,14 +64,11 @@ const sourcedWith = (change: (file: any) => void, path = FILE) => () => {
   change(file);
   return { [path]: file };
 };
-const legacyWith = (change: (file: any) => void) => () => {
-  const file = validLegacy();
-  change(file);
-  return { [FILE]: file };
-};
 const at = (field: string, message: string) => `${FILE}: ${field}: ${message}`;
 const NEEDS_SOURCE = 'on a sourced artist every tuning, song, strings entry, summary and paragraph cites a source';
 const NEEDS_LANGUAGES = 'missing: every text and note needs en, es, de and fr';
+const ONLY_SOURCED = 'must be "sourced", the only status an artist file has (write "status": "sourced")';
+const TOP_FIELDS = 'name, bands, genre, checked, status, sources, tunings, songs, strings, text';
 
 /** One broken fixture per rule, with the exact error line. */
 export const RULE_CASES: RuleCase[] = [
@@ -213,7 +189,7 @@ export const RULE_CASES: RuleCase[] = [
   {
     rule: 'a field the model does not have',
     files: sourcedWith((file) => (file.bio = 'Old bio.')),
-    message: at('bio', 'unknown field (allowed: name, bands, genre, checked, status, sources, tunings, songs, strings, text, legacy)'),
+    message: at('bio', `unknown field (allowed: ${TOP_FIELDS})`),
   },
   {
     rule: 'a missing name',
@@ -231,9 +207,14 @@ export const RULE_CASES: RuleCase[] = [
     message: at('checked', 'must be the date the facts were last checked, YYYY-MM-DD'),
   },
   {
+    rule: 'the status "legacy"',
+    files: sourcedWith((file) => (file.status = 'legacy')),
+    message: at('status', ONLY_SOURCED),
+  },
+  {
     rule: 'an unknown status',
     files: sourcedWith((file) => (file.status = 'draft')),
-    message: at('status', 'must be "sourced" or "legacy"'),
+    message: at('status', ONLY_SOURCED),
   },
   {
     rule: 'two sources with one id',
@@ -266,14 +247,19 @@ export const RULE_CASES: RuleCase[] = [
     message: at('tunings[1].tuning.notes[4]', '"H3" is not a note (a letter A-G, optionally # or b, then the octave if known: "D2", "F#")'),
   },
   {
-    rule: 'an unresolved label in a sourced file',
+    rule: 'an unresolved label { "unresolved": ... } as a tuning',
     files: sourcedWith((file) => (file.tunings[1].tuning = { unresolved: 'Various' })),
-    message: at('tunings[1].tuning', 'an unresolved label is allowed in a legacy file only; give the id of a site tuning or { "label", "notes" }'),
+    message: at('tunings[1].tuning', 'must be the id of a guitar tuning of the site ("dropD") or a described tuning { "label": ..., "notes": [...] }'),
   },
   {
-    rule: 'an old label (asWritten) in a sourced file',
+    rule: 'an old label (asWritten) on a song',
     files: sourcedWith((file) => (file.songs[0].asWritten = 'Drop D')),
-    message: at('songs[0].asWritten', 'only a legacy file keeps the old labels'),
+    message: at('songs[0].asWritten', 'unknown field (allowed: title, tuning, note, sources)'),
+  },
+  {
+    rule: 'an old label (asWritten) on a tuning',
+    files: sourcedWith((file) => (file.tunings[0].asWritten = 'Drop D')),
+    message: at('tunings[0].asWritten', 'unknown field (allowed: tuning, note, sources)'),
   },
   {
     rule: 'gauges in thousandths instead of inches',
@@ -296,33 +282,8 @@ export const RULE_CASES: RuleCase[] = [
     message: at('text', 'missing: a sourced artist needs { summary, setup }'),
   },
   {
-    rule: 'a sourced artist with the old texts',
-    files: sourcedWith((file) => (file.legacy = validLegacy().legacy)),
-    message: at('legacy', 'only a legacy artist keeps the old texts; a sourced artist has text instead'),
-  },
-  {
-    rule: 'a legacy artist without the old texts',
-    files: legacyWith((file) => delete file.legacy),
-    message: at('legacy', 'missing: a legacy artist keeps { bio, gearNotes, stringBrand, stringGauge }'),
-  },
-  {
-    rule: 'a legacy artist with text',
-    files: legacyWith((file) => (file.text = validSourced().text)),
-    message: at('text', 'only a sourced artist has text; a legacy artist keeps its old texts in legacy'),
-  },
-  {
-    rule: 'a legacy entry without its old label',
-    files: legacyWith((file) => delete file.tunings[0].asWritten),
-    message: at('tunings[0].asWritten', 'missing: a legacy entry keeps the label of the old data'),
-  },
-  {
-    rule: 'one old label for two tunings in a legacy file',
-    files: legacyWith((file) => file.songs.push({ title: 'Song three', tuning: 'standard', asWritten: 'Eb Standard (Ozzy)' })),
-    message: at('songs[2].tuning', 'another song with asWritten "Eb Standard (Ozzy)" has a different tuning'),
-  },
-  {
-    rule: 'legacy: a tuning id the site does not have (no exemption)',
-    files: legacyWith((file) => (file.songs[0].tuning = 'dropDb')),
-    message: at('songs[0].tuning', '"dropDb" is not the id of a guitar tuning of the site (instruments.ts); a tuning the site has no tuner for is written { "label": ..., "notes": [...] }'),
+    rule: 'the old texts (a legacy block)',
+    files: sourcedWith((file) => (file.legacy = { bio: 'Bio.', gearNotes: 'Gear notes.', stringBrand: 'Brand', stringGauge: '.010-.046' })),
+    message: at('legacy', `unknown field (allowed: ${TOP_FIELDS})`),
   },
 ];
