@@ -343,7 +343,7 @@ npm test         # vitest run: tests/, about 15 s, Node 20 or later, no browser
 npm run build    # astro build, writes dist/
 ```
 
-- Tests live in `tests/` (outside `src/`, so Tailwind and Astro never read them). On 2026-12-04 `npm test` ran 942 tests in 41 files. `npx vitest run tests/tuner/notes.test.ts` runs one file; `npx vitest` watches.
+- Tests live in `tests/` (outside `src/`, so Tailwind and Astro never read them). On 2026-12-04 `npm test` ran 964 tests in 43 files. `npx vitest run tests/tuner/notes.test.ts` runs one file; `npx vitest` watches.
 - `tests/tuner/pitch-detector.test.ts` synthesises a tone for every string of every tuning in `instruments.ts` (pure sine, harmonic-rich, harmonic-rich with the fundamental 30 dB down, and with white noise at 20 dB SNR; in tune and detuned by -30, -10, +10 and +30 cents) at 44.1 and 48 kHz and expects the note, the octave and the offset within 1.5 cents; also 16 kHz, the range limits, silence and noise. `plucked-string.test.ts` analyses decaying plucks with stretched overtones every 50 ms and expects the right note and octave every time. `note-on-off.test.ts` replays silence, a tone and silence through the detector and the tracker as the hook does and checks every reading shown. `regression.test.ts` runs the old detector, kept unchanged in `tests/tuner/reference/old-detector.ts`, next to the new one and fails if the old one is right where the new one is not. The signals come from `tests/tuner/signals.ts` (seeded, so a failure reproduces).
 - A new tuning in `instruments.ts` is tested automatically; a re-entrant string must be added to `RE_ENTRANT` in `tests/data/instruments.test.ts`.
 
@@ -353,11 +353,11 @@ After the build, inspect `dist/`, for example:
 - JSON-LD of one page: `grep -o '<script type="application/ld+json">.*</script>' dist/es/tools/tuner/guitar/drop-d/index.html`
 
 The site-wide counts, as the build gave them on 2026-12-04. A change that adds or removes pages updates them here, and only here:
-- sitemap: `grep -o '<loc>' dist/sitemap-0.xml | wc -l` gives 740, 185 paths in 4 locales. The 185: the home page; `/tools/`; the tuner hub, 7 instrument tuners and 29 tuning tuners (14 of them guitar); the tuning fork hub and 13 pitch pages; the metronome; the chords hub, 2 instrument pages and 30 chord pages; the tone generator and 9 test tones; `/notes/` and 8 note pages; `/artists/` and 30 artist pages; 14 browse-by-tuning pages (one per guitar tuning, as every one has an artist) and 3 browse-by-genre pages; `/songs/` and 25 song pages (6 Nirvana, 19 Soundgarden); `/bands/` and 2 band pages (Nirvana, Soundgarden); `/privacy/` and `/terms/`.
-- JSON-LD: `grep -rla 'application/ld+json' dist | wc -l` gives 740, one per sitemap page (`-a`: see Known issues).
-- analytics: `grep -rlaF 'https://cloud.umami.is/script.js' dist | wc -l` gives 741: every sitemap page and `404.html`.
+- sitemap: `grep -o '<loc>' dist/sitemap-0.xml | wc -l` gives 796, 199 paths in 4 locales. The 199: the home page; `/tools/`; the tuner hub, 7 instrument tuners and 29 tuning tuners (14 of them guitar); the tuning fork hub and 13 pitch pages; the metronome; the chords hub, 2 instrument pages and 30 chord pages; the tone generator and 9 test tones; `/notes/` and 8 note pages; `/artists/` and 30 artist pages; 14 browse-by-tuning pages (one per guitar tuning, as every one has an artist) and 3 browse-by-genre pages; `/songs/` and 39 song pages (20 Nirvana, 19 Soundgarden); `/bands/` and 2 band pages (Nirvana, Soundgarden); `/privacy/` and `/terms/`.
+- JSON-LD: `grep -rla 'application/ld+json' dist | wc -l` gives 796, one per sitemap page (`-a`: see Known issues).
+- analytics: `grep -rlaF 'https://cloud.umami.is/script.js' dist | wc -l` gives 797: every sitemap page and `404.html`.
 - redirect stubs: `grep -rl 'http-equiv="refresh"' dist | wc -l` gives 288, all of them legacy stubs, pages that Astro builds from `Astro.redirect`: 132 under `/tuner/` (33 addresses in 4 locales: the hub, 7 instruments and the 25 tunings of `_legacyTunings.ts`), 132 under `/chords/` and 24 under `/tuning-fork/`. Browse stubs, the endpoints written at `/browse/tuning/{tuning}/` for a guitar tuning no artist lists: none. Open A and Double Drop D were the last two, and Jimmy Page is the only artist who lists either; the artist data decides which tunings get a stub.
-- pages built: Astro's last lines say `1029 page(s) built`: the pages with analytics and the legacy stubs. Astro would not count browse stubs, which are endpoints; with none built, `find dist -name '*.html' | wc -l` gives 1029 as well.
+- pages built: Astro's last lines say `1085 page(s) built`: the pages with analytics and the legacy stubs. Astro would not count browse stubs, which are endpoints; with none built, `find dist -name '*.html' | wc -l` gives 1085 as well.
 
 `npm run dev` starts the dev server; `npm run preview` serves the built `dist/`.
 
