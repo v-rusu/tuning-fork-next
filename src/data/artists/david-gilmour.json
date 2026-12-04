@@ -125,25 +125,25 @@
   "strings": [
     {
       "brand": "GHS",
-      "set": "Boomers David Gilmour Signature, blue (GB-DGF)",
+      "set": "Boomers David Gilmour Signature",
       "gauges": [0.01, 0.012, 0.016, 0.028, 0.038, 0.048],
       "note": {
-        "en": "On his Stratocaster, by GHS's page for the set, which says he started on GHS Boomers for The Wall in 1979. Guitar World lists other strings on the Comfortably Numb solos.",
-        "es": "En su Stratocaster, según la página de GHS para este juego, que dice que empezó con las Boomers de GHS en The Wall, en 1979. Guitar World da otras cuerdas para los solos de Comfortably Numb.",
-        "de": "Auf seiner Stratocaster, laut der GHS-Seite zu diesem Satz, nach der er 1979 bei The Wall mit GHS Boomers begann. Guitar World nennt für die Soli von Comfortably Numb andere Saiten.",
-        "fr": "Sur sa Stratocaster, d'après la page de GHS consacrée à ce jeu, selon laquelle il a commencé avec les Boomers de GHS sur The Wall, en 1979. Guitar World indique d'autres cordes pour les solos de Comfortably Numb."
+        "en": "The blue pack, GB-DGF. On his Stratocaster, by GHS's page for the set, which says he started on GHS Boomers for The Wall in 1979. Guitar World lists other strings on the Comfortably Numb solos.",
+        "es": "El paquete azul, GB-DGF. En su Stratocaster, según la página de GHS para este juego, que dice que empezó con las Boomers de GHS en The Wall, en 1979. Guitar World da otras cuerdas para los solos de Comfortably Numb.",
+        "de": "Die blaue Packung, GB-DGF. Auf seiner Stratocaster, laut der GHS-Seite zu diesem Satz, nach der er 1979 bei The Wall mit GHS Boomers begann. Guitar World nennt für die Soli von Comfortably Numb andere Saiten.",
+        "fr": "Le paquet bleu, GB-DGF. Sur sa Stratocaster, d'après la page de GHS consacrée à ce jeu, selon laquelle il a commencé avec les Boomers de GHS sur The Wall, en 1979. Guitar World indique d'autres cordes pour les solos de Comfortably Numb."
       },
       "sources": ["ghs-11344", "gw-numb"]
     },
     {
       "brand": "GHS",
-      "set": "Boomers David Gilmour Signature, red (GB-DGG)",
+      "set": "Boomers David Gilmour Signature",
       "gauges": [0.0105, 0.013, 0.017, 0.03, 0.04, 0.05],
       "note": {
-        "en": "On his Les Paul, by the same GHS page.",
-        "es": "En su Les Paul, según la misma página de GHS.",
-        "de": "Auf seiner Les Paul, laut derselben GHS-Seite.",
-        "fr": "Sur sa Les Paul, d'après la même page de GHS."
+        "en": "The red pack, GB-DGG. On his Les Paul, by the same GHS page.",
+        "es": "El paquete rojo, GB-DGG. En su Les Paul, según la misma página de GHS.",
+        "de": "Die rote Packung, GB-DGG. Auf seiner Les Paul, laut derselben GHS-Seite.",
+        "fr": "Le paquet rouge, GB-DGG. Sur sa Les Paul, d'après la même page de GHS."
       },
       "sources": ["ghs-11344"]
     },
