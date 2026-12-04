@@ -375,10 +375,10 @@
       "title": "Hey Hey What Can I Do",
       "tuning": "halfStepDown",
       "note": {
-        "en": "Hal Leonard's transcription has all guitars tuned down a half step and writes the 6-string and 12-string acoustics as one part. It does not name the recording it follows.",
-        "es": "La transcripción de Hal Leonard baja medio tono todas las guitarras y escribe en una sola parte las dos acústicas, una de 6 y otra de 12 cuerdas. No dice qué grabación sigue.",
-        "de": "Die Transkription von Hal Leonard stimmt alle Gitarren einen Halbton tiefer und fasst die sechs- und die zwölfsaitige Akustikgitarre in einer Stimme zusammen. Welcher Aufnahme sie folgt, steht nicht dabei.",
-        "fr": "La transcription de Hal Leonard accorde toutes les guitares un demi-ton plus bas et réunit en une seule partie les deux acoustiques, une 6 cordes et une 12 cordes. Elle ne dit pas quel enregistrement elle suit."
+        "en": "Hal Leonard's transcription has all guitars tuned down a half step and writes the 6-string and 12-string acoustics as one part.",
+        "es": "La transcripción de Hal Leonard baja medio tono todas las guitarras y escribe en una sola parte las dos acústicas, una de 6 y otra de 12 cuerdas.",
+        "de": "Die Transkription von Hal Leonard stimmt alle Gitarren einen Halbton tiefer und fasst die sechs- und die zwölfsaitige Akustikgitarre in einer Stimme zusammen.",
+        "fr": "La transcription de Hal Leonard accorde toutes les guitares un demi-ton plus bas et réunit en une seule partie les deux acoustiques, une 6 cordes et une 12 cordes."
       },
       "sources": ["hl-hey-hey"]
     },
@@ -452,10 +452,10 @@
       "title": "Bron-Y-Aur Stomp",
       "tuning": { "label": "CFCFAC", "notes": ["C2", "F2", "C3", "F3", "A3", "C4"] },
       "note": {
-        "en": "Hal Leonard's transcription writes the guitar in open G and has you tune down a whole step to match the record. It does not name the recording it follows.",
-        "es": "La transcripción de Hal Leonard escribe la guitarra en Sol abierto y manda bajar un tono para coincidir con el disco. No dice qué grabación sigue.",
-        "de": "Die Transkription von Hal Leonard notiert die Gitarre in Open G und lässt einen Ganzton tiefer stimmen, damit es zur Aufnahme passt. Welcher Aufnahme sie folgt, steht nicht dabei.",
-        "fr": "La transcription de Hal Leonard écrit la guitare en open G et fait descendre d'un ton pour coller au disque. Elle ne dit pas quel enregistrement elle suit."
+        "en": "Hal Leonard's transcription writes the guitar in open G and has you tune down a whole step to match the record.",
+        "es": "La transcripción de Hal Leonard escribe la guitarra en Sol abierto y manda bajar un tono para coincidir con el disco.",
+        "de": "Die Transkription von Hal Leonard notiert die Gitarre in Open G und lässt einen Ganzton tiefer stimmen, damit es zur Aufnahme passt.",
+        "fr": "La transcription de Hal Leonard écrit la guitare en open G et fait descendre d'un ton pour coller au disque."
       },
       "sources": ["hl-bron-y-aur-stomp"]
     },
