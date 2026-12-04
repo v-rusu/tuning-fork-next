@@ -1,0 +1,112 @@
+{
+  "section": "Songs",
+  "heading": {
+    "one": "{song} ({band}): Gitarrenstimmung",
+    "other": "{song} ({band}): Gitarrenstimmungen"
+  },
+  "lead": {
+    "onePart": "{artist} spielte {song} in dieser Stimmung: {tuning}.",
+    "oneTuning": {
+      "one": "{artists} spielte {song} in dieser Stimmung: {tuning}.",
+      "other": "{artists} spielten {song} in dieser Stimmung: {tuning}."
+    },
+    "tunings": "Die unten aufgeführten Gitarrenparts wurden in unterschiedlichen Stimmungen gespielt: {tunings}."
+  },
+  "openTuner": "Stimmgerät öffnen",
+  "parts": "Gitarrenparts",
+  "notesFromLow": "Von tief nach hoch: {notes}",
+  "sameTuning": {
+    "one": "Weitere Songs von {band} in derselben Stimmung",
+    "other": "Weitere Songs von {band} in jeder dieser Stimmungen"
+  },
+  "sources": "Quellen",
+  "sourceLanguage": "(auf {language})",
+  "sourceRef": "Quelle {number}",
+  "corrections": "Falls auf dieser Seite etwas nicht stimmt, schreiben Sie uns an {email}.",
+  "title": {
+    "oneTuning": [
+      "{song} ({band}), Gitarrenstimmung: {tuning}",
+      "{song} ({band}), Stimmung: {tuning}",
+      "{song} ({band}): Gitarrenstimmung",
+      "{song} ({band}): Stimmung"
+    ],
+    "tunings": [
+      "{song} ({band}): Gitarrenstimmungen",
+      "{song} ({band}): Stimmungen"
+    ]
+  },
+  "description": {
+    "lead": {
+      "onePart": [
+        "{artist} spielte {song} von {band} in dieser Stimmung: {tuning}.",
+        "{artist} spielte {song} in dieser Stimmung: {tuning}."
+      ],
+      "oneTuning": {
+        "one": [
+          "{artists} spielte {song} von {band} in dieser Stimmung: {tuning}.",
+          "{artists} spielte {song} in dieser Stimmung: {tuning}."
+        ],
+        "other": [
+          "{artists} spielten {song} von {band} in dieser Stimmung: {tuning}.",
+          "{artists} spielten {song} in dieser Stimmung: {tuning}."
+        ]
+      },
+      "tunings": [
+        "Die hier aufgeführten Gitarrenparts von {song} ({band}) wurden in unterschiedlichen Stimmungen gespielt: {tunings}.",
+        "Die hier aufgeführten Gitarrenparts von {song} ({band}) wurden in unterschiedlichen Stimmungen gespielt."
+      ]
+    },
+    "tuner": {
+      "one": [
+        "{lead} Dazu die Töne von tief nach hoch, ein passendes Stimmgerät und die Quelle.",
+        "{lead} Mit den Tönen von tief nach hoch, Stimmgerät und Quelle.",
+        "{lead} Mit passendem Stimmgerät und Quelle.",
+        "{lead}"
+      ],
+      "other": [
+        "{lead} Dazu die Töne von tief nach hoch, ein passendes Stimmgerät und die Quellen.",
+        "{lead} Mit den Tönen von tief nach hoch, Stimmgerät und Quellen.",
+        "{lead} Mit passendem Stimmgerät und Quellen.",
+        "{lead}"
+      ]
+    },
+    "someTuner": {
+      "one": [
+        "{lead} Dazu die Töne von tief nach hoch, die Quelle und ein Link zum Stimmgerät.",
+        "{lead} Mit Quelle und Link zum Stimmgerät.",
+        "{lead}"
+      ],
+      "other": [
+        "{lead} Dazu die Töne von tief nach hoch, die Quellen und ein Link zum Stimmgerät.",
+        "{lead} Mit Quellen und Link zum Stimmgerät.",
+        "{lead}"
+      ]
+    },
+    "noTuner": {
+      "one": [
+        "{lead} Dazu die Töne von tief nach hoch und die Quelle.",
+        "{lead}"
+      ],
+      "other": [
+        "{lead} Dazu die Töne von tief nach hoch und die Quellen.",
+        "{lead}"
+      ]
+    }
+  },
+  "index": {
+    "heading": "Songs und ihre Gitarrenstimmungen",
+    "intro": "Auf der Seite eines Songs steht, welcher Gitarrist ihn in welcher Stimmung gespielt hat, dazu die Töne von tief nach hoch und woher jede Angabe stammt. Die Songs sind nach Band geordnet.",
+    "title": [
+      "Songs und ihre Gitarrenstimmungen, nach Band sortiert",
+      "Songs und ihre Gitarrenstimmungen"
+    ],
+    "description": {
+      "one": [
+        "Die Stimmungen der Gitarrenparts von {count} Song. Auf seiner Seite: wer welchen Part spielte, die Töne von tief nach hoch und die Quellen."
+      ],
+      "other": [
+        "Die Stimmungen der Gitarrenparts von {count} Songs, nach Band sortiert. Zu jedem Song: wer welchen Part spielte, die Töne von tief nach hoch und die Quellen."
+      ]
+    }
+  }
+}

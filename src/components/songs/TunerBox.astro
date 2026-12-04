@@ -1,0 +1,54 @@
+---
+/**
+ * The tuner box of one tuning, drawn as the artist page's sidebar box: the
+ * tuning's name with its citations, its notes from string 1 down
+ * (`boxStrings`), and for a site tuning the button to its tuner page. A
+ * described tuning, which the site has no tuner for, shows its label and
+ * notes and no button.
+ */
+import { getLocalizedPath, type Locale } from '@/i18n/utils';
+import type { TuningRef } from '@/lib/data/artistModel';
+import { boxStrings } from '@/lib/songs/page';
+import { refName } from '@/components/artists/artistText';
+import { songsCopy } from './copy';
+import PageCite from './PageCite.astro';
+
+interface Props {
+  locale: Locale;
+  tuning: TuningRef;
+  /** The page's source numbers for this tuning, ascending, each once. */
+  numbers: number[];
+}
+
+const { locale, tuning, numbers } = Astro.props;
+const { t } = songsCopy(locale);
+const strings = boxStrings(tuning);
+const href = tuning.kind === 'site' ? getLocalizedPath(`/tools/tuner/guitar/${tuning.tuning.slug}`, locale) : undefined;
+---
+<section class="bg-tuner-card rounded-lg p-5">
+  <h2 class="text-lg font-semibold text-white mb-4">
+    {refName(locale, tuning)}<PageCite locale={locale} numbers={numbers} />
+  </h2>
+
+  <div class={href ? 'flex flex-wrap justify-center gap-2 mb-4' : 'flex flex-wrap justify-center gap-2'}>
+    {strings.map((string) => (
+      <div class="text-center">
+        <div class="w-9 h-9 rounded-full bg-tuner-faded flex items-center justify-center">
+          <span class="text-white font-mono text-sm">
+            {string.note}
+            {string.octave && <sub class="text-xs text-text-secondary">{string.octave}</sub>}
+          </span>
+        </div>
+      </div>
+    ))}
+  </div>
+
+  {href && (
+    <a
+      href={href}
+      class="block w-full py-3 px-4 border-2 border-accent text-accent hover:bg-accent hover:text-black text-center rounded-lg font-medium transition-colors"
+    >
+      {t('openTuner')}
+    </a>
+  )}
+</section>

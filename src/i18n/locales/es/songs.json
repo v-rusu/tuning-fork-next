@@ -1,0 +1,112 @@
+{
+  "section": "Canciones",
+  "heading": {
+    "one": "{song} ({band}): afinación de guitarra",
+    "other": "{song} ({band}): afinaciones de guitarra"
+  },
+  "lead": {
+    "onePart": "{artist} tocó {song} con esta afinación: {tuning}.",
+    "oneTuning": {
+      "one": "{artists} tocó {song} con esta afinación: {tuning}.",
+      "other": "{artists} tocaron {song} con esta afinación: {tuning}."
+    },
+    "tunings": "Las partes de guitarra que aparecen abajo se tocaron con afinaciones distintas: {tunings}."
+  },
+  "openTuner": "Abrir el afinador",
+  "parts": "Partes de guitarra",
+  "notesFromLow": "De grave a agudo: {notes}",
+  "sameTuning": {
+    "one": "Otras canciones de {band} con la misma afinación",
+    "other": "Otras canciones de {band} con cada una de estas afinaciones"
+  },
+  "sources": "Fuentes",
+  "sourceLanguage": "(en {language})",
+  "sourceRef": "Fuente {number}",
+  "corrections": "Si ves algún error en esta página, escríbenos a {email}.",
+  "title": {
+    "oneTuning": [
+      "{song} ({band}), afinación de guitarra: {tuning}",
+      "{song} ({band}), afinación: {tuning}",
+      "{song} ({band}): afinación de guitarra",
+      "{song} ({band}): afinación"
+    ],
+    "tunings": [
+      "{song} ({band}): afinaciones de guitarra",
+      "{song} ({band}): afinaciones"
+    ]
+  },
+  "description": {
+    "lead": {
+      "onePart": [
+        "{artist} tocó {song}, de {band}, con esta afinación: {tuning}.",
+        "{artist} tocó {song} con esta afinación: {tuning}."
+      ],
+      "oneTuning": {
+        "one": [
+          "{artists} tocó {song}, de {band}, con esta afinación: {tuning}.",
+          "{artists} tocó {song} con esta afinación: {tuning}."
+        ],
+        "other": [
+          "{artists} tocaron {song}, de {band}, con esta afinación: {tuning}.",
+          "{artists} tocaron {song} con esta afinación: {tuning}."
+        ]
+      },
+      "tunings": [
+        "Las partes de guitarra de {song} ({band}) que aparecen aquí se tocaron con afinaciones distintas: {tunings}.",
+        "Las partes de guitarra de {song} ({band}) que aparecen aquí se tocaron con afinaciones distintas."
+      ]
+    },
+    "tuner": {
+      "one": [
+        "{lead} Con las notas de grave a agudo, un afinador ya ajustado y la fuente.",
+        "{lead} Con las notas de grave a agudo, el afinador y la fuente.",
+        "{lead} Con un afinador ya ajustado y la fuente.",
+        "{lead}"
+      ],
+      "other": [
+        "{lead} Con las notas de grave a agudo, un afinador ya ajustado y las fuentes.",
+        "{lead} Con las notas de grave a agudo, el afinador y las fuentes.",
+        "{lead} Con un afinador ya ajustado y las fuentes.",
+        "{lead}"
+      ]
+    },
+    "someTuner": {
+      "one": [
+        "{lead} Con las notas de grave a agudo, la fuente y un enlace al afinador.",
+        "{lead} Con la fuente y un enlace al afinador.",
+        "{lead}"
+      ],
+      "other": [
+        "{lead} Con las notas de grave a agudo, las fuentes y un enlace al afinador.",
+        "{lead} Con las fuentes y un enlace al afinador.",
+        "{lead}"
+      ]
+    },
+    "noTuner": {
+      "one": [
+        "{lead} Con las notas de grave a agudo y la fuente.",
+        "{lead}"
+      ],
+      "other": [
+        "{lead} Con las notas de grave a agudo y las fuentes.",
+        "{lead}"
+      ]
+    }
+  },
+  "index": {
+    "heading": "Afinaciones de guitarra por canción",
+    "intro": "La página de cada canción dice qué guitarrista la tocó y con qué afinación, da las notas de grave a agudo e indica de dónde sale cada dato. Las canciones van ordenadas por grupo.",
+    "title": [
+      "Afinaciones de guitarra por canción, ordenadas por grupo",
+      "Afinaciones de guitarra por canción"
+    ],
+    "description": {
+      "one": [
+        "Las afinaciones de las partes de guitarra de {count} canción. En su página: quién tocó cada parte, las notas de grave a agudo y las fuentes."
+      ],
+      "other": [
+        "Las afinaciones de las partes de guitarra de {count} canciones, ordenadas por grupo. En cada una: quién tocó cada parte, las notas de grave a agudo y las fuentes."
+      ]
+    }
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "section": "Morceaux",
+  "heading": {
+    "one": "{song} ({band}) : accordage de guitare",
+    "other": "{song} ({band}) : accordages de guitare"
+  },
+  "lead": {
+    "onePart": "{artist} a joué {song} dans cet accordage : {tuning}.",
+    "oneTuning": {
+      "one": "{artists} a joué {song} dans cet accordage : {tuning}.",
+      "other": "{artists} ont joué {song} dans cet accordage : {tuning}."
+    },
+    "tunings": "Les parties de guitare ci-dessous ont été jouées dans des accordages différents : {tunings}."
+  },
+  "openTuner": "Ouvrir l'accordeur",
+  "parts": "Parties de guitare",
+  "notesFromLow": "Du grave à l'aigu : {notes}",
+  "sameTuning": {
+    "one": "Autres morceaux de {band} dans le même accordage",
+    "other": "Autres morceaux de {band} dans chacun de ces accordages"
+  },
+  "sources": "Sources",
+  "sourceLanguage": "(en {language})",
+  "sourceRef": "Source {number}",
+  "corrections": "Si vous repérez une erreur sur cette page, écrivez-nous à {email}.",
+  "title": {
+    "oneTuning": [
+      "{song} ({band}), accordage de guitare : {tuning}",
+      "{song} ({band}), accordage : {tuning}",
+      "{song} ({band}) : accordage de guitare",
+      "{song} ({band}) : accordage"
+    ],
+    "tunings": [
+      "{song} ({band}) : accordages de guitare",
+      "{song} ({band}) : accordages"
+    ]
+  },
+  "description": {
+    "lead": {
+      "onePart": [
+        "{artist} a joué {song}, de {band}, dans cet accordage : {tuning}.",
+        "{artist} a joué {song} dans cet accordage : {tuning}."
+      ],
+      "oneTuning": {
+        "one": [
+          "{artists} a joué {song}, de {band}, dans cet accordage : {tuning}.",
+          "{artists} a joué {song} dans cet accordage : {tuning}."
+        ],
+        "other": [
+          "{artists} ont joué {song}, de {band}, dans cet accordage : {tuning}.",
+          "{artists} ont joué {song} dans cet accordage : {tuning}."
+        ]
+      },
+      "tunings": [
+        "Les parties de guitare de {song} ({band}) présentées ici ont été jouées dans des accordages différents : {tunings}.",
+        "Les parties de guitare de {song} ({band}) présentées ici ont été jouées dans des accordages différents."
+      ]
+    },
+    "tuner": {
+      "one": [
+        "{lead} Avec les notes du grave à l'aigu, un accordeur déjà réglé et la source.",
+        "{lead} Avec les notes du grave à l'aigu, l'accordeur et la source.",
+        "{lead} Avec l'accordeur réglé et la source.",
+        "{lead}"
+      ],
+      "other": [
+        "{lead} Avec les notes du grave à l'aigu, un accordeur déjà réglé et les sources.",
+        "{lead} Avec les notes du grave à l'aigu, l'accordeur et les sources.",
+        "{lead} Avec l'accordeur réglé et les sources.",
+        "{lead}"
+      ]
+    },
+    "someTuner": {
+      "one": [
+        "{lead} Avec les notes du grave à l'aigu, la source et un lien vers l'accordeur.",
+        "{lead} Avec la source et un lien vers l'accordeur.",
+        "{lead}"
+      ],
+      "other": [
+        "{lead} Avec les notes du grave à l'aigu, les sources et un lien vers l'accordeur.",
+        "{lead} Avec les sources et un lien vers l'accordeur.",
+        "{lead}"
+      ]
+    },
+    "noTuner": {
+      "one": [
+        "{lead} Avec les notes du grave à l'aigu et la source.",
+        "{lead}"
+      ],
+      "other": [
+        "{lead} Avec les notes du grave à l'aigu et les sources.",
+        "{lead}"
+      ]
+    }
+  },
+  "index": {
+    "heading": "Accordages de guitare par morceau",
+    "intro": "La page de chaque morceau indique quel guitariste l'a joué et dans quel accordage, donne les notes du grave à l'aigu et précise d'où vient chaque information. Les morceaux sont classés par groupe.",
+    "title": [
+      "Accordages de guitare par morceau, classés par groupe",
+      "Accordages de guitare par morceau"
+    ],
+    "description": {
+      "one": [
+        "Les accordages des parties de guitare de {count} morceau. Sur sa page : qui a joué chaque partie, les notes du grave à l'aigu et les sources."
+      ],
+      "other": [
+        "Les accordages des parties de guitare de {count} morceaux, classés par groupe. Pour chacun : qui a joué chaque partie, les notes du grave à l'aigu et les sources."
+      ]
+    }
+  }
+}

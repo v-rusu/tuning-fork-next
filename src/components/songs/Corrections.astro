@@ -1,0 +1,25 @@
+---
+/**
+ * The line that asks for corrections, with the address the artist pages give
+ * (`CORRECTIONS_EMAIL` in `src/components/artists/copy.ts`): `songs.corrections`,
+ * one template split around `{email}`.
+ */
+import type { Locale } from '@/i18n/utils';
+import { CORRECTIONS_EMAIL } from '@/components/artists/copy';
+import { songsCopy } from './copy';
+
+interface Props {
+  locale: Locale;
+}
+
+const { locale } = Astro.props;
+const corrections = songsCopy(locale).around('corrections', 'email');
+---
+<footer class="border-t border-tuner-faded/30 pt-6 text-sm text-text-secondary">
+  <p>
+    {corrections.before}<a
+      href={`mailto:${CORRECTIONS_EMAIL}`}
+      class="text-primary-500 hover:text-primary-400 underline underline-offset-2"
+    >{CORRECTIONS_EMAIL}</a>{corrections.after}
+  </p>
+</footer>

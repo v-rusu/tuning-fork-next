@@ -1,0 +1,127 @@
+---
+/**
+ * `/songs/<slug>/` in every language, rendered by `src/pages/songs/[song].astro`
+ * (en) and `src/pages/[locale]/songs/[song].astro` (es, de, fr), which only
+ * set `locale` and find the song.
+ *
+ * Top to bottom: the link back to `/songs/`; the `<h1>` (`songHeading`); the
+ * lead sentence, one of three cases (`songLead`), saying only which tuning or
+ * tunings the listed parts are in; a tuner box for each of the song's
+ * tunings (a button for a site tuning only); the parts in the catalogue's
+ * order, each with the guitarist (linked to the artist page), the tuning and
+ * its citations, the notes from low to high and the entry's own note,
+ * unchanged; the band's other songs in each tuning; the page's Sources list
+ * (`pageSources`); the corrections line. No date, strings, setup or image.
+ *
+ * Chrome: `songs` namespace (`./copy.ts`). Tuning names and notes:
+ * `artistText.ts`. Title, description, heading and JSON-LD: `src/lib/seo/songs.ts`.
+ */
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import { getLocalizedPath, type Locale } from '@/i18n/utils';
+import { getBandBySlug, type Song } from '@/lib/data/bands';
+import { songHeading, songJsonLd, songLeadSentence, songMeta, songPath, SONGS_PATH } from '@/lib/seo/songs';
+import { citedNumbers, sameTuningSongs } from '@/lib/songs/page';
+import { pageSources } from '@/lib/songs/sources';
+import { songTunings } from '@/lib/songs/tunings';
+import { localized, notesText, refName } from '@/components/artists/artistText';
+import { songsCopy } from './copy';
+import Corrections from './Corrections.astro';
+import PageCite from './PageCite.astro';
+import PageSources from './PageSources.astro';
+import TunerBox from './TunerBox.astro';
+
+interface Props {
+  locale: Locale;
+  song: Song;
+}
+
+const { locale, song } = Astro.props;
+const { t, count } = songsCopy(locale);
+const band = getBandBySlug(song.bandSlug);
+if (!band) throw new Error(`songs: no band file for ${song.band}, the band of "${song.title}"`);
+
+const { sources, cites } = pageSources(song.parts);
+
+const lead = { text: songLeadSentence(locale, song), numbers: citedNumbers(cites, song.parts) };
+
+const tunings = songTunings(song).map((tuning) => ({ ref: tuning.ref, numbers: citedNumbers(cites, tuning.parts) }));
+
+const parts = song.parts.map((part) => ({
+  artist: part.artist.name,
+  href: getLocalizedPath(`/artists/${part.artist.slug}`, locale),
+  tuning: refName(locale, part.song.ref),
+  numbers: citedNumbers(cites, [part]),
+  notes: t('notesFromLow', { notes: notesText(part.song.ref) }),
+  note:
+    part.song.note &&
+    localized(part.song.note, locale, `${part.artist.file} songs[${part.artist.songs.indexOf(part.song)}].note`),
+}));
+
+const sameTuning = sameTuningSongs(song, band).map((entry) => ({
+  name: refName(locale, entry.tuning.ref),
+  songs: entry.songs.map((other) => ({ title: other.title, href: getLocalizedPath(songPath(other), locale) })),
+}));
+
+const { title, description } = songMeta(locale, song);
+const jsonLd = songJsonLd(Astro.site, locale, song);
+---
+<BaseLayout title={title} description={description} locale={locale} jsonLd={jsonLd}>
+  <div class="container mx-auto px-4 py-6 sm:py-10">
+    <div class="max-w-2xl mx-auto space-y-10">
+      <header>
+        <nav class="mb-4 text-sm">
+          <a href={getLocalizedPath(SONGS_PATH, locale)} class="text-text-secondary hover:text-white">{t('section')}</a>
+          <span class="text-text-secondary mx-2">/</span>
+          <span class="text-white">{song.title}</span>
+        </nav>
+        <h1 class="text-3xl sm:text-4xl font-bold text-white">{songHeading(locale, song)}</h1>
+        <p class="mt-4 text-lg text-white leading-relaxed">{lead.text}<PageCite locale={locale} numbers={lead.numbers} /></p>
+      </header>
+
+      <!-- One tuner box per tuning of the song -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+        {tunings.map((tuning) => <TunerBox locale={locale} tuning={tuning.ref} numbers={tuning.numbers} />)}
+      </div>
+
+      <!-- The parts, in the catalogue's order -->
+      <section>
+        <h2 class="text-xl font-semibold text-white mb-4">{t('parts')}</h2>
+        <ul class="space-y-4">
+          {parts.map((part) => (
+            <li class="bg-tuner-card rounded-lg p-5">
+              <h3 class="font-semibold"><a href={part.href} class="text-primary-500 hover:text-primary-400">{part.artist}</a></h3>
+              <p class="mt-1 text-white">{part.tuning}<PageCite locale={locale} numbers={part.numbers} /></p>
+              <p class="mt-1 text-sm text-text-secondary font-mono">{part.notes}</p>
+              {part.note && <p class="mt-1 text-sm text-text-secondary">{part.note}</p>}
+            </li>
+          ))}
+        </ul>
+      </section>
+
+      <!-- The band's other songs in each of this song's tunings -->
+      {sameTuning.length > 0 && (
+        <section>
+          <h2 class="text-xl font-semibold text-white mb-4">{count('sameTuning', sameTuning.length, { band: song.band })}</h2>
+          <div class="space-y-4">
+            {sameTuning.map((entry) => (
+              <div>
+                <h3 class="font-semibold text-white mb-2">{entry.name}</h3>
+                <ul class="flex flex-wrap gap-3">
+                  {entry.songs.map((other) => (
+                    <li>
+                      <a href={other.href} class="block px-4 py-2 bg-tuner-card rounded-lg hover:bg-tuner-faded transition-colors text-white">{other.title}</a>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            ))}
+          </div>
+        </section>
+      )}
+
+      <PageSources locale={locale} sources={sources} />
+
+      <Corrections locale={locale} />
+    </div>
+  </div>
+</BaseLayout>
