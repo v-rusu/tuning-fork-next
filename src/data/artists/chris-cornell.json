@@ -136,10 +136,10 @@
     {
       "tuning": "dropD",
       "note": {
-        "en": "In Kim Thayil's account of how the band took up drop D in the mid-1980s, Cornell wrote Beyond the Wheel in it.",
-        "es": "En el relato de Kim Thayil sobre cómo el grupo adoptó el drop D a mediados de los años ochenta, Cornell compuso Beyond the Wheel con esta afinación.",
-        "de": "In Kim Thayils Erzählung, wie die Band Mitte der Achtzigerjahre zu Drop D kam, schrieb Cornell Beyond the Wheel in dieser Stimmung.",
-        "fr": "Dans le récit que fait Kim Thayil de l'adoption du drop D par le groupe au milieu des années 1980, Cornell a écrit Beyond the Wheel dans cet accordage."
+        "en": "In Soundgarden guitarist Kim Thayil's account of how the band took up drop D in the mid-1980s, Cornell wrote Beyond the Wheel in it.",
+        "es": "En el relato de Kim Thayil, guitarrista de Soundgarden, sobre cómo el grupo adoptó el drop D a mediados de los años ochenta, Cornell compuso Beyond the Wheel con esta afinación.",
+        "de": "In der Erzählung von Soundgarden-Gitarrist Kim Thayil, wie die Band Mitte der Achtzigerjahre zu Drop D kam, schrieb Cornell Beyond the Wheel in dieser Stimmung.",
+        "fr": "Dans le récit que fait Kim Thayil, le guitariste de Soundgarden, de l'adoption du drop D par le groupe au milieu des années 1980, Cornell a écrit Beyond the Wheel dans cet accordage."
       },
       "sources": ["hl-black-hole-sun", "hl-outshined", "hl-spoonman", "hl-jesus-christ-pose", "gw-king-animal"]
     },
@@ -166,10 +166,10 @@
     {
       "tuning": { "label": "EEBBBB", "notes": ["E2", "E2", "B2", "B3", "B3", "B3"] },
       "note": {
-        "en": "Cornell said he got this tuning from Ben Shepherd's song Somewhere, and Kim Thayil recalls Cornell and Shepherd using it on Superunknown.",
-        "es": "Cornell contó que esta afinación le llegó por Somewhere, una canción de Ben Shepherd, y Kim Thayil recuerda que Cornell y Shepherd la usaron en Superunknown.",
-        "de": "Cornell sagte, er habe diese Stimmung von Ben Shepherds Song Somewhere übernommen, und Kim Thayil erinnert sich, dass Cornell und Shepherd sie auf Superunknown verwendeten.",
-        "fr": "Cornell disait tenir cet accordage de Somewhere, un morceau de Ben Shepherd, et Kim Thayil se souvient que Cornell et Shepherd l'ont utilisé sur Superunknown."
+        "en": "Cornell said he got this tuning from Somewhere, a song by Soundgarden bassist Ben Shepherd, and Kim Thayil recalls Cornell and Shepherd using it on Superunknown.",
+        "es": "Cornell contó que esta afinación le llegó por Somewhere, una canción de Ben Shepherd, el bajista de Soundgarden, y Kim Thayil recuerda que Cornell y Shepherd la usaron en Superunknown.",
+        "de": "Cornell sagte, er habe diese Stimmung von Somewhere übernommen, einem Song von Soundgarden-Bassist Ben Shepherd, und Kim Thayil erinnert sich, dass Cornell und Shepherd sie auf Superunknown verwendeten.",
+        "fr": "Cornell disait tenir cet accordage de Somewhere, un morceau de Ben Shepherd, le bassiste de Soundgarden, et Kim Thayil se souvient que Cornell et Shepherd l'ont utilisé sur Superunknown."
       },
       "sources": ["tg-2012", "gw-king-animal", "hl-my-wave", "hl-day-i-tried"]
     },
@@ -365,17 +365,17 @@
     },
     "setup": [
       {
-        "en": "Kim Thayil recalls that in the Badmotorfinger era Cornell began tuning the low string further down, to B, and wrote songs such as Rusty Cage that way. With the low string at B, the octave of a note on it sits a whole step up on the next string.",
-        "es": "Kim Thayil recuerda que en la época de Badmotorfinger Cornell empezó a bajar la sexta cuerda todavía más, hasta Si, y compuso así canciones como Rusty Cage. Con la sexta en Si, la octava de una nota en esa cuerda queda un tono más arriba en la cuerda siguiente.",
-        "de": "Kim Thayil erinnert sich, dass Cornell zur Zeit von Badmotorfinger anfing, die tiefe Saite noch weiter bis auf H herunterzustimmen, und so Songs wie Rusty Cage schrieb. Steht die tiefe Saite auf H, liegt die Oktave eines Tons auf ihr einen Ganzton höher auf der nächsten Saite.",
-        "fr": "Kim Thayil se souvient qu'à l'époque de Badmotorfinger Cornell s'est mis à descendre la corde grave encore plus bas, jusqu'au Si, et a écrit ainsi des morceaux comme Rusty Cage. Avec la corde grave en Si, l'octave d'une note jouée sur elle se trouve un ton plus haut sur la corde voisine.",
+        "en": "Soundgarden guitarist Kim Thayil recalls that in the Badmotorfinger era Cornell began tuning the low string further down, to B, and wrote songs such as Rusty Cage that way. With the low string at B, the octave of a note on it sits a whole step up on the next string.",
+        "es": "Kim Thayil, guitarrista de Soundgarden, recuerda que en la época de Badmotorfinger Cornell empezó a bajar la sexta cuerda todavía más, hasta Si, y compuso así canciones como Rusty Cage. Con la sexta en Si, la octava de una nota en esa cuerda queda un tono más arriba en la cuerda siguiente.",
+        "de": "Soundgarden-Gitarrist Kim Thayil erinnert sich, dass Cornell zur Zeit von Badmotorfinger anfing, die tiefe Saite noch weiter bis auf H herunterzustimmen, und so Songs wie Rusty Cage schrieb. Steht die tiefe Saite auf H, liegt die Oktave eines Tons auf ihr einen Ganzton höher auf der nächsten Saite.",
+        "fr": "Kim Thayil, le guitariste de Soundgarden, se souvient qu'à l'époque de Badmotorfinger Cornell s'est mis à descendre la corde grave encore plus bas, jusqu'au Si, et a écrit ainsi des morceaux comme Rusty Cage. Avec la corde grave en Si, l'octave d'une note jouée sur elle se trouve un ton plus haut sur la corde voisine.",
         "sources": ["gw-thayil-tunings"]
       },
       {
-        "en": "Cornell got the E E B B B B tuning from Ben Shepherd's song Somewhere, on Badmotorfinger. He said My Wave grew out of a riff he played while the band rehearsed Somewhere, and that he found the riff of Been Away Too Long on an old Gretsch hollowbody that hung on his hallway wall in that tuning. In his words, it was more about being near a guitar in a tuning than putting a guitar into a strange tuning to see what came of it.",
-        "es": "Cornell sacó la afinación Mi Mi Si Si Si Si de Somewhere, una canción de Ben Shepherd incluida en Badmotorfinger. Contó que My Wave nació de un riff que tocó mientras el grupo ensayaba Somewhere, y que el riff de Been Away Too Long le salió con una vieja Gretsch de caja hueca que colgaba en la pared de su pasillo con esa afinación. Según él, se trataba más de tener a mano una guitarra así afinada que de poner una guitarra en una afinación rara para ver qué salía.",
-        "de": "Die Stimmung E E H H H H hatte Cornell von Ben Shepherds Song Somewhere auf Badmotorfinger. Er erzählte, dass My Wave aus einem Riff entstand, das er spielte, während die Band Somewhere probte, und dass er das Riff von Been Away Too Long auf einer alten Gretsch-Vollresonanzgitarre fand, die so gestimmt in seinem Flur an der Wand hing. Nach seinen Worten ging es eher darum, eine so gestimmte Gitarre in der Nähe zu haben, als eine Gitarre in eine seltsame Stimmung zu bringen und zu sehen, was dabei herauskommt.",
-        "fr": "Cornell tenait l'accordage Mi Mi Si Si Si Si de Somewhere, un morceau de Ben Shepherd paru sur Badmotorfinger. Il racontait que My Wave était né d'un riff joué pendant que le groupe répétait Somewhere, et qu'il avait trouvé le riff de Been Away Too Long sur une vieille Gretsch à caisse creuse accrochée au mur de son couloir dans cet accordage. Selon lui, il s'agissait plutôt d'avoir sous la main une guitare accordée ainsi que de mettre une guitare dans un accordage bizarre pour voir ce qui en sortirait.",
+        "en": "Cornell got the E E B B B B tuning from Somewhere, a song by Soundgarden bassist Ben Shepherd on Badmotorfinger. He said My Wave grew out of a riff he played while the band rehearsed Somewhere, and that he found the riff of Been Away Too Long on an old Gretsch hollowbody that hung on his hallway wall in that tuning. In his words, it was more about being near a guitar in a tuning than putting a guitar into a strange tuning to see what came of it.",
+        "es": "Cornell sacó la afinación Mi Mi Si Si Si Si de Somewhere, una canción de Ben Shepherd, el bajista de Soundgarden, incluida en Badmotorfinger. Contó que My Wave nació de un riff que tocó mientras el grupo ensayaba Somewhere, y que el riff de Been Away Too Long le salió con una vieja Gretsch de caja hueca que colgaba en la pared de su pasillo con esa afinación. Según él, se trataba más de tener a mano una guitarra así afinada que de poner una guitarra en una afinación rara para ver qué salía.",
+        "de": "Die Stimmung E E H H H H hatte Cornell von Somewhere, einem Song von Soundgarden-Bassist Ben Shepherd auf Badmotorfinger. Er erzählte, dass My Wave aus einem Riff entstand, das er spielte, während die Band Somewhere probte, und dass er das Riff von Been Away Too Long auf einer alten Gretsch-Vollresonanzgitarre fand, die so gestimmt in seinem Flur an der Wand hing. Nach seinen Worten ging es eher darum, eine so gestimmte Gitarre in der Nähe zu haben, als eine Gitarre in eine seltsame Stimmung zu bringen und zu sehen, was dabei herauskommt.",
+        "fr": "Cornell tenait l'accordage Mi Mi Si Si Si Si de Somewhere, un morceau de Ben Shepherd, le bassiste de Soundgarden, paru sur Badmotorfinger. Il racontait que My Wave était né d'un riff joué pendant que le groupe répétait Somewhere, et qu'il avait trouvé le riff de Been Away Too Long sur une vieille Gretsch à caisse creuse accrochée au mur de son couloir dans cet accordage. Selon lui, il s'agissait plutôt d'avoir sous la main une guitare accordée ainsi que de mettre une guitare dans un accordage bizarre pour voir ce qui en sortirait.",
         "sources": ["tg-2012"]
       },
       {
