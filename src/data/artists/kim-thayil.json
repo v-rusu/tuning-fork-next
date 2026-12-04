@@ -2,96 +2,424 @@
   "name": "Kim Thayil",
   "bands": ["Soundgarden"],
   "genre": "grunge_alt_rock",
-  "checked": "2026-01-21",
-  "status": "legacy",
+  "checked": "2026-12-04",
+  "status": "sourced",
   "sources": [
     {
-      "id": "s1",
-      "url": "https://www.premierguitar.com/rig-rundown-soundgardens-kim-thayil-chris-cornell-and-ben-shepherd"
+      "id": "gw-thayil-tunings",
+      "url": "https://www.guitarworld.com/features/soundgarden-kim-thayil-90s-guitar-approach",
+      "title": "Soundgarden's Kim Thayil dissects his \"dangerous\" approach to guitar playing",
+      "publisher": "Guitar World",
+      "read": "2026-12-04"
     },
     {
-      "id": "s2",
-      "url": "https://www.guitarworld.com/features/interview-soundgardens-kim-thayil-alternate-tunings-king-animal-and-more"
+      "id": "gw-king-animal",
+      "url": "https://www.guitarworld.com/features/interview-soundgardens-kim-thayil-alternate-tunings-king-animal-and-more",
+      "title": "Interview: Soundgarden's Kim Thayil on Alternate Tunings, 'King Animal' and More",
+      "publisher": "Guitar World",
+      "read": "2026-12-04"
     },
     {
-      "id": "s3",
-      "url": "https://www.ultimate-guitar.com/news/general_music_news/kim_thayil_names_one_thing_guitarists_get_wrong_with_soundgarden_songs_i_know_some_people_took_offense_at_that.html"
+      "id": "gp-six-songs",
+      "url": "https://www.guitarplayer.com/players/kim-thayil-my-career-in-six-songs",
+      "title": "Kim Thayil: My Career in Six Songs",
+      "publisher": "Guitar Player",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "gw-screaming-life",
+      "url": "https://www.guitarworld.com/artists/guitarists/kim-thayil-soundgarden-a-screaming-life",
+      "title": "Kim Thayil on how Soundgarden took rock guitar into the superunknown",
+      "publisher": "Guitar World",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "hl-black-hole-sun",
+      "url": "https://www.sheetmusicdirect.com/en-US/se/ID_No/67541/Product.aspx",
+      "title": "Black Hole Sun, guitar tab transcription, page 1",
+      "publisher": "Hal Leonard (Sheet Music Direct)",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "hl-outshined",
+      "url": "https://www.sheetmusicdirect.com/en-US/se/ID_No/160042/Product.aspx",
+      "title": "Outshined, guitar tab transcription (single guitar), page 1",
+      "publisher": "Hal Leonard (Sheet Music Direct)",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "hl-spoonman",
+      "url": "https://www.sheetmusicdirect.com/en-US/se/ID_No/73696/Product.aspx",
+      "title": "Spoonman, guitar tab transcription, page 1",
+      "publisher": "Hal Leonard (Sheet Music Direct)",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "hl-jesus-christ-pose",
+      "url": "https://www.sheetmusicdirect.com/en-US/se/ID_No/160041/Product.aspx",
+      "title": "Jesus Christ Pose, guitar tab transcription (single guitar), page 1",
+      "publisher": "Hal Leonard (Sheet Music Direct)",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "hl-rusty-cage",
+      "url": "https://www.sheetmusicdirect.com/en-US/se/ID_No/1386862/Product.aspx",
+      "title": "Rusty Cage, guitar tab transcription, page 1",
+      "publisher": "Hal Leonard (Sheet Music Direct)",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "gw-pete-thorn",
+      "url": "https://www.guitarworld.com/news/soundgarden-kim-thayil-pete-thorn-interview",
+      "title": "Kim Thayil hits back at being called a \"sloppy\" guitarist",
+      "publisher": "Guitar World",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "gw-badmotorfinger-30",
+      "url": "https://www.guitarworld.com/features/kim-thayil-soundgarden-badmotorfinger-at-30",
+      "title": "Kim Thayil on 30 years of Soundgarden's Badmotorfinger",
+      "publisher": "Guitar World",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "hl-superunknown",
+      "url": "https://www.sheetmusicdirect.com/en-US/se/ID_No/1203731/Product.aspx",
+      "title": "Superunknown, guitar tab transcription, page 1",
+      "publisher": "Hal Leonard (Sheet Music Direct)",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "hl-my-wave",
+      "url": "https://www.sheetmusicdirect.com/en-US/se/ID_No/160043/Product.aspx",
+      "title": "My Wave, guitar tab transcription (single guitar), page 1",
+      "publisher": "Hal Leonard (Sheet Music Direct)",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "mn-my-wave",
+      "url": "https://www.musicnotes.com/sheetmusic/soundgarden/my-wave/MN0060353",
+      "title": "My Wave, guitar tab, page 1",
+      "publisher": "Musicnotes",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "gw-all-e",
+      "url": "https://www.guitarworld.com/artists/guitarists/kim-thayil-on-the-time-chris-cornell-tuned-all-his-guitar-strings-to-e",
+      "title": "Kim Thayil on the time Chris Cornell tuned all his guitar strings to E, and the Soundgarden song that came from it",
+      "publisher": "Guitar World",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "hl-burden",
+      "url": "https://www.sheetmusicdirect.com/en-US/se/ID_No/160048/Product.aspx",
+      "title": "Burden in My Hand, guitar tab transcription (single guitar), page 1",
+      "publisher": "Hal Leonard (Sheet Music Direct)",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "mn-pretty-noose",
+      "url": "https://www.musicnotes.com/sheetmusic/soundgarden/pretty-noose/MN0100883",
+      "title": "Pretty Noose, guitar tab transcription, page 1",
+      "publisher": "Musicnotes",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "mr-pretty-noose",
+      "url": "https://www.musicradar.com/how-to/learn-to-play-pretty-noose-by-soundgarden-on-guitar",
+      "title": "Learn to play Pretty Noose by Soundgarden on guitar",
+      "publisher": "MusicRadar",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "pg-rig-rundown",
+      "url": "https://www.premierguitar.com/rig-rundown-soundgardens-kim-thayil-chris-cornell-and-ben-shepherd",
+      "title": "Rig Rundown: Soundgarden's Kim Thayil, Chris Cornell, and Ben Shepherd",
+      "publisher": "Premier Guitar",
+      "read": "2026-12-04"
     }
   ],
   "tunings": [
     {
       "tuning": "dropD",
-      "asWritten": "Drop D"
+      "note": {
+        "en": "He learned of drop D from Melvins guitarist Buzz Osborne, who told him that Tony Iommi of Black Sabbath used it, and he wrote Nothing to Say the same night. Guitar World names Outshined, Spoonman and Jesus Christ Pose among Soundgarden's drop D songs, and Hal Leonard prints drop D on its transcriptions of all three.",
+        "es": "Supo del drop D por Buzz Osborne, guitarrista de los Melvins, que le contó que Tony Iommi lo usaba en Black Sabbath, y esa misma noche compuso Nothing to Say. Guitar World cita Outshined, Spoonman y Jesus Christ Pose entre las canciones de Soundgarden en drop D, y Hal Leonard indica drop D en sus transcripciones de las tres.",
+        "de": "Von Drop D erfuhr er durch Melvins-Gitarrist Buzz Osborne, der ihm erzählte, dass Tony Iommi bei Black Sabbath so stimmte, und noch in derselben Nacht schrieb er Nothing to Say. Guitar World zählt Outshined, Spoonman und Jesus Christ Pose zu den Drop-D-Songs von Soundgarden, und Hal Leonard gibt in seinen Transkriptionen aller drei Drop D an.",
+        "fr": "Il a découvert le drop D par Buzz Osborne, le guitariste des Melvins, qui lui avait dit que Tony Iommi s'en servait dans Black Sabbath, et il a écrit Nothing to Say le soir même. Guitar World cite Outshined, Spoonman et Jesus Christ Pose parmi les morceaux de Soundgarden en drop D, et Hal Leonard indique le drop D sur ses transcriptions des trois."
+      },
+      "sources": ["gw-thayil-tunings", "gw-king-animal", "hl-outshined", "hl-spoonman", "hl-jesus-christ-pose"]
     },
     {
-      "tuning": {
-        "unresolved": "Various alternate tunings (8+ different tunings per album)"
+      "tuning": { "label": "BADGBE", "notes": ["B1", "A2", "D3", "G3", "B3", "E4"] },
+      "note": {
+        "en": "Standard tuning with only the low string tuned down to B; Hal Leonard's transcription of Rusty Cage retunes that string alone.",
+        "es": "Afinación estándar con solo la sexta cuerda bajada a Si; la transcripción de Rusty Cage de Hal Leonard no cambia ninguna otra cuerda.",
+        "de": "Standardstimmung, bei der nur die tiefe Saite auf H heruntergestimmt ist; die Transkription von Rusty Cage bei Hal Leonard stimmt nur diese eine Saite um.",
+        "fr": "Accordage standard dont seule la corde grave est descendue en Si ; la transcription de Rusty Cage publiée par Hal Leonard ne change que cette corde."
       },
-      "asWritten": "Various alternate tunings (8+ different tunings per album)"
+      "sources": ["hl-rusty-cage", "gw-pete-thorn"]
+    },
+    {
+      "tuning": { "label": "DGDGBE", "notes": ["D2", "G2", "D3", "G3", "B3", "E4"] },
+      "note": {
+        "en": "Drop D with the A string also lowered to G, which the band called the “digga digga” tuning. He says it took off for them around Badmotorfinger.",
+        "es": "Drop D con la quinta cuerda bajada además a Sol, la afinación que el grupo llamaba «digga digga». Según él, empezaron a usarla de verdad en la época de Badmotorfinger.",
+        "de": "Drop D, bei dem zusätzlich die A-Saite auf G heruntergestimmt ist; die Band nannte das die „Digga-digga“-Stimmung. Laut Thayil setzte sie sich bei ihnen um die Zeit von Badmotorfinger durch.",
+        "fr": "Drop D avec la corde de La descendue elle aussi en Sol, ce que le groupe appelait l'accordage « digga digga ». D'après lui, il s'est imposé chez eux vers l'époque de Badmotorfinger."
+      },
+      "sources": ["gw-king-animal", "gw-badmotorfinger-30"]
+    },
+    {
+      "tuning": "standard",
+      "note": {
+        "en": "Guitar World gives standard tuning for Fell on Black Days, from Superunknown.",
+        "es": "Guitar World da afinación estándar para Fell on Black Days, del disco Superunknown.",
+        "de": "Guitar World nennt für Fell on Black Days von Superunknown die Standardstimmung.",
+        "fr": "Guitar World donne l'accordage standard pour Fell on Black Days, extrait de Superunknown."
+      },
+      "sources": ["gw-pete-thorn"]
+    },
+    {
+      "tuning": { "label": "CGDGBE", "notes": ["C2", "G2", "D3", "G3", "B3", "E4"] },
+      "note": {
+        "en": "Standard tuning with the two lowest strings dropped to C and G, which is how he believes Mailman was tuned.",
+        "es": "Afinación estándar con las dos cuerdas más graves bajadas a Do y Sol; así cree él que estaba afinada Mailman.",
+        "de": "Standardstimmung, bei der die beiden tiefsten Saiten auf C und G heruntergestimmt sind; so war Mailman nach seiner Erinnerung gestimmt.",
+        "fr": "Accordage standard dont les deux cordes les plus graves sont descendues en Do et en Sol ; c'est ainsi qu'était accordé Mailman, d'après ses souvenirs."
+      },
+      "sources": ["gw-thayil-tunings"]
+    },
+    {
+      "tuning": { "label": "EEBBBB", "notes": ["E2", "E2", "B2", "B3", "B3", "B3"] },
+      "note": {
+        "en": "He recalls Cornell and Soundgarden bassist Ben Shepherd using this tuning on Superunknown.",
+        "es": "Recuerda que Cornell y Ben Shepherd, el bajista de Soundgarden, usaron esta afinación en Superunknown.",
+        "de": "Er erinnert sich, dass Cornell und Soundgarden-Bassist Ben Shepherd diese Stimmung auf Superunknown verwendeten.",
+        "fr": "Il se souvient que Cornell et Ben Shepherd, le bassiste de Soundgarden, ont utilisé cet accordage sur Superunknown."
+      },
+      "sources": ["gw-king-animal", "hl-my-wave", "mn-my-wave"]
+    },
+    {
+      "tuning": { "label": "CGCGGE", "notes": ["C2", "G2", "C3", "G3", "G3", "E4"] },
+      "note": {
+        "en": "He names Head Down, Burden in My Hand and Pretty Noose as songs in this tuning, which he believes is C G C G G E, and Hal Leonard and Musicnotes print it for the last two. With the two G strings side by side, drones and unison lines come easily, and octaves can be played in different positions.",
+        "es": "Cita Head Down, Burden in My Hand y Pretty Noose como canciones en esta afinación, que según cree es Do Sol Do Sol Sol Mi, y Hal Leonard y Musicnotes la indican para las dos últimas. Con las dos cuerdas en Sol una al lado de la otra, los bordones y los unísonos salen con facilidad, y las octavas se pueden tocar en otras posiciones.",
+        "de": "Er nennt Head Down, Burden in My Hand und Pretty Noose als Songs in dieser Stimmung, die seiner Erinnerung nach C G C G G E ist, und Hal Leonard und Musicnotes geben sie für die letzten beiden an. Mit den zwei G-Saiten nebeneinander gehen Bordunklänge und Unisono-Linien leicht von der Hand, und Oktaven lassen sich in anderen Lagen greifen.",
+        "fr": "Il cite Head Down, Burden in My Hand et Pretty Noose comme morceaux dans cet accordage, qui est selon lui Do Sol Do Sol Sol Mi, et Hal Leonard et Musicnotes l'indiquent pour les deux derniers. Avec les deux cordes de Sol côte à côte, les bourdons et les unissons viennent facilement, et les octaves se jouent dans d'autres positions."
+      },
+      "sources": ["gp-six-songs", "hl-burden", "mn-pretty-noose"]
+    },
+    {
+      "tuning": { "label": "EEBBBE", "notes": ["E", "E", "B", "B", "B", "E"] },
+      "note": {
+        "en": "Premier Guitar's 2013 rig rundown has his Gibson Firebird in this tuning for My Wave and Been Away Too Long on the King Animal tour.",
+        "es": "En el reportaje de Premier Guitar sobre su equipo de 2013, su Gibson Firebird va en esta afinación para My Wave y Been Away Too Long en la gira de King Animal.",
+        "de": "Im Bericht von Premier Guitar über seine Ausrüstung von 2013 ist seine Gibson Firebird auf der King-Animal-Tour für My Wave und Been Away Too Long so gestimmt.",
+        "fr": "Dans le reportage de Premier Guitar sur son matériel en 2013, sa Gibson Firebird est dans cet accordage pour My Wave et Been Away Too Long lors de la tournée King Animal."
+      },
+      "sources": ["pg-rig-rundown"]
     }
   ],
   "songs": [
     {
-      "title": "Jesus Christ Pose",
+      "title": "Nothing to Say",
       "tuning": "dropD",
-      "asWritten": "Drop D"
-    },
-    {
-      "title": "4th of July",
-      "tuning": {
-        "label": "CGCGGE",
-        "notes": ["C", "G", "C", "G", "G", "E"]
+      "note": {
+        "en": "From 1987, and the first song Soundgarden recorded in drop D.",
+        "es": "De 1987, y la primera canción que Soundgarden grabó en drop D.",
+        "de": "Aus dem Jahr 1987 und der erste Song, den Soundgarden in Drop D aufnahmen.",
+        "fr": "Un morceau de 1987, le premier que Soundgarden a enregistré en drop D."
       },
-      "asWritten": "CGCGGE"
+      "sources": ["gp-six-songs", "gw-thayil-tunings"]
     },
     {
-      "title": "Limo Wreck",
-      "tuning": {
-        "label": "EEBBBB",
-        "notes": ["E", "E", "B", "B", "B", "B"]
-      },
-      "asWritten": "EEBBBB"
-    },
-    {
-      "title": "Head Down",
-      "tuning": {
-        "label": "CGDGGC",
-        "notes": ["C", "G", "D", "G", "G", "C"]
-      },
-      "asWritten": "CGDGGC"
-    },
-    {
-      "title": "Mailman",
-      "tuning": {
-        "label": "BADGBE",
-        "notes": ["B", "A", "D", "G", "B", "E"]
-      },
-      "asWritten": "BADGBE"
-    },
-    {
-      "title": "Fell on Black Days",
+      "title": "Flower",
       "tuning": "dropD",
-      "asWritten": "DADGBE"
+      "note": {
+        "en": "The next song he wrote in drop D, after Nothing to Say.",
+        "es": "La siguiente canción que compuso en drop D, después de Nothing to Say.",
+        "de": "Der nächste Song, den er nach Nothing to Say in Drop D schrieb.",
+        "fr": "Le morceau suivant qu'il a écrit en drop D, après Nothing to Say."
+      },
+      "sources": ["gw-screaming-life"]
     },
     {
       "title": "Black Hole Sun",
       "tuning": "dropD",
-      "asWritten": "Drop D"
+      "note": {
+        "en": "The Superunknown recording, on which he thinks he played only the chorus parts and the solos. Hal Leonard's transcription prints one drop D tuning line for all of its guitar parts.",
+        "es": "La grabación de Superunknown, en la que cree que solo tocó las partes del estribillo y los solos. La transcripción de Hal Leonard pone una sola indicación de drop D para todas sus partes de guitarra.",
+        "de": "Die Aufnahme auf Superunknown, auf der er nach eigener Erinnerung nur die Refrainparts und die Soli spielte. Die Transkription von Hal Leonard gibt für alle ihre Gitarrenstimmen eine einzige Stimmung an, Drop D.",
+        "fr": "L'enregistrement de Superunknown, sur lequel il pense n'avoir joué que les parties du refrain et les solos. La transcription de Hal Leonard indique un seul accordage, le drop D, pour toutes ses parties de guitare."
+      },
+      "sources": ["hl-black-hole-sun", "gw-thayil-tunings"]
     },
     {
-      "title": "Boot Camp",
-      "tuning": {
-        "label": "CGCGGE",
-        "notes": ["C", "G", "C", "G", "G", "E"]
+      "title": "Outshined",
+      "tuning": "dropD",
+      "sources": ["hl-outshined", "gw-thayil-tunings"]
+    },
+    {
+      "title": "Spoonman",
+      "tuning": "dropD",
+      "sources": ["hl-spoonman", "gw-thayil-tunings"]
+    },
+    {
+      "title": "Jesus Christ Pose",
+      "tuning": "dropD",
+      "sources": ["hl-jesus-christ-pose", "gw-thayil-tunings"]
+    },
+    {
+      "title": "Rusty Cage",
+      "tuning": { "label": "BADGBE", "notes": ["B1", "A2", "D3", "G3", "B3", "E4"] },
+      "note": {
+        "en": "From the Badmotorfinger era. He says Soundgarden singer and guitarist Chris Cornell wrote it in drop D, and the band then took the low string three half steps further down, which brought the octave closer and made the sliding intro easier to play.",
+        "es": "De la época de Badmotorfinger. Según él, Chris Cornell, cantante y guitarrista de Soundgarden, la compuso en drop D, y luego el grupo bajó la sexta cuerda tres semitonos más, con lo que la octava quedaba más a mano y la intro con deslizamientos resultaba más fácil de tocar.",
+        "de": "Aus der Zeit von Badmotorfinger. Nach seinen Worten schrieb Soundgarden-Sänger und -Gitarrist Chris Cornell den Song in Drop D, dann stimmte die Band die tiefe Saite noch drei Halbtöne tiefer, wodurch die Oktave näher rückte und sich das Intro mit den Slides leichter spielen ließ.",
+        "fr": "De l'époque de Badmotorfinger. D'après lui, Chris Cornell, chanteur et guitariste de Soundgarden, l'avait écrit en drop D, puis le groupe a descendu la corde grave de trois demi-tons de plus, ce qui rapprochait l'octave et rendait l'intro en glissés plus facile à jouer."
       },
-      "asWritten": "CGCGGE"
+      "sources": ["gw-pete-thorn", "gw-thayil-tunings", "gw-king-animal", "hl-rusty-cage"]
+    },
+    {
+      "title": "Superunknown",
+      "tuning": { "label": "DGDGBE", "notes": ["D2", "G2", "D3", "G3", "B3", "E4"] },
+      "note": {
+        "en": "The title track of Superunknown, with music by Cornell and Thayil, in Hal Leonard's transcription. He played his Guild on it, and Cornell played his Les Paul on the verses.",
+        "es": "El tema que da título a Superunknown, con música de Cornell y Thayil, según la transcripción de Hal Leonard. Él tocó su Guild, y Cornell su Les Paul en las estrofas.",
+        "de": "Der Titelsong von Superunknown, Musik von Cornell und Thayil, laut der Transkription von Hal Leonard. Er spielte darauf seine Guild, Cornell in den Strophen seine Les Paul.",
+        "fr": "Le morceau-titre de Superunknown, musique de Cornell et Thayil, d'après la transcription de Hal Leonard. Il y jouait sa Guild, et Cornell sa Les Paul sur les couplets."
+      },
+      "sources": ["hl-superunknown", "gw-thayil-tunings", "gw-pete-thorn"]
+    },
+    {
+      "title": "Birth Ritual",
+      "tuning": { "label": "DGDGBE", "notes": ["D2", "G2", "D3", "G3", "B3", "E4"] },
+      "note": {
+        "en": "Soundgarden drummer Matt Cameron wrote it in this tuning.",
+        "es": "Lo compuso en esta afinación Matt Cameron, el batería de Soundgarden.",
+        "de": "Soundgarden-Schlagzeuger Matt Cameron schrieb den Song in dieser Stimmung.",
+        "fr": "Matt Cameron, le batteur de Soundgarden, l'a écrit dans cet accordage."
+      },
+      "sources": ["gw-screaming-life", "gw-thayil-tunings", "gw-king-animal"]
+    },
+    {
+      "title": "Fell on Black Days",
+      "tuning": "standard",
+      "sources": ["gw-pete-thorn"]
+    },
+    {
+      "title": "Mailman",
+      "tuning": { "label": "CGDGBE", "notes": ["C2", "G2", "D3", "G3", "B3", "E4"] },
+      "note": {
+        "en": "Superunknown. Cameron wrote the riff, Cornell did not play on it, and Thayil used a single-coil guitar, a Strat or a G&L, tuned to whatever Cameron had written it in.",
+        "es": "Del disco Superunknown. Cameron compuso el riff, Cornell no tocó en ella y Thayil usó una guitarra de pastillas simples, una Strat o una G&L, afinada en lo que Cameron hubiera escrito.",
+        "de": "Aus Superunknown. Cameron schrieb das Riff, Cornell spielte nicht mit, und Thayil nahm eine Gitarre mit Single-Coils, eine Strat oder eine G&L, gestimmt auf das, worin Cameron es geschrieben hatte.",
+        "fr": "Extrait de Superunknown. Cameron a écrit le riff, Cornell n'y joue pas, et Thayil a pris une guitare à simples bobinages, une Strat ou une G&L, accordée sur ce que Cameron avait écrit."
+      },
+      "sources": ["gw-thayil-tunings"]
+    },
+    {
+      "title": "My Wave",
+      "tuning": { "label": "EEBBBB", "notes": ["E2", "E2", "B2", "B3", "B3", "B3"] },
+      "note": {
+        "en": "Music by Cornell and Thayil, with this tuning in Hal Leonard's and Musicnotes' transcriptions; a 2025 Guitar World article gives E E B B B E for it.",
+        "es": "Con música de Cornell y Thayil; las transcripciones de Hal Leonard y de Musicnotes dan esta afinación, y un artículo de Guitar World de 2025 da Mi Mi Si Si Si Mi.",
+        "de": "Musik von Cornell und Thayil; die Transkriptionen von Hal Leonard und Musicnotes geben diese Stimmung an, ein Artikel von Guitar World aus dem Jahr 2025 dagegen E E H H H E.",
+        "fr": "Musique de Cornell et Thayil ; les transcriptions de Hal Leonard et de Musicnotes donnent cet accordage, et un article de Guitar World de 2025 indique Mi Mi Si Si Si Mi."
+      },
+      "sources": ["hl-my-wave", "mn-my-wave", "gw-king-animal", "gw-all-e"]
+    },
+    {
+      "title": "Head Down",
+      "tuning": { "label": "CGCGGE", "notes": ["C2", "G2", "C3", "G3", "G3", "E4"] },
+      "sources": ["gp-six-songs"]
+    },
+    {
+      "title": "Burden in My Hand",
+      "tuning": { "label": "CGCGGE", "notes": ["C2", "G2", "C3", "G3", "G3", "E4"] },
+      "sources": ["gp-six-songs", "hl-burden"]
+    },
+    {
+      "title": "Pretty Noose",
+      "tuning": { "label": "CGCGGE", "notes": ["C2", "G2", "C3", "G3", "G3", "E4"] },
+      "note": {
+        "en": "MusicRadar's lesson teaches both his and Cornell's parts in this tuning.",
+        "es": "La lección de MusicRadar enseña con esta afinación tanto su parte como la de Cornell.",
+        "de": "Die Lektion von MusicRadar bringt in dieser Stimmung sowohl seine Stimme als auch die von Cornell bei.",
+        "fr": "La leçon de MusicRadar enseigne dans cet accordage sa partie comme celle de Cornell."
+      },
+      "sources": ["gp-six-songs", "mn-pretty-noose", "mr-pretty-noose"]
+    },
+    {
+      "title": "A Thousand Days Before",
+      "tuning": { "label": "CGCGGE", "notes": ["C2", "G2", "C3", "G3", "G3", "E4"] },
+      "note": {
+        "en": "King Animal (2012). He started it in the mid-1990s under the working title Country Eastern, and Cornell wrote the lyrics before the album was recorded.",
+        "es": "Del disco King Animal (2012). La empezó a mediados de los noventa con el título provisional Country Eastern, y Cornell le puso letra antes de grabar el disco.",
+        "de": "Aus King Animal (2012). Er begann den Song Mitte der Neunzigerjahre unter dem Arbeitstitel Country Eastern, und Cornell schrieb den Text, bevor das Album aufgenommen wurde.",
+        "fr": "Extrait de King Animal (2012). Il l'a commencé au milieu des années 1990 sous le titre de travail Country Eastern, et Cornell en a écrit les paroles avant l'enregistrement de l'album."
+      },
+      "sources": ["gp-six-songs"]
     }
   ],
-  "strings": [],
-  "legacy": {
-    "bio": "Kim Anand Thayil (born 1960) brought an experimental approach to heavy metal guitar that influenced countless alternative and metal guitarists. As Soundgarden's lead guitarist, he explored unconventional tunings, dissonant harmonies, and feedback as compositional elements. His style combined Black Sabbath heaviness with punk attitude and art-rock intellectualism. Thayil's trademark Guild and Gibson SG guitars through Marshall amplifiers created Soundgarden's thick, churning guitar tone. He was often criticized by purists for his 'sloppy' style, but his unpredictable playing added to Soundgarden's unsettling atmosphere.",
-    "gearNotes": "Thayil used approximately eight different tunings on Superunknown alone, requiring multiple guitars at shows. His approach to alternate tunings was to 'throw patterns and scales out the window' and find new voicings. The band embraced Drop D before it became ubiquitous in metal, and Thayil defended the tuning against purists who called it 'cheating.' His Guild S-100 guitars became associated with his sound. For lower tunings, he uses heavier gauge strings to maintain tension. Thayil's intentionally loose approach to playing - letting notes buzz and sustain unpredictably - contributed to Soundgarden's dark atmosphere.",
-    "stringBrand": "GHS",
-    "stringGauge": ".009-.046 (heavier strings for lower tunings)"
+  "strings": [
+    {
+      "brand": "GHS",
+      "gauges": [0.009, 0.046],
+      "range": true,
+      "note": {
+        "en": "On his Guild S-100, set up with low action, on the 2013 King Animal tour, in Premier Guitar's rig rundown. Another S-100 carried heavier strings for the lower tunings.",
+        "es": "En su Guild S-100, ajustada con la acción baja, durante la gira de King Animal de 2013, según el reportaje de Premier Guitar. Otra S-100 llevaba cuerdas más gruesas para las afinaciones más graves.",
+        "de": "Auf seiner Guild S-100 mit niedriger Saitenlage, auf der King-Animal-Tour 2013, laut dem Bericht von Premier Guitar. Eine zweite S-100 war für die tieferen Stimmungen mit dickeren Saiten bespannt.",
+        "fr": "Sur sa Guild S-100, réglée avec une action basse, lors de la tournée King Animal de 2013, d'après le reportage de Premier Guitar. Une autre S-100 était montée en cordes plus grosses pour les accordages plus graves."
+      },
+      "sources": ["pg-rig-rundown"]
+    }
+  ],
+  "text": {
+    "summary": {
+      "en": "Kim Thayil wrote Nothing to Say and Flower in drop D, and Soundgarden's Black Hole Sun, Outshined and Spoonman are in drop D too; Rusty Cage has only the low string tuned down to B, and Head Down, Burden in My Hand and Pretty Noose are in C G C G G E. The Superunknown title track is in D G D G B E, Mailman in C G D G B E as he remembers it, and My Wave in E E B B B B. On the 2013 tour he strung his Guild S-100 with GHS .009 to .046, with heavier strings on a second S-100 for the lower tunings.",
+      "es": "Kim Thayil compuso Nothing to Say y Flower en drop D, y Black Hole Sun, Outshined y Spoonman, de Soundgarden, también van en drop D; Rusty Cage lleva solo la sexta cuerda bajada a Si, y Head Down, Burden in My Hand y Pretty Noose van en Do Sol Do Sol Sol Mi. El tema que da título a Superunknown va en Re Sol Re Sol Si Mi, Mailman en Do Sol Re Sol Si Mi según lo recuerda él, y My Wave en Mi Mi Si Si Si Si. En la gira de 2013 montaba en su Guild S-100 cuerdas GHS de .009 a .046, y una segunda S-100 llevaba cuerdas más gruesas para las afinaciones graves.",
+      "de": "Kim Thayil schrieb Nothing to Say und Flower in Drop D, und auch Black Hole Sun, Outshined und Spoonman von Soundgarden stehen in Drop D; bei Rusty Cage ist nur die tiefe Saite auf H heruntergestimmt, Head Down, Burden in My Hand und Pretty Noose stehen in C G C G G E. Der Titelsong von Superunknown steht in D G D G H E, Mailman nach seiner Erinnerung in C G D G H E und My Wave in E E H H H H. Auf der Tour 2013 war seine Guild S-100 mit GHS .009 bis .046 besaitet, eine zweite S-100 für die tieferen Stimmungen mit dickeren Saiten.",
+      "fr": "Kim Thayil a écrit Nothing to Say et Flower en drop D, et Black Hole Sun, Outshined et Spoonman, de Soundgarden, sont aussi en drop D ; Rusty Cage n'a que la corde grave descendue en Si, et Head Down, Burden in My Hand et Pretty Noose sont en Do Sol Do Sol Sol Mi. Le morceau-titre de Superunknown est en Ré Sol Ré Sol Si Mi, Mailman en Do Sol Ré Sol Si Mi selon ses souvenirs, et My Wave en Mi Mi Si Si Si Si. Lors de la tournée de 2013, sa Guild S-100 était montée en GHS .009-.046, et une deuxième S-100 en cordes plus grosses pour les accordages graves.",
+      "sources": [
+        "gw-thayil-tunings",
+        "gw-screaming-life",
+        "hl-black-hole-sun",
+        "hl-outshined",
+        "hl-spoonman",
+        "hl-rusty-cage",
+        "gp-six-songs",
+        "hl-burden",
+        "mn-pretty-noose",
+        "hl-superunknown",
+        "hl-my-wave",
+        "pg-rig-rundown"
+      ]
+    },
+    "setup": [
+      {
+        "en": "The Guild S-100 he bought at 18 was a black secondhand one that cost him around $235. In Premier Guitar's 2013 rig rundown his main guitar is a black 1990s reissue S-100 that he has had since the early 1990s; he prefers the model for the distance between the tailpiece and the bridge, because he plays and bends strings behind the bridge.",
+        "es": "La Guild S-100 que se compró a los 18 años era una negra de segunda mano que le costó unos 235 dólares. En el reportaje de Premier Guitar de 2013, su guitarra principal es una S-100 negra, reedición de los noventa, que tiene desde principios de esa década; prefiere ese modelo por la distancia entre el cordal y el puente, porque toca y estira cuerdas por detrás del puente.",
+        "de": "Die Guild S-100, die er sich mit 18 kaufte, war ein schwarzes Gebrauchtinstrument für etwa 235 Dollar. Im Bericht von Premier Guitar von 2013 ist seine Hauptgitarre eine schwarze S-100 als Reissue aus den Neunzigern, die er seit Anfang der Neunziger hat; er mag das Modell wegen des Abstands zwischen Saitenhalter und Steg, weil er hinter dem Steg spielt und dort auch Saiten zieht.",
+        "fr": "La Guild S-100 qu'il s'est achetée à 18 ans était une noire d'occasion qui lui a coûté environ 235 dollars. Dans le reportage de Premier Guitar de 2013, sa guitare principale est une S-100 noire, une réédition des années 1990 qu'il a depuis le début de cette décennie ; il préfère ce modèle pour la distance entre le cordier et le chevalet, car il joue et tire des cordes derrière le chevalet.",
+        "sources": ["gw-thayil-tunings", "pg-rig-rundown"]
+      },
+      {
+        "en": "In drop D he found it easier to bend strings the way lead players do in solos. With so many tunings, Soundgarden toured with eight or nine guitars in some cases, since every few songs needed a different one.",
+        "es": "En drop D le resultaba más fácil estirar las cuerdas, como hacen los guitarristas solistas en los solos. Con tantas afinaciones, Soundgarden llegó a salir de gira con ocho o nueve guitarras, porque cada pocas canciones hacía falta cambiar de afinación.",
+        "de": "In Drop D fiel es ihm leichter, Saiten zu ziehen, so wie Leadgitarristen es in Soli tun. Bei so vielen Stimmungen gingen Soundgarden zum Teil mit acht oder neun Gitarren auf Tour, weil alle paar Songs eine andere Stimmung nötig war.",
+        "fr": "En drop D, il trouvait plus facile de tirer les cordes, comme le font les guitaristes solistes dans leurs solos. Avec autant d'accordages, Soundgarden partait parfois en tournée avec huit ou neuf guitares, parce qu'il fallait changer d'accordage toutes les deux ou trois chansons.",
+        "sources": ["gw-thayil-tunings"]
+      },
+      {
+        "en": "4th of July was hard to record because of its tuning: the band had to use very heavy strings, which got in the way of his bending and finger vibrato. Heavier strings hold a low tuning better, he says, while looser strings tuned down go sharp when you squeeze the neck too hard.",
+        "es": "4th of July costó grabarla por su afinación: el grupo tuvo que usar cuerdas muy gruesas, que le estorbaban para estirar y para el vibrato con los dedos. Según él, las cuerdas más gruesas aguantan mejor una afinación grave, mientras que las más flojas, bajadas de tono, se van hacia arriba si aprietas demasiado el mástil.",
+        "de": "4th of July war wegen der Stimmung schwer aufzunehmen: Die Band musste sehr dicke Saiten nehmen, die ihm beim Ziehen und beim Fingervibrato im Weg waren. Dickere Saiten halten eine tiefe Stimmung besser, sagt er, während lockerere, heruntergestimmte Saiten zu hoch klingen, wenn man den Hals zu fest drückt.",
+        "fr": "4th of July a été difficile à enregistrer à cause de son accordage : le groupe a dû prendre des cordes très grosses, qui le gênaient pour les tirés et le vibrato aux doigts. D'après lui, les cordes plus grosses tiennent mieux un accordage grave, alors que des cordes plus lâches, descendues, sonnent trop haut quand on serre trop le manche.",
+        "sources": ["gw-thayil-tunings"]
+      }
+    ]
   }
 }
