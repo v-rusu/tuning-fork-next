@@ -41,6 +41,13 @@
       "read": "2026-12-04"
     },
     {
+      "id": "ag-wywh",
+      "url": "https://acousticguitar.com/acoustic-classic-a-dadgad-arrangement-of-pink-floyds-wish-you-were-here/",
+      "title": "Acoustic Classic: A DADGAD Arrangement of Pink Floyd’s “Wish You Were Here”",
+      "publisher": "Acoustic Guitar",
+      "read": "2026-12-04"
+    },
+    {
       "id": "ghs-11344",
       "url": "https://www.ghsstrings.com/products/11344-david-gilmour-signature",
       "title": "Sets - David Gilmour Signature",
@@ -70,10 +77,6 @@
     {
       "tuning": "dropD",
       "sources": ["hl-another-brick"]
-    },
-    {
-      "tuning": "openG",
-      "sources": ["hl-wish-you-were-here"]
     }
   ],
   "songs": [
@@ -87,6 +90,17 @@
         "fr": "Wish You Were Here (1975), sur sa Stratocaster noire, d'après la liste du matériel de cet enregistrement dressée par Guitar World."
       },
       "sources": ["gw-tonal2"]
+    },
+    {
+      "title": "Wish You Were Here",
+      "tuning": "standard",
+      "note": {
+        "en": "Wish You Were Here. The tuning is the one Acoustic Guitar magazine's lesson gives: it says his intro solo was played in standard tuning with no capo. It does not say how the 12-string that opens the song was tuned. Hal Leonard's transcription puts two further guitars, 4 and 5, in open G and does not say what they are.",
+        "es": "Wish You Were Here. La afinación es la que da la lección de la revista Acoustic Guitar, según la cual tocó el solo de la introducción en afinación estándar y sin cejilla. No dice cómo estaba afinada la guitarra de 12 cuerdas con la que empieza la canción. La transcripción de Hal Leonard pone otras dos guitarras, la 4 y la 5, en Sol abierto y no dice qué instrumentos son.",
+        "de": "Wish You Were Here. Die Stimmung stammt aus einem Workshop des Magazins Acoustic Guitar, nach dem er das Intro-Solo in Standardstimmung und ohne Kapodaster spielte. Wie die zwölfsaitige Gitarre gestimmt war, mit der der Song beginnt, sagt der Workshop nicht. Die Transkription von Hal Leonard setzt zwei weitere Gitarren, 4 und 5, auf Open G und sagt nicht, was für Instrumente das sind.",
+        "fr": "Wish You Were Here. L'accordage est celui que donne une leçon du magazine Acoustic Guitar, selon laquelle il a joué le solo d'intro en accordage standard, sans capodastre. Elle ne dit pas comment était accordée la 12 cordes qui ouvre le morceau. La transcription de Hal Leonard met deux autres guitares, la 4 et la 5, en open G et ne dit pas de quels instruments il s'agit."
+      },
+      "sources": ["ag-wywh", "hl-wish-you-were-here"]
     },
     {
       "title": "Comfortably Numb",
@@ -109,17 +123,6 @@
         "fr": "The Wall. Dans la transcription de Hal Leonard, seule la guitare 3 est en drop D, un riff saturé avec un octaveur, deux guitares réunies en une. Elle ne donne pas d'accordage pour les guitares 1 et 2, en son clair."
       },
       "sources": ["hl-another-brick"]
-    },
-    {
-      "title": "Wish You Were Here",
-      "tuning": "openG",
-      "note": {
-        "en": "Wish You Were Here. In Hal Leonard's transcription guitars 4 and 5 are in open G. It gives no tuning for the other guitars, among them guitar 1, the 12-string acoustic of the intro.",
-        "es": "Wish You Were Here. En la transcripción de Hal Leonard las guitarras 4 y 5 están en Sol abierto. No da afinación para las demás, entre ellas la guitarra 1, la acústica de 12 cuerdas de la introducción.",
-        "de": "Wish You Were Here. In der Transkription von Hal Leonard stehen die Gitarren 4 und 5 in Open G. Für die übrigen, darunter Gitarre 1, die zwölfsaitige Akustikgitarre im Intro, gibt sie keine Stimmung an.",
-        "fr": "Wish You Were Here. Dans la transcription de Hal Leonard, les guitares 4 et 5 sont en open G. Elle ne donne pas d'accordage pour les autres, dont la guitare 1, l'acoustique 12 cordes de l'intro."
-      },
-      "sources": ["hl-wish-you-were-here"]
     }
   ],
   "strings": [
@@ -175,11 +178,11 @@
   ],
   "text": {
     "summary": {
-      "en": "David Gilmour played Shine On You Crazy Diamond (Parts I–V) and the Comfortably Numb solos in standard tuning, and Hal Leonard's transcriptions put one guitar of Another Brick in the Wall, Part 2 in drop D and two guitars of Wish You Were Here in open G. GHS says he started on its Boomers for The Wall in 1979 and uses .010 to .048 on his Stratocaster and .0105 to .050 on his Les Paul, while Guitar World lists Gibson Sonomatic strings, .010 to .044, on the Comfortably Numb solos.",
-      "es": "David Gilmour tocó Shine On You Crazy Diamond (Parts I–V) y los solos de Comfortably Numb en afinación estándar, y las transcripciones de Hal Leonard ponen una guitarra de Another Brick in the Wall, Part 2 en drop D y dos guitarras de Wish You Were Here en Sol abierto. GHS dice que empezó con sus Boomers en The Wall, en 1979, y que usa de .010 a .048 en su Stratocaster y de .0105 a .050 en su Les Paul, mientras que Guitar World da cuerdas Gibson Sonomatic, de .010 a .044, en los solos de Comfortably Numb.",
-      "de": "David Gilmour spielte Shine On You Crazy Diamond (Parts I–V) und die Soli von Comfortably Numb in Standardstimmung, und die Transkriptionen von Hal Leonard setzen eine Gitarre von Another Brick in the Wall, Part 2 auf Drop D und zwei Gitarren von Wish You Were Here auf Open G. Laut GHS begann er 1979 bei The Wall mit deren Boomers und spielt .010 bis .048 auf seiner Stratocaster und .0105 bis .050 auf seiner Les Paul, Guitar World nennt dagegen Gibson-Sonomatic-Saiten (.010 bis .044) für die Soli von Comfortably Numb.",
-      "fr": "David Gilmour a joué Shine On You Crazy Diamond (Parts I–V) et les solos de Comfortably Numb en accordage standard, et les transcriptions de Hal Leonard mettent une guitare d'Another Brick in the Wall, Part 2 en drop D et deux guitares de Wish You Were Here en open G. D'après GHS, il a commencé avec ses Boomers sur The Wall en 1979 et utilise du .010 à .048 sur sa Stratocaster et du .0105 à .050 sur sa Les Paul, alors que Guitar World indique des cordes Gibson Sonomatic, .010 à .044, sur les solos de Comfortably Numb.",
-      "sources": ["gw-tonal2", "gw-numb", "hl-another-brick", "hl-wish-you-were-here", "ghs-11344"]
+      "en": "David Gilmour played Shine On You Crazy Diamond (Parts I–V) and the Comfortably Numb solos in standard tuning, and Hal Leonard's transcription puts one guitar of Another Brick in the Wall, Part 2 in drop D. GHS says he started on its Boomers for The Wall in 1979 and uses .010 to .048 on his Stratocaster and .0105 to .050 on his Les Paul, while Guitar World lists Gibson Sonomatic strings, .010 to .044, on the Comfortably Numb solos.",
+      "es": "David Gilmour tocó Shine On You Crazy Diamond (Parts I–V) y los solos de Comfortably Numb en afinación estándar, y la transcripción de Hal Leonard pone una guitarra de Another Brick in the Wall, Part 2 en drop D. GHS dice que empezó con sus Boomers en The Wall, en 1979, y que usa de .010 a .048 en su Stratocaster y de .0105 a .050 en su Les Paul, mientras que Guitar World da cuerdas Gibson Sonomatic, de .010 a .044, en los solos de Comfortably Numb.",
+      "de": "David Gilmour spielte Shine On You Crazy Diamond (Parts I–V) und die Soli von Comfortably Numb in Standardstimmung, und die Transkription von Hal Leonard setzt eine Gitarre von Another Brick in the Wall, Part 2 auf Drop D. Laut GHS begann er 1979 bei The Wall mit deren Boomers und spielt .010 bis .048 auf seiner Stratocaster und .0105 bis .050 auf seiner Les Paul, Guitar World nennt dagegen Gibson-Sonomatic-Saiten (.010 bis .044) für die Soli von Comfortably Numb.",
+      "fr": "David Gilmour a joué Shine On You Crazy Diamond (Parts I–V) et les solos de Comfortably Numb en accordage standard, et la transcription de Hal Leonard met une guitare d'Another Brick in the Wall, Part 2 en drop D. D'après GHS, il a commencé avec ses Boomers sur The Wall en 1979 et utilise du .010 à .048 sur sa Stratocaster et du .0105 à .050 sur sa Les Paul, alors que Guitar World indique des cordes Gibson Sonomatic, .010 à .044, sur les solos de Comfortably Numb.",
+      "sources": ["gw-tonal2", "gw-numb", "hl-another-brick", "ghs-11344"]
     },
     "setup": [
       {
