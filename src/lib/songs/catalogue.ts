@@ -9,7 +9,8 @@
  * - A song's slug is `<band slug>-<title part>`. The title part is the entries'
  *   `slug`, else the title by the artist slug rule (`getArtistSlug`), which is
  *   allowed only for a title of plain ASCII characters that gives a non-empty
- *   slug: the rule drops every other character ("Ænema" would give "nema").
+ *   slug: the rule keeps only ASCII letters and digits, so it would drop any
+ *   other letter silently ("Ænema" would give "nema").
  * - A band and its songs are published when a band file names the band. The
  *   catalogue holds only published bands and songs, but the slug rules are
  *   checked for every entry that has a band, so adding a band file never
