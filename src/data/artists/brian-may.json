@@ -2,84 +2,247 @@
   "name": "Brian May",
   "bands": ["Queen"],
   "genre": "classic_rock",
-  "checked": "2026-01-21",
-  "status": "legacy",
+  "checked": "2026-12-04",
+  "status": "sourced",
   "sources": [
     {
-      "id": "s1",
-      "url": "https://www.stringsdirect.co.uk/blogs/blog/player-spotlight-brian-may"
+      "id": "gw-tymd",
+      "url": "https://www.guitarworld.com/artists/the-secrets-behind-brian-mays-guitar-sound-on-queens-tie-your-mother-down",
+      "title": "The Secrets Behind Brian May's Guitar Sound on Queen's \"Tie Your Mother Down\"",
+      "publisher": "Guitar World",
+      "read": "2026-12-04"
     },
     {
-      "id": "s2",
-      "url": "https://www.reddit.com/r/todayilearned/comments/wprw0c/til_queen_guitarist_brian_may_uses_banjo_strings/"
+      "id": "gp-1983",
+      "url": "https://www.guitarplayer.com/players/brian-may-reveals-the-magic-behind-his-recording-studio-wizardry",
+      "title": "Brian May Reveals the Magic Behind His Recording Studio Wizardry",
+      "publisher": "Guitar Player",
+      "read": "2026-12-04"
     },
     {
-      "id": "s3",
-      "url": "https://www.groundguitar.com/brian-may-guitars-and-gear/"
+      "id": "hl-prophets-song",
+      "url": "https://www.sheetmusicdirect.com/en-US/se/ID_No/165967/Product.aspx",
+      "title": "The Prophet's Song, guitar tab transcription, page 1",
+      "publisher": "Hal Leonard (Sheet Music Direct)",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "bm-tg-2011",
+      "url": "https://brianmay.com/brian-news/2011/07/fat-bottomed-girls-brian-talks-to-total-guitar/",
+      "title": "Fat Bottomed Girls – Brian talks to Total Guitar",
+      "publisher": "brianmay.com (from Total Guitar, July 2011)",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "hl-fat-bottomed-girls",
+      "url": "https://www.sheetmusicdirect.com/en-US/se/ID_No/157210/Product.aspx",
+      "title": "Fat Bottomed Girls, guitar tab transcription, page 1",
+      "publisher": "Hal Leonard (Sheet Music Direct)",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "hl-hammer-to-fall",
+      "url": "https://www.sheetmusicdirect.com/en-US/se/ID_No/165945/Product.aspx",
+      "title": "Hammer To Fall, guitar tab transcription, page 1",
+      "publisher": "Hal Leonard (Sheet Music Direct)",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "optima-2028bm",
+      "url": "https://optima-strings.com/shop/en/guitar-bass/electric-guitar/24k-gold/1/2028.bm-electric-guitar-24k-gold-strings-set-brian-may-signature",
+      "title": "Electric guitar 24K GOLD STRINGS set 'Brian May' signature",
+      "publisher": "Optima Strings",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "pg-rig-rundown",
+      "url": "https://www.premierguitar.com/videos/rig-rundown/rig-rundown-queens-brian-may",
+      "title": "Rig Rundown: Queen's Brian May",
+      "publisher": "Premier Guitar",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "gim-2016",
+      "url": "https://www.guitarinteractivemagazine.com/features/feature-pete-malandrone-interview/",
+      "title": "Pete Malandrone Interview",
+      "publisher": "Guitar Interactive (Internet Archive copy)",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "gw-2008",
+      "url": "https://www.guitarworld.com/features/queen-kind-magic",
+      "title": "Queen: A Kind of Magic",
+      "publisher": "Guitar World",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "gp-2004",
+      "url": "https://www.guitarplayer.com/guitarists/brian-may-guitar-tone-jeff-beck",
+      "title": "Queen’s Brian May on Jeff Beck and the guitar tone that changed his life",
+      "publisher": "Guitar Player",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "gp-red-special",
+      "url": "https://www.guitarplayer.com/guitars/brian-may-on-doubting-the-red-special",
+      "title": "Brian May tells how he fought the naysayers to make the Red Special Queen's secret weapon",
+      "publisher": "Guitar Player",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "gw-2024",
+      "url": "https://www.guitarworld.com/features/brian-may-guitar-world-2024-queen-guitarist-talks-gibson-freddie-mercury-and-tone",
+      "title": "Brian May on his symbiotic songwriting relationship with Freddie Mercury – and the guitar innovations he never got credit for",
+      "publisher": "Guitar World",
+      "read": "2026-12-04"
     }
   ],
   "tunings": [
     {
       "tuning": "standard",
-      "asWritten": "E Standard"
+      "note": {
+        "en": "In 1983 he told Guitar Player that drop D was the only other tuning he had used.",
+        "es": "En 1983 le dijo a Guitar Player que el drop D era la única otra afinación que había usado.",
+        "de": "1983 sagte er im Interview mit Guitar Player, Drop D sei die einzige andere Stimmung, die er benutzt habe.",
+        "fr": "En 1983, il expliquait à Guitar Player que le drop D était le seul autre accordage qu'il avait utilisé."
+      },
+      "sources": ["gw-tymd", "gp-1983"]
     },
     {
       "tuning": "dropD",
-      "asWritten": "Drop D"
+      "note": {
+        "en": "In 1983 he named The Prophet's Song, White Man and Fat Bottomed Girls as his songs with the low string tuned down to D. Hal Leonard also transcribes The Prophet's Song and Fat Bottomed Girls in drop D.",
+        "es": "En 1983 nombró The Prophet's Song, White Man y Fat Bottomed Girls como sus canciones con la sexta cuerda bajada a Re. Hal Leonard también transcribe The Prophet's Song y Fat Bottomed Girls en drop D.",
+        "de": "1983 nannte er The Prophet's Song, White Man und Fat Bottomed Girls als seine Songs mit der tiefen Saite auf D heruntergestimmt. Auch Hal Leonard transkribiert The Prophet's Song und Fat Bottomed Girls in Drop D.",
+        "fr": "En 1983, il citait The Prophet's Song, White Man et Fat Bottomed Girls comme ses morceaux avec la corde grave descendue en Ré. Hal Leonard transcrit lui aussi The Prophet's Song et Fat Bottomed Girls en drop D."
+      },
+      "sources": ["gp-1983", "hl-prophets-song", "hl-fat-bottomed-girls"]
+    },
+    {
+      "tuning": "halfStepDown",
+      "sources": ["hl-hammer-to-fall"]
     }
   ],
   "songs": [
     {
-      "title": "Bohemian Rhapsody",
-      "tuning": "standard",
-      "asWritten": "E Standard"
-    },
-    {
-      "title": "We Will Rock You",
-      "tuning": "standard",
-      "asWritten": "E Standard"
-    },
-    {
       "title": "Tie Your Mother Down",
+      "tuning": "standard",
+      "note": {
+        "en": "From A Day at the Races (1976). Guitar World's list of the gear on the recording gives standard tuning, and in 1983 he said he played its slide part in standard tuning with a glass slide.",
+        "es": "Del disco A Day at the Races (1976). La lista del equipo de esa grabación que da Guitar World indica afinación estándar, y en 1983 él contó que tocó la parte de slide en afinación estándar, con un slide de vidrio.",
+        "de": "Aus A Day at the Races (1976). Guitar Worlds Equipmentliste zu dieser Aufnahme nennt Standardstimmung, und 1983 sagte er, er habe den Slide-Part in Standardstimmung mit einem Glas-Bottleneck gespielt.",
+        "fr": "Extrait de A Day at the Races (1976). La liste du matériel de cet enregistrement dressée par Guitar World indique l'accordage standard, et en 1983 il racontait avoir joué la partie de slide en accordage standard, avec un bottleneck en verre."
+      },
+      "sources": ["gw-tymd", "gp-1983"]
+    },
+    {
+      "title": "The Prophet's Song",
       "tuning": "dropD",
-      "asWritten": "Drop D"
+      "note": {
+        "en": "From A Night at the Opera.",
+        "es": "Del disco A Night at the Opera.",
+        "de": "Aus A Night at the Opera.",
+        "fr": "Extrait de A Night at the Opera."
+      },
+      "sources": ["gp-1983", "hl-prophets-song"]
     },
     {
-      "title": "Brighton Rock",
-      "tuning": "standard",
-      "asWritten": "E Standard"
-    },
-    {
-      "title": "Killer Queen",
-      "tuning": "standard",
-      "asWritten": "E Standard"
-    },
-    {
-      "title": "The Show Must Go On",
-      "tuning": "standard",
-      "asWritten": "E Standard"
-    },
-    {
-      "title": "I Want It All",
-      "tuning": "standard",
-      "asWritten": "E Standard"
+      "title": "White Man",
+      "tuning": "dropD",
+      "note": {
+        "en": "From A Day at the Races.",
+        "es": "Del disco A Day at the Races.",
+        "de": "Aus A Day at the Races.",
+        "fr": "Extrait de A Day at the Races."
+      },
+      "sources": ["gp-1983"]
     },
     {
       "title": "Fat Bottomed Girls",
       "tuning": "dropD",
-      "asWritten": "Drop D"
+      "note": {
+        "en": "From Jazz. He told Total Guitar in 2011 that the song was written in drop D, in a swamp style, and not tuned down later in the studio.",
+        "es": "Del disco Jazz. En 2011 le contó a Total Guitar que la compuso ya en drop D, al estilo swamp, y que no la bajaron después en el estudio.",
+        "de": "Aus Jazz. 2011 erzählte er Total Guitar, der Song sei von Anfang an in Drop D geschrieben worden, im Swamp-Stil, und nicht erst im Studio heruntergestimmt.",
+        "fr": "Extrait de Jazz. En 2011, il expliquait à Total Guitar que le morceau avait été écrit d'emblée en drop D, dans un style swamp, et non réaccordé plus tard en studio."
+      },
+      "sources": ["bm-tg-2011", "hl-fat-bottomed-girls"]
     },
     {
-      "title": "Somebody to Love",
-      "tuning": "standard",
-      "asWritten": "E Standard"
+      "title": "Hammer to Fall",
+      "tuning": "halfStepDown",
+      "note": {
+        "en": "Hal Leonard's transcription has you tune down a half step. It does not say which recording it follows.",
+        "es": "La transcripción de Hal Leonard manda bajar medio tono. No dice qué grabación sigue.",
+        "de": "Die Transkription von Hal Leonard lässt einen Halbton tiefer stimmen. Welcher Aufnahme sie folgt, steht nicht dabei.",
+        "fr": "La transcription de Hal Leonard fait descendre d'un demi-ton. Elle ne dit pas quel enregistrement elle suit."
+      },
+      "sources": ["hl-hammer-to-fall"]
     }
   ],
-  "strings": [],
-  "legacy": {
-    "bio": "Brian Harold May (born 1947) built his iconic 'Red Special' guitar with his father using wood from a Victorian fireplace. This unique instrument, combined with his sixpence coin pick and Vox AC30 amplifiers, created Queen's distinctive multi-layered guitar sound. May earned a PhD in astrophysics and has worked with NASA. His orchestral approach to guitar - layering harmonies and creating 'guitar orchestras' - was innovative and influential. Queen sold over 300 million records, and May's guitar solos consistently rank among rock's greatest. He was knighted in 2023.",
-    "gearNotes": "May originally used banjo strings for his high E (.008 gauge) because standard guitar strings broke too frequently with his aggressive style. The Red Special's unique construction (zero fret, Burns Tri-Sonic pickups, extensive switching options) required specific string tension. His current Optima gold-plated strings reduce finger noise and corrosion. May's technique of playing close to the bridge with a coin (sixpence) produces his characteristic bright, cutting tone. The Red Special's tremolo system is unconventional and required custom string gauges for optimal performance.",
-    "stringBrand": "Optima 24K Gold Plated (Signature Series)",
-    "stringGauge": ".009-.042 (Originally used banjo strings for high E)"
+  "strings": [
+    {
+      "brand": "Optima",
+      "set": "24K Gold Brian May Signature",
+      "gauges": [0.009, 0.011, 0.016, 0.024, 0.032, 0.042],
+      "note": {
+        "en": "Gold-plated set 2028.BM, which Optima says was developed for him. Premier Guitar reported in 2014 that all his guitars were strung with Optima gold .009-.042, and his guitar tech Pete Malandrone said in 2016 that he uses his own .009 Optima Gold signature set.",
+        "es": "Juego chapado en oro 2028.BM, que según Optima se desarrolló para él. Premier Guitar contaba en 2014 que todas sus guitarras llevaban cuerdas Optima doradas .009-.042, y su técnico de guitarras, Pete Malandrone, dijo en 2016 que usa su propio juego signature Optima Gold de .009.",
+        "de": "Vergoldeter Satz 2028.BM, der laut Optima eigens für ihn entwickelt wurde. Premier Guitar berichtete 2014, dass alle seine Gitarren mit vergoldeten Optima-Saiten .009-.042 besaitet waren, und sein Gitarrentechniker Pete Malandrone sagte 2016, er spiele seinen eigenen Optima-Gold-Signature-Satz mit .009.",
+        "fr": "Jeu plaqué or 2028.BM, conçu pour lui d'après Optima. Premier Guitar rapportait en 2014 que toutes ses guitares étaient montées en cordes Optima dorées .009-.042, et son technicien guitare Pete Malandrone disait en 2016 qu'il utilise son propre jeu signature Optima Gold en .009."
+      },
+      "sources": ["optima-2028bm", "pg-rig-rundown", "gim-2016"]
+    },
+    {
+      "brand": "Rotosound",
+      "set": "British Steels",
+      "gauges": [0.008, 0.009, 0.011, 0.016, 0.022, 0.034],
+      "note": {
+        "en": "On Tie Your Mother Down (1976), in Guitar World's gear list for the recording.",
+        "es": "En Tie Your Mother Down (1976), según la lista de equipo que da Guitar World para esa grabación.",
+        "de": "Bei Tie Your Mother Down (1976), laut Guitar Worlds Equipmentliste zu dieser Aufnahme.",
+        "fr": "Sur Tie Your Mother Down (1976), d'après la liste du matériel de cet enregistrement dressée par Guitar World."
+      },
+      "sources": ["gw-tymd"]
+    }
+  ],
+  "text": {
+    "summary": {
+      "en": "Brian May recorded Queen's Tie Your Mother Down in standard tuning and tuned the low string down to D for The Prophet's Song, White Man and Fat Bottomed Girls. Hal Leonard transcribes Hammer to Fall a half step down. In 2014 all his guitars were strung with Optima gold strings, .009 to .042, the gauges of his signature set, and in 1976 he recorded Tie Your Mother Down with Rotosound strings, .008 to .034.",
+      "es": "Brian May grabó Tie Your Mother Down, de Queen, en afinación estándar y bajó la sexta cuerda a Re para The Prophet's Song, White Man y Fat Bottomed Girls. Hal Leonard transcribe Hammer to Fall medio tono abajo. En 2014 todas sus guitarras llevaban cuerdas Optima doradas de .009 a .042, los calibres de su juego signature, y en 1976 grabó Tie Your Mother Down con cuerdas Rotosound de .008 a .034.",
+      "de": "Brian May nahm Tie Your Mother Down von Queen in Standardstimmung auf und stimmte für The Prophet's Song, White Man und Fat Bottomed Girls die tiefe Saite auf D herunter. Hal Leonard transkribiert Hammer to Fall einen Halbton tiefer. 2014 waren alle seine Gitarren mit vergoldeten Optima-Saiten besaitet, .009 bis .042, den Stärken seines Signature-Satzes, und 1976 nahm er Tie Your Mother Down mit Rotosound-Saiten auf, .008 bis .034.",
+      "fr": "Brian May a enregistré Tie Your Mother Down, de Queen, en accordage standard et a descendu la corde grave en Ré pour The Prophet's Song, White Man et Fat Bottomed Girls. Hal Leonard transcrit Hammer to Fall un demi-ton plus bas. En 2014, toutes ses guitares étaient montées en cordes Optima dorées, .009 à .042, les tirants de son jeu signature, et en 1976 il a enregistré Tie Your Mother Down avec des cordes Rotosound, .008 à .034.",
+      "sources": ["gw-tymd", "gp-1983", "bm-tg-2011", "hl-prophets-song", "hl-fat-bottomed-girls", "hl-hammer-to-fall", "pg-rig-rundown", "optima-2028bm"]
+    },
+    "setup": [
+      {
+        "en": "Singer Freddie Mercury liked to write in E flat, A flat and F, May told Guitar World in 2008. Those are keys where the hand does not fall naturally on a guitar, and they pushed him to find unusual ways of playing. He said songs such as Bohemian Rhapsody and Killer Queen are in such keys, so open strings are rare in them, while his own Tie Your Mother Down is in A.",
+        "es": "Al cantante Freddie Mercury le gustaba componer en Mi bemol, La bemol y Fa, contó May a Guitar World en 2008. Son tonalidades en las que la mano no cae de forma natural sobre la guitarra, y eso le obligó a buscar maneras poco habituales de tocar. Dijo que canciones como Bohemian Rhapsody y Killer Queen están en esas tonalidades, así que en ellas casi no hay cuerdas al aire, mientras que su propia Tie Your Mother Down está en La.",
+        "de": "Sänger Freddie Mercury schrieb gern in Es, As und F, erzählte May 2008 im Interview mit Guitar World. In diesen Tonarten liegt die Hand auf der Gitarre nicht von selbst richtig, und das zwang ihn, ungewöhnliche Spielweisen zu finden. Songs wie Bohemian Rhapsody und Killer Queen stehen nach seinen Worten in solchen Tonarten, deshalb kommen darin kaum Leersaiten vor, während sein eigener Song Tie Your Mother Down in A steht.",
+        "fr": "Le chanteur Freddie Mercury aimait écrire en Mi bémol, La bémol et Fa, racontait May à Guitar World en 2008. Ce sont des tonalités où la main ne tombe pas naturellement sur le manche, et cela l'a obligé à trouver des façons de jouer inhabituelles. D'après lui, des morceaux comme Bohemian Rhapsody et Killer Queen sont dans ces tonalités, si bien que les cordes à vide y sont rares, alors que son propre Tie Your Mother Down est en La.",
+        "sources": ["gw-2008"]
+      },
+      {
+        "en": "He told Guitar Player in 2004 that after hearing James Burton bend the unwound third string of a Telecaster on Ricky Nelson's Hello Mary Lou, he and his friends rushed out to replace their wound third strings with Clifford Essex banjo strings from a London shop.",
+        "es": "En 2004 le contó a Guitar Player que, después de oír a James Burton estirar la tercera cuerda lisa de una Telecaster en Hello Mary Lou, de Ricky Nelson, él y sus amigos corrieron a cambiar sus terceras cuerdas entorchadas por cuerdas de banjo Clifford Essex de una tienda de Londres.",
+        "de": "2004 erzählte er Guitar Player, dass er und seine Freunde ihre umsponnenen G-Saiten schnell durch Banjosaiten von Clifford Essex aus einem Londoner Laden ersetzten, nachdem sie gehört hatten, wie James Burton in Ricky Nelsons Hello Mary Lou die blanke G-Saite einer Telecaster zieht.",
+        "fr": "En 2004, il racontait à Guitar Player qu'après avoir entendu James Burton tirer la corde de sol non filée d'une Telecaster sur Hello Mary Lou de Ricky Nelson, ses amis et lui s'étaient précipités pour remplacer leurs cordes de sol filées par des cordes de banjo Clifford Essex achetées dans une boutique de Londres.",
+        "sources": ["gp-2004"]
+      },
+      {
+        "en": "The Red Special, the guitar he built with his father, has a 24-inch scale. Its vibrato pivots on a knife edge, with two motorcycle springs balancing the pull of the strings, and the strings pass over a bridge of rollers he made so that each one can move on its own when the arm is used. He has told Guitar Player that if a string breaks, the whole guitar goes out of tune.",
+        "es": "La Red Special, la guitarra que construyó con su padre, tiene una escala de 24 pulgadas. Su vibrato pivota sobre un filo de cuchilla, con dos muelles de moto que equilibran la tensión de las cuerdas, y las cuerdas pasan por un puente de rodillos que él mismo hizo para que cada una pueda moverse por separado al usar la palanca. Ha contado a Guitar Player que, si se rompe una cuerda, se desafina toda la guitarra.",
+        "de": "Die Red Special, die Gitarre, die er mit seinem Vater gebaut hat, hat eine Mensur von 24 Zoll. Ihr Vibrato lagert auf einer Messerschneide, zwei Motorradfedern halten dem Saitenzug die Waage, und die Saiten laufen über einen Steg mit Rollen, den er selbst gebaut hat, damit sich jede Saite beim Einsatz des Hebels für sich bewegen kann. Guitar Player erzählte er, dass die ganze Gitarre verstimmt ist, sobald eine Saite reißt.",
+        "fr": "La Red Special, la guitare qu'il a construite avec son père, a un diapason de 24 pouces. Son vibrato pivote sur un couteau, deux ressorts de moto équilibrant la tension des cordes, et les cordes passent sur un chevalet à rouleaux qu'il a fabriqué pour que chacune puisse bouger séparément quand on utilise le levier. Il a raconté à Guitar Player que si une corde casse, toute la guitare se désaccorde.",
+        "sources": ["gw-tymd", "pg-rig-rundown", "gp-red-special", "gw-2024"]
+      },
+      {
+        "en": "On Queen's summer tour with Adam Lambert in 2014 he changed guitars for two songs, Premier Guitar reported. He played Fat Bottomed Girls, which is in drop D, on a green Red Special replica built by the British luthier Andrew Guyton, and Crazy Little Thing Called Love on another Guyton replica with an f-hole, a fixed bridge and a piezo pickup.",
+        "es": "En la gira de verano de Queen con Adam Lambert, en 2014, cambiaba de guitarra en dos canciones, según Premier Guitar. Tocaba Fat Bottomed Girls, que va en drop D, con una réplica verde de la Red Special construida por el luthier británico Andrew Guyton, y Crazy Little Thing Called Love con otra réplica de Guyton que tiene una abertura en f, puente fijo y una pastilla piezoeléctrica.",
+        "de": "Auf der Sommertour von Queen mit Adam Lambert 2014 wechselte er laut Premier Guitar bei zwei Songs die Gitarre. Fat Bottomed Girls, das in Drop D steht, spielte er auf einem grünen Nachbau der Red Special vom britischen Gitarrenbauer Andrew Guyton, Crazy Little Thing Called Love auf einem weiteren Guyton-Nachbau mit F-Loch, festem Steg und Piezo-Tonabnehmer.",
+        "fr": "Lors de la tournée d'été de Queen avec Adam Lambert, en 2014, il changeait de guitare pour deux morceaux, d'après Premier Guitar. Il jouait Fat Bottomed Girls, qui est en drop D, sur une réplique verte de la Red Special construite par le luthier britannique Andrew Guyton, et Crazy Little Thing Called Love sur une autre réplique de Guyton avec une ouïe en f, un chevalet fixe et un micro piézo.",
+        "sources": ["pg-rig-rundown"]
+      }
+    ]
   }
 }
