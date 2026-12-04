@@ -2,12 +2,16 @@
 
 Data: `src/data/artists/j-mascis.json` (`status: sourced`). Checked 2026-12-04; every source below was opened on that date and the sentence quoted is the one the fact rests on. Only tunings, capos, strings and the setup of his guitars are used.
 
+Order of the tunings: no source says which tuning he used most, so the order is the one that reads best for someone tuning up to play Dinosaur Jr. Standard comes first, with its guard that the tuning is MusicRadar's lesson's and not a statement about the record. Open G comes second: asked in 2016 whether he had experimented with open tunings like Keith Richards, he said "Not at first.", and the sources give open G for two songs, of 2016 and 2021. The summary leads with the capo and the lesson, then open G for the two songs he names. The page prints each song under its tuning in the order of `tunings`; the `songs` array follows the same order (Out There first) so the file reads the same way.
+
 ## Claims
 
 | Fact on the page | Source id | URL | Supporting sentence |
 | --- | --- | --- | --- |
 | Open G: he calls it the Keith tuning, after Keith Richards, and used it on Goin Down | pg-keeps-loud | https://www.premierguitar.com/artists/j-mascis-keeps-it-loud | "I did use the Keith tuning [open G] on the new album, on the song “Goin Down.”" (his answer to "Did you experiment with open tunings, like Keith?", which follows a question on his influences Mick Taylor and Keith Richards) |
 | (same: Keith is Keith Richards) | pg-keeps-loud | same | "You’ve said that two of your big influences were Mick Taylor and Keith Richards." (the interviewer's question) |
+| Asked in 2016 whether he had experimented with open tunings like Keith Richards, he said not at first (open G's note; the summary's "did not try open tunings at first") | pg-keeps-loud | same | "Not at first." (his whole answer before "I did use the Keith tuning", to the question "Did you experiment with open tunings, like Keith?") |
+| He uses a capo to find a key he can sing in (summary) | pg-keeps-loud | same | "That was just from trying to sing." (his answer to "Did Richards inspire you to use a capo as well?") |
 | Goin Down is from 2016, on Give a Glimpse of What Yer Not | pg-keeps-loud | same | "Get an inside look at the making of Dinosaur Jr.’s new album, Give a Glimpse of What Yer Not." (standfirst; the byline is dated "Jul 15, 2016") |
 | Goin Down is the opening song of that album | mr-rig-tour | https://www.musicradar.com/news/rig-tour-dinosaur-jrs-j-mascis | "We use it on the first song on the new album, Goin Down, and it’s also played on The Wagon." (on his Danelectro electric sitar copy; the article is dated 14 March 2017) |
 | On tour in 2017 he played Goin Down on a Squier Thinline Telecaster that Fender had fitted with a jumbo-fret neck | mr-rig-tour | same | "I got this from Fender… it was a Squier thinline but they had some pre-made necks with jumbo frets, because I didn’t like the original neck." and "I use this guitar on Goin Down, Start Choppin and I Walk For Miles." (under the heading "Fender Thinline Telecaster") |
