@@ -51,7 +51,9 @@ const MAX_GAUGE = 0.2;
 const TOP_FIELDS = ['name', 'bands', 'genre', 'checked', 'status', 'sources', 'tunings', 'songs', 'strings', 'text'];
 const SOURCE_FIELDS = ['id', 'url', 'title', 'publisher', 'read', 'language'];
 const TUNING_FIELDS = ['tuning', 'note', 'sources'];
-const SONG_FIELDS = ['title', 'tuning', 'note', 'sources'];
+const SONG_FIELDS = ['title', 'tuning', 'band', 'slug', 'note', 'sources'];
+/** A song's `slug`: lower-case ASCII letters and digits in groups joined by single hyphens. */
+const SONG_SLUG = /^[a-z0-9]+(-[a-z0-9]+)*$/;
 const STRINGS_FIELDS = ['brand', 'set', 'gauges', 'range', 'note', 'sources'];
 
 type Json = Record<string, unknown>;
@@ -187,6 +189,9 @@ function checkArtist(
   // loaded, so a broken tuning is reported once, not again for its songs.
   const tuningKeys = new Set(tunings.map((tuning) => tuningKey(tuning.ref)));
   const allTuningsLoaded = Array.isArray(data.tunings) && tunings.length > 0 && tunings.length === data.tunings.length;
+  // A song's `band` is one of the file's `bands`, checked only when `bands`
+  // is a valid list, so a broken `bands` is reported once.
+  const bands = Array.isArray(data.bands) && data.bands.every(isText) ? (data.bands as string[]) : undefined;
   const songs: ArtistSong[] = [];
   if (!Array.isArray(data.songs)) {
     problem('songs', 'must be a list (an empty list if none)');
@@ -203,7 +208,8 @@ function checkArtist(
         const name = ref.kind === 'site' ? ref.tuning.id : ref.label;
         problem(`${at}.tuning`, `"${name}" is not among the tunings of this file: a sourced artist lists every tuning its songs are in`);
       }
-      if (ref) songs.push({ title: String(entry.title), ref, note, sources: cited });
+      const { band, slug } = checkSongBand(entry, at, bands, problem);
+      if (ref) songs.push({ title: String(entry.title), ref, ...(band !== undefined && { band }), ...(slug !== undefined && { slug }), note, sources: cited });
     });
   }
 
@@ -338,6 +344,43 @@ function checkTuningRef(value: unknown, at: string, { problem, tuningsById }: Ch
   }
   problem(at, 'must be the id of a guitar tuning of the site ("dropD") or a described tuning { "label": ..., "notes": [...] }');
   return undefined;
+}
+
+/**
+ * A song's `band` and `slug`, returned when they are valid. `bands` is the
+ * file's list, undefined when it is broken (then `band` is not compared).
+ */
+function checkSongBand(
+  entry: Json,
+  at: string,
+  bands: string[] | undefined,
+  problem: (field: string, message: string) => void,
+): { band?: string; slug?: string } {
+  let band: string | undefined;
+  if (entry.band !== undefined) {
+    if (!isText(entry.band)) {
+      problem(`${at}.band`, "must be text: the band that recorded the song, as one of the file's bands writes it (leave band out if none)");
+    } else if (bands && !bands.includes(entry.band)) {
+      problem(
+        `${at}.band`,
+        bands.length > 0
+          ? `"${entry.band}" is not one of the file's bands (${bands.map((name) => JSON.stringify(name)).join(', ')}): write one of them exactly`
+          : `"${entry.band}" is not one of the file's bands, which lists none: add the band to bands first`,
+      );
+    } else {
+      band = entry.band;
+    }
+  }
+  let slug: string | undefined;
+  if (entry.slug !== undefined) {
+    if (typeof entry.slug !== 'string' || !SONG_SLUG.test(entry.slug)) {
+      problem(`${at}.slug`, `${JSON.stringify(entry.slug)} is not a slug: lower-case ASCII letters and digits in groups joined by single hyphens, such as "black-hole-sun"`);
+    } else {
+      slug = entry.slug;
+    }
+    if (entry.band === undefined) problem(`${at}.slug`, 'allowed only on a song with a band: add band, or leave slug out');
+  }
+  return { band, slug };
 }
 
 function checkLocalized(value: unknown, at: string, { problem }: Checks, extra: string[] = []): LocalizedText | undefined {
