@@ -2,75 +2,136 @@
   "name": "Jeff Beck",
   "bands": [],
   "genre": "classic_rock",
-  "checked": "2026-01-21",
-  "status": "legacy",
+  "checked": "2026-12-04",
+  "status": "sourced",
   "sources": [
     {
-      "id": "s1",
-      "url": "https://www.ultimate-guitar.com/forum/showthread.php?t=1294858"
+      "id": "gw-freeway",
+      "url": "https://www.guitarworld.com/features/jeff-beck-freeway-jam-guitar-tone",
+      "title": "The secrets behind Jeff Beck’s guitar tone on Freeway Jam",
+      "publisher": "Guitar World",
+      "read": "2026-12-04"
     },
     {
-      "id": "s2",
-      "url": "https://www.groundguitar.com/jeff-beck-guitars-and-gear/"
+      "id": "gcom-hotrod",
+      "url": "https://guitar.com/features/hot-rod-hero-jeff-beck-cars-guitars/",
+      "title": "Hot Rod Hero—Jeff Beck on Cars and Guitars",
+      "publisher": "Guitar.com",
+      "read": "2026-12-04"
     },
     {
-      "id": "s3",
-      "url": "https://www.guitarguitar.co.uk/news/142212/"
+      "id": "vg-2011",
+      "url": "https://www.vintageguitar.com/9486/jeff-beck/",
+      "title": "Jeff Beck: He Can’t Help It... He Just Keeps Getting Better",
+      "publisher": "Vintage Guitar (Internet Archive copy)",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "gp-1999",
+      "url": "https://www.guitarplayer.com/guitarists/jeff-becks-microtonal-guitar-approach",
+      "title": "Behind Jeff Beck's Microtonal Guitar Approach",
+      "publisher": "Guitar Player",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "gp-2010",
+      "url": "https://www.guitarplayer.com/players/jeff-beck-emotion-and-commotion-2010",
+      "title": "Jeff Beck: “I’ve Done a Whole Tour with a Fender Twin When Stevie Ray Vaughan Was Going Through About Four Billion Watts... He Asked Me, ‘What the Hell Are You Using? Are Your Amps Under the Stage?’”",
+      "publisher": "Guitar Player",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "gp-1968",
+      "url": "https://www.guitarplayer.com/news/remembering-jeff-beck-with-this-insightful-interview-from-the-guitar-player-vault",
+      "title": "Remembering Jeff Beck With This Insightful Interview From the ‘Guitar Player’ Vault",
+      "publisher": "Guitar Player",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "pg-strings",
+      "url": "https://www.premierguitar.com/pro-advice/guitar-strings",
+      "title": "String Myths, Part 1",
+      "publisher": "Premier Guitar",
+      "read": "2026-12-04"
     }
   ],
   "tunings": [
     {
       "tuning": "standard",
-      "asWritten": "E Standard"
+      "sources": ["gw-freeway"]
+    },
+    {
+      "tuning": "dropD",
+      "note": {
+        "en": "On a tour with B.B. King after his 2003 album Jeff, he said he tuned the E string down to D or to C and changed guitars for it, because doing that on his Strat on stage would throw the other five strings out.",
+        "es": "En una gira con B.B. King, después de su disco Jeff de 2003, contó que bajaba la cuerda de Mi a Re o a Do y que para eso cambiaba de guitarra, porque hacerlo en directo con su Strat desafinaría las otras cinco cuerdas.",
+        "de": "Auf einer Tour mit B.B. King nach seinem Album Jeff von 2003 sagte er, er stimme die E-Saite auf D oder auf C herunter und wechsle dafür die Gitarre, weil das auf der Bühne mit seiner Strat die anderen fünf Saiten verstimmen würde.",
+        "fr": "Lors d'une tournée avec B.B. King, après son album Jeff de 2003, il disait descendre la corde de Mi en Ré ou en Do et changer de guitare pour cela, parce que le faire sur scène avec sa Strat aurait désaccordé les cinq autres cordes."
+      },
+      "sources": ["gcom-hotrod"]
+    },
+    {
+      "tuning": { "label": "CADGBE", "notes": ["C", "A", "D", "G", "B", "E"] },
+      "note": {
+        "en": "The E string down to C, on the same tour, by his own account.",
+        "es": "La cuerda de Mi bajada a Do, en la misma gira, según él mismo.",
+        "de": "Die E-Saite auf C heruntergestimmt, auf derselben Tour, nach eigener Aussage.",
+        "fr": "La corde de Mi descendue en Do, pendant la même tournée, d'après lui."
+      },
+      "sources": ["gcom-hotrod"]
     }
   ],
   "songs": [
     {
-      "title": "Cause We've Ended as Lovers",
-      "tuning": "standard",
-      "asWritten": "E Standard"
-    },
-    {
-      "title": "Beck's Bolero",
-      "tuning": "standard",
-      "asWritten": "E Standard"
-    },
-    {
       "title": "Freeway Jam",
       "tuning": "standard",
-      "asWritten": "E Standard"
-    },
-    {
-      "title": "Blue Wind",
-      "tuning": "standard",
-      "asWritten": "E Standard"
-    },
-    {
-      "title": "Where Were You",
-      "tuning": "standard",
-      "asWritten": "E Standard"
-    },
-    {
-      "title": "People Get Ready",
-      "tuning": "standard",
-      "asWritten": "E Standard"
-    },
-    {
-      "title": "Brush With the Blues",
-      "tuning": "standard",
-      "asWritten": "E Standard"
-    },
-    {
-      "title": "A Day in the Life",
-      "tuning": "standard",
-      "asWritten": "E Standard"
+      "note": {
+        "en": "Blow by Blow (1975), in Guitar World's reconstruction of the gear on the recording, which gives standard tuning and calls the strings unknown.",
+        "es": "Blow by Blow (1975), según la reconstrucción del equipo de esa grabación que hace Guitar World, que da afinación estándar y dice que no se sabe qué cuerdas llevaba.",
+        "de": "Blow by Blow (1975), laut Guitar Worlds Rekonstruktion des Equipments dieser Aufnahme, die Standardstimmung angibt und die Saiten als unbekannt bezeichnet.",
+        "fr": "Blow by Blow (1975), d'après la reconstitution du matériel de cet enregistrement par Guitar World, qui donne l'accordage standard et dit que les cordes ne sont pas connues."
+      },
+      "sources": ["gw-freeway"]
     }
   ],
   "strings": [],
-  "legacy": {
-    "bio": "Geoffrey Arnold Beck (1944-2023) was one of the most technically accomplished and innovative rock guitarists. After the Yardbirds, he formed the Jeff Beck Group (featuring Rod Stewart and Ronnie Wood), then pursued an instrumental career that defied categorization. Beck abandoned picks entirely in the 1980s, developing a fingers-only technique that gave him unprecedented control over dynamics and expression. His use of the tremolo arm was revolutionary - treating it as an essential part of his technique rather than an effect. Beck won eight Grammy Awards and was inducted into the Rock Hall of Fame twice.",
-    "gearNotes": "Beck was known for changing string gauges throughout tours, starting lighter and gradually moving heavier as his fingers toughened. His pickless technique required specific string response - he relied on finger attack variations for dynamics. Beck's extensive use of the Stratocaster tremolo arm required careful setup, and his tech maintained extremely precise spring tension. He often started tours with .009-.042 and ended with .011-.049. His use of volume swells, harmonics, and tremolo arm created sounds often mistaken for synthesizers.",
-    "stringBrand": "Ernie Ball",
-    "stringGauge": "Variable: .009-.042 to .011-.049 (changed throughout tours)"
+  "text": {
+    "summary": {
+      "en": "Jeff Beck played Freeway Jam, on Blow by Blow (1975), in standard tuning, and on a tour with B.B. King after his 2003 album Jeff he tuned the E string down to D or to C on a guitar other than his Strat. Premier Guitar quoted him in 2010 with strings of .011, .013, .017, .028, .038 and .049, no brand named, and that year he told Guitar Player that by the middle of a tour he went up to .012 on the top string and .052 on the bottom.",
+      "es": "Jeff Beck tocó Freeway Jam, de Blow by Blow (1975), en afinación estándar, y en una gira con B.B. King, después de su disco Jeff de 2003, bajaba la cuerda de Mi a Re o a Do en una guitarra que no era su Strat. Premier Guitar lo citaba en 2010 con cuerdas de .011, .013, .017, .028, .038 y .049, sin decir la marca, y ese mismo año le dijo a Guitar Player que a mitad de gira subía a .012 en la primera cuerda y .052 en la sexta.",
+      "de": "Jeff Beck spielte Freeway Jam von Blow by Blow (1975) in Standardstimmung und stimmte auf einer Tour mit B.B. King nach seinem Album Jeff von 2003 die E-Saite auf D oder auf C herunter, auf einer anderen Gitarre als seiner Strat. Premier Guitar zitierte ihn 2010 mit Saiten in .011, .013, .017, .028, .038 und .049, ohne Marke, und im selben Jahr sagte er Guitar Player, dass er bis zur Mitte einer Tour auf .012 für die hohe und .052 für die tiefe E-Saite wechselte.",
+      "fr": "Jeff Beck a joué Freeway Jam, sur Blow by Blow (1975), en accordage standard, et lors d'une tournée avec B.B. King, après son album Jeff de 2003, il descendait la corde de Mi en Ré ou en Do sur une autre guitare que sa Strat. Premier Guitar le citait en 2010 avec des cordes en .011, .013, .017, .028, .038 et .049, sans marque, et la même année il disait à Guitar Player qu'à mi-tournée il passait à .012 pour la corde aiguë et .052 pour la grave.",
+      "sources": ["gw-freeway", "gcom-hotrod", "pg-strings", "gp-2010"]
+    },
+    "setup": [
+      {
+        "en": "In 2011 his guitar tech Stevie Prior described the vibrato on Beck's Strat: a floating two-point bridge with three springs fanned out from the claw to the block, and an arm bent much more than a stock one because the block was tilted up. Beck said in 1999 that he set the spring tension so the arm had enough upward travel without bottoming out, and that one string of the wrong thickness threw the whole guitar out.",
+        "es": "En 2011 su técnico de guitarras Stevie Prior describía el vibrato de la Strat de Beck: un puente flotante de dos puntos con tres muelles en abanico desde la garra hasta el bloque, y una palanca mucho más doblada que la de serie porque el bloque quedaba inclinado hacia arriba. Beck contaba en 1999 que ajustaba la tensión de los muelles para que la palanca tuviera recorrido hacia arriba sin hacer tope abajo, y que una sola cuerda de grosor equivocado desafinaba toda la guitarra.",
+        "de": "2011 beschrieb sein Gitarrentechniker Stevie Prior das Vibrato von Becks Strat: ein schwebendes Zweipunkt-Vibrato mit drei Federn, die von der Federkralle zum Block fächerförmig auseinanderliefen, und ein Hebel, der viel stärker gebogen war als ab Werk, weil der Block nach oben gekippt war. Beck sagte 1999, er stelle die Federspannung so ein, dass der Hebel genug Weg nach oben habe und nach unten nicht aufsetze, und eine einzige Saite in der falschen Stärke bringe die ganze Gitarre aus der Stimmung.",
+        "fr": "En 2011, son technicien guitare Stevie Prior décrivait le vibrato de la Strat de Beck : un vibrato flottant à deux points avec trois ressorts disposés en éventail entre la griffe et le bloc, et un levier bien plus cintré que celui d'origine parce que le bloc était relevé. Beck expliquait en 1999 qu'il réglait la tension des ressorts pour que le levier ait assez de course vers le haut sans venir en butée vers le bas, et qu'une seule corde d'un mauvais tirant désaccordait toute la guitare.",
+        "sources": ["vg-2011", "gp-1999"]
+      },
+      {
+        "en": "His Strat had a roller nut he designed, with a double roller for the top three strings, so the strings did not hang up when the arm moved them across the nut. In 2010 he said the strings were stretched almost to breaking point before he went on stage and then retuned again and again.",
+        "es": "Su Strat llevaba una cejuela de rodillos diseñada por él, con doble rodillo para las tres cuerdas agudas, para que las cuerdas no se engancharan cuando la palanca las movía sobre la cejuela. En 2010 contó que las cuerdas se estiraban casi hasta romperse antes de salir al escenario y luego se afinaban una y otra vez.",
+        "de": "Seine Strat hatte einen von ihm entworfenen Rollensattel mit Doppelrollen für die drei hohen Saiten, damit die Saiten nicht hängen blieben, wenn der Hebel sie über den Sattel zog. 2010 sagte er, die Saiten würden vor dem Auftritt fast bis zum Reißen gedehnt und dann wieder und wieder nachgestimmt.",
+        "fr": "Sa Strat avait un sillet à rouleaux qu'il avait conçu, avec un double rouleau pour les trois cordes aiguës, pour que les cordes n'accrochent pas quand le levier les faisait glisser sur le sillet. En 2010, il expliquait que les cordes étaient étirées presque jusqu'à la rupture avant qu'il monte sur scène, puis réaccordées encore et encore.",
+        "sources": ["gp-2010", "gp-1999"]
+      },
+      {
+        "en": "In 1968 he played a Telecaster with super-light Ernie Ball strings. He later said he had started on .008s until Jimi Hendrix told him to take off those rubber bands, and that his gauges had been creeping up ever since. The .011 to .049 set Premier Guitar quoted in 2010 comes from an interview he gave Fender.com.",
+        "es": "En 1968 tocaba una Telecaster con cuerdas Ernie Ball de calibre superligero. Más tarde contó que al principio usaba .008 hasta que Jimi Hendrix le dijo que quitara esas gomas elásticas, y que desde entonces sus calibres no habían dejado de subir. El juego de .011 a .049 que citaba Premier Guitar en 2010 sale de una entrevista que dio a Fender.com.",
+        "de": "1968 spielte er eine Telecaster mit superleichten Ernie-Ball-Saiten. Später sagte er, er habe mit .008ern angefangen, bis Jimi Hendrix ihm sagte, er solle diese Gummibänder runternehmen, und seitdem seien seine Saitenstärken immer weiter gestiegen. Der Satz von .011 bis .049, den Premier Guitar 2010 zitierte, stammt aus einem Interview mit Fender.com.",
+        "fr": "En 1968, il jouait une Telecaster montée en cordes Ernie Ball super light. Il a raconté plus tard qu'il avait commencé en .008 jusqu'à ce que Jimi Hendrix lui dise d'enlever ces élastiques, et que ses tirants n'avaient cessé de grossir depuis. Le jeu .011 à .049 que citait Premier Guitar en 2010 vient d'un entretien qu'il avait donné à Fender.com.",
+        "sources": ["gp-1968", "pg-strings", "gp-2010"]
+      },
+      {
+        "en": "In 2011 Prior said that Beck's 1956 Gretsch Duo Jet, the one from the Crazy Legs album, used for the Cliff Gallup and Gene Vincent songs on the tour honoring Les Paul, still had the D'Addario medium flatwounds that had probably been on it for 13 years.",
+        "es": "En 2011 Prior contaba que la Gretsch Duo Jet de 1956 de Beck, la del disco Crazy Legs, que usaba para las canciones de Cliff Gallup y Gene Vincent en la gira de homenaje a Les Paul, seguía con las cuerdas D'Addario de entorchado plano, calibre medio, que llevaban en ella probablemente 13 años.",
+        "de": "2011 erzählte Prior, dass Becks Gretsch Duo Jet von 1956, die vom Album Crazy Legs, die er auf der Tour zu Ehren von Les Paul für die Songs von Cliff Gallup und Gene Vincent spielte, noch die D'Addario Flatwounds in Medium trug, die wohl seit 13 Jahren darauf waren.",
+        "fr": "En 2011, Prior racontait que la Gretsch Duo Jet de 1956 de Beck, celle de l'album Crazy Legs, qu'il jouait pour les morceaux de Cliff Gallup et Gene Vincent pendant la tournée en hommage à Les Paul, avait toujours les cordes filet plat D'Addario medium posées dessus depuis sans doute 13 ans.",
+        "sources": ["vg-2011"]
+      }
+    ]
   }
 }
