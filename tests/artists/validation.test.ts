@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { ArtistDataError, loadArtistFiles } from '../../src/lib/data/artistValidation';
-import { context, FILE, RULE_CASES, validSourced } from './fixtures';
+import { context, FILE, RULE_CASES, SONG_FIELDS, validSourced } from './fixtures';
 
 /** The problems `loadArtistFiles` reports for these files; none if they load. */
 function problemsOf(files: Record<string, unknown>): string[] {
@@ -73,7 +73,7 @@ describe('artist validation: one status, and every rule for every file', () => {
         'tunings[1].asWritten: unknown field (allowed: tuning, note, sources)',
         'tunings[1].tuning: must be the id of a guitar tuning of the site ("dropD") or a described tuning { "label": ..., "notes": [...] }',
         `tunings[1].sources: missing: ${NEEDS_SOURCE}`,
-        'songs[0].asWritten: unknown field (allowed: title, tuning, note, sources)',
+        `songs[0].asWritten: unknown field (allowed: ${SONG_FIELDS})`,
         `songs[0].note.es: ${NEEDS_LANGUAGES}`,
         `songs[0].note.de: ${NEEDS_LANGUAGES}`,
         `songs[0].note.fr: ${NEEDS_LANGUAGES}`,

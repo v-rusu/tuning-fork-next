@@ -55,6 +55,19 @@ export interface FileTuning {
 export interface FileSong {
   title: string;
   tuning: FileTuningRef;
+  /**
+   * The band that recorded the song, written as one of the artist's `bands`.
+   * Without it the entry is unassigned: it is on the artist page only, on no
+   * band page and no song page (`src/lib/songs/catalogue.ts`).
+   */
+  band?: string;
+  /**
+   * The title's part of the song's address (`/songs/<band slug>-<slug>/`):
+   * lower-case ASCII letters and digits in groups joined by single hyphens.
+   * Only on an entry with `band`, and needed only when the title cannot make
+   * its own (a character that is not plain ASCII, or no letter or digit).
+   */
+  slug?: string;
   note?: LocalizedText;
   sources: string[];
 }
@@ -115,6 +128,10 @@ export interface ArtistTuning {
 export interface ArtistSong {
   title: string;
   ref: TuningRef;
+  /** One of the artist's `bands`; absent on an unassigned entry. */
+  band?: string;
+  /** The title's part of the song's address, when the file gives one. */
+  slug?: string;
   note?: LocalizedText;
   sources: string[];
 }
