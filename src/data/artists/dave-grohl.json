@@ -2,79 +2,187 @@
   "name": "Dave Grohl",
   "bands": ["Foo Fighters"],
   "genre": "grunge_alt_rock",
-  "checked": "2026-01-21",
-  "status": "legacy",
+  "checked": "2026-12-04",
+  "status": "sourced",
   "sources": [
     {
-      "id": "s1",
-      "url": "https://www.stringsdirect.co.uk/blogs/blog/dave-grohl"
+      "id": "mn-everlong",
+      "url": "https://www.musicnotes.com/sheetmusic/foo-fighters/everlong/MN0083290",
+      "title": "Everlong, guitar tab transcription, page 1",
+      "publisher": "Musicnotes",
+      "read": "2026-12-04"
     },
     {
-      "id": "s2",
-      "url": "https://equipboard.com/pros/dave-grohl"
+      "id": "gw-1997",
+      "url": "https://www.guitarworld.com/features/dave-grohl-kurt-cobain-pat-smear-1997",
+      "title": "Foo Fighters' Dave Grohl: \"Through Kurt, I saw the beauty of minimalism and the importance of music that's stripped down. That's more powerful\"",
+      "publisher": "Guitar World",
+      "read": "2026-12-04"
     },
     {
-      "id": "s3",
-      "url": "https://sonicscoop.com/get-that-guitar-tone-foo-fighters-edition/"
+      "id": "mr-everlong",
+      "url": "https://www.musicradar.com/artists/every-time-i-sing-if-everything-could-feel-this-real-forever-and-everyone-else-is-singing-it-in-time-thats-pretty-powerful-how-dave-grohl-created-the-cathartic-rock-anthem-that-became-the-foo-fighters-signature-song",
+      "title": "How Dave Grohl created the cathartic rock anthem that became the Foo Fighters' signature song",
+      "publisher": "MusicRadar",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "mn-monkey-wrench",
+      "url": "https://www.musicnotes.com/sheetmusic/foo-fighters/monkey-wrench/MN0069547",
+      "title": "Monkey Wrench, guitar tab transcription, page 1",
+      "publisher": "Musicnotes",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "pg-shiflett-2024",
+      "url": "https://www.premierguitar.com/videos/rig-rundown/chris-shiflett-2024",
+      "title": "Foo Fighters' Chris Shiflett Rig Rundown [2024]",
+      "publisher": "Premier Guitar",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "gp-1999",
+      "url": "https://www.guitarplayer.com/player/dave-grohl-there-is-nothing-left-to-lose-1999",
+      "title": "Dave Grohl on the making of the Foo Fighters' There Is Nothing Left To Lose",
+      "publisher": "Guitar Player",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "mn-headwires",
+      "url": "https://www.musicnotes.com/sheetmusic/foo-fighters/headwires/MN0082976",
+      "title": "Headwires, guitar tab transcription, page 1",
+      "publisher": "Musicnotes",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "mn-stacked-actors",
+      "url": "https://www.musicnotes.com/sheetmusic/foo-fighters/stacked-actors/MN0082969",
+      "title": "Stacked Actors, guitar tab transcription, page 1",
+      "publisher": "Musicnotes",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "gw-wasting-light",
+      "url": "https://www.guitarworld.com/features/interview-foo-fighters-discuss-their-heavy-2011-album-wasting-light",
+      "title": "Interview: Foo Fighters Discuss Their Heavy 2011 Album, 'Wasting Light'",
+      "publisher": "Guitar World",
+      "read": "2026-12-04"
     }
   ],
   "tunings": [
     {
       "tuning": "dropD",
-      "asWritten": "Drop D"
+      "sources": ["mn-everlong", "gw-1997", "mn-monkey-wrench", "gp-1999", "mn-headwires"]
     },
     {
-      "tuning": "standard",
-      "asWritten": "E Standard"
+      "tuning": { "label": "AADGBE", "notes": ["A1", "A2", "D3", "G3", "B3", "E4"] },
+      "note": {
+        "en": "The low E string tuned all the way down to A, as he described it for Stacked Actors in 1999.",
+        "es": "La sexta cuerda bajada hasta La, tal como la describió él para Stacked Actors en 1999.",
+        "de": "Die tiefe E-Saite bis auf A heruntergestimmt, so beschrieb er es 1999 für Stacked Actors.",
+        "fr": "La corde de Mi grave descendue jusqu'au La, comme il le décrivait en 1999 pour Stacked Actors."
+      },
+      "sources": ["gp-1999", "mn-stacked-actors"]
+    },
+    {
+      "tuning": { "label": "DADGAE", "notes": ["D2", "A2", "D3", "G3", "A3", "E4"] },
+      "note": {
+        "en": "Drop D with the B string tuned down to A, the tuning of M.I.A. by his own account in 1999.",
+        "es": "Drop D con la segunda cuerda bajada de Si a La, la afinación de M.I.A. según contó él mismo en 1999.",
+        "de": "Drop D, dazu die H-Saite auf A heruntergestimmt. In dieser Stimmung steht M.I.A., wie er 1999 selbst erzählte.",
+        "fr": "Drop D avec la corde de Si descendue en La, l'accordage de M.I.A. d'après ce qu'il disait lui-même en 1999."
+      },
+      "sources": ["gp-1999"]
     }
   ],
   "songs": [
     {
       "title": "Everlong",
       "tuning": "dropD",
-      "asWritten": "Drop D"
-    },
-    {
-      "title": "Learn to Fly",
-      "tuning": "standard",
-      "asWritten": "E Standard"
-    },
-    {
-      "title": "The Pretender",
-      "tuning": "dropD",
-      "asWritten": "Drop D"
-    },
-    {
-      "title": "Best of You",
-      "tuning": "dropD",
-      "asWritten": "Drop D"
-    },
-    {
-      "title": "My Hero",
-      "tuning": "dropD",
-      "asWritten": "Drop D"
+      "note": {
+        "en": "The Colour and the Shape (1997). Musicnotes' transcription of the band version is in drop D, and on tour in 2024 Chris Shiflett played it on a guitar kept in drop D. The sources are about the band version, not the acoustic one.",
+        "es": "Del disco The Colour and the Shape (1997). La transcripción de Musicnotes de la versión con la banda está en drop D, y en la gira de 2024 Chris Shiflett la tocaba con una guitarra que deja en drop D. Las fuentes hablan de la versión con la banda, no de la acústica.",
+        "de": "Aus The Colour and the Shape (1997). Die Transkription von Musicnotes für die Bandversion steht in Drop D, und auf der Tour 2024 spielte Chris Shiflett den Song auf einer Gitarre, die in Drop D bleibt. Die Quellen betreffen die Bandversion, nicht die akustische.",
+        "fr": "Extrait de The Colour and the Shape (1997). La transcription Musicnotes de la version du groupe est en drop D, et en tournée en 2024, Chris Shiflett le jouait sur une guitare qui reste en drop D. Les sources portent sur la version du groupe, pas sur la version acoustique."
+      },
+      "sources": ["mn-everlong", "gw-1997", "mr-everlong", "pg-shiflett-2024"]
     },
     {
       "title": "Monkey Wrench",
       "tuning": "dropD",
-      "asWritten": "Drop D"
+      "note": {
+        "en": "The Colour and the Shape (1997). Musicnotes' transcription is in drop D, and on tour in 2024 Chris Shiflett played it on a guitar kept in drop D.",
+        "es": "Del disco The Colour and the Shape (1997). La transcripción de Musicnotes está en drop D, y en la gira de 2024 Chris Shiflett la tocaba con una guitarra que deja en drop D.",
+        "de": "Aus The Colour and the Shape (1997). Die Transkription von Musicnotes steht in Drop D, und auf der Tour 2024 spielte Chris Shiflett den Song auf einer Gitarre, die in Drop D bleibt.",
+        "fr": "Extrait de The Colour and the Shape (1997). La transcription Musicnotes est en drop D, et en tournée en 2024, Chris Shiflett le jouait sur une guitare qui reste en drop D."
+      },
+      "sources": ["mn-monkey-wrench", "mr-everlong", "pg-shiflett-2024"]
     },
     {
-      "title": "Times Like These",
+      "title": "Headwires",
       "tuning": "dropD",
-      "asWritten": "Drop D"
+      "note": {
+        "en": "There Is Nothing Left to Lose (1999). He said it was in drop D, and Musicnotes' transcription has all the guitars in drop D.",
+        "es": "Del disco There Is Nothing Left to Lose (1999). Él mismo dijo que iba en drop D, y la transcripción de Musicnotes pone todas las guitarras en drop D.",
+        "de": "Aus There Is Nothing Left to Lose (1999). Er selbst nannte Drop D, und die Transkription von Musicnotes hat alle Gitarren in Drop D.",
+        "fr": "Extrait de There Is Nothing Left to Lose (1999). Il a dit lui-même que le morceau était en drop D, et la transcription Musicnotes met toutes les guitares en drop D."
+      },
+      "sources": ["gp-1999", "mn-headwires"]
     },
     {
-      "title": "All My Life",
-      "tuning": "dropD",
-      "asWritten": "Drop D"
+      "title": "Stacked Actors",
+      "tuning": { "label": "AADGBE", "notes": ["A1", "A2", "D3", "G3", "B3", "E4"] },
+      "note": {
+        "en": "There Is Nothing Left to Lose (1999). Musicnotes' transcription calls it drop A tuning, for guitars 1 and 2.",
+        "es": "Del disco There Is Nothing Left to Lose (1999). La transcripción de Musicnotes la llama afinación drop A, para las guitarras 1 y 2.",
+        "de": "Aus There Is Nothing Left to Lose (1999). Die Transkription von Musicnotes nennt die Stimmung Drop A, für die Gitarren 1 und 2.",
+        "fr": "Extrait de There Is Nothing Left to Lose (1999). La transcription Musicnotes l'appelle accordage drop A, pour les guitares 1 et 2."
+      },
+      "sources": ["gp-1999", "mn-stacked-actors"]
+    },
+    {
+      "title": "M.I.A.",
+      "tuning": { "label": "DADGAE", "notes": ["D2", "A2", "D3", "G3", "A3", "E4"] },
+      "note": {
+        "en": "There Is Nothing Left to Lose (1999), by his own account.",
+        "es": "Del disco There Is Nothing Left to Lose (1999), según contó él mismo.",
+        "de": "Aus There Is Nothing Left to Lose (1999), nach seiner eigenen Aussage.",
+        "fr": "Extrait de There Is Nothing Left to Lose (1999), selon ses propres dires."
+      },
+      "sources": ["gp-1999"]
     }
   ],
   "strings": [],
-  "legacy": {
-    "bio": "David Eric Grohl (born 1969) emerged as Nirvana's drummer before founding Foo Fighters in 1994. Initially a one-man project (Grohl played all instruments on the debut), Foo Fighters became one of rock's most successful bands. His songwriting blends punk energy with classic rock melody. Beyond Foo Fighters, Grohl has played drums on countless albums (Queens of the Stone Age, Them Crooked Vultures, Nine Inch Nails) and directed the documentary Sound City. The band has won 15 Grammy Awards. His enthusiasm and work ethic make him one of rock's most beloved figures.",
-    "gearNotes": "Grohl's unusual string setup (.011-.060 hybrid) uses very heavy bottom strings while keeping the top strings standard. His tech replaces the bottom two strings from an EXL 115 pack with a .042 A and .060 E. This allows massive low-end power chords in Drop D while maintaining playability for lead lines. His aggressive strumming style requires durable strings. Grohl primarily uses Gibson guitars (ES-335, Explorer, Les Paul) through Mesa Boogie amplifiers. The heavy low E string is essential for the thick rhythm tone that defines Foo Fighters.",
-    "stringBrand": "D'Addario EXL 115 (modified)",
-    "stringGauge": ".011, .014, .018, .028, .042, .060 (Custom hybrid set)"
+  "text": {
+    "summary": {
+      "en": "Everlong and Monkey Wrench, from the Foo Fighters' The Colour and the Shape (1997), are in drop D, D A D G B E from low to high. On There Is Nothing Left to Lose (1999), where Dave Grohl played all the guitars, Headwires is in drop D as well. For Stacked Actors he tuned the low E string down to A, and M.I.A. is in drop D with the B string tuned down to A.",
+      "es": "Everlong y Monkey Wrench, del disco de Foo Fighters The Colour and the Shape (1997), van en drop D, Re La Re Sol Si Mi de grave a agudo. En There Is Nothing Left to Lose (1999), donde Dave Grohl tocó todas las guitarras, Headwires también va en drop D. Para Stacked Actors bajó la sexta cuerda de Mi a La, y M.I.A. va en drop D con la segunda cuerda bajada de Si a La.",
+      "de": "Everlong und Monkey Wrench vom Foo-Fighters-Album The Colour and the Shape (1997) stehen in Drop D, von tief nach hoch D A D G H E. Auf There Is Nothing Left to Lose (1999), auf dem Dave Grohl alle Gitarren spielte, steht auch Headwires in Drop D. Für Stacked Actors stimmte er die tiefe E-Saite auf A herunter, und M.I.A. steht in Drop D mit der H-Saite auf A.",
+      "fr": "Everlong et Monkey Wrench, tirés de l'album des Foo Fighters The Colour and the Shape (1997), sont en drop D, Ré La Ré Sol Si Mi du grave à l'aigu. Sur There Is Nothing Left to Lose (1999), où Dave Grohl a joué toutes les guitares, Headwires est lui aussi en drop D. Pour Stacked Actors, il a descendu la corde de Mi grave jusqu'au La, et M.I.A. est en drop D avec la corde de Si descendue en La.",
+      "sources": ["mn-everlong", "gw-1997", "mn-monkey-wrench", "gp-1999", "mn-headwires", "mn-stacked-actors"]
+    },
+    "setup": [
+      {
+        "en": "He told NME that he came up with the Everlong riff while recording Monkey Wrench. The song was in drop D, and he found the chord fooling around between takes. When Guitar World visited a rehearsal in 1997, he showed the chords, barre shapes against the open low string tuned down to D, and said he had no idea what they were called.",
+        "es": "Contó a NME que el riff de Everlong le salió mientras grababan Monkey Wrench. La canción estaba en drop D, y encontró el acorde entre toma y toma, mientras probaba cosas con la guitarra. Cuando Guitar World asistió a un ensayo en 1997, enseñó los acordes, acordes con cejilla tocados junto a la sexta cuerda al aire, bajada a Re, y dijo que no tenía ni idea de cómo se llamaban.",
+        "de": "Er erzählte NME, dass ihm das Riff von Everlong bei den Aufnahmen zu Monkey Wrench einfiel. Der Song stand in Drop D, und zwischen zwei Takes fand er beim Herumprobieren den Akkord. Als Guitar World 1997 eine Probe besuchte, zeigte er die Akkorde, Barrégriffe, zu denen die leere, auf D heruntergestimmte tiefe Saite mitklingt, und sagte, er habe keine Ahnung, wie sie heißen.",
+        "fr": "Il a raconté à NME avoir trouvé le riff d'Everlong pendant l'enregistrement de Monkey Wrench. Le morceau était en drop D, et il est tombé sur l'accord en improvisant entre deux prises. Quand Guitar World a assisté à une répétition en 1997, il a montré les accords, des accords barrés joués avec la corde grave à vide, descendue en Ré, en disant qu'il n'avait aucune idée de leur nom.",
+        "sources": ["mr-everlong", "gw-1997"]
+      },
+      {
+        "en": "He came up with the Stacked Actors riff when he was asked to write some songs for Ozzy Osbourne. Fooling around, he tuned the low E string down to A, loved how sludge-heavy the guitar sounded and decided to keep the riffs for himself.",
+        "es": "El riff de Stacked Actors le salió cuando le pidieron que escribiera unas canciones para Ozzy Osbourne. Probando cosas, bajó la sexta cuerda de Mi a La, le encantó lo pesada y densa que sonaba la guitarra y decidió quedarse los riffs para él.",
+        "de": "Das Riff von Stacked Actors entstand, als er gebeten wurde, ein paar Songs für Ozzy Osbourne zu schreiben. Beim Herumprobieren stimmte er die tiefe E-Saite auf A herunter, ihm gefiel, wie zäh und schwer die Gitarre klang, und er beschloss, die Riffs für sich zu behalten.",
+        "fr": "Le riff de Stacked Actors lui est venu quand on lui a demandé d'écrire quelques morceaux pour Ozzy Osbourne. En tâtonnant, il a descendu la corde de Mi grave jusqu'au La, il a adoré ce son de guitare épais et pesant et a décidé de garder les riffs pour lui.",
+        "sources": ["gp-1999"]
+      },
+      {
+        "en": "For Wasting Light (2011) he told Guitar World he mostly used his Gibson Trini Lopez guitars, going between the three he has. He said the Trini really rings because of the amount of string between the bridge and the tailpiece.",
+        "es": "Para Wasting Light (2011), contó a Guitar World que tocó sobre todo sus Gibson Trini Lopez, alternando las tres que tiene. Dijo que la Trini resuena mucho por el tramo de cuerda que queda entre el puente y el cordal.",
+        "de": "Für Wasting Light (2011) spielte er, wie er Guitar World erzählte, vor allem seine Gibson Trini Lopez und wechselte zwischen den dreien, die er hat. Die Trini klinge so lange nach, sagte er, weil zwischen Steg und Saitenhalter so viel Saite liegt.",
+        "fr": "Pour Wasting Light (2011), il a raconté à Guitar World avoir surtout joué ses Gibson Trini Lopez, en passant de l'une à l'autre des trois qu'il possède. Selon lui, la Trini résonne beaucoup grâce à la longueur de corde entre le chevalet et le cordier.",
+        "sources": ["gw-wasting-light"]
+      }
+    ]
   }
 }

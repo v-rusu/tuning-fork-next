@@ -2,94 +2,396 @@
   "name": "Chris Cornell",
   "bands": ["Soundgarden"],
   "genre": "grunge_alt_rock",
-  "checked": "2026-01-21",
-  "status": "legacy",
+  "checked": "2026-12-04",
+  "status": "sourced",
   "sources": [
     {
-      "id": "s1",
-      "url": "https://www.guitarworld.com/artists/guitarists/kim-thayil-on-the-time-chris-cornell-tuned-all-his-guitar-strings-to-e"
+      "id": "hl-black-hole-sun",
+      "url": "https://www.sheetmusicdirect.com/en-US/se/ID_No/67541/Product.aspx",
+      "title": "Black Hole Sun, guitar tab transcription, page 1",
+      "publisher": "Hal Leonard (Sheet Music Direct)",
+      "read": "2026-12-04"
     },
     {
-      "id": "s2",
-      "url": "https://www.premierguitar.com/rig-rundown-soundgardens-kim-thayil-chris-cornell-and-ben-shepherd"
+      "id": "gw-bhs-tone",
+      "url": "https://www.guitarworld.com/gear/the-secrets-behind-chris-cornells-tone-on-soundgardens-black-hole-sun",
+      "title": "The secrets behind Chris Cornell's tone on Soundgarden's Black Hole Sun",
+      "publisher": "Guitar World",
+      "read": "2026-12-04"
     },
     {
-      "id": "s3",
-      "url": "https://www.scribd.com/doc/296053855/Soundgarden-Tunings"
+      "id": "hl-outshined",
+      "url": "https://www.sheetmusicdirect.com/en-US/se/ID_No/160042/Product.aspx",
+      "title": "Outshined, guitar tab transcription (single guitar), page 1",
+      "publisher": "Hal Leonard (Sheet Music Direct)",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "hl-spoonman",
+      "url": "https://www.sheetmusicdirect.com/en-US/se/ID_No/73696/Product.aspx",
+      "title": "Spoonman, guitar tab transcription, page 1",
+      "publisher": "Hal Leonard (Sheet Music Direct)",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "hl-jesus-christ-pose",
+      "url": "https://www.sheetmusicdirect.com/en-US/se/ID_No/160041/Product.aspx",
+      "title": "Jesus Christ Pose, guitar tab transcription (single guitar), page 1",
+      "publisher": "Hal Leonard (Sheet Music Direct)",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "gw-king-animal",
+      "url": "https://www.guitarworld.com/features/interview-soundgardens-kim-thayil-alternate-tunings-king-animal-and-more",
+      "title": "Interview: Soundgarden's Kim Thayil on Alternate Tunings, 'King Animal' and More",
+      "publisher": "Guitar World",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "hl-rusty-cage",
+      "url": "https://www.sheetmusicdirect.com/en-US/se/ID_No/160045/Product.aspx",
+      "title": "Rusty Cage, guitar tab transcription (single guitar), page 1",
+      "publisher": "Hal Leonard (Sheet Music Direct)",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "gw-thayil-tunings",
+      "url": "https://www.guitarworld.com/features/soundgarden-kim-thayil-90s-guitar-approach",
+      "title": "Soundgarden's Kim Thayil dissects his \"dangerous\" approach to guitar playing",
+      "publisher": "Guitar World",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "mn-mind-riot",
+      "url": "https://www.musicnotes.com/sheetmusic/MN0100882/73648",
+      "title": "Mind Riot, guitar tab, page 1",
+      "publisher": "Musicnotes",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "hl-my-wave",
+      "url": "https://www.sheetmusicdirect.com/en-US/se/ID_No/160043/Product.aspx",
+      "title": "My Wave, guitar tab transcription (single guitar), page 1",
+      "publisher": "Hal Leonard (Sheet Music Direct)",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "hl-day-i-tried",
+      "url": "https://www.sheetmusicdirect.com/en-US/se/ID_No/1203734/Product.aspx",
+      "title": "The Day I Tried to Live, guitar tab transcription, page 1",
+      "publisher": "Hal Leonard (Sheet Music Direct)",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "tg-2012",
+      "url": "https://www.musicradar.com/news/classic-interview-soundgardens-chris-cornell-and-kim-thayil-talk-guitar",
+      "title": "Classic interview: Soundgarden's Chris Cornell and Kim Thayil talk guitar",
+      "publisher": "Total Guitar (MusicRadar)",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "gw-all-e",
+      "url": "https://www.guitarworld.com/artists/guitarists/kim-thayil-on-the-time-chris-cornell-tuned-all-his-guitar-strings-to-e",
+      "title": "Kim Thayil on the time Chris Cornell tuned all his guitar strings to E, and the Soundgarden song that came from it",
+      "publisher": "Guitar World",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "hl-burden",
+      "url": "https://www.sheetmusicdirect.com/en-US/se/ID_No/160048/Product.aspx",
+      "title": "Burden in My Hand, guitar tab transcription (single guitar), page 1",
+      "publisher": "Hal Leonard (Sheet Music Direct)",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "mn-pretty-noose",
+      "url": "https://www.musicnotes.com/sheetmusic/MN0100883/73649",
+      "title": "Pretty Noose, guitar tab transcription, page 1",
+      "publisher": "Musicnotes",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "mr-pretty-noose",
+      "url": "https://www.musicradar.com/how-to/learn-to-play-pretty-noose-by-soundgarden-on-guitar",
+      "title": "Learn to play Pretty Noose by Soundgarden on guitar",
+      "publisher": "MusicRadar",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "mr-unsung",
+      "url": "https://www.musicradar.com/news/remembering-chris-cornell-audioslave-soundgarden",
+      "title": "Remembering Chris Cornell, the unsung guitarist",
+      "publisher": "MusicRadar",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "pg-rig-rundown",
+      "url": "https://www.premierguitar.com/rig-rundown-soundgardens-kim-thayil-chris-cornell-and-ben-shepherd",
+      "title": "Rig Rundown: Soundgarden's Kim Thayil, Chris Cornell, and Ben Shepherd",
+      "publisher": "Premier Guitar",
+      "read": "2026-12-04"
     }
   ],
   "tunings": [
     {
       "tuning": "dropD",
-      "asWritten": "Drop D"
+      "note": {
+        "en": "In Soundgarden guitarist Kim Thayil's account of how the band took up drop D in the mid-1980s, Cornell wrote Beyond the Wheel in it.",
+        "es": "En el relato de Kim Thayil, guitarrista de Soundgarden, sobre cómo el grupo adoptó el drop D a mediados de los años ochenta, Cornell compuso Beyond the Wheel con esta afinación.",
+        "de": "In der Erzählung von Soundgarden-Gitarrist Kim Thayil, wie die Band Mitte der Achtzigerjahre zu Drop D kam, schrieb Cornell Beyond the Wheel in dieser Stimmung.",
+        "fr": "Dans le récit que fait Kim Thayil, le guitariste de Soundgarden, de l'adoption du drop D par le groupe au milieu des années 1980, Cornell a écrit Beyond the Wheel dans cet accordage."
+      },
+      "sources": ["hl-black-hole-sun", "hl-outshined", "hl-spoonman", "hl-jesus-christ-pose", "gw-king-animal"]
     },
     {
-      "tuning": {
-        "unresolved": "Various alternate tunings"
+      "tuning": { "label": "BADGBE", "notes": ["B1", "A2", "D3", "G3", "B3", "E4"] },
+      "note": {
+        "en": "Standard tuning with only the low string tuned down to B, as Hal Leonard writes it for Rusty Cage.",
+        "es": "Afinación estándar con solo la sexta cuerda bajada a Si, como la escribe Hal Leonard para Rusty Cage.",
+        "de": "Standardstimmung, bei der nur die tiefe Saite auf H heruntergestimmt ist, so notiert Hal Leonard es für Rusty Cage.",
+        "fr": "Accordage standard dont seule la corde grave est descendue en Si, comme l'écrit Hal Leonard pour Rusty Cage."
       },
-      "asWritten": "Various alternate tunings"
+      "sources": ["hl-rusty-cage", "gw-thayil-tunings"]
     },
     {
-      "tuning": {
-        "label": "EEEEEE",
-        "notes": ["E", "E", "E", "E", "E", "E"]
+      "tuning": { "label": "EEEEEE", "notes": ["E2", "E2", "E3", "E3", "E4", "E4"] },
+      "note": {
+        "en": "Every string tuned to E, two strings in each of three octaves, in Musicnotes' transcription of Mind Riot.",
+        "es": "Todas las cuerdas afinadas en Mi, dos en cada una de tres octavas, según la transcripción de Mind Riot de Musicnotes.",
+        "de": "Alle Saiten auf E gestimmt, je zwei in drei Oktaven, laut der Transkription von Mind Riot bei Musicnotes.",
+        "fr": "Toutes les cordes accordées en Mi, deux dans chacune de trois octaves, d'après la transcription de Mind Riot publiée par Musicnotes."
       },
-      "asWritten": "EEEEEE (all strings to E)"
+      "sources": ["mn-mind-riot", "gw-king-animal"]
+    },
+    {
+      "tuning": { "label": "EEBBBB", "notes": ["E2", "E2", "B2", "B3", "B3", "B3"] },
+      "note": {
+        "en": "Cornell said he got this tuning from Somewhere, a song by Soundgarden bassist Ben Shepherd, and Kim Thayil recalls Cornell and Shepherd using it on Superunknown.",
+        "es": "Cornell contó que esta afinación le llegó por Somewhere, una canción de Ben Shepherd, el bajista de Soundgarden, y Kim Thayil recuerda que Cornell y Shepherd la usaron en Superunknown.",
+        "de": "Cornell sagte, er habe diese Stimmung von Somewhere übernommen, einem Song von Soundgarden-Bassist Ben Shepherd, und Kim Thayil erinnert sich, dass Cornell und Shepherd sie auf Superunknown verwendeten.",
+        "fr": "Cornell disait tenir cet accordage de Somewhere, un morceau de Ben Shepherd, le bassiste de Soundgarden, et Kim Thayil se souvient que Cornell et Shepherd l'ont utilisé sur Superunknown."
+      },
+      "sources": ["tg-2012", "gw-king-animal", "hl-my-wave", "hl-day-i-tried"]
+    },
+    {
+      "tuning": { "label": "CGCGGE", "notes": ["C2", "G2", "C3", "G3", "G3", "E4"] },
+      "note": {
+        "en": "As Hal Leonard writes it for Burden in My Hand and Musicnotes for Pretty Noose.",
+        "es": "Como la escriben Hal Leonard para Burden in My Hand y Musicnotes para Pretty Noose.",
+        "de": "So notieren es Hal Leonard für Burden in My Hand und Musicnotes für Pretty Noose.",
+        "fr": "Comme l'écrivent Hal Leonard pour Burden in My Hand et Musicnotes pour Pretty Noose."
+      },
+      "sources": ["hl-burden", "mn-pretty-noose"]
+    },
+    {
+      "tuning": { "label": "EAEEBE", "notes": ["E", "A", "E", "E", "B", "E"] },
+      "note": {
+        "en": "His tuning for Dead Wishes, which he worked out to find the notes he wanted to hear.",
+        "es": "Su afinación para Dead Wishes, que buscó hasta dar con las notas que quería oír.",
+        "de": "Seine Stimmung für Dead Wishes, die er sich zurechtlegte, um die Töne zu finden, die er hören wollte.",
+        "fr": "Son accordage pour Dead Wishes, qu'il a cherché pour trouver les notes qu'il voulait entendre."
+      },
+      "sources": ["mr-unsung"]
     }
   ],
   "songs": [
     {
       "title": "Black Hole Sun",
       "tuning": "dropD",
-      "asWritten": "Drop D"
+      "note": {
+        "en": "The studio recording on Superunknown. Hal Leonard's transcription names Cornell's guitar part, and Guitar World's list of the gear on the recording also gives drop D.",
+        "es": "La grabación de estudio de Superunknown. La transcripción de Hal Leonard indica cuál es la parte de guitarra de Cornell, y la lista de equipo que da Guitar World para esa grabación también indica drop D.",
+        "de": "Die Studioaufnahme auf Superunknown. Die Transkription von Hal Leonard weist Cornells Gitarrenstimme aus, und auch die Equipmentliste von Guitar World zu dieser Aufnahme nennt Drop D.",
+        "fr": "L'enregistrement studio de Superunknown. La transcription de Hal Leonard indique la partie de guitare de Cornell, et la liste du matériel de cet enregistrement dressée par Guitar World donne elle aussi le drop D."
+      },
+      "sources": ["hl-black-hole-sun", "gw-bhs-tone"]
     },
     {
       "title": "Outshined",
       "tuning": "dropD",
-      "asWritten": "Drop D"
+      "note": {
+        "en": "Hal Leonard's transcription for one guitar does not say whose part it follows.",
+        "es": "La transcripción de Hal Leonard para una sola guitarra no dice de quién es la parte que sigue.",
+        "de": "Die Transkription von Hal Leonard für eine Gitarre sagt nicht, wessen Stimme sie wiedergibt.",
+        "fr": "La transcription de Hal Leonard pour une seule guitare ne dit pas de qui est la partie qu'elle suit."
+      },
+      "sources": ["hl-outshined"]
     },
     {
       "title": "Spoonman",
       "tuning": "dropD",
-      "asWritten": "Drop D"
+      "note": {
+        "en": "Superunknown. Hal Leonard's transcription gives one tuning for all three guitar parts and does not say who plays which.",
+        "es": "Del disco Superunknown. La transcripción de Hal Leonard da una sola afinación para las tres partes de guitarra y no dice quién toca cada una.",
+        "de": "Aus Superunknown. Die Transkription von Hal Leonard gibt für alle drei Gitarrenstimmen eine Stimmung an und sagt nicht, wer welche spielt.",
+        "fr": "Extrait de Superunknown. La transcription de Hal Leonard donne un seul accordage pour les trois parties de guitare et ne dit pas qui joue laquelle."
+      },
+      "sources": ["hl-spoonman"]
+    },
+    {
+      "title": "Jesus Christ Pose",
+      "tuning": "dropD",
+      "note": {
+        "en": "The music is credited to all four members. Hal Leonard's transcription for one guitar does not say whose part it follows.",
+        "es": "La música está acreditada a los cuatro miembros. La transcripción de Hal Leonard para una sola guitarra no dice de quién es la parte que sigue.",
+        "de": "Die Musik ist allen vier Mitgliedern zugeschrieben. Die Transkription von Hal Leonard für eine Gitarre sagt nicht, wessen Stimme sie wiedergibt.",
+        "fr": "La musique est créditée aux quatre membres. La transcription de Hal Leonard pour une seule guitare ne dit pas de qui est la partie qu'elle suit."
+      },
+      "sources": ["hl-jesus-christ-pose"]
     },
     {
       "title": "Rusty Cage",
-      "tuning": "dropD",
-      "asWritten": "Drop D"
+      "tuning": { "label": "BADGBE", "notes": ["B1", "A2", "D3", "G3", "B3", "E4"] },
+      "note": {
+        "en": "Kim Thayil recalls Cornell dropping the low string to B to write songs such as this one, in the Badmotorfinger era.",
+        "es": "Kim Thayil recuerda que Cornell bajaba la sexta cuerda a Si para componer canciones como esta, en la época de Badmotorfinger.",
+        "de": "Kim Thayil erinnert sich, dass Cornell zur Zeit von Badmotorfinger die tiefe Saite auf H herunterstimmte, um Songs wie diesen zu schreiben.",
+        "fr": "Kim Thayil se souvient que Cornell descendait la corde grave en Si pour écrire des morceaux comme celui-ci, à l'époque de Badmotorfinger."
+      },
+      "sources": ["hl-rusty-cage", "gw-thayil-tunings"]
     },
     {
-      "title": "Burden in My Hand",
-      "tuning": "dropD",
-      "asWritten": "Drop D"
+      "title": "Mind Riot",
+      "tuning": { "label": "EEEEEE", "notes": ["E2", "E2", "E3", "E3", "E4", "E4"] },
+      "note": {
+        "en": "Badmotorfinger. Kim Thayil says the tuning was Cornell's idea.",
+        "es": "Del disco Badmotorfinger. Kim Thayil cuenta que la afinación fue idea de Cornell.",
+        "de": "Aus Badmotorfinger. Laut Kim Thayil war die Stimmung Cornells Idee.",
+        "fr": "Extrait de Badmotorfinger. D'après Kim Thayil, l'accordage était une idée de Cornell."
+      },
+      "sources": ["mn-mind-riot", "gw-king-animal"]
     },
     {
       "title": "My Wave",
-      "tuning": {
-        "label": "CGCGGE",
-        "notes": ["C", "G", "C", "G", "G", "E"]
+      "tuning": { "label": "EEBBBB", "notes": ["E2", "E2", "B2", "B3", "B3", "B3"] },
+      "note": {
+        "en": "Superunknown. Hal Leonard's transcription and Cornell's own account give this tuning; a 2025 Guitar World article gives E E B B B E.",
+        "es": "Del disco Superunknown. La transcripción de Hal Leonard y lo que contó el propio Cornell dan esta afinación; un artículo de Guitar World de 2025 da Mi Mi Si Si Si Mi.",
+        "de": "Aus Superunknown. Die Transkription von Hal Leonard und Cornells eigene Aussage nennen diese Stimmung, ein Artikel von Guitar World aus dem Jahr 2025 dagegen E E H H H E.",
+        "fr": "Extrait de Superunknown. La transcription de Hal Leonard et le récit de Cornell lui-même donnent cet accordage ; un article de Guitar World de 2025 indique Mi Mi Si Si Si Mi."
       },
-      "asWritten": "CGCGGE"
+      "sources": ["hl-my-wave", "tg-2012", "gw-king-animal", "gw-all-e"]
     },
     {
       "title": "The Day I Tried to Live",
-      "tuning": "dropD",
-      "asWritten": "Drop D"
+      "tuning": { "label": "EEBBBB", "notes": ["E2", "E2", "B2", "B3", "B3", "B3"] },
+      "note": {
+        "en": "Superunknown, in Hal Leonard's transcription. Kim Thayil recalls Cornell and Ben Shepherd using this tuning on the album; a 2025 Guitar World article gives E E B B B E.",
+        "es": "Del disco Superunknown, según la transcripción de Hal Leonard. Kim Thayil recuerda que Cornell y Ben Shepherd usaron esta afinación en ese disco; un artículo de Guitar World de 2025 da Mi Mi Si Si Si Mi.",
+        "de": "Aus Superunknown, laut der Transkription von Hal Leonard. Kim Thayil erinnert sich, dass Cornell und Ben Shepherd diese Stimmung auf dem Album verwendeten, ein Artikel von Guitar World aus dem Jahr 2025 nennt dagegen E E H H H E.",
+        "fr": "Extrait de Superunknown, d'après la transcription de Hal Leonard. Kim Thayil se souvient que Cornell et Ben Shepherd ont utilisé cet accordage sur l'album ; un article de Guitar World de 2025 indique Mi Mi Si Si Si Mi."
+      },
+      "sources": ["hl-day-i-tried", "gw-king-animal", "gw-all-e"]
+    },
+    {
+      "title": "Been Away Too Long",
+      "tuning": { "label": "EEBBBB", "notes": ["E2", "E2", "B2", "B3", "B3", "B3"] },
+      "note": {
+        "en": "He found the riff on an old Gretsch hollowbody that was already in this tuning.",
+        "es": "El riff le salió con una vieja Gretsch de caja hueca que ya estaba en esta afinación.",
+        "de": "Das Riff fand er auf einer alten Gretsch-Vollresonanzgitarre, die schon so gestimmt war.",
+        "fr": "Il a trouvé le riff sur une vieille Gretsch à caisse creuse qui était déjà dans cet accordage."
+      },
+      "sources": ["tg-2012"]
+    },
+    {
+      "title": "Burden in My Hand",
+      "tuning": { "label": "CGCGGE", "notes": ["C2", "G2", "C3", "G3", "G3", "E4"] },
+      "note": {
+        "en": "Hal Leonard's transcription for one guitar does not say whose part it follows.",
+        "es": "La transcripción de Hal Leonard para una sola guitarra no dice de quién es la parte que sigue.",
+        "de": "Die Transkription von Hal Leonard für eine Gitarre sagt nicht, wessen Stimme sie wiedergibt.",
+        "fr": "La transcription de Hal Leonard pour une seule guitare ne dit pas de qui est la partie qu'elle suit."
+      },
+      "sources": ["hl-burden"]
     },
     {
       "title": "Pretty Noose",
-      "tuning": {
-        "label": "EEEEEE",
-        "notes": ["E", "E", "E", "E", "E", "E"]
+      "tuning": { "label": "CGCGGE", "notes": ["C2", "G2", "C3", "G3", "G3", "E4"] },
+      "note": {
+        "en": "Musicnotes' transcription gives this tuning, and MusicRadar's lesson teaches both Cornell's and Kim Thayil's parts in it.",
+        "es": "La transcripción de Musicnotes da esta afinación, y la lección de MusicRadar enseña con ella tanto la parte de Cornell como la de Kim Thayil.",
+        "de": "Die Transkription von Musicnotes nennt diese Stimmung, und die Lektion von MusicRadar bringt darin sowohl Cornells als auch Kim Thayils Stimme bei.",
+        "fr": "La transcription de Musicnotes donne cet accordage, et la leçon de MusicRadar y enseigne la partie de Cornell comme celle de Kim Thayil."
       },
-      "asWritten": "EEEEEE"
+      "sources": ["mn-pretty-noose", "mr-pretty-noose"]
+    },
+    {
+      "title": "Dead Wishes",
+      "tuning": { "label": "EAEEBE", "notes": ["E", "A", "E", "E", "B", "E"] },
+      "note": {
+        "en": "From his 2015 solo album Higher Truth.",
+        "es": "De su disco en solitario de 2015, Higher Truth.",
+        "de": "Von seinem Soloalbum Higher Truth aus dem Jahr 2015.",
+        "fr": "Extrait de son album solo de 2015, Higher Truth."
+      },
+      "sources": ["mr-unsung"]
     }
   ],
-  "strings": [],
-  "legacy": {
-    "bio": "Christopher John Cornell (1964-2017) was one of rock's greatest vocalists, with a four-octave range that could shift from tender whisper to primal scream. As Soundgarden's frontman and rhythm guitarist, he helped pioneer grunge. The band's experimentation with odd time signatures and alternate tunings set them apart from peers. Cornell later fronted Audioslave, combining his vocals with RATM's musicians. His solo career and Temple of the Dog collaboration (with Pearl Jam members) expanded his legacy. Cornell's suicide in 2017 shocked the music world. His voice remains instantly recognizable and irreplaceable.",
-    "gearNotes": "Cornell used numerous alternate tunings, most famously tuning all six strings to E for 'Pretty Noose' (reportedly after a joke from Pearl Jam's Jeff Ament). Soundgarden's catalog requires multiple guitars in different tunings. Cornell's rhythm playing supported Kim Thayil's lead work while he focused on vocals. The band's dark, heavy sound came partly from dropped tunings combined with unusual chord voicings. Cornell's acoustic work showcased his songwriting outside the heavy context. His live performances required careful guitar organization to handle the variety of tunings.",
-    "stringBrand": "GHS",
-    "stringGauge": ".009-.046 (varied by tuning)"
+  "strings": [
+    {
+      "brand": "Ernie Ball",
+      "set": "Regular Slinky",
+      "gauges": [0.01, 0.046],
+      "range": true,
+      "note": {
+        "en": "On the Superunknown recording of Black Hole Sun, in Guitar World's list of the gear.",
+        "es": "En la grabación de Black Hole Sun para Superunknown, según la lista de equipo que da Guitar World.",
+        "de": "Auf der Aufnahme von Black Hole Sun für Superunknown, laut der Equipmentliste von Guitar World.",
+        "fr": "Sur l'enregistrement de Black Hole Sun pour Superunknown, d'après la liste du matériel dressée par Guitar World."
+      },
+      "sources": ["gw-bhs-tone"]
+    }
+  ],
+  "text": {
+    "summary": {
+      "en": "Chris Cornell's Soundgarden songs Black Hole Sun, Outshined and Spoonman are in drop D, Rusty Cage has only the low string tuned down to B, and Mind Riot has every string tuned to E. My Wave and The Day I Tried to Live are in E E B B B B from low to high, and Burden in My Hand and Pretty Noose in C G C G G E. Guitar World lists Ernie Ball Regular Slinky strings, .010 to .046, for the Black Hole Sun recording, and on tour in 2013 his guitars were generally strung .012 to .052.",
+      "es": "En Soundgarden, las canciones de Chris Cornell Black Hole Sun, Outshined y Spoonman van en drop D, Rusty Cage lleva solo la sexta cuerda bajada a Si y en Mind Riot todas las cuerdas están afinadas en Mi. My Wave y The Day I Tried to Live van en Mi Mi Si Si Si Si de grave a agudo, y Burden in My Hand y Pretty Noose en Do Sol Do Sol Sol Mi. Guitar World da cuerdas Ernie Ball Regular Slinky de .010 a .046 para la grabación de Black Hole Sun, y en la gira de 2013 sus guitarras llevaban por lo general cuerdas de .012 a .052.",
+      "de": "Chris Cornells Soundgarden-Songs Black Hole Sun, Outshined und Spoonman stehen in Drop D, bei Rusty Cage ist nur die tiefe Saite auf H heruntergestimmt, und bei Mind Riot sind alle Saiten auf E gestimmt. My Wave und The Day I Tried to Live stehen von tief nach hoch in E E H H H H, Burden in My Hand und Pretty Noose in C G C G G E. Für die Aufnahme von Black Hole Sun nennt Guitar World Saiten von Ernie Ball (Regular Slinky, .010 bis .046), und auf der Tour 2013 waren seine Gitarren in der Regel mit .012 bis .052 besaitet.",
+      "fr": "Les morceaux de Chris Cornell avec Soundgarden Black Hole Sun, Outshined et Spoonman sont en drop D, Rusty Cage n'a que la corde grave descendue en Si, et sur Mind Riot toutes les cordes sont accordées en Mi. My Wave et The Day I Tried to Live sont en Mi Mi Si Si Si Si du grave à l'aigu, Burden in My Hand et Pretty Noose en Do Sol Do Sol Sol Mi. Guitar World indique des cordes Ernie Ball Regular Slinky en .010-.046 pour l'enregistrement de Black Hole Sun, et lors de la tournée de 2013 ses guitares étaient en général montées en .012-.052.",
+      "sources": [
+        "hl-black-hole-sun",
+        "hl-outshined",
+        "hl-spoonman",
+        "hl-rusty-cage",
+        "mn-mind-riot",
+        "hl-my-wave",
+        "hl-day-i-tried",
+        "hl-burden",
+        "mn-pretty-noose",
+        "gw-bhs-tone",
+        "pg-rig-rundown"
+      ]
+    },
+    "setup": [
+      {
+        "en": "Soundgarden guitarist Kim Thayil recalls that in the Badmotorfinger era Cornell began tuning the low string further down, to B, and wrote songs such as Rusty Cage that way. With the low string at B, the octave of a note on it sits a whole step up on the next string.",
+        "es": "Kim Thayil, guitarrista de Soundgarden, recuerda que en la época de Badmotorfinger Cornell empezó a bajar la sexta cuerda todavía más, hasta Si, y compuso así canciones como Rusty Cage. Con la sexta en Si, la octava de una nota en esa cuerda queda un tono más arriba en la cuerda siguiente.",
+        "de": "Soundgarden-Gitarrist Kim Thayil erinnert sich, dass Cornell zur Zeit von Badmotorfinger anfing, die tiefe Saite noch weiter bis auf H herunterzustimmen, und so Songs wie Rusty Cage schrieb. Steht die tiefe Saite auf H, liegt die Oktave eines Tons auf ihr einen Ganzton höher auf der nächsten Saite.",
+        "fr": "Kim Thayil, le guitariste de Soundgarden, se souvient qu'à l'époque de Badmotorfinger Cornell s'est mis à descendre la corde grave encore plus bas, jusqu'au Si, et a écrit ainsi des morceaux comme Rusty Cage. Avec la corde grave en Si, l'octave d'une note jouée sur elle se trouve un ton plus haut sur la corde voisine.",
+        "sources": ["gw-thayil-tunings"]
+      },
+      {
+        "en": "Cornell got the E E B B B B tuning from Somewhere, a song by Soundgarden bassist Ben Shepherd on Badmotorfinger. He said My Wave grew out of a riff he played while the band rehearsed Somewhere, and that he found the riff of Been Away Too Long on an old Gretsch hollowbody that hung on his hallway wall in that tuning. In his words, it was more about being near a guitar in a tuning than putting a guitar into a strange tuning to see what came of it.",
+        "es": "Cornell sacó la afinación Mi Mi Si Si Si Si de Somewhere, una canción de Ben Shepherd, el bajista de Soundgarden, incluida en Badmotorfinger. Contó que My Wave nació de un riff que tocó mientras el grupo ensayaba Somewhere, y que el riff de Been Away Too Long le salió con una vieja Gretsch de caja hueca que colgaba en la pared de su pasillo con esa afinación. Según él, se trataba más de tener a mano una guitarra así afinada que de poner una guitarra en una afinación rara para ver qué salía.",
+        "de": "Die Stimmung E E H H H H hatte Cornell von Somewhere, einem Song von Soundgarden-Bassist Ben Shepherd auf Badmotorfinger. Er erzählte, dass My Wave aus einem Riff entstand, das er spielte, während die Band Somewhere probte, und dass er das Riff von Been Away Too Long auf einer alten Gretsch-Vollresonanzgitarre fand, die so gestimmt in seinem Flur an der Wand hing. Nach seinen Worten ging es eher darum, eine so gestimmte Gitarre in der Nähe zu haben, als eine Gitarre in eine seltsame Stimmung zu bringen und zu sehen, was dabei herauskommt.",
+        "fr": "Cornell tenait l'accordage Mi Mi Si Si Si Si de Somewhere, un morceau de Ben Shepherd, le bassiste de Soundgarden, paru sur Badmotorfinger. Il racontait que My Wave était né d'un riff joué pendant que le groupe répétait Somewhere, et qu'il avait trouvé le riff de Been Away Too Long sur une vieille Gretsch à caisse creuse accrochée au mur de son couloir dans cet accordage. Selon lui, il s'agissait plutôt d'avoir sous la main une guitare accordée ainsi que de mettre une guitare dans un accordage bizarre pour voir ce qui en sortirait.",
+        "sources": ["tg-2012"]
+      },
+      {
+        "en": "Kim Thayil traces the tuning of Mind Riot to a remark by Pearl Jam bassist Jeff Ament, who told Cornell, as a joke, that it would be crazy to do a song with every string tuned to E.",
+        "es": "Kim Thayil atribuye la afinación de Mind Riot a un comentario de Jeff Ament, bajista de Pearl Jam, que le dijo a Cornell en broma que sería una locura hacer una canción con todas las cuerdas afinadas en Mi.",
+        "de": "Kim Thayil führt die Stimmung von Mind Riot auf eine Bemerkung von Pearl-Jam-Bassist Jeff Ament zurück, der Cornell im Scherz sagte, es wäre verrückt, einen Song zu machen, bei dem jede Saite auf E gestimmt ist.",
+        "fr": "Kim Thayil fait remonter l'accordage de Mind Riot à une remarque de Jeff Ament, le bassiste de Pearl Jam, qui avait dit à Cornell pour plaisanter que ce serait fou de faire un morceau avec toutes les cordes accordées en Mi.",
+        "sources": ["gw-king-animal"]
+      },
+      {
+        "en": "Guitar World writes that Cornell recorded almost all of the rhythm guitar parts on Superunknown, and by producer Michael Beinhorn's account he played only a Gretsch Duo Jet on Black Hole Sun. On the King Animal tour in 2013 his guitars were generally strung .012 to .052, with some custom gauges for the tunings; Premier Guitar's rig rundown does not name the brand.",
+        "es": "Guitar World escribe que Cornell grabó casi todas las guitarras rítmicas de Superunknown, y según el productor Michael Beinhorn, en Black Hole Sun solo tocó una Gretsch Duo Jet. En la gira de King Animal, en 2013, sus guitarras llevaban por lo general cuerdas de .012 a .052, con algunos calibres a medida según la afinación; el reportaje de Premier Guitar sobre su equipo no dice de qué marca.",
+        "de": "Laut Guitar World spielte Cornell auf Superunknown fast alle Rhythmusgitarren selbst ein, und nach Aussage von Produzent Michael Beinhorn spielte er bei Black Hole Sun nur eine Gretsch Duo Jet. Auf der King-Animal-Tour 2013 waren seine Gitarren in der Regel mit .012 bis .052 besaitet, mit einigen eigens gewählten Saitenstärken für die Stimmungen. Die Marke nennt der Bericht von Premier Guitar über seine Ausrüstung nicht.",
+        "fr": "D'après Guitar World, Cornell a enregistré presque toutes les guitares rythmiques de Superunknown, et selon le producteur Michael Beinhorn il n'a joué que sur une Gretsch Duo Jet pour Black Hole Sun. Lors de la tournée King Animal, en 2013, ses guitares étaient en général montées en .012-.052, avec quelques tirants sur mesure selon les accordages ; le reportage de Premier Guitar sur son matériel ne précise pas la marque.",
+        "sources": ["gw-bhs-tone", "pg-rig-rundown"]
+      }
+    ]
   }
 }
