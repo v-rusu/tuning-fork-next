@@ -2,75 +2,272 @@
   "name": "Stevie Ray Vaughan",
   "bands": [],
   "genre": "classic_rock",
-  "checked": "2026-01-21",
-  "status": "legacy",
+  "checked": "2026-12-04",
+  "status": "sourced",
   "sources": [
     {
-      "id": "s1",
-      "url": "https://stringjoy.com/stevie-ray-vaughans-guitar-string-gauges-3/"
+      "id": "pg-gear-gallery",
+      "url": "https://www.premierguitar.com/gear/gear-galleries/stevie-ray-vaughan-gear",
+      "title": "Gallery: Stevie Ray Vaughan Gear",
+      "publisher": "Premier Guitar",
+      "read": "2026-12-04"
     },
     {
-      "id": "s2",
-      "url": "https://srvarchive.com/guitar-strings"
+      "id": "mr-martinez",
+      "url": "https://www.musicradar.com/news/we-enjoyed-each-others-company-a-lot-we-were-in-it-for-the-duration-of-our-lives-stevie-ray-vaughans-tech-rene-martinez-remembers-his-boss-friend-and-blues-guitar-legend",
+      "title": "“Stevie liked a clean sound. He really didn't turn everything up until the last song”: Stevie Ray Vaughan's tech Rene Martinez remembers his boss, friend and blues guitar legend",
+      "publisher": "MusicRadar",
+      "read": "2026-12-04"
     },
     {
-      "id": "s3",
-      "url": "https://www.guitarguitar.co.uk/news/142212/"
+      "id": "gp-1984",
+      "url": "https://www.guitarplayer.com/guitarists/stevie-ray-vaughan-on-jimi-hendrix-bb-king",
+      "title": "Stevie Ray Vaughan on Jimi Hendrix, B.B. King and his craziest gigs",
+      "publisher": "Guitar Player",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "hl-pride-and-joy",
+      "url": "https://www.sheetmusicdirect.com/en-US/se/ID_No/1918842/Product.aspx",
+      "title": "Pride and Joy, guitar tab transcription, page 1",
+      "publisher": "Hal Leonard (Sheet Music Direct)",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "hl-texas-flood",
+      "url": "https://www.sheetmusicdirect.com/en-US/se/ID_No/1936822/Product.aspx",
+      "title": "Texas Flood, guitar tab transcription, page 1",
+      "publisher": "Hal Leonard (Sheet Music Direct)",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "hl-rude-mood",
+      "url": "https://www.sheetmusicdirect.com/en-US/se/ID_No/2110206/Product.aspx",
+      "title": "Rude Mood, guitar tab transcription, page 1",
+      "publisher": "Hal Leonard (Sheet Music Direct)",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "hl-lenny",
+      "url": "https://www.sheetmusicdirect.com/en-US/se/ID_No/2110222/Product.aspx",
+      "title": "Lenny, guitar tab transcription, page 1",
+      "publisher": "Hal Leonard (Sheet Music Direct)",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "hl-mary-had-a-little-lamb",
+      "url": "https://www.sheetmusicdirect.com/en-US/se/ID_No/2143194/Product.aspx",
+      "title": "Mary Had a Little Lamb, guitar tab transcription, page 1",
+      "publisher": "Hal Leonard (Sheet Music Direct)",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "hl-couldnt-stand-the-weather",
+      "url": "https://www.sheetmusicdirect.com/en-US/se/ID_No/2105868/Product.aspx",
+      "title": "Couldn't Stand the Weather, guitar tab transcription, page 1",
+      "publisher": "Hal Leonard (Sheet Music Direct)",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "hl-cold-shot",
+      "url": "https://www.sheetmusicdirect.com/en-US/se/ID_No/2110203/Product.aspx",
+      "title": "Cold Shot, guitar tab transcription, page 1",
+      "publisher": "Hal Leonard (Sheet Music Direct)",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "hl-scuttle-buttin",
+      "url": "https://www.sheetmusicdirect.com/en-US/se/ID_No/2110215/Product.aspx",
+      "title": "Scuttle Buttin', guitar tab transcription, page 1",
+      "publisher": "Hal Leonard (Sheet Music Direct)",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "hl-voodoo-child",
+      "url": "https://www.sheetmusicdirect.com/en-US/se/ID_No/2105872/Product.aspx",
+      "title": "Voodoo Child (Slight Return), guitar tab transcription, page 1",
+      "publisher": "Hal Leonard (Sheet Music Direct)",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "hl-crossfire",
+      "url": "https://www.sheetmusicdirect.com/en-US/se/ID_No/27836/Product.aspx",
+      "title": "Crossfire, guitar tab transcription, page 1",
+      "publisher": "Hal Leonard (Sheet Music Direct)",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "hl-tightrope",
+      "url": "https://www.sheetmusicdirect.com/en-US/se/ID_No/2147990/Product.aspx",
+      "title": "Tightrope, guitar tab transcription, page 1",
+      "publisher": "Hal Leonard (Sheet Music Direct)",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "hl-sky-is-crying",
+      "url": "https://www.sheetmusicdirect.com/en-US/se/ID_No/195757/Product.aspx",
+      "title": "The Sky Is Crying, guitar tab transcription, page 1",
+      "publisher": "Hal Leonard (Sheet Music Direct)",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "hl-little-wing",
+      "url": "https://www.sheetmusicdirect.com/en-US/se/ID_No/2101280/Product.aspx",
+      "title": "Little Wing, guitar tab transcription, page 1",
+      "publisher": "Hal Leonard (Sheet Music Direct)",
+      "read": "2026-12-04"
     }
   ],
   "tunings": [
     {
       "tuning": "halfStepDown",
-      "asWritten": "Eb Standard (Half-step down)"
+      "note": {
+        "en": "The gear list in Craig Hopkins's book on Vaughan's years 1983 to 1990 says his Number One Stratocaster was always tuned down a half step. His tech René Martinez also remembered his guitar tuned a half step down. The songs below are in this tuning in Hal Leonard's transcriptions, which, apart from The Sky Is Crying, do not say which recording they follow.",
+        "es": "Según la lista de equipo del libro de Craig Hopkins sobre Vaughan entre 1983 y 1990, su Stratocaster Number One siempre estaba afinada medio tono abajo. Su técnico René Martinez también recordaba su guitarra afinada medio tono abajo. Las canciones de la lista están en esta afinación en las transcripciones de Hal Leonard, que, salvo la de The Sky Is Crying, no indican qué grabación siguen.",
+        "de": "Laut der Ausrüstungsliste aus Craig Hopkins' Buch über Vaughan in den Jahren 1983 bis 1990 war seine Stratocaster Number One immer einen Halbton tiefer gestimmt. Auch sein Techniker René Martinez erinnerte sich, dass seine Gitarre einen Halbton tiefer gestimmt war. Die Songs darunter stehen in Hal Leonards Transkriptionen in dieser Stimmung; außer bei The Sky Is Crying steht nicht dabei, welcher Aufnahme sie folgen.",
+        "fr": "D'après la liste du matériel tirée du livre de Craig Hopkins sur Vaughan de 1983 à 1990, sa Stratocaster Number One était toujours accordée un demi-ton plus bas. Son technicien René Martinez se souvenait lui aussi de sa guitare accordée un demi-ton plus bas. Les morceaux ci-dessous sont dans cet accordage dans les transcriptions de Hal Leonard, qui, sauf pour The Sky Is Crying, ne disent pas quel enregistrement elles suivent."
+      },
+      "sources": ["pg-gear-gallery", "mr-martinez", "hl-pride-and-joy", "hl-texas-flood", "hl-couldnt-stand-the-weather"]
     }
   ],
   "songs": [
     {
       "title": "Pride and Joy",
       "tuning": "halfStepDown",
-      "asWritten": "Eb Standard"
+      "sources": ["hl-pride-and-joy"]
     },
     {
       "title": "Texas Flood",
       "tuning": "halfStepDown",
-      "asWritten": "Eb Standard"
-    },
-    {
-      "title": "Couldn't Stand the Weather",
-      "tuning": "halfStepDown",
-      "asWritten": "Eb Standard"
-    },
-    {
-      "title": "Cold Shot",
-      "tuning": "halfStepDown",
-      "asWritten": "Eb Standard"
-    },
-    {
-      "title": "The Sky Is Crying",
-      "tuning": "halfStepDown",
-      "asWritten": "Eb Standard"
-    },
-    {
-      "title": "Scuttle Buttin'",
-      "tuning": "halfStepDown",
-      "asWritten": "Eb Standard"
-    },
-    {
-      "title": "Mary Had a Little Lamb",
-      "tuning": "halfStepDown",
-      "asWritten": "Eb Standard"
+      "sources": ["hl-texas-flood"]
     },
     {
       "title": "Rude Mood",
       "tuning": "halfStepDown",
-      "asWritten": "Eb Standard"
+      "sources": ["hl-rude-mood"]
+    },
+    {
+      "title": "Lenny",
+      "tuning": "halfStepDown",
+      "sources": ["hl-lenny"]
+    },
+    {
+      "title": "Mary Had a Little Lamb",
+      "tuning": "halfStepDown",
+      "sources": ["hl-mary-had-a-little-lamb"]
+    },
+    {
+      "title": "Couldn't Stand the Weather",
+      "tuning": "halfStepDown",
+      "sources": ["hl-couldnt-stand-the-weather"]
+    },
+    {
+      "title": "Cold Shot",
+      "tuning": "halfStepDown",
+      "sources": ["hl-cold-shot"]
+    },
+    {
+      "title": "Scuttle Buttin'",
+      "tuning": "halfStepDown",
+      "sources": ["hl-scuttle-buttin"]
+    },
+    {
+      "title": "Voodoo Child (Slight Return)",
+      "tuning": "halfStepDown",
+      "note": {
+        "en": "Hal Leonard prints the title as Voodoo Chile (Slight Return).",
+        "es": "Hal Leonard escribe el título como Voodoo Chile (Slight Return).",
+        "de": "Hal Leonard schreibt den Titel Voodoo Chile (Slight Return).",
+        "fr": "Hal Leonard écrit le titre Voodoo Chile (Slight Return)."
+      },
+      "sources": ["hl-voodoo-child"]
+    },
+    {
+      "title": "Crossfire",
+      "tuning": "halfStepDown",
+      "sources": ["hl-crossfire"]
+    },
+    {
+      "title": "Tightrope",
+      "tuning": "halfStepDown",
+      "sources": ["hl-tightrope"]
+    },
+    {
+      "title": "The Sky Is Crying",
+      "tuning": "halfStepDown",
+      "note": {
+        "en": "Hal Leonard's transcription is headed with the album The Sky Is Crying.",
+        "es": "La transcripción de Hal Leonard lleva en el encabezado el disco The Sky Is Crying.",
+        "de": "Hal Leonards Transkription nennt im Kopf das Album The Sky Is Crying.",
+        "fr": "La transcription de Hal Leonard porte en tête l'album The Sky Is Crying."
+      },
+      "sources": ["hl-sky-is-crying"]
+    },
+    {
+      "title": "Little Wing",
+      "tuning": "halfStepDown",
+      "sources": ["hl-little-wing"]
     }
   ],
-  "strings": [],
-  "legacy": {
-    "bio": "Stevie Ray Vaughan (1954-1990) brought blues back to mainstream rock in the 1980s with his virtuosic playing and passionate performances. His debut album Texas Flood (1983) announced an extraordinary talent who combined the influence of Albert King, Jimi Hendrix, and Buddy Guy into something uniquely powerful. SRV's tone was famously thick and aggressive, achieved through his unusually heavy strings and fierce attack. He battled addiction and emerged clean in 1988, only to die in a helicopter crash in 1990 at age 35. His influence on blues guitar remains immeasurable.",
-    "gearNotes": "SRV's use of .013 gauge strings (sometimes going to .012-.062) is legendary - these heavy gauges combined with Eb tuning gave his tone unmatched thickness and sustain. The lighter tension from tuning down balanced the heavy gauges somewhat, but playing SRV's setup still requires significant hand strength. His strings were wound by GHS to his specifications. When his fingers got sore, he'd temporarily drop to .011 gauges. His Stratocasters had higher action than typical, and he used the tremolo bar extensively. Super Glue on his fingertips became necessary during long performances.",
-    "stringBrand": "GHS Nickel Rockers",
-    "stringGauge": ".013, .015, .019p, .028, .038, .058 (Custom heavy gauge)"
+  "strings": [
+    {
+      "brand": "GHS",
+      "set": "Nickel Rockers",
+      "gauges": [0.013, 0.015, 0.019, 0.028, 0.038, 0.058],
+      "note": {
+        "en": "On his Number One Stratocaster, in the gear list from Craig Hopkins's book on his years 1983 to 1990. The .019 is plain, and he used a .011 high E when his fingers were sore.",
+        "es": "En su Stratocaster Number One, según la lista de equipo del libro de Craig Hopkins sobre sus años de 1983 a 1990. La .019 es lisa, y cuando tenía los dedos doloridos usaba una primera de .011.",
+        "de": "Auf seiner Stratocaster Number One, laut der Ausrüstungsliste aus Craig Hopkins' Buch über seine Jahre 1983 bis 1990. Die .019 ist blank, und wenn ihm die Finger wehtaten, nahm er eine hohe E-Saite in .011.",
+        "fr": "Sur sa Stratocaster Number One, d'après la liste du matériel tirée du livre de Craig Hopkins sur ses années 1983 à 1990. La .019 est lisse, et quand il avait mal aux doigts, il mettait un Mi aigu en .011."
+      },
+      "sources": ["pg-gear-gallery"]
+    }
+  ],
+  "text": {
+    "summary": {
+      "en": "Stevie Ray Vaughan tuned down a half step, Eb Ab Db Gb Bb Eb from low to high, and Pride and Joy, Texas Flood, Couldn't Stand the Weather, Cold Shot and Lenny are all transcribed in that tuning. According to Craig Hopkins's book on Vaughan's years 1983 to 1990, his Number One Stratocaster was always tuned this way and strung with GHS Nickel Rockers, .013, .015, .019, .028, .038 and .058. In 1984 he told Guitar Player he strung his Strats with a .013 high E and a .060 or .056 low E.",
+      "es": "Stevie Ray Vaughan afinaba medio tono abajo, Mi♭ La♭ Re♭ Sol♭ Si♭ Mi♭ de grave a agudo, y Pride and Joy, Texas Flood, Couldn't Stand the Weather, Cold Shot y Lenny están transcritas en esa afinación. Según el libro de Craig Hopkins sobre Vaughan entre 1983 y 1990, su Stratocaster Number One siempre estaba afinada así y llevaba cuerdas GHS Nickel Rockers: .013, .015, .019, .028, .038 y .058. En 1984 contó a Guitar Player que montaba en sus Strat una primera de .013 y una sexta de .060 o .056.",
+      "de": "Stevie Ray Vaughan stimmte einen Halbton tiefer, von tief nach hoch Es As Des Ges B Es, und Pride and Joy, Texas Flood, Couldn't Stand the Weather, Cold Shot und Lenny sind in dieser Stimmung transkribiert. Laut Craig Hopkins' Buch über Vaughan in den Jahren 1983 bis 1990 war seine Stratocaster Number One immer so gestimmt und mit GHS Nickel Rockers in .013, .015, .019, .028, .038 und .058 besaitet. 1984 erzählte er Guitar Player, dass er seine Strats mit einer hohen E-Saite in .013 und einer tiefen in .060 oder .056 besaitete.",
+      "fr": "Stevie Ray Vaughan s'accordait un demi-ton plus bas, Mi♭ La♭ Ré♭ Sol♭ Si♭ Mi♭ du grave à l'aigu, et Pride and Joy, Texas Flood, Couldn't Stand the Weather, Cold Shot et Lenny sont transcrits dans cet accordage. D'après le livre de Craig Hopkins sur Vaughan de 1983 à 1990, sa Stratocaster Number One était toujours accordée ainsi et montée avec des GHS Nickel Rockers en .013, .015, .019, .028, .038 et .058. En 1984, il disait à Guitar Player monter sur ses Strat un Mi aigu en .013 et un Mi grave en .060 ou .056.",
+      "sources": [
+        "hl-pride-and-joy",
+        "hl-texas-flood",
+        "hl-couldnt-stand-the-weather",
+        "hl-cold-shot",
+        "hl-lenny",
+        "pg-gear-gallery",
+        "gp-1984"
+      ]
+    },
+    "setup": [
+      {
+        "en": "René Martinez, his guitar tech from 1985, asked him once about tuning a half step down, and Stevie said he couldn't sing in E, it had to be in E-flat. Martinez also set the action high, raising the strings with the screws at the bridge until he ran out of thread. Craig Hopkins gives the action of Number One at the 12th fret as 5/64 inch on the high E and 7/64 inch on the low E.",
+        "es": "René Martinez, su técnico de guitarras desde 1985, le preguntó una vez por esa afinación medio tono abajo, y Stevie le dijo que no podía cantar en Mi, que tenía que ser en Mi♭. Martinez también le ponía la acción alta: subía las cuerdas con los tornillos del puente hasta quedarse sin rosca. Craig Hopkins da para la Number One una acción en el traste 12 de 5/64 de pulgada en la primera y 7/64 de pulgada en la sexta.",
+        "de": "René Martinez, ab 1985 sein Gitarrentechniker, sprach ihn einmal darauf an, dass er einen Halbton tiefer stimmte, und Stevie sagte, in E könne er nicht singen, es müsse Es sein. Martinez stellte auch die Saitenlage hoch ein und drehte die Saiten mit den Schrauben an der Brücke so weit hoch, bis das Gewinde zu Ende war. Craig Hopkins gibt die Saitenlage der Number One am 12. Bund mit 5/64 Zoll auf der hohen und 7/64 Zoll auf der tiefen E-Saite an.",
+        "fr": "René Martinez, son technicien guitare à partir de 1985, l'a interrogé un jour sur cet accordage un demi-ton plus bas, et Stevie lui a répondu qu'il ne pouvait pas chanter en Mi, qu'il fallait que ce soit en Mi♭. Martinez réglait aussi l'action haute, en remontant les cordes avec les vis du chevalet jusqu'au bout du filetage. Craig Hopkins donne pour la Number One une action à la 12e case de 5/64 de pouce sur le Mi aigu et de 7/64 de pouce sur le Mi grave.",
+        "sources": ["mr-martinez", "pg-gear-gallery"]
+      },
+      {
+        "en": "In 1984 he told Guitar Player that he strung all his Strats the same: .013, then .015 or .016 depending on the shape his fingers were in, .019 plain, .028, .038, and .060 or .056. A .018 on the G string felt like a rubber band to him. Martinez remembered his sets running from a .013 to a .060.",
+        "es": "En 1984 contó a Guitar Player que encordaba todas sus Strat igual: .013, luego .015 o .016 según cómo tuviera los dedos, .019 lisa, .028, .038 y .060 o .056. Una .018 en la tercera cuerda le parecía una goma elástica. Martinez recordaba que sus juegos iban de una .013 a una .060.",
+        "de": "1984 erzählte er Guitar Player, dass er alle seine Strats gleich besaitete: .013, dann .015 oder .016, je nachdem, in welchem Zustand seine Finger waren, .019 blank, .028, .038 und .060 oder .056. Eine .018 auf der G-Saite fühlte sich für ihn wie ein Gummiband an. Martinez erinnerte sich an Sätze von .013 bis .060.",
+        "fr": "En 1984, il expliquait à Guitar Player qu'il montait toutes ses Strat de la même façon : .013, puis .015 ou .016 selon l'état de ses doigts, .019 lisse, .028, .038, et .060 ou .056. Une .018 sur la corde de Sol lui faisait l'effet d'un élastique. Martinez se souvenait de jeux allant d'une .013 à une .060.",
+        "sources": ["gp-1984", "mr-martinez"]
+      },
+      {
+        "en": "In the same interview he said all his Strats had bass frets, Dunlop jumbo bass frets or frets from Gibson, the biggest he could get, because with strings as big as his they made it a lot easier to get under the strings. Craig Hopkins writes that Number One's frets were not bass frets, and that in the early to mid-80s its fret wire was Dunlop 6100.",
+        "es": "En la misma entrevista dijo que todas sus Strat llevaban trastes de bajo, trastes jumbo de bajo de Dunlop o trastes de Gibson, los más grandes que encontraba, porque con cuerdas tan gruesas como las suyas así era mucho más fácil meter el dedo por debajo de la cuerda. Craig Hopkins escribe que los trastes de la Number One no eran de bajo y que, entre principios y mediados de los 80, el alambre de traste era Dunlop 6100.",
+        "de": "Im selben Interview sagte er, alle seine Strats hätten Bassbünde, Jumbo-Bassbünde von Dunlop oder Bünde von Gibson, die größten, die er bekommen konnte, weil man damit bei so dicken Saiten wie seinen viel leichter unter die Saite komme. Craig Hopkins schreibt, dass die Bünde der Number One keine Bassbünde waren und dass dort Anfang bis Mitte der 80er Bunddraht von Dunlop, Typ 6100, saß.",
+        "fr": "Dans la même interview, il disait que toutes ses Strat avaient des frettes de basse, des frettes jumbo de basse Dunlop ou des frettes Gibson, les plus grosses qu'il trouvait, parce qu'avec des cordes aussi grosses que les siennes elles permettaient de passer bien plus facilement sous la corde. Craig Hopkins écrit que les frettes de la Number One n'étaient pas des frettes de basse et qu'au début et au milieu des années 80 c'était du fil de frette Dunlop 6100.",
+        "sources": ["gp-1984", "pg-gear-gallery"]
+      },
+      {
+        "en": "Asked in 1984 whether he played slide in open tuning, he said he usually just tuned the G string up to Ab and left the other strings as they were.",
+        "es": "Cuando en 1984 le preguntaron si tocaba slide en afinación abierta, contestó que normalmente solo subía la cuerda de Sol a La♭ y dejaba las demás como estaban.",
+        "de": "Als man ihn 1984 fragte, ob er Slide in offener Stimmung spiele, sagte er, er stimme meistens nur die G-Saite auf As hoch und lasse die übrigen Saiten, wie sie sind.",
+        "fr": "Quand on lui a demandé en 1984 s'il jouait en slide en accordage ouvert, il a répondu qu'il se contentait le plus souvent de monter la corde de Sol en La♭ et laissait les autres telles quelles.",
+        "sources": ["gp-1984"]
+      }
+    ]
   }
 }

@@ -2,81 +2,210 @@
   "name": "David Gilmour",
   "bands": ["Pink Floyd"],
   "genre": "classic_rock",
-  "checked": "2026-01-21",
-  "status": "legacy",
+  "checked": "2026-12-04",
+  "status": "sourced",
   "sources": [
     {
-      "id": "s1",
-      "url": "https://stringjoy.com/david-gilmours-guitar-string-gauges/"
+      "id": "gw-tonal2",
+      "url": "https://www.guitarworld.com/artists/tonal-recall-part-2",
+      "title": "Tonal Recall: The Secrets Behind the Extraordinary Guitar Sounds—“Shine on You Crazy Diamond (Parts I–V),” “Red Barchetta”",
+      "publisher": "Guitar World",
+      "read": "2026-12-04"
     },
     {
-      "id": "s2",
-      "url": "https://www.ghsstrings.com/products/11344-david-gilmour-signature"
+      "id": "gw-numb",
+      "url": "https://www.guitarworld.com/features/the-secrets-behind-david-gilmours-tone-on-pink-floyds-comfortably-numb",
+      "title": "David Gilmour's guitar tone on Pink Floyd's Comfortably Numb: how he got his sound",
+      "publisher": "Guitar World",
+      "read": "2026-12-04"
     },
     {
-      "id": "s3",
-      "url": "https://www.kitrae.net/music/David_Gilmour_Strat%20Setup.html"
+      "id": "hl-comfortably-numb",
+      "url": "https://www.sheetmusicdirect.com/en-US/se/ID_No/94409/Product.aspx",
+      "title": "Comfortably Numb, guitar tab transcription, page 1",
+      "publisher": "Hal Leonard (Sheet Music Direct)",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "hl-another-brick",
+      "url": "https://www.sheetmusicdirect.com/en-US/se/ID_No/94728/Product.aspx",
+      "title": "Another Brick in the Wall, Part 2, guitar tab transcription, page 1",
+      "publisher": "Hal Leonard (Sheet Music Direct)",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "hl-wish-you-were-here",
+      "url": "https://www.sheetmusicdirect.com/en-US/se/ID_No/150622/Product.aspx",
+      "title": "Wish You Were Here, guitar tab transcription, page 1",
+      "publisher": "Hal Leonard (Sheet Music Direct)",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "ag-wywh",
+      "url": "https://acousticguitar.com/acoustic-classic-a-dadgad-arrangement-of-pink-floyds-wish-you-were-here/",
+      "title": "Acoustic Classic: A DADGAD Arrangement of Pink Floyd’s “Wish You Were Here”",
+      "publisher": "Acoustic Guitar",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "ghs-11344",
+      "url": "https://www.ghsstrings.com/products/11344-david-gilmour-signature",
+      "title": "Sets - David Gilmour Signature",
+      "publisher": "GHS Strings",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "mr-2006",
+      "url": "https://www.musicradar.com/news/david-gilmour-guitar-interview-2006-pink-floyd-on-an-island",
+      "title": "“The fingers aren't very fast but I think I am instantly recognisable”: David Gilmour classic guitar interview",
+      "publisher": "MusicRadar",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "gw-1988",
+      "url": "https://www.guitarworld.com/features/david-gilmour-reason-1988",
+      "title": "“I like to approach every track and every solo I do with an open mind”: David Gilmour discusses his blues influences, Steinbergers, his oft-imitated tone and more in 1988 GW interview",
+      "publisher": "Guitar World",
+      "read": "2026-12-04"
     }
   ],
   "tunings": [
     {
       "tuning": "standard",
-      "asWritten": "E Standard"
+      "sources": ["gw-tonal2", "gw-numb"]
     },
     {
       "tuning": "dropD",
-      "asWritten": "Drop D"
+      "sources": ["hl-another-brick"]
     }
   ],
   "songs": [
     {
-      "title": "Comfortably Numb",
+      "title": "Shine On You Crazy Diamond (Parts I–V)",
       "tuning": "standard",
-      "asWritten": "E Standard"
-    },
-    {
-      "title": "Time",
-      "tuning": "standard",
-      "asWritten": "E Standard"
-    },
-    {
-      "title": "Shine On You Crazy Diamond",
-      "tuning": "standard",
-      "asWritten": "E Standard"
-    },
-    {
-      "title": "Money",
-      "tuning": "standard",
-      "asWritten": "E Standard"
-    },
-    {
-      "title": "Another Brick in the Wall",
-      "tuning": "dropD",
-      "asWritten": "Drop D"
-    },
-    {
-      "title": "Hey You",
-      "tuning": {
-        "unresolved": "E Standard (with Nashville tuning overdub)"
+      "note": {
+        "en": "Wish You Were Here (1975), on his black Stratocaster, in Guitar World's list of the gear on the recording.",
+        "es": "Wish You Were Here (1975), con su Stratocaster negra, según la lista de equipo que da Guitar World para esa grabación.",
+        "de": "Wish You Were Here (1975), auf seiner schwarzen Stratocaster, laut Guitar Worlds Equipmentliste zu dieser Aufnahme.",
+        "fr": "Wish You Were Here (1975), sur sa Stratocaster noire, d'après la liste du matériel de cet enregistrement dressée par Guitar World."
       },
-      "asWritten": "E Standard (with Nashville tuning overdub)"
+      "sources": ["gw-tonal2"]
     },
     {
       "title": "Wish You Were Here",
       "tuning": "standard",
-      "asWritten": "E Standard"
+      "note": {
+        "en": "The title track of the 1975 album. The tuning is the one Acoustic Guitar magazine's lesson gives: it says his intro solo was played in standard tuning with no capo. It does not say how the 12-string that opens the song was tuned. Hal Leonard's transcription puts two further guitars, 4 and 5, in open G and does not say what they are.",
+        "es": "La canción que da título al disco de 1975. La afinación es la que da la lección de la revista Acoustic Guitar, según la cual tocó el solo de la introducción en afinación estándar y sin cejilla. No dice cómo estaba afinada la guitarra de 12 cuerdas con la que empieza la canción. La transcripción de Hal Leonard pone otras dos guitarras, la 4 y la 5, en Sol abierto y no dice qué instrumentos son.",
+        "de": "Der Titelsong des Albums von 1975. Die Stimmung stammt aus einem Workshop des Magazins Acoustic Guitar, nach dem er das Intro-Solo in Standardstimmung und ohne Kapodaster spielte. Wie die zwölfsaitige Gitarre gestimmt war, mit der der Song beginnt, sagt der Workshop nicht. Die Transkription von Hal Leonard setzt zwei weitere Gitarren, 4 und 5, auf Open G und sagt nicht, was für Instrumente das sind.",
+        "fr": "Le morceau qui donne son nom à l'album de 1975. L'accordage est celui que donne une leçon du magazine Acoustic Guitar, selon laquelle il a joué le solo d'intro en accordage standard, sans capodastre. Elle ne dit pas comment était accordée la 12 cordes qui ouvre le morceau. La transcription de Hal Leonard met deux autres guitares, la 4 et la 5, en open G et ne dit pas de quels instruments il s'agit."
+      },
+      "sources": ["ag-wywh", "hl-wish-you-were-here"]
     },
     {
-      "title": "High Hopes",
+      "title": "Comfortably Numb",
       "tuning": "standard",
-      "asWritten": "E Standard"
+      "note": {
+        "en": "The Wall. Guitar World's gear list gives standard tuning for the two solos, played on a 1969 Stratocaster. The acoustic rhythm part was an Ovation strung Nashville style, with a high E string in place of the low E and the A, D and G strings an octave up. Hal Leonard's transcription marks guitars 2 and 3 the same way.",
+        "es": "The Wall. La lista de equipo de Guitar World da afinación estándar para los dos solos, tocados con una Stratocaster de 1969. La parte rítmica acústica es una Ovation encordada al estilo Nashville, con una cuerda de Mi agudo en lugar del Mi grave y las de La, Re y Sol una octava más arriba. La transcripción de Hal Leonard marca igual las guitarras 2 y 3.",
+        "de": "The Wall. Guitar Worlds Equipmentliste gibt für die beiden Soli Standardstimmung an, gespielt auf einer 1969er Stratocaster. Die akustische Rhythmusgitarre war eine Ovation in Nashville-Besaitung, mit einer hohen E-Saite statt der tiefen und der A-, D- und G-Saite eine Oktave höher. Die Transkription von Hal Leonard notiert die Gitarren 2 und 3 ebenso.",
+        "fr": "The Wall. La liste du matériel de Guitar World donne l'accordage standard pour les deux solos, joués sur une Stratocaster de 1969. La rythmique acoustique est une Ovation montée en Nashville, avec un Mi aigu à la place du Mi grave et les cordes de La, Ré et Sol une octave plus haut. La transcription de Hal Leonard indique la même chose pour les guitares 2 et 3."
+      },
+      "sources": ["gw-numb", "hl-comfortably-numb"]
+    },
+    {
+      "title": "Another Brick in the Wall, Part 2",
+      "tuning": "dropD",
+      "note": {
+        "en": "The Wall. In Hal Leonard's transcription only guitar 3 is in drop D, a distorted riff with an octaver, two guitars arranged as one. It gives no tuning for the clean guitars 1 and 2.",
+        "es": "The Wall. En la transcripción de Hal Leonard solo la guitarra 3 está en drop D, un riff distorsionado con octavador, dos guitarras arregladas en una. No da afinación para las guitarras limpias 1 y 2.",
+        "de": "The Wall. In der Transkription von Hal Leonard steht nur Gitarre 3 in Drop D, ein verzerrtes Riff mit Oktaver, zwei Gitarren in einer Stimme zusammengefasst. Für die cleanen Gitarren 1 und 2 gibt sie keine Stimmung an.",
+        "fr": "The Wall. Dans la transcription de Hal Leonard, seule la guitare 3 est en drop D, un riff saturé avec un octaveur, deux guitares réunies en une. Elle ne donne pas d'accordage pour les guitares 1 et 2, en son clair."
+      },
+      "sources": ["hl-another-brick"]
     }
   ],
-  "strings": [],
-  "legacy": {
-    "bio": "David Jon Gilmour (born 1946) joined Pink Floyd in 1968 and became the band's primary guitarist and co-lead vocalist. His playing is characterized by melodic, sustained solos with extensive use of bending, vibrato, and effects. Gilmour's tone is often described as 'singing' - each note carefully chosen for maximum emotional impact. After Roger Waters left in 1985, Gilmour led Pink Floyd through commercially successful albums. His solo career has also produced critically acclaimed work. He's known for his philanthropic efforts, donating significant portions of his wealth to charity.",
-    "gearNotes": "Gilmour uses custom gauge sets that differ from standard packages - notably a heavier wound G string (.028 instead of typical .024-.026) for better intonation during his extensive bending. His connection with GHS strings began during The Wall sessions in 1979. The heavier gauges on his Les Paul accommodate his Gibson's shorter scale length. Gilmour is meticulous about his setup, using floating tremolo systems that require careful string tension balancing. His use of Nashville tuning (high strings tuned an octave up) on 'Hey You' created the distinctive doubled effect.",
-    "stringBrand": "GHS Boomers (Signature Series)",
-    "stringGauge": ".010, .012, .016, .028, .038, .048 (Stratocaster), .0105, .013, .017, .030, .040, .050 (Les Paul)"
+  "strings": [
+    {
+      "brand": "GHS",
+      "set": "Boomers David Gilmour Signature",
+      "gauges": [0.01, 0.012, 0.016, 0.028, 0.038, 0.048],
+      "note": {
+        "en": "The blue pack, GB-DGF. On his Stratocaster, by GHS's page for the set, which says he started on GHS Boomers for The Wall in 1979. Guitar World lists other strings on the Comfortably Numb solos.",
+        "es": "El paquete azul, GB-DGF. En su Stratocaster, según la página de GHS para este juego, que dice que empezó con las Boomers de GHS en The Wall, en 1979. Guitar World da otras cuerdas para los solos de Comfortably Numb.",
+        "de": "Die blaue Packung, GB-DGF. Auf seiner Stratocaster, laut der GHS-Seite zu diesem Satz, nach der er 1979 bei The Wall mit GHS Boomers begann. Guitar World nennt für die Soli von Comfortably Numb andere Saiten.",
+        "fr": "Le paquet bleu, GB-DGF. Sur sa Stratocaster, d'après la page de GHS consacrée à ce jeu, selon laquelle il a commencé avec les Boomers de GHS sur The Wall, en 1979. Guitar World indique d'autres cordes pour les solos de Comfortably Numb."
+      },
+      "sources": ["ghs-11344", "gw-numb"]
+    },
+    {
+      "brand": "GHS",
+      "set": "Boomers David Gilmour Signature",
+      "gauges": [0.0105, 0.013, 0.017, 0.03, 0.04, 0.05],
+      "note": {
+        "en": "The red pack, GB-DGG. On his Les Paul, by the same GHS page.",
+        "es": "El paquete rojo, GB-DGG. En su Les Paul, según la misma página de GHS.",
+        "de": "Die rote Packung, GB-DGG. Auf seiner Les Paul, laut derselben GHS-Seite.",
+        "fr": "Le paquet rouge, GB-DGG. Sur sa Les Paul, d'après la même page de GHS."
+      },
+      "sources": ["ghs-11344"]
+    },
+    {
+      "brand": "Gibson",
+      "set": "Sonomatic",
+      "gauges": [0.01, 0.012, 0.016, 0.025, 0.034, 0.044],
+      "note": {
+        "en": "On the Comfortably Numb solos on The Wall, in Guitar World's gear list. GHS says he was already using its Boomers for The Wall, so the two sources disagree.",
+        "es": "En los solos de Comfortably Numb, de The Wall, según la lista de equipo de Guitar World. GHS dice que para The Wall ya usaba sus Boomers, así que las dos fuentes no coinciden.",
+        "de": "Bei den Soli von Comfortably Numb auf The Wall, laut Guitar Worlds Equipmentliste. Laut GHS spielte er bei The Wall schon deren Boomers, die beiden Quellen widersprechen sich also.",
+        "fr": "Sur les solos de Comfortably Numb, sur The Wall, d'après la liste du matériel de Guitar World. GHS dit qu'il utilisait déjà ses Boomers pour The Wall, les deux sources ne concordent donc pas."
+      },
+      "sources": ["gw-numb", "ghs-11344"]
+    },
+    {
+      "brand": "Gibson",
+      "set": "Sonomatic",
+      "gauges": [0.009, 0.042],
+      "range": true,
+      "note": {
+        "en": "On Shine On You Crazy Diamond (1975), in Guitar World's gear list, which gives the thinnest and thickest gauges only.",
+        "es": "En Shine On You Crazy Diamond (1975), según la lista de equipo de Guitar World, que solo da el calibre más fino y el más grueso.",
+        "de": "Bei Shine On You Crazy Diamond (1975), laut Guitar Worlds Equipmentliste, die nur die dünnste und die dickste Saite angibt.",
+        "fr": "Sur Shine On You Crazy Diamond (1975), d'après la liste du matériel de Guitar World, qui ne donne que le tirant le plus fin et le plus gros."
+      },
+      "sources": ["gw-tonal2"]
+    }
+  ],
+  "text": {
+    "summary": {
+      "en": "David Gilmour played Shine On You Crazy Diamond (Parts I–V) and the Comfortably Numb solos in standard tuning, and Hal Leonard's transcription puts one guitar of Another Brick in the Wall, Part 2 in drop D. GHS says he started on its Boomers for The Wall in 1979 and uses .010 to .048 on his Stratocaster and .0105 to .050 on his Les Paul, while Guitar World lists Gibson Sonomatic strings, .010 to .044, on the Comfortably Numb solos.",
+      "es": "David Gilmour tocó Shine On You Crazy Diamond (Parts I–V) y los solos de Comfortably Numb en afinación estándar, y la transcripción de Hal Leonard pone una guitarra de Another Brick in the Wall, Part 2 en drop D. GHS dice que empezó con sus Boomers en The Wall, en 1979, y que usa de .010 a .048 en su Stratocaster y de .0105 a .050 en su Les Paul, mientras que Guitar World da cuerdas Gibson Sonomatic, de .010 a .044, en los solos de Comfortably Numb.",
+      "de": "David Gilmour spielte Shine On You Crazy Diamond (Parts I–V) und die Soli von Comfortably Numb in Standardstimmung, und die Transkription von Hal Leonard setzt eine Gitarre von Another Brick in the Wall, Part 2 auf Drop D. Laut GHS begann er 1979 bei The Wall mit deren Boomers und spielt .010 bis .048 auf seiner Stratocaster und .0105 bis .050 auf seiner Les Paul, Guitar World nennt dagegen Gibson-Sonomatic-Saiten (.010 bis .044) für die Soli von Comfortably Numb.",
+      "fr": "David Gilmour a joué Shine On You Crazy Diamond (Parts I–V) et les solos de Comfortably Numb en accordage standard, et la transcription de Hal Leonard met une guitare d'Another Brick in the Wall, Part 2 en drop D. D'après GHS, il a commencé avec ses Boomers sur The Wall en 1979 et utilise du .010 à .048 sur sa Stratocaster et du .0105 à .050 sur sa Les Paul, alors que Guitar World indique des cordes Gibson Sonomatic, .010 à .044, sur les solos de Comfortably Numb.",
+      "sources": ["gw-tonal2", "gw-numb", "hl-another-brick", "ghs-11344"]
+    },
+    "setup": [
+      {
+        "en": "When he started playing pedal and lap steel on stage, the first song he remembered using it on consistently was One of These Days, with the steel tuned to an open E minor chord. For The Great Gig in the Sky he worked out what he called kind of an open G6, with the top four strings as on a guitar and the A string down to G, and he said in 2006 that he tended to use it quite a bit.",
+        "es": "Cuando empezó a tocar pedal steel y lap steel en directo, la primera canción en la que recordaba usarla de forma habitual era One of These Days, con la steel afinada en un acorde abierto de Mi menor. Para The Great Gig in the Sky ideó lo que llamaba más o menos un Sol6 abierto, con las cuatro cuerdas agudas como en una guitarra y la de La bajada a Sol, y en 2006 dijo que la usaba bastante.",
+        "de": "Als er anfing, live Pedal-Steel und Lap-Steel zu spielen, war One of These Days nach seiner Erinnerung der erste Song, bei dem er sie regelmäßig einsetzte, mit der Steel auf einen offenen e-Moll-Akkord gestimmt. Für The Great Gig in the Sky fand er eine Stimmung, die er eine Art Open G6 nannte, mit den vier hohen Saiten wie auf einer Gitarre und der A-Saite auf G heruntergestimmt, und 2006 sagte er, er benutze sie ziemlich oft.",
+        "fr": "Quand il a commencé à jouer de la pedal steel et de la lap steel sur scène, le premier morceau où il se souvenait de s'en servir régulièrement était One of These Days, avec la steel accordée sur un accord ouvert de Mi mineur. Pour The Great Gig in the Sky, il a trouvé un accordage qu'il appelait une sorte d'open G6, avec les quatre cordes aiguës comme sur une guitare et la corde de La descendue en Sol, et il disait en 2006 qu'il s'en servait pas mal.",
+        "sources": ["mr-2006"]
+      },
+      {
+        "en": "Because the pedal steel had more strings than he could deal with, he bought two cheap Fender copies called Jensens, which cost next to nothing in England in the early 1970s, and later put Fender pickups in them. For a long time he played them on stage, one tuned to open E minor and one to open G6.",
+        "es": "Como la pedal steel tenía más cuerdas de las que podía manejar, compró dos copias baratas de Fender llamadas Jensen, que en la Inglaterra de principios de los setenta no costaban casi nada, y más tarde les puso pastillas Fender. Durante mucho tiempo las tocó en directo, una afinada en Mi menor abierto y otra en Sol6 abierto.",
+        "de": "Weil die Pedal-Steel mehr Saiten hatte, als er bewältigen konnte, kaufte er zwei billige Fender-Kopien namens Jensen, die im England der frühen 1970er fast nichts kosteten, und baute später Fender-Tonabnehmer ein. Lange spielte er sie live, eine in offenem e-Moll und eine in Open G6 gestimmt.",
+        "fr": "Comme la pedal steel avait plus de cordes qu'il ne pouvait en gérer, il a acheté deux copies bon marché de Fender appelées Jensen, qui ne coûtaient presque rien en Angleterre au début des années 1970, et leur a plus tard mis des micros Fender. Il les a longtemps jouées sur scène, l'une accordée en Mi mineur ouvert, l'autre en open G6.",
+        "sources": ["mr-2006"]
+      },
+      {
+        "en": "In 1988 his touring guitars with Pink Floyd were six '57 reissue Stratocasters with EMG SA pickups. Guitar World reported that he kept the standard Fender bridges but had the vibrato arms shortened and re-bent so he could palm the arm while strumming.",
+        "es": "En 1988 sus guitarras de gira con Pink Floyd eran seis Stratocaster de la serie de reediciones del 57 con pastillas EMG SA. Guitar World contaba que conservaba los puentes Fender de serie, pero que hizo acortar y volver a doblar las palancas de vibrato para poder sujetarlas con la palma mientras rasgueaba.",
+        "de": "1988 waren seine Tourgitarren bei Pink Floyd sechs Stratocasters aus der 57er-Reissue-Serie mit EMG-SA-Tonabnehmern. Laut Guitar World behielt er die normalen Fender-Stege, ließ aber die Vibratohebel kürzen und neu biegen, damit er den Hebel beim Anschlagen in der Handfläche halten konnte.",
+        "fr": "En 1988, ses guitares de tournée avec Pink Floyd étaient six Stratocaster de la série de rééditions 57 équipées de micros EMG SA. Guitar World rapportait qu'il gardait les chevalets Fender d'origine, mais faisait raccourcir et recintrer les leviers de vibrato pour pouvoir tenir le levier dans la paume en grattant.",
+        "sources": ["gw-1988"]
+      }
+    ]
   }
 }

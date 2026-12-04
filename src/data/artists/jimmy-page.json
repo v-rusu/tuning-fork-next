@@ -2,103 +2,526 @@
   "name": "Jimmy Page",
   "bands": ["Led Zeppelin"],
   "genre": "classic_rock",
-  "checked": "2026-01-21",
-  "status": "legacy",
+  "checked": "2026-12-04",
+  "status": "sourced",
   "sources": [
     {
-      "id": "s1",
-      "url": "https://stringjoy.com/jimmy-page-guitars/"
+      "id": "gw-commbreak",
+      "url": "https://www.guitarworld.com/features/jimmy-page-communication-breakdown-tone",
+      "title": "The secrets behind Jimmy Page's guitar tone on Led Zeppelin's Communication Breakdown",
+      "publisher": "Guitar World",
+      "read": "2026-12-04"
     },
     {
-      "id": "s2",
-      "url": "https://forums.ledzeppelin.com/topic/12575-what-gauge-is-jimmys-high-e-string/"
+      "id": "gw-50-songs",
+      "url": "https://www.guitarworld.com/artists/bands/led-zeppelin-50-greatest-songs",
+      "title": "Led Zeppelin's 50 greatest songs",
+      "publisher": "Guitar World",
+      "read": "2026-12-04"
     },
     {
-      "id": "s3",
-      "url": "https://skippedonshuffle.com/led-zeppelin-guitar-tunings/"
+      "id": "gw-20-moments",
+      "url": "https://www.guitarworld.com/features/jimmy-pages-20-greatest-guitar-moments",
+      "title": "Jimmy Page's 20 greatest guitar moments",
+      "publisher": "Guitar World",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "hl-ten-years-gone",
+      "url": "https://www.sheetmusicdirect.com/en-US/se/ID_No/152463/Product.aspx",
+      "title": "Ten Years Gone, guitar tab transcription, page 1",
+      "publisher": "Hal Leonard (Sheet Music Direct)",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "hl-thank-you",
+      "url": "https://www.sheetmusicdirect.com/en-US/se/ID_No/161951/Product.aspx",
+      "title": "Thank You, guitar tab transcription, page 1",
+      "publisher": "Hal Leonard (Sheet Music Direct)",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "hl-kashmir",
+      "url": "https://www.sheetmusicdirect.com/en-US/se/ID_No/152453/Product.aspx",
+      "title": "Kashmir, guitar tab transcription, page 1",
+      "publisher": "Hal Leonard (Sheet Music Direct)",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "gw-anthology",
+      "url": "https://www.guitarworld.com/features/jimmy-page-anthology-2020-interview",
+      "title": "Jimmy Page on his surprise Rolling Stones collaboration, and the gear that made rock history",
+      "publisher": "Guitar World (first published in Total Guitar)",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "gw-lz3",
+      "url": "https://www.guitarworld.com/gw-archive/jimmy-page-discusses-led-zeppelin-iii",
+      "title": "Jimmy Page Discusses Led Zeppelin III",
+      "publisher": "Guitar World",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "hl-in-my-time-of-dying",
+      "url": "https://www.sheetmusicdirect.com/en-US/se/ID_No/152459/Product.aspx",
+      "title": "In My Time of Dying, guitar tab transcription, page 1",
+      "publisher": "Hal Leonard (Sheet Music Direct)",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "hl-hey-hey",
+      "url": "https://www.sheetmusicdirect.com/en-US/se/ID_No/152199/Product.aspx",
+      "title": "Hey Hey What Can I Do, guitar tab transcription, page 1",
+      "publisher": "Hal Leonard (Sheet Music Direct)",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "hl-friends",
+      "url": "https://www.sheetmusicdirect.com/en-US/se/ID_No/115190/Product.aspx",
+      "title": "Friends, guitar tab transcription, page 1",
+      "publisher": "Hal Leonard Europe (Sheet Music Direct)",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "hl-bron-yr-aur",
+      "url": "https://www.sheetmusicdirect.com/en-US/se/ID_No/159585/Product.aspx",
+      "title": "Bron-Yr-Aur, guitar tab transcription, page 1",
+      "publisher": "Hal Leonard (Sheet Music Direct)",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "hl-levee",
+      "url": "https://www.sheetmusicdirect.com/en-US/se/ID_No/44267/Product.aspx",
+      "title": "When the Levee Breaks, guitar tab transcription, page 1",
+      "publisher": "Hal Leonard Europe (Sheet Music Direct)",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "hl-bron-y-aur-stomp",
+      "url": "https://www.sheetmusicdirect.com/en-US/se/ID_No/115186/Product.aspx",
+      "title": "Bron-Y-Aur Stomp, guitar tab transcription, page 1",
+      "publisher": "Hal Leonard Europe (Sheet Music Direct)",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "hl-rain-song",
+      "url": "https://www.sheetmusicdirect.com/en-US/se/ID_No/161939/Product.aspx",
+      "title": "The Rain Song, guitar tab transcription, page 1",
+      "publisher": "Hal Leonard (Sheet Music Direct)",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "hl-black-mountain-side",
+      "url": "https://www.sheetmusicdirect.com/en-US/se/ID_No/153065/Product.aspx",
+      "title": "Black Mountain Side, guitar tab transcription, page 1",
+      "publisher": "Hal Leonard (Sheet Music Direct)",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "eb-super-slinky",
+      "url": "https://www.ernieball.com/guitar-strings/electric-guitar-strings/slinky-nickel-wound-electric-guitar-strings/6-string/P02223",
+      "title": "Super Slinky Nickel Wound Electric Guitar Strings 9-42 Gauge",
+      "publisher": "Ernie Ball",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "eb-slinky",
+      "url": "https://www.ernieball.com/slinky",
+      "title": "The Slinky Story",
+      "publisher": "Ernie Ball",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "gw-led-vault",
+      "url": "https://www.guitarworld.com/magazine/led-vault-jimmy-page-talks-first-three-led-zeppelin-albums-gibson-and-harmony-guitars-and-more",
+      "title": "Jimmy Page Talks First Three Led Zeppelin Albums, Gibson and Harmony Guitars and More",
+      "publisher": "Guitar World",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "gw-1986",
+      "url": "https://www.guitarworld.com/artists/jimmy-page-eighties-firm-guitarist-telecasters-arms-concerts-live-aid-eddie-van-halen-1986-interview",
+      "title": "Jimmy Page in the Eighties: The Firm Guitarist Talks Teles, ARMS Concerts, Live Aid and Eddie Van Halen in 1986 Interview",
+      "publisher": "Guitar World",
+      "read": "2026-12-04"
     }
   ],
   "tunings": [
     {
       "tuning": "standard",
-      "asWritten": "E Standard"
-    },
-    {
-      "tuning": "dadgad",
-      "asWritten": "DADGAD (Celtic)"
-    },
-    {
-      "tuning": "openG",
-      "asWritten": "Open G"
+      "sources": ["gw-commbreak", "gw-50-songs", "gw-20-moments"]
     },
     {
       "tuning": "dropD",
-      "asWritten": "Drop D"
+      "sources": ["hl-ten-years-gone", "hl-thank-you"]
+    },
+    {
+      "tuning": "dadgad",
+      "sources": ["hl-kashmir", "gw-50-songs", "gw-anthology"]
+    },
+    {
+      "tuning": "openG",
+      "note": {
+        "en": "By Guitar World's account When the Levee Breaks was also played in open G, then slowed down on tape a whole step, so the record sounds in C F C F A C.",
+        "es": "Según Guitar World, When the Levee Breaks también se tocó en Sol abierto y luego se ralentizó la cinta un tono, así que el disco suena en Do Fa Do Fa La Do.",
+        "de": "Laut Guitar World wurde auch When the Levee Breaks in Open G gespielt und das Band dann um einen Ganzton verlangsamt, die Aufnahme klingt also in C F C F A C.",
+        "fr": "D'après Guitar World, When the Levee Breaks a aussi été joué en open G, puis la bande a été ralentie d'un ton, si bien que le disque sonne en Do Fa Do Fa La Do."
+      },
+      "sources": ["gw-lz3", "gw-50-songs"]
+    },
+    {
+      "tuning": "openA",
+      "sources": ["hl-in-my-time-of-dying", "gw-50-songs"]
+    },
+    {
+      "tuning": "doubleDropD",
+      "note": {
+        "en": "Both E strings tuned down to D.",
+        "es": "Las dos cuerdas de Mi bajadas a Re.",
+        "de": "Beide E-Saiten auf D heruntergestimmt.",
+        "fr": "Les deux cordes de Mi descendues en Ré."
+      },
+      "sources": ["gw-50-songs"]
+    },
+    {
+      "tuning": "halfStepDown",
+      "sources": ["hl-hey-hey", "gw-50-songs"]
+    },
+    {
+      "tuning": { "label": "CACGCE", "notes": ["C2", "A2", "C3", "G3", "C4", "E4"] },
+      "note": {
+        "en": "Page called it open C. Guitar World and Hal Leonard's Bron-Yr-Aur transcription call it open C6.",
+        "es": "Page la llamaba Do abierto. Guitar World y la transcripción de Bron-Yr-Aur de Hal Leonard la llaman Do6 abierto.",
+        "de": "Page nannte sie Open C. Guitar World und Hal Leonards Transkription von Bron-Yr-Aur nennen sie Open C6.",
+        "fr": "Page l'appelait open C. Guitar World et la transcription de Bron-Yr-Aur par Hal Leonard l'appellent open C6."
+      },
+      "sources": ["gw-lz3", "gw-50-songs", "hl-bron-yr-aur", "hl-friends"]
+    },
+    {
+      "tuning": { "label": "CFCFAC", "notes": ["C2", "F2", "C3", "F3", "A3", "C4"] },
+      "note": {
+        "en": "Open F, as Guitar World calls it. Hal Leonard's transcription of When the Levee Breaks has you tune slightly flat of it to match the record.",
+        "es": "Fa abierto, como la llama Guitar World. La transcripción de When the Levee Breaks de Hal Leonard manda afinar un poco más grave para coincidir con el disco.",
+        "de": "Open F, wie Guitar World sie nennt. Hal Leonards Transkription von When the Levee Breaks lässt etwas tiefer stimmen, damit es zur Aufnahme passt.",
+        "fr": "Open F, comme l'appelle Guitar World. La transcription de When the Levee Breaks par Hal Leonard fait accorder un peu plus bas pour coller au disque."
+      },
+      "sources": ["gw-20-moments", "hl-levee", "hl-bron-y-aur-stomp"]
+    },
+    {
+      "tuning": { "label": "DGCGCD", "notes": ["D2", "G2", "C3", "G3", "C4", "D4"] },
+      "note": {
+        "en": "The studio recording of The Rain Song.",
+        "es": "La grabación de estudio de The Rain Song.",
+        "de": "Die Studioaufnahme von The Rain Song.",
+        "fr": "L'enregistrement studio de The Rain Song."
+      },
+      "sources": ["hl-rain-song", "gw-50-songs"]
+    },
+    {
+      "tuning": { "label": "EADADE", "notes": ["E2", "A2", "D3", "A3", "D4", "E4"] },
+      "note": {
+        "en": "The Rain Song on stage: standard tuning with the G string raised to A and the B string to D, by Page's account.",
+        "es": "The Rain Song en directo: afinación estándar con la cuerda de Sol subida a La y la de Si a Re, según Page.",
+        "de": "The Rain Song auf der Bühne: Standardstimmung, die G-Saite auf A und die H-Saite auf D hochgestimmt, nach Pages Aussage.",
+        "fr": "The Rain Song sur scène : l'accordage standard avec la corde de Sol montée en La et celle de Si en Ré, d'après Page."
+      },
+      "sources": ["gw-50-songs"]
+    },
+    {
+      "tuning": { "label": "C#G#C#F#G#C#", "notes": ["C#2", "G#2", "C#3", "F#3", "G#3", "C#4"] },
+      "note": {
+        "en": "DADGAD a half step lower, the pitch of Black Mountain Side on record by Hal Leonard's transcription.",
+        "es": "DADGAD medio tono más grave, la altura a la que suena Black Mountain Side en el disco según la transcripción de Hal Leonard.",
+        "de": "DADGAD einen Halbton tiefer, so klingt Black Mountain Side laut der Transkription von Hal Leonard auf der Platte.",
+        "fr": "Le DADGAD un demi-ton plus bas, la hauteur de Black Mountain Side sur le disque d'après la transcription de Hal Leonard."
+      },
+      "sources": ["hl-black-mountain-side"]
     }
   ],
   "songs": [
     {
-      "title": "Stairway to Heaven",
+      "title": "Communication Breakdown",
       "tuning": "standard",
-      "asWritten": "E Standard"
-    },
-    {
-      "title": "Kashmir",
-      "tuning": "dadgad",
-      "asWritten": "DADGAD"
-    },
-    {
-      "title": "Black Dog",
-      "tuning": "standard",
-      "asWritten": "E Standard"
-    },
-    {
-      "title": "Whole Lotta Love",
-      "tuning": "standard",
-      "asWritten": "E Standard"
-    },
-    {
-      "title": "The Rain Song",
-      "tuning": {
-        "label": "Gsus4",
-        "notes": ["D", "G", "C", "G", "C", "D"]
+      "note": {
+        "en": "Led Zeppelin's first album, on a 1959 Telecaster, in Guitar World's list of the gear on the recording.",
+        "es": "Primer disco de Led Zeppelin, con una Telecaster de 1959, según la lista de equipo que da Guitar World para esa grabación.",
+        "de": "Erstes Led-Zeppelin-Album, auf einer 1959er Telecaster, laut Guitar Worlds Equipmentliste zu dieser Aufnahme.",
+        "fr": "Premier album de Led Zeppelin, sur une Telecaster de 1959, d'après la liste du matériel de cet enregistrement dressée par Guitar World."
       },
-      "asWritten": "Gsus4 (DGCGCD)"
+      "sources": ["gw-commbreak"]
     },
     {
-      "title": "In My Time of Dying",
-      "tuning": "openA",
-      "asWritten": "Open A"
+      "title": "You Shook Me",
+      "tuning": "standard",
+      "note": {
+        "en": "Led Zeppelin's first album. Guitar World says the slide parts are played in standard tuning.",
+        "es": "Primer disco de Led Zeppelin. Guitar World dice que las partes de slide están tocadas en afinación estándar.",
+        "de": "Erstes Led-Zeppelin-Album. Laut Guitar World sind die Slide-Parts in Standardstimmung gespielt.",
+        "fr": "Premier album de Led Zeppelin. Guitar World précise que les parties de slide sont jouées en accordage standard."
+      },
+      "sources": ["gw-50-songs"]
+    },
+    {
+      "title": "Ramble On",
+      "tuning": "standard",
+      "note": {
+        "en": "Led Zeppelin II, in Guitar World's account of the recording.",
+        "es": "Led Zeppelin II, según el análisis de la grabación que hace Guitar World.",
+        "de": "Led Zeppelin II, laut Guitar Worlds Beschreibung der Aufnahme.",
+        "fr": "Led Zeppelin II, d'après la description de l'enregistrement par Guitar World."
+      },
+      "sources": ["gw-20-moments"]
+    },
+    {
+      "title": "What Is and What Should Never Be",
+      "tuning": "standard",
+      "note": {
+        "en": "Led Zeppelin II. Guitar World says the slide solo is played in standard tuning.",
+        "es": "Led Zeppelin II. Guitar World dice que el solo de slide está tocado en afinación estándar.",
+        "de": "Led Zeppelin II. Laut Guitar World ist das Slide-Solo in Standardstimmung gespielt.",
+        "fr": "Led Zeppelin II. Guitar World précise que le solo de slide est joué en accordage standard."
+      },
+      "sources": ["gw-50-songs"]
+    },
+    {
+      "title": "No Quarter",
+      "tuning": "standard",
+      "note": {
+        "en": "Live, in the film The Song Remains the Same. Guitar World says this version is a half step higher than the studio recording.",
+        "es": "En directo, en la película The Song Remains the Same. Guitar World dice que esta versión está medio tono más alta que la de estudio.",
+        "de": "Live im Film The Song Remains the Same. Laut Guitar World liegt diese Version einen Halbton höher als die Studioaufnahme.",
+        "fr": "En concert, dans le film The Song Remains the Same. Guitar World précise que cette version est un demi-ton plus haut que celle du studio."
+      },
+      "sources": ["gw-50-songs"]
     },
     {
       "title": "Ten Years Gone",
       "tuning": "dropD",
-      "asWritten": "Drop D"
+      "note": {
+        "en": "Hal Leonard's transcription has all guitars in drop D. It does not name the recording it follows.",
+        "es": "La transcripción de Hal Leonard pone todas las guitarras en drop D. No dice qué grabación sigue.",
+        "de": "Die Transkription von Hal Leonard hat alle Gitarren in Drop D. Welcher Aufnahme sie folgt, steht nicht dabei.",
+        "fr": "La transcription de Hal Leonard met toutes les guitares en drop D. Elle ne dit pas quel enregistrement elle suit."
+      },
+      "sources": ["hl-ten-years-gone"]
+    },
+    {
+      "title": "Thank You",
+      "tuning": "dropD",
+      "note": {
+        "en": "Led Zeppelin II. In Hal Leonard's transcription guitar 1, a 12-string electric, is in drop D.",
+        "es": "Led Zeppelin II. En la transcripción de Hal Leonard la guitarra 1, una eléctrica de 12 cuerdas, está en drop D.",
+        "de": "Led Zeppelin II. In der Transkription von Hal Leonard steht Gitarre 1, eine zwölfsaitige E-Gitarre, in Drop D.",
+        "fr": "Led Zeppelin II. Dans la transcription de Hal Leonard, la guitare 1, une électrique 12 cordes, est en drop D."
+      },
+      "sources": ["hl-thank-you"]
+    },
+    {
+      "title": "Kashmir",
+      "tuning": "dadgad",
+      "note": {
+        "en": "Physical Graffiti. Hal Leonard's transcription has all guitars in DADGAD. Page wrote the song on his Danelectro, which he kept in this tuning.",
+        "es": "Physical Graffiti. La transcripción de Hal Leonard pone todas las guitarras en DADGAD. Page compuso la canción con su Danelectro, que tenía en esta afinación.",
+        "de": "Physical Graffiti. Die Transkription von Hal Leonard hat alle Gitarren in DADGAD. Page schrieb den Song auf seiner Danelectro, die er in dieser Stimmung hatte.",
+        "fr": "Physical Graffiti. La transcription de Hal Leonard met toutes les guitares en DADGAD. Page a composé le morceau sur sa Danelectro, qu'il gardait dans cet accordage."
+      },
+      "sources": ["hl-kashmir", "gw-50-songs", "gw-20-moments", "gw-anthology"]
+    },
+    {
+      "title": "That's the Way",
+      "tuning": "openG",
+      "note": {
+        "en": "Led Zeppelin III. Page said in 2010 that he played it in open G. Jimmy Brown wrote in Guitar World that it was played in open G live and that the studio recording sounds a half step lower, most likely because the instruments were tuned down or the tape speed was changed in mastering.",
+        "es": "Led Zeppelin III. Page contó en 2010 que la tocaba en Sol abierto. Jimmy Brown escribió en Guitar World que en directo se tocaba en Sol abierto y que la grabación de estudio suena medio tono más grave, probablemente porque los instrumentos se bajaron medio tono o porque se cambió la velocidad de la cinta al masterizar.",
+        "de": "Led Zeppelin III. Page sagte 2010, er habe den Song in Open G gespielt. Jimmy Brown schrieb in Guitar World, live sei er in Open G gespielt worden und die Studioaufnahme klinge einen Halbton tiefer, vermutlich weil die Instrumente tiefer gestimmt waren oder die Bandgeschwindigkeit beim Mastern verändert wurde.",
+        "fr": "Led Zeppelin III. Page disait en 2010 la jouer en open G. Jimmy Brown a écrit dans Guitar World qu'elle était jouée en open G en concert et que la version studio sonne un demi-ton plus bas, sans doute parce que les instruments étaient accordés plus bas ou que la vitesse de la bande a été modifiée au mastering."
+      },
+      "sources": ["gw-lz3", "gw-50-songs"]
+    },
+    {
+      "title": "Dancing Days",
+      "tuning": "openG",
+      "note": {
+        "en": "Houses of the Holy, in Guitar World's account of the recording.",
+        "es": "Houses of the Holy, según el análisis de la grabación que hace Guitar World.",
+        "de": "Houses of the Holy, laut Guitar Worlds Beschreibung der Aufnahme.",
+        "fr": "Houses of the Holy, d'après la description de l'enregistrement par Guitar World."
+      },
+      "sources": ["gw-50-songs"]
+    },
+    {
+      "title": "In My Time of Dying",
+      "tuning": "openA",
+      "note": {
+        "en": "Physical Graffiti, played with a slide, in Guitar World's account. Hal Leonard's transcription also has all guitars in open A.",
+        "es": "Physical Graffiti, tocada con slide, según Guitar World. La transcripción de Hal Leonard también pone todas las guitarras en La abierto.",
+        "de": "Physical Graffiti, mit Slide gespielt, laut Guitar World. Auch die Transkription von Hal Leonard hat alle Gitarren in Open A.",
+        "fr": "Physical Graffiti, jouée au slide, d'après Guitar World. La transcription de Hal Leonard met elle aussi toutes les guitares en open A."
+      },
+      "sources": ["gw-50-songs", "hl-in-my-time-of-dying"]
     },
     {
       "title": "Going to California",
       "tuning": "doubleDropD",
-      "asWritten": "Double Drop D (DADGBD)"
+      "note": {
+        "en": "Led Zeppelin IV. Jimmy Brown wrote in Guitar World that Page tuned both E strings down to D. Jonny Scaramanga wrote in Guitar World that it was recorded on Page's Harmony Sovereign in open G.",
+        "es": "Led Zeppelin IV. Jimmy Brown escribió en Guitar World que Page bajó a Re las dos cuerdas de Mi. Jonny Scaramanga escribió en Guitar World que se grabó con la Harmony Sovereign de Page en Sol abierto.",
+        "de": "Led Zeppelin IV. Jimmy Brown schrieb in Guitar World, Page habe beide E-Saiten auf D heruntergestimmt. Jonny Scaramanga schrieb in Guitar World, der Song sei auf Pages Harmony Sovereign in Open G aufgenommen worden.",
+        "fr": "Led Zeppelin IV. Jimmy Brown a écrit dans Guitar World que Page descendait les deux cordes de Mi en Ré. Jonny Scaramanga a écrit dans Guitar World que le morceau a été enregistré sur la Harmony Sovereign de Page en open G."
+      },
+      "sources": ["gw-50-songs", "gw-20-moments"]
+    },
+    {
+      "title": "Hey Hey What Can I Do",
+      "tuning": "halfStepDown",
+      "note": {
+        "en": "Hal Leonard's transcription has all guitars tuned down a half step and writes the 6-string and 12-string acoustics as one part.",
+        "es": "La transcripción de Hal Leonard baja medio tono todas las guitarras y escribe en una sola parte las dos acústicas, una de 6 y otra de 12 cuerdas.",
+        "de": "Die Transkription von Hal Leonard stimmt alle Gitarren einen Halbton tiefer und fasst die sechs- und die zwölfsaitige Akustikgitarre in einer Stimme zusammen.",
+        "fr": "La transcription de Hal Leonard accorde toutes les guitares un demi-ton plus bas et réunit en une seule partie les deux acoustiques, une 6 cordes et une 12 cordes."
+      },
+      "sources": ["hl-hey-hey"]
+    },
+    {
+      "title": "No Quarter",
+      "tuning": "halfStepDown",
+      "note": {
+        "en": "Studio, Houses of the Holy. Guitar World says the instruments sound a half step below concert pitch.",
+        "es": "Estudio, Houses of the Holy. Guitar World dice que los instrumentos suenan medio tono por debajo de la altura de referencia.",
+        "de": "Studioaufnahme, Houses of the Holy. Laut Guitar World klingen die Instrumente einen Halbton unter Kammerton.",
+        "fr": "Studio, Houses of the Holy. Guitar World précise que les instruments sonnent un demi-ton sous le diapason."
+      },
+      "sources": ["gw-50-songs"]
     },
     {
       "title": "Friends",
-      "tuning": {
-        "label": "Open C6",
-        "notes": ["C", "A", "C", "G", "C", "E"]
+      "tuning": { "label": "CACGCE", "notes": ["C2", "A2", "C3", "G3", "C4", "E4"] },
+      "note": {
+        "en": "Led Zeppelin III. Page said he was trying out this tuning when the song came to him. Hal Leonard's transcription gives the same notes.",
+        "es": "Led Zeppelin III. Page contó que estaba probando esta afinación cuando le salió la canción. La transcripción de Hal Leonard da las mismas notas.",
+        "de": "Led Zeppelin III. Page erzählte, er habe mit dieser Stimmung herumprobiert, als ihm der Song einfiel. Die Transkription von Hal Leonard gibt dieselben Töne an.",
+        "fr": "Led Zeppelin III. Page raconte qu'il essayait cet accordage quand la chanson lui est venue. La transcription de Hal Leonard donne les mêmes notes."
       },
-      "asWritten": "Open C6 (CACGCE)"
+      "sources": ["gw-lz3", "gw-50-songs", "hl-friends"]
     },
     {
-      "title": "White Summer/Black Mountain Side",
-      "tuning": "dadgad",
-      "asWritten": "DADGAD"
+      "title": "Bron-Yr-Aur",
+      "tuning": { "label": "CACGCE", "notes": ["C2", "A2", "C3", "G3", "C4", "E4"] },
+      "note": {
+        "en": "An acoustic instrumental from the Led Zeppelin III sessions, released on Physical Graffiti.",
+        "es": "Un instrumental acústico de las sesiones de Led Zeppelin III, publicado en Physical Graffiti.",
+        "de": "Ein akustisches Instrumental aus den Sessions zu Led Zeppelin III, erschienen auf Physical Graffiti.",
+        "fr": "Un instrumental acoustique des séances de Led Zeppelin III, paru sur Physical Graffiti."
+      },
+      "sources": ["hl-bron-yr-aur", "gw-50-songs"]
+    },
+    {
+      "title": "The Rain Song",
+      "tuning": { "label": "DGCGCD", "notes": ["D2", "G2", "C3", "G3", "C4", "D4"] },
+      "note": {
+        "en": "Studio, Houses of the Holy.",
+        "es": "Estudio, Houses of the Holy.",
+        "de": "Studioaufnahme, Houses of the Holy.",
+        "fr": "Studio, Houses of the Holy."
+      },
+      "sources": ["hl-rain-song", "gw-50-songs"]
+    },
+    {
+      "title": "The Rain Song",
+      "tuning": { "label": "EADADE", "notes": ["E2", "A2", "D3", "A3", "D4", "E4"] },
+      "note": {
+        "en": "Live, in the film The Song Remains the Same, by Page's own account.",
+        "es": "En directo, en la película The Song Remains the Same, según el propio Page.",
+        "de": "Live im Film The Song Remains the Same, nach Pages eigener Aussage.",
+        "fr": "En concert, dans le film The Song Remains the Same, d'après Page lui-même."
+      },
+      "sources": ["gw-50-songs"]
+    },
+    {
+      "title": "When the Levee Breaks",
+      "tuning": { "label": "CFCFAC", "notes": ["C2", "F2", "C3", "F3", "A3", "C4"] },
+      "note": {
+        "en": "Led Zeppelin IV. Hal Leonard's transcription is in C F C F A C and has you tune slightly flat to match the record. Jimmy Brown wrote in Guitar World that Page played it in open G on a Fender 12-string electric and that slowing the tape lowered the recording a whole step.",
+        "es": "Led Zeppelin IV. La transcripción de Hal Leonard está en Do Fa Do Fa La Do y manda afinar un poco más grave para coincidir con el disco. Jimmy Brown escribió en Guitar World que Page la tocó en Sol abierto con una Fender eléctrica de 12 cuerdas y que al ralentizar la cinta la grabación bajó un tono.",
+        "de": "Led Zeppelin IV. Die Transkription von Hal Leonard steht in C F C F A C und lässt etwas tiefer stimmen, damit es zur Aufnahme passt. Jimmy Brown schrieb in Guitar World, Page habe den Song in Open G auf einer zwölfsaitigen Fender-E-Gitarre gespielt und das langsamer laufende Band habe die Aufnahme um einen Ganzton gesenkt.",
+        "fr": "Led Zeppelin IV. La transcription de Hal Leonard est en Do Fa Do Fa La Do et fait accorder un peu plus bas pour coller au disque. Jimmy Brown a écrit dans Guitar World que Page l'a jouée en open G sur une Fender électrique 12 cordes et que le ralentissement de la bande a fait baisser l'enregistrement d'un ton."
+      },
+      "sources": ["hl-levee", "gw-50-songs"]
+    },
+    {
+      "title": "Bron-Y-Aur Stomp",
+      "tuning": { "label": "CFCFAC", "notes": ["C2", "F2", "C3", "F3", "A3", "C4"] },
+      "note": {
+        "en": "Hal Leonard's transcription writes the guitar in open G and has you tune down a whole step to match the record.",
+        "es": "La transcripción de Hal Leonard escribe la guitarra en Sol abierto y manda bajar un tono para coincidir con el disco.",
+        "de": "Die Transkription von Hal Leonard notiert die Gitarre in Open G und lässt einen Ganzton tiefer stimmen, damit es zur Aufnahme passt.",
+        "fr": "La transcription de Hal Leonard écrit la guitare en open G et fait descendre d'un ton pour coller au disque."
+      },
+      "sources": ["hl-bron-y-aur-stomp"]
+    },
+    {
+      "title": "Black Mountain Side",
+      "tuning": { "label": "C#G#C#F#G#C#", "notes": ["C#2", "G#2", "C#3", "F#3", "G#3", "C#4"] },
+      "note": {
+        "en": "Led Zeppelin's first album. Hal Leonard's transcription is written in DADGAD and says the guitar is a half step lower on the original recording.",
+        "es": "Primer disco de Led Zeppelin. La transcripción de Hal Leonard está escrita en DADGAD y señala que en la grabación original la guitarra está medio tono más grave.",
+        "de": "Erstes Led-Zeppelin-Album. Die Transkription von Hal Leonard ist in DADGAD notiert und vermerkt, dass die Gitarre auf der Originalaufnahme einen Halbton tiefer gestimmt ist.",
+        "fr": "Premier album de Led Zeppelin. La transcription de Hal Leonard est écrite en DADGAD et précise que la guitare est accordée un demi-ton plus bas sur l'enregistrement original."
+      },
+      "sources": ["hl-black-mountain-side", "gw-50-songs"]
     }
   ],
-  "strings": [],
-  "legacy": {
-    "bio": "James Patrick Page (born 1944) is one of rock's most influential guitarists and producers. Before Led Zeppelin, he was one of London's most sought-after session guitarists, playing on recordings by The Who, The Kinks, and countless others. As Led Zeppelin's guitarist and producer, he pioneered multi-tracking, reverse echo, and created some of rock's most iconic riffs. Page was innovative in his use of alternate tunings, violin bows, and studio techniques. Led Zeppelin sold over 300 million albums, making them one of the best-selling bands ever.",
-    "gearNotes": "Page is famous for using extremely light gauge strings (.008 on his high E during the Zeppelin era), which enabled his signature wide bends and expressive vibrato. He pioneered the use of DADGAD tuning in rock music, borrowing from folk traditions. His use of a violin bow on the guitar became a trademark live effect. Page often tuned multiple guitars to different tunings for live shows to accommodate songs like Kashmir and The Rain Song without retuning between songs.",
-    "stringBrand": "Ernie Ball Super Slinky (Electric), Ernie Ball Earthwood (Acoustic)",
-    "stringGauge": ".009-.042 (Electric), .010-.050 Extra Light (Acoustic)"
+  "strings": [
+    {
+      "brand": "Ernie Ball",
+      "set": "Super Slinky",
+      "gauges": [0.009, 0.011, 0.016, 0.024, 0.032, 0.042],
+      "note": {
+        "en": "On his 1959 Telecaster on Led Zeppelin's first album, in Guitar World's list of the gear on Communication Breakdown, which gives .009 to .042. The gauges in between are those of the set as Ernie Ball sells it. Ernie Ball lists him with Super Slinky among its players, without a date.",
+        "es": "En su Telecaster de 1959 en el primer disco de Led Zeppelin, según la lista de equipo que da Guitar World para Communication Breakdown, que indica de .009 a .042. Los calibres intermedios son los del juego tal como lo vende Ernie Ball. Ernie Ball lo cita con Super Slinky entre sus guitarristas, sin fecha.",
+        "de": "Auf seiner 1959er Telecaster beim ersten Led-Zeppelin-Album, laut Guitar Worlds Equipmentliste zu Communication Breakdown, die .009 bis .042 angibt. Die Stärken dazwischen sind die des Satzes, wie Ernie Ball ihn verkauft. Ernie Ball führt ihn mit Super Slinky unter seinen Gitarristen, ohne Jahresangabe.",
+        "fr": "Sur sa Telecaster de 1959 pour le premier album de Led Zeppelin, d'après la liste du matériel de Communication Breakdown dressée par Guitar World, qui donne .009 à .042. Les tirants intermédiaires sont ceux du jeu tel qu'Ernie Ball le vend. Ernie Ball le cite avec les Super Slinky parmi ses guitaristes, sans date."
+      },
+      "sources": ["gw-commbreak", "eb-super-slinky", "eb-slinky"]
+    }
+  ],
+  "text": {
+    "summary": {
+      "en": "Jimmy Page recorded with Led Zeppelin in standard tuning and in several altered tunings: drop D on Ten Years Gone, DADGAD on Kashmir, open G on That's the Way, open A on In My Time of Dying, C A C G C E on Friends and D G C G C D on The Rain Song. When the Levee Breaks sounds in C F C F A C, slightly flat of it in Hal Leonard's transcription, and Black Mountain Side sounds a half step below DADGAD. On Led Zeppelin's first album his Telecaster was strung with Ernie Ball Super Slinky, .009 to .042.",
+      "es": "Jimmy Page grabó con Led Zeppelin en afinación estándar y en varias afinaciones alteradas: drop D en Ten Years Gone, DADGAD en Kashmir, Sol abierto en That's the Way, La abierto en In My Time of Dying, Do La Do Sol Do Mi en Friends y Re Sol Do Sol Do Re en The Rain Song. When the Levee Breaks suena en Do Fa Do Fa La Do, un poco más grave según la transcripción de Hal Leonard, y Black Mountain Side suena medio tono por debajo de DADGAD. En el primer disco de Led Zeppelin su Telecaster llevaba Ernie Ball Super Slinky, de .009 a .042.",
+      "de": "Jimmy Page nahm mit Led Zeppelin in Standardstimmung und in mehreren abgewandelten Stimmungen auf: Drop D bei Ten Years Gone, DADGAD bei Kashmir, Open G bei That's the Way, Open A bei In My Time of Dying, C A C G C E bei Friends und D G C G C D bei The Rain Song. When the Levee Breaks klingt in C F C F A C, laut der Transkription von Hal Leonard noch etwas tiefer, und Black Mountain Side einen Halbton unter DADGAD. Auf dem ersten Led-Zeppelin-Album war seine Telecaster mit Ernie Ball Super Slinky (.009 bis .042) besaitet.",
+      "fr": "Jimmy Page a enregistré avec Led Zeppelin en accordage standard et dans plusieurs accordages modifiés : drop D sur Ten Years Gone, DADGAD sur Kashmir, open G sur That's the Way, open A sur In My Time of Dying, Do La Do Sol Do Mi sur Friends et Ré Sol Do Sol Do Ré sur The Rain Song. When the Levee Breaks sonne en Do Fa Do Fa La Do, un peu plus bas encore d'après la transcription de Hal Leonard, et Black Mountain Side sonne un demi-ton sous le DADGAD. Sur le premier album de Led Zeppelin, sa Telecaster était montée en Ernie Ball Super Slinky, .009 à .042.",
+      "sources": ["hl-ten-years-gone", "hl-kashmir", "gw-lz3", "gw-50-songs", "hl-in-my-time-of-dying", "hl-friends", "hl-rain-song", "hl-levee", "hl-black-mountain-side", "gw-commbreak"]
+    },
+    "setup": [
+      {
+        "en": "In 1968 and 1969 Page toured with two guitars, the Telecaster and a Danelectro kept in DADGAD as the backup. If he broke a string, he retuned the Danelectro to standard and carried on. He said in 2020 that Kashmir and In My Time of Dying came out on that guitar, which he was used to playing in DADGAD.",
+        "es": "En 1968 y 1969 Page salía de gira con dos guitarras, la Telecaster y una Danelectro de reserva afinada en DADGAD. Si rompía una cuerda, pasaba la Danelectro a afinación estándar y seguía tocando. En 2020 contó que Kashmir e In My Time of Dying salieron de esa guitarra, que estaba acostumbrado a tocar en DADGAD.",
+        "de": "1968 und 1969 ging Page mit zwei Gitarren auf Tour, der Telecaster und einer Danelectro in DADGAD als Ersatz. Riss eine Saite, stimmte er die Danelectro auf Standard um und spielte weiter. 2020 sagte er, Kashmir und In My Time of Dying seien auf dieser Gitarre entstanden, die er gewohnt war, in DADGAD zu spielen.",
+        "fr": "En 1968 et 1969, Page partait en tournée avec deux guitares, la Telecaster et une Danelectro de secours accordée en DADGAD. S'il cassait une corde, il remettait la Danelectro en accordage standard et continuait. En 2020, il racontait que Kashmir et In My Time of Dying étaient nés sur cette guitare, qu'il avait l'habitude de jouer en DADGAD.",
+        "sources": ["gw-anthology"]
+      },
+      {
+        "en": "For The Rain Song on stage Page raised the G string to A and the B string to D, giving E A D A D E. He said he set the strings that way to have octaves on A and on D while keeping both E strings, and then worked out which fingerings fit.",
+        "es": "Para tocar The Rain Song en directo, Page subía la cuerda de Sol a La y la de Si a Re, lo que da Mi La Re La Re Mi. Contó que dispuso así las cuerdas para tener octavas en La y en Re sin perder las dos de Mi, y que luego buscó qué digitaciones funcionaban.",
+        "de": "Für The Rain Song auf der Bühne stimmte Page die G-Saite auf A und die H-Saite auf D hoch, also E A D A D E. Er sagte, er habe die Saiten so gestimmt, dass er Oktaven auf A und auf D hatte und beide E-Saiten behielt, und dann ausprobiert, welche Griffe passten.",
+        "fr": "Pour jouer The Rain Song sur scène, Page montait la corde de Sol en La et celle de Si en Ré, ce qui donne Mi La Ré La Ré Mi. Il expliquait avoir disposé les cordes ainsi pour avoir des octaves sur La et sur Ré tout en gardant les deux Mi, puis avoir cherché les doigtés qui marchaient.",
+        "sources": ["gw-50-songs"]
+      },
+      {
+        "en": "All the acoustic parts on Led Zeppelin's first album were recorded on a Gibson J-200 that belonged to the Yardbirds' producer. Page said in 2014 that he was sure it had a wound G string, because it was not his guitar and he did not restring it.",
+        "es": "Todas las partes acústicas del primer disco de Led Zeppelin se grabaron con una Gibson J-200 que era del productor de los Yardbirds. En 2014 Page dijo estar seguro de que llevaba una cuerda de Sol entorchada, porque la guitarra no era suya y no le cambió las cuerdas.",
+        "de": "Alle Akustikparts des ersten Led-Zeppelin-Albums wurden auf einer Gibson J-200 aufgenommen, die dem Produzenten der Yardbirds gehörte. Page sagte 2014, er sei sicher, dass sie eine umsponnene G-Saite hatte, weil es nicht seine Gitarre war und er sie nicht neu besaitete.",
+        "fr": "Toutes les parties acoustiques du premier album de Led Zeppelin ont été enregistrées sur une Gibson J-200 qui appartenait au producteur des Yardbirds. En 2014, Page se disait certain qu'elle avait un Sol filé, parce que la guitare n'était pas à lui et qu'il ne l'avait pas recordée.",
+        "sources": ["gw-led-vault"]
+      },
+      {
+        "en": "In 1986 Page's guitar tech Tim Marten said that playing a guitar with a violin bow depends on the curve of the bridge. Marten had sawn the bridge of Page's Les Paul to shape it more like a violin's and to raise the strings, so that the bowing would be more accurate.",
+        "es": "En 1986 el técnico de guitarras de Page, Tim Marten, explicó que tocar la guitarra con arco de violín depende de la curvatura del puente. Marten había serrado el puente de la Les Paul de Page para darle una forma más parecida a la de un violín y subir las cuerdas, de modo que el arco fuera más preciso.",
+        "de": "1986 erklärte Pages Gitarrentechniker Tim Marten, dass es beim Spielen mit dem Geigenbogen auf die Wölbung des Stegs ankommt. Marten hatte den Steg von Pages Les Paul zurechtgesägt, damit er eher wie bei einer Geige geformt war und die Saiten höher lagen, sodass sich genauer streichen ließ.",
+        "fr": "En 1986, le technicien guitare de Page, Tim Marten, expliquait que jouer à l'archet de violon dépend de la courbure du chevalet. Marten avait scié le chevalet de la Les Paul de Page pour lui donner une forme plus proche de celle d'un violon et remonter les cordes, afin que l'archet soit plus précis.",
+        "sources": ["gw-1986"]
+      }
+    ]
   }
 }
