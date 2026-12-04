@@ -16,7 +16,8 @@ import esSongs from '../../src/i18n/locales/es/songs.json';
 import deSongs from '../../src/i18n/locales/de/songs.json';
 import frSongs from '../../src/i18n/locales/fr/songs.json';
 
-type Strings = Record<string, Record<string, unknown>>;
+/** A strings file read by key: the main files and `songs.json` have different shapes. */
+type Strings = Record<string, any>;
 
 const files: Record<string, { main: Strings; songs: Strings }> = {
   en: { main: en, songs: enSongs },
@@ -45,8 +46,8 @@ describe('the link sentence of /artists/', () => {
     it(`${locale}: names each page as its <h1> does`, () => {
       const songsLink = main.artists.songsLink as string;
       const bandsLink = main.artists.bandsLink as string;
-      const songsHeading = (songs.index as Record<string, string>).heading;
-      const bandsHeading = (songs.bands as Record<string, string>).heading;
+      const songsHeading = songs.index.heading as string;
+      const bandsHeading = songs.bands.heading as string;
       expect(sameName(songsLink, songsHeading, locale), `${songsLink} / ${songsHeading}`).toBe(true);
       expect(sameName(bandsLink, bandsHeading, locale), `${bandsLink} / ${bandsHeading}`).toBe(true);
     });
