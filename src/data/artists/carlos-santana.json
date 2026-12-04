@@ -2,75 +2,198 @@
   "name": "Carlos Santana",
   "bands": [],
   "genre": "classic_rock",
-  "checked": "2026-01-21",
-  "status": "legacy",
+  "checked": "2026-12-04",
+  "status": "sourced",
   "sources": [
     {
-      "id": "s1",
-      "url": "https://www.groundguitar.com/carlos-santana-guitars-and-gear/"
+      "id": "prs-santana-retro",
+      "url": "https://prsguitars.com/electrics/model/santana_retro_2025",
+      "title": "Santana Retro - 2025",
+      "publisher": "PRS Guitars (Internet Archive copy)",
+      "read": "2026-12-04"
     },
     {
-      "id": "s2",
-      "url": "https://lordofthestrings.com/en/brands/ghs"
+      "id": "pg-2022",
+      "url": "https://www.premierguitar.com/artists/guitarists/carlos-santana",
+      "title": "Carlos Santana: “Feedback Is Good for You”",
+      "publisher": "Premier Guitar",
+      "read": "2026-12-04"
     },
     {
-      "id": "s3",
-      "url": "https://www.stringsandbeyond.com/ghsstrings.html"
+      "id": "pg-shape-shifter",
+      "url": "https://www.premierguitar.com/interview-santana-gets-spiritually-horny-making-shape-shifter",
+      "title": "Interview: Santana Gets “Spiritually Horny” Making “Shape Shifter”",
+      "publisher": "Premier Guitar",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "ghs-sig-santana",
+      "url": "http://www.ghsstrings.com/products/signature/el_sig_carlossantana.html",
+      "title": "Carlos Santana Big Core",
+      "publisher": "GHS Strings (Internet Archive copy)",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "prs-strings-2019",
+      "url": "https://prsguitars.com/news/story/prs_guitars_announces_new_signature_series_strings_to_complement_classic_series_line",
+      "title": "PRS Guitars Announces New Signature Series Strings to Complement Classic Series Line",
+      "publisher": "PRS Guitars (Internet Archive copy)",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "vg-2006",
+      "url": "https://www.vintageguitar.com/3248/carlos-santana/",
+      "title": "Carlos Santana: Holding That Tone",
+      "publisher": "Vintage Guitar (Internet Archive copy)",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "ghs-news-santana",
+      "url": "http://www.ghsstrings.com/news_carlossantana.php",
+      "title": "Product News: Carlos Santana Signature Series Big Core",
+      "publisher": "GHS Strings (Internet Archive copy)",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "ghs-big-core",
+      "url": "https://www.ghsstrings.com/products/11328-big-core-nickel-rockerstm",
+      "title": "Sets - Big Core Nickel Rockers",
+      "publisher": "GHS Strings",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "pg-right-hand-man",
+      "url": "https://www.premierguitar.com/right-hand-man-rene-martinez",
+      "title": "Right Hand Man: René Martinez",
+      "publisher": "Premier Guitar",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "bi-1977",
+      "url": "https://www.worldradiohistory.com/UK/Beat-Instrumental/Beat-Instrumental-1977-02-S-OCR.pdf",
+      "title": "Carlos Santana (No. 124, February 1977)",
+      "publisher": "Beat Instrumental (scan at World Radio History)",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "soundcheck",
+      "url": "https://news.musicstore.de/wp-content/uploads/PPV_Tipps_Tricks/2011/07/SC0111022.pdf",
+      "title": "Story: Carlos Santana (SoundCheck 01/11)",
+      "publisher": "SoundCheck",
+      "read": "2026-12-04",
+      "language": "de"
+    },
+    {
+      "id": "peterson",
+      "url": "https://www.petersontuners.com/inTune/Carlos-Santana",
+      "title": "In-Tune Profiles: Carlos Santana",
+      "publisher": "Peterson Strobe Tuners",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "pg-rr-2014",
+      "url": "https://www.premierguitar.com/gear/rig-rundown-carlos-santana",
+      "title": "Rig Rundown: Carlos Santana",
+      "publisher": "Premier Guitar",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "prs-santana-2014",
+      "url": "http://prsguitars.com/2014/santana/specs.php",
+      "title": "Santana Signature Model Specs",
+      "publisher": "PRS Guitars (Internet Archive copy)",
+      "read": "2026-12-04"
     }
   ],
   "tunings": [
     {
       "tuning": "standard",
-      "asWritten": "E Standard"
+      "note": {
+        "en": "Standard tuning is what PRS's specifications give for the Santana Retro, one of its versions of his signature model. The interviews and gear lists cited here do not say how he tunes his own guitars, and none of the 21 Hal Leonard transcriptions of his songs checked for this page prints a tuning line.",
+        "es": "La afinación estándar es la que indican las especificaciones de PRS para la Santana Retro, una de las versiones de su modelo signature que ha hecho la marca. Las entrevistas y listas de equipo citadas aquí no dicen cómo afina él sus propias guitarras, y ninguna de las 21 transcripciones de Hal Leonard de sus canciones consultadas para esta página indica la afinación.",
+        "de": "Standardstimmung geben die Spezifikationen von PRS für die Santana Retro an, eine der Versionen seines Signature-Modells. Die hier zitierten Interviews und Ausrüstungslisten sagen nicht, wie er seine eigenen Gitarren stimmt, und keine der 21 für diese Seite geprüften Transkriptionen seiner Songs von Hal Leonard nennt eine Stimmung.",
+        "fr": "L'accordage standard est celui qu'indiquent les caractéristiques de PRS pour la Santana Retro, l'une des versions de son modèle signature. Les interviews et listes de matériel citées ici ne disent pas comment il accorde ses propres guitares, et aucune des 21 transcriptions Hal Leonard de ses morceaux consultées pour cette page n'indique d'accordage."
+      },
+      "sources": ["prs-santana-retro"]
     }
   ],
-  "songs": [
+  "songs": [],
+  "strings": [
     {
-      "title": "Black Magic Woman",
-      "tuning": "standard",
-      "asWritten": "E Standard"
+      "brand": "PRS",
+      "set": "Signature Series",
+      "gauges": [0.0095, 0.044],
+      "range": true,
+      "note": {
+        "en": "As listed in Premier Guitar's rundown of his gear in January 2022. PRS brought out its Signature Series strings in 2019, nickel-plated steel on a hex-shaped core, and the series includes a .0095-.044 set.",
+        "es": "Según la lista de su equipo que publicó Premier Guitar en enero de 2022. PRS lanzó sus cuerdas Signature Series en 2019, de acero niquelado sobre alma hexagonal, y la serie incluye un juego .0095-.044.",
+        "de": "So steht es in der Übersicht seiner Ausrüstung, die Premier Guitar im Januar 2022 veröffentlicht hat. PRS hat die Saiten der Signature Series 2019 herausgebracht, vernickelter Stahl auf einem Sechskantkern, und die Serie enthält einen Satz .0095-.044.",
+        "fr": "D'après la liste de son matériel publiée par Premier Guitar en janvier 2022. PRS a lancé ses cordes Signature Series en 2019, en acier nickelé sur âme hexagonale, et la série comprend un jeu .0095-.044."
+      },
+      "sources": ["pg-2022", "prs-strings-2019"]
     },
     {
-      "title": "Oye Como Va",
-      "tuning": "standard",
-      "asWritten": "E Standard"
+      "brand": "GHS",
+      "set": "Carlos Santana Big Core BCXL",
+      "gauges": [0.0095, 0.0115, 0.016, 0.025, 0.033, 0.043],
+      "note": {
+        "en": "On his PRS guitars in 2012, from the gear list his guitar tech Edwin Adair gave Premier Guitar. In 2006 Vintage Guitar wrote that all his electric guitars were strung with René Martinez Big Core strings, .0095 to .043, pure nickel, made by GHS. GHS brought the set out under Santana's name in November 2007 and sells the same gauges today, without his name, as Big Core Nickel Rockers BCXL.",
+        "es": "En sus guitarras PRS en 2012, según la lista de equipo que su técnico de guitarras, Edwin Adair, dio a Premier Guitar. En 2006, Vintage Guitar escribía que todas sus guitarras eléctricas llevaban cuerdas René Martinez Big Core, de .0095 a .043, de níquel puro y fabricadas por GHS. GHS sacó el juego con el nombre de Santana en noviembre de 2007 y hoy vende los mismos calibres, sin su nombre, como Big Core Nickel Rockers BCXL.",
+        "de": "Auf seinen PRS-Gitarren 2012, laut der Ausrüstungsliste, die sein Gitarrentechniker Edwin Adair Premier Guitar gab. 2006 schrieb Vintage Guitar, alle seine E-Gitarren seien mit den Big-Core-Saiten von René Martinez bespannt, .0095 bis .043, reines Nickel, hergestellt von GHS. GHS brachte den Satz im November 2007 unter Santanas Namen heraus und verkauft dieselben Stärken heute ohne seinen Namen als Big Core Nickel Rockers BCXL.",
+        "fr": "Sur ses guitares PRS en 2012, d'après la liste de matériel que son technicien guitare, Edwin Adair, a fournie à Premier Guitar. En 2006, Vintage Guitar écrivait que toutes ses guitares électriques étaient montées en cordes René Martinez Big Core, de .0095 à .043, en nickel pur, fabriquées par GHS. GHS a sorti le jeu sous le nom de Santana en novembre 2007 et vend aujourd'hui les mêmes tirants, sans son nom, sous la référence Big Core Nickel Rockers BCXL."
+      },
+      "sources": ["pg-shape-shifter", "ghs-sig-santana", "vg-2006", "ghs-news-santana", "ghs-big-core"]
     },
     {
-      "title": "Smooth",
-      "tuning": "standard",
-      "asWritten": "E Standard"
-    },
-    {
-      "title": "Europa",
-      "tuning": "standard",
-      "asWritten": "E Standard"
-    },
-    {
-      "title": "Samba Pa Ti",
-      "tuning": "standard",
-      "asWritten": "E Standard"
-    },
-    {
-      "title": "Evil Ways",
-      "tuning": "standard",
-      "asWritten": "E Standard"
-    },
-    {
-      "title": "Maria Maria",
-      "tuning": "standard",
-      "asWritten": "E Standard"
-    },
-    {
-      "title": "Soul Sacrifice",
-      "tuning": "standard",
-      "asWritten": "E Standard"
+      "brand": "GHS",
+      "set": "Carlos Santana Big Core BCL",
+      "gauges": [0.0105, 0.0135, 0.018, 0.028, 0.038, 0.048],
+      "note": {
+        "en": "On his Strats in 2012, by Adair's list: a 1963 Fender Strat and a custom Strat built by Jesse Amoroso of Cowtown Guitars.",
+        "es": "En sus Strat en 2012, según la lista de Adair: una Fender Strat de 1963 y una Strat a medida construida por Jesse Amoroso, de Cowtown Guitars.",
+        "de": "Auf seinen Strats 2012, laut Adairs Liste: eine Fender Strat von 1963 und eine Custom-Strat, gebaut von Jesse Amoroso von Cowtown Guitars.",
+        "fr": "Sur ses Strat en 2012, d'après la liste d'Adair : une Fender Strat de 1963 et une Strat sur mesure construite par Jesse Amoroso, de Cowtown Guitars."
+      },
+      "sources": ["pg-shape-shifter", "ghs-sig-santana"]
     }
   ],
-  "strings": [],
-  "legacy": {
-    "bio": "Carlos Augusto Santana (born 1947) fused rock, Latin, blues, and jazz into a distinctive sound that has spanned six decades. His breakthrough at Woodstock 1969 with 'Soul Sacrifice' introduced his sustained, singing tone to millions. The Santana band's rhythmic complexity - combining timbales, congas, and Hammond organ with rock guitar - created an entirely new genre. After commercial decline in the late '70s and '80s, Santana's 1999 comeback album Supernatural won nine Grammy Awards and sold over 30 million copies. He's one of the best-selling artists of all time.",
-    "gearNotes": "Santana's signature 'Big Core' strings use an unusual gauge progression designed by his tech Rene Martinez. The thicker core wire produces more fundamental tone with less overtones, contributing to his smooth, violin-like sustain. His PRS guitars feature a shorter 24.5\" scale length (compared to Fender's 25.5\"), which combined with his string choice creates his characteristic easy playability and warm tone. Santana's Mesa Boogie amplifiers were essentially developed in collaboration with him - the company's first amps were built specifically for his needs.",
-    "stringBrand": "GHS Nickel Rockers (Big Core series)",
-    "stringGauge": ".0095, .0115, .016, .025, .033, .043 (Custom 'Big Core' gauges)"
+  "text": {
+    "summary": {
+      "en": "PRS's Santana Retro, one of its versions of Carlos Santana's signature model, ships in standard tuning, which is the maker's specification for the model rather than a statement about his own guitars. Premier Guitar's 2022 list of his gear gives PRS Signature Series strings, .0095 to .044. In 2012 his PRS guitars had the GHS Big Core set developed by René Martinez, then his guitar tech, .0095 to .043, and his Strats the heavier .0105 to .048 set.",
+      "es": "La Santana Retro de PRS, una de las versiones del modelo signature de Carlos Santana que ha hecho la marca, sale de fábrica con afinación estándar, que es lo que especifica el fabricante para el modelo y no un dato sobre las guitarras del propio Santana. La lista de su equipo que publicó Premier Guitar en 2022 da cuerdas PRS Signature Series, de .0095 a .044. En 2012 sus PRS llevaban el juego GHS Big Core que había desarrollado René Martinez, entonces su técnico de guitarras, de .0095 a .043, y sus Strat el juego más grueso, de .0105 a .048.",
+      "de": "Die Santana Retro von PRS, eine der Versionen des Signature-Modells von Carlos Santana, wird in Standardstimmung ausgeliefert. Das ist die Angabe des Herstellers zum Modell, keine Aussage über Santanas eigene Gitarren. Die Liste seiner Ausrüstung von Premier Guitar aus dem Jahr 2022 nennt Saiten der PRS Signature Series, .0095 bis .044, und 2012 waren seine PRS-Gitarren mit dem GHS-Big-Core-Satz bespannt, den René Martinez, damals sein Gitarrentechniker, entwickelt hatte, .0095 bis .043, seine Strats mit dem stärkeren Satz .0105 bis .048.",
+      "fr": "La Santana Retro de PRS, l'une des versions du modèle signature de Carlos Santana, est livrée en accordage standard, ce qui est la caractéristique donnée par le fabricant pour le modèle et non une information sur les guitares de Santana lui-même. La liste de son matériel publiée par Premier Guitar en 2022 donne des cordes PRS Signature Series, de .0095 à .044. En 2012, ses PRS étaient montées avec le jeu GHS Big Core mis au point par René Martinez, alors son technicien guitare, en .0095-.043, et ses Strat avec le jeu plus épais, en .0105-.048.",
+      "sources": ["prs-santana-retro", "pg-2022", "pg-shape-shifter", "ghs-sig-santana"]
+    },
+    "setup": [
+      {
+        "en": "René Martinez wanted strings that stay true 9s: a .009 that is bent a lot is no longer a true .009, while a .0095 stretches to perhaps .0092 or .0093. He also gave the wound strings bigger cores, because a string goes bad when its winding goes bad. GHS made them for him, and he sold them under his own label before GHS took them on. In his account the Santana set came about because Santana liked them; GHS writes that Martinez introduced him to the strings.",
+        "es": "René Martinez quería unas cuerdas que siguieran siendo de verdad del 9: una .009 con la que se hacen muchos bendings deja de ser una .009 auténtica, mientras que una .0095 se estira quizá hasta .0092 o .0093. También hizo más gruesa el alma de las cuerdas entorchadas, porque una cuerda se estropea cuando se estropea su entorchado. GHS se las fabricaba y él las vendía con su propia marca antes de que GHS las incorporara a su catálogo. Según cuenta, el juego de Santana nació porque a Santana le gustaron; GHS escribe que fue Martinez quien le dio a conocer estas cuerdas.",
+        "de": "René Martinez wollte Saiten, die echte 9er bleiben: Eine .009, die viel gezogen wird, ist keine echte .009 mehr, eine .0095 dehnt sich dagegen vielleicht auf .0092 oder .0093. Außerdem gab er den umsponnenen Saiten dickere Kerne, weil eine Saite verschleißt, sobald ihre Umspinnung verschleißt. GHS fertigte sie für ihn, und er verkaufte sie unter seinem eigenen Label, bevor GHS sie ins Programm nahm. Nach seiner Darstellung entstand der Santana-Satz, weil Santana die Saiten mochte; GHS schreibt, Martinez habe ihn mit ihnen bekannt gemacht.",
+        "fr": "René Martinez voulait des cordes qui restent de vrais 9 : une .009 qu'on tire beaucoup n'est plus une vraie .009, alors qu'une .0095 s'étire peut-être à .0092 ou .0093. Il a aussi grossi l'âme des cordes filées, parce qu'une corde est fichue quand son filage l'est. GHS les fabriquait pour lui et il les vendait sous sa propre marque avant que GHS ne les reprenne. D'après lui, le jeu Santana est né parce que Santana les aimait ; GHS écrit que c'est Martinez qui les lui a fait découvrir.",
+        "sources": ["pg-right-hand-man", "ghs-sig-santana"]
+      },
+      {
+        "en": "Backstage at the Hammersmith Odeon in London, in an interview Beat Instrumental published in February 1977, he was tuning with a strobe tuner, an idea he got from the guitarist Eric Clapton while touring with him. The tuner was set to the pitch of the piano at each venue. He stretched each string three or four times first, and once fully stretched, he said, the strings stayed in tune. In 2011 Adair's first tip for readers of the German magazine SoundCheck was to stretch the strings, so the guitar holds its tuning. A Peterson strobe tuner sat in his rack in 2014, and Peterson's artist page says he uses an AutoStrobe 490.",
+        "es": "En el camerino del Hammersmith Odeon de Londres, en una entrevista que Beat Instrumental publicó en febrero de 1977, afinaba con un afinador estroboscópico, una idea que tomó del guitarrista Eric Clapton durante una gira con él. El afinador estaba ajustado a la afinación del piano de cada local. Antes estiraba cada cuerda tres o cuatro veces y, según decía, una vez bien estiradas las cuerdas no se desafinaban. En 2011, el primer consejo de Adair a los lectores de la revista alemana SoundCheck fue estirar las cuerdas, para que la guitarra mantenga la afinación. En 2014 había un afinador estroboscópico Peterson en su rack, y la página de artistas de Peterson dice que usa un AutoStrobe 490.",
+        "de": "In seiner Garderobe im Londoner Hammersmith Odeon, in einem Interview, das Beat Instrumental im Februar 1977 veröffentlichte, stimmte er mit einem Stroboskop-Stimmgerät, eine Idee, die er vom Gitarristen Eric Clapton übernommen hatte, als er mit ihm auf Tour war. Das Stimmgerät war auf die Tonhöhe des Klaviers am jeweiligen Auftrittsort eingestellt. Vorher dehnte er jede Saite drei- oder viermal, und voll gedehnt, sagte er, blieben die Saiten in Stimmung. 2011 lautete Adairs erster Tipp für die Leser der deutschen Zeitschrift SoundCheck, die Saiten zu dehnen, damit die Gitarre die Stimmung hält. 2014 stand ein Peterson-Stroboskop-Stimmgerät in seinem Rack, und laut Petersons Künstlerseite verwendet er ein AutoStrobe 490.",
+        "fr": "Dans sa loge du Hammersmith Odeon de Londres, lors d'un entretien publié par Beat Instrumental en février 1977, il s'accordait avec un accordeur stroboscopique, une idée qu'il avait reprise du guitariste Eric Clapton pendant une tournée avec lui. L'accordeur était réglé sur la hauteur du piano de chaque salle. Il étirait d'abord chaque corde trois ou quatre fois et, une fois bien étirées, disait-il, les cordes tenaient l'accord. En 2011, le premier conseil d'Adair aux lecteurs du magazine allemand SoundCheck était d'étirer les cordes, pour que la guitare reste accordée. En 2014, un accordeur stroboscopique Peterson se trouvait dans son rack, et la page artiste de Peterson indique qu'il utilise un AutoStrobe 490.",
+        "sources": ["bi-1977", "pg-shape-shifter", "peterson", "soundcheck", "pg-rr-2014"]
+      },
+      {
+        "en": "When Premier Guitar met Adair on tour in 2014, Santana tended to play the same guitar all night, and the PRS guitars called Salmon and Son of Salmon were in heavy rotation. Adair said each guitar has locking saddles, the third generation of a design by Paul Reed Smith and his team at PRS. In January 2022, for his residency at the House of Blues in Las Vegas, he was using three custom PRS Single Cuts, one of them with a vibrato bridge.",
+        "es": "Cuando Premier Guitar habló con Adair durante la gira de 2014, Santana solía tocar la misma guitarra toda la noche, y las PRS llamadas Salmon y Son of Salmon eran las que más salían. Según Adair, cada guitarra lleva selletas con bloqueo, la tercera generación de un diseño de Paul Reed Smith y su equipo en PRS. En enero de 2022, para su residencia en el House of Blues de Las Vegas, usaba tres PRS Single Cut hechas a medida, una de ellas con puente de vibrato.",
+        "de": "Als Premier Guitar Adair 2014 auf Tour traf, spielte Santana in der Regel den ganzen Abend dieselbe Gitarre, und die PRS-Gitarren namens Salmon und Son of Salmon waren am häufigsten im Einsatz. Laut Adair hat jede Gitarre arretierbare Saitenreiter, die dritte Generation eines Entwurfs von Paul Reed Smith und seinem Team bei PRS. Im Januar 2022 spielte er bei seiner Konzertreihe im House of Blues in Las Vegas drei maßgefertigte PRS Single Cuts, eine davon mit Vibratosteg.",
+        "fr": "Quand Premier Guitar a rencontré Adair en tournée en 2014, Santana jouait en général la même guitare toute la soirée, et les PRS surnommées Salmon et Son of Salmon étaient les plus utilisées. Selon Adair, chaque guitare a des pontets à blocage, troisième génération d'un modèle conçu par Paul Reed Smith et son équipe chez PRS. En janvier 2022, pour sa résidence au House of Blues de Las Vegas, il jouait trois PRS Single Cut faites sur mesure, dont une avec un vibrato.",
+        "sources": ["pg-rr-2014", "pg-2022"]
+      },
+      {
+        "en": "PRS gives a 24 1/2 inch scale for its Santana signature model in its 2014 specifications. For the Santana Retro of 2025, which brings back features of the guitars Paul Reed Smith built for him in the early 1980s, it gives 24.594 inches and lists PRS Signature .010-.046, the strings the model leaves the factory with.",
+        "es": "PRS da una escala de 24 1/2 pulgadas para su modelo signature Santana en sus especificaciones de 2014. Para la Santana Retro de 2025, que recupera rasgos de las guitarras que Paul Reed Smith le construyó a principios de los años ochenta, da 24,594 pulgadas e indica cuerdas PRS Signature .010-.046, las que lleva el modelo de fábrica.",
+        "de": "PRS gibt für sein Santana-Signature-Modell in den Spezifikationen von 2014 eine Mensur von 24 1/2 Zoll an. Für die Santana Retro von 2025, die Merkmale der Gitarren aufgreift, die Paul Reed Smith Anfang der 1980er-Jahre für ihn gebaut hat, nennt PRS 24,594 Zoll und als Werksbesaitung des Modells PRS Signature .010-.046.",
+        "fr": "PRS indique un diapason de 24 1/2 pouces pour son modèle signature Santana dans ses caractéristiques de 2014. Pour la Santana Retro de 2025, qui reprend des éléments des guitares que Paul Reed Smith lui a construites au début des années 1980, PRS donne 24,594 pouces et des cordes PRS Signature .010-.046, celles que le modèle reçoit en usine.",
+        "sources": ["prs-santana-2014", "prs-santana-retro"]
+      }
+    ]
   }
 }

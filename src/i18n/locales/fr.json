@@ -395,6 +395,23 @@
       "noPresetNoStrings": [
         "{lead}. Les morceaux classés par accordage, chacun avec la source dont il vient.",
         "{lead}. Morceaux par accordage, avec leurs sources."
+      ],
+      "presetNoSongs": [
+        "{lead}. Cordes : {gauge}. Les tirants de chaque jeu, chacun avec sa source, et un accordeur déjà réglé.",
+        "{lead}. Cordes : {gauge}. Tirants par jeu, sources et accordeur réglé.",
+        "{lead}. Cordes : {gauge}. Tirants par jeu, avec leurs sources."
+      ],
+      "noPresetNoSongs": [
+        "{lead}. Cordes : {gauge}. Les tirants de chaque jeu et les notes de chaque accordage, avec leurs sources.",
+        "{lead}. Cordes : {gauge}. Tirants par jeu, avec leurs sources."
+      ],
+      "presetNoStringsNoSongs": [
+        "{lead}. Les notes corde par corde, du grave à l'aigu, avec leurs sources, et un accordeur déjà réglé.",
+        "{lead}. Notes du grave à l'aigu, sources et accordeur réglé."
+      ],
+      "noPresetNoStringsNoSongs": [
+        "{lead}. Les notes corde par corde, du grave à l'aigu, avec la source de chaque accordage.",
+        "{lead}. Notes du grave à l'aigu, avec leurs sources."
       ]
     },
     "artistHeading": "{name} : accordage, cordes et setup guitare",

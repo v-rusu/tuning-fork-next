@@ -2,81 +2,352 @@
   "name": "Eddie Van Halen",
   "bands": [],
   "genre": "classic_rock",
-  "checked": "2026-01-21",
-  "status": "legacy",
+  "checked": "2026-12-04",
+  "status": "sourced",
   "sources": [
     {
-      "id": "s1",
-      "url": "https://www.reddit.com/r/vanhalen/comments/sqsdxa/eddies_string_gaugesanyone_know/"
+      "id": "gw-tattoo",
+      "url": "https://www.guitarworld.com/features/the-secrets-behind-eddie-van-halens-guitar-tone-on-tattoo",
+      "title": "The secrets behind Eddie Van Halen's guitar tone on Tattoo",
+      "publisher": "Guitar World",
+      "read": "2026-12-04"
     },
     {
-      "id": "s2",
-      "url": "https://www.guitarguitar.co.uk/news/142212/"
+      "id": "gw-vh1",
+      "url": "https://www.guitarworld.com/features/van-halen-vh1",
+      "title": "Van Halen: VH1",
+      "publisher": "Guitar World",
+      "read": "2026-12-04"
     },
     {
-      "id": "s3",
-      "url": "https://equipboard.com/items/evh-premium-electric-guitar-strings"
+      "id": "peterson-evh",
+      "url": "https://www.petersontuners.com/products/strobostompevh/presets/",
+      "title": "StroboStomp EVH Tuning & Sweetener Presets",
+      "publisher": "Peterson Strobe Tuners",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "gw-strobostomp",
+      "url": "https://www.guitarworld.com/gear/guitar-tuners/peterson-strobostomp-evh",
+      "title": "Peterson releases Eddie Van Halen signature tuner – and it has ‘sweetened’ tuning presets inspired by the guitar legend’s tone",
+      "publisher": "Guitar World",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "louder-debut",
+      "url": "https://www.loudersound.com/features/van-halen-debut-album-guide",
+      "title": "Van Halen: a track-by-track guide to the debut album that saved rock'n'roll",
+      "publisher": "Louder (Classic Rock)",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "hl-runnin",
+      "url": "https://www.sheetmusicdirect.com/en-US/se/ID_No/50562/Product.aspx",
+      "title": "Runnin' with the Devil, guitar tab transcription, page 1",
+      "publisher": "Hal Leonard (Sheet Music Direct)",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "hl-eruption",
+      "url": "https://www.sheetmusicdirect.com/en-US/se/ID_No/27634/Product.aspx",
+      "title": "Eruption, guitar tab transcription, page 1",
+      "publisher": "Hal Leonard (Sheet Music Direct)",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "hl-you-really-got-me",
+      "url": "https://www.sheetmusicdirect.com/en-US/se/ID_No/20287/Product.aspx",
+      "title": "You Really Got Me, guitar tab transcription, page 1",
+      "publisher": "Hal Leonard (Sheet Music Direct)",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "hl-aint-talkin",
+      "url": "https://www.sheetmusicdirect.com/en-US/se/ID_No/31020/Product.aspx",
+      "title": "Ain't Talkin' 'Bout Love, guitar tab transcription, page 1",
+      "publisher": "Hal Leonard (Sheet Music Direct)",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "hl-dance",
+      "url": "https://www.sheetmusicdirect.com/en-US/se/ID_No/52215/Product.aspx",
+      "title": "Dance the Night Away, guitar tab transcription, page 1",
+      "publisher": "Hal Leonard (Sheet Music Direct)",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "gw-ewsome",
+      "url": "https://www.guitarworld.com/features/the-secrets-behind-eddie-van-halens-guitar-tone-on-everybody-wants-some",
+      "title": "The secrets behind Eddie Van Halen's guitar tone on Everybody Wants Some!!",
+      "publisher": "Guitar World",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "hl-mean-street",
+      "url": "https://www.sheetmusicdirect.com/en-US/se/ID_No/52226/Product.aspx",
+      "title": "Mean Street, guitar tab transcription, page 1",
+      "publisher": "Hal Leonard (Sheet Music Direct)",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "hl-panama",
+      "url": "https://www.sheetmusicdirect.com/en-US/se/ID_No/52375/Product.aspx",
+      "title": "Panama, single-guitar tab transcription, page 1",
+      "publisher": "Hal Leonard (Sheet Music Direct)",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "gw-1984",
+      "url": "https://www.guitarworld.com/artists/eddie-van-halen-looks-back-van-halen-1984-album-5150-studios",
+      "title": "Eddie Van Halen revisits Van Halen's landmark '1984' album",
+      "publisher": "Guitar World",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "hl-unchained",
+      "url": "https://www.sheetmusicdirect.com/en-US/se/ID_No/52227/Product.aspx",
+      "title": "Unchained, guitar tab transcription, page 1",
+      "publisher": "Hal Leonard (Sheet Music Direct)",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "gw-wolfgang-2009",
+      "url": "https://www.guitarworld.com/artists/guitarists/eddie-van-halen-creation-of-evh-wolfgang",
+      "title": "Eddie Van Halen details the years of onstage trials and workshop tribulations that shaped the EVH Wolfgang guitar",
+      "publisher": "Guitar World",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "gw-final-rig",
+      "url": "https://www.guitarworld.com/features/rig-tour-eddie-van-halens-guitar-setup-for-van-halens-final-shows",
+      "title": "The secrets behind Eddie Van Halen's live rig at Van Halen's final shows",
+      "publisher": "Guitar World",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "louder-1978",
+      "url": "https://www.loudersound.com/features/eddie-van-halen-the-1978-interview",
+      "title": "Eddie Van Halen – the 1978 interview",
+      "publisher": "Louder (Classic Rock)",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "gp-1978",
+      "url": "https://www.guitarplayer.com/players/eddie-van-halen-talks-revolutionary-gear-mods-and-the-death-of-rock-in-his-first-ever-interview-from-1978",
+      "title": "Eddie Van Halen Talks Revolutionary Gear Mods and the Death of Rock in his First-Ever Interview from 1978",
+      "publisher": "Guitar Player",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "mr-last",
+      "url": "https://www.musicradar.com/news/van-halen-the-last-guitar-mag-interview",
+      "title": "\"There are no rules\" – Eddie Van Halen: the last guitar mag interview",
+      "publisher": "Total Guitar (MusicRadar)",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "gw-weber-job",
+      "url": "https://www.guitarworld.com/news/tom-weber-job-interview",
+      "title": "Eddie Van Halen's former guitar tech Tom Weber recalls his insane \"trial-by-fire\" job interview",
+      "publisher": "Guitar World",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "gw-adkot",
+      "url": "https://www.guitarworld.com/features/eddie-van-halen-2012-truth",
+      "title": "Eddie Van Halen reveals how Van Halen brought cutting room floor jams back to life for A Different Kind of Truth",
+      "publisher": "Guitar World",
+      "read": "2026-12-04"
     }
   ],
   "tunings": [
     {
       "tuning": "halfStepDown",
-      "asWritten": "Eb Standard (Half-step down)"
+      "note": {
+        "en": "Guitar World calls it his usual tuning, and its 2008 story of the first album says he tuned down to suit the voice of the band's singer, David Lee Roth, and give the guitar more teeth. Peterson's EVH tuner has a preset for each track of that debut, and every one of them sits sharp of this tuning except On Fire, which is slightly flat. Peterson puts Runnin' with the Devil close to a quarter-tone sharp, You Really Got Me and Ain't Talkin' 'Bout Love an eighth-tone sharp, and gives Eruption only as sharp.",
+        "es": "Guitar World la llama su afinación habitual, y su reportaje de 2008 sobre el primer disco cuenta que bajaba la guitarra para adaptarse a la voz del cantante del grupo, David Lee Roth, y darle más mordiente al sonido. Peterson, cuyo afinador EVH trae un preajuste para cada tema de ese debut, los pone todos por encima de esta afinación salvo On Fire, que queda ligeramente por debajo. Sitúa Runnin' with the Devil casi un cuarto de tono por encima y You Really Got Me y Ain't Talkin' 'Bout Love un octavo de tono por encima, y de Eruption solo dice que está alta.",
+        "de": "Guitar World nennt sie seine übliche Stimmung, und laut einem Artikel von 2008 über das erste Album stimmte er herunter, damit es zur Stimme von David Lee Roth, dem Sänger der Band, passte und die Gitarre mehr Biss bekam. Das EVH-Stimmgerät von Peterson hat für jeden Song dieses Debüts ein eigenes Preset, und alle liegen über dieser Stimmung außer On Fire, das leicht darunter liegt. Runnin' with the Devil liegt danach fast einen Viertelton höher, You Really Got Me und Ain't Talkin' 'Bout Love einen Achtelton, und für Eruption heißt es nur, es sei zu hoch gestimmt.",
+        "fr": "Guitar World en parle comme de son accordage habituel, et son article de 2008 sur le premier album explique qu'il s'accordait plus bas pour s'adapter à la voix du chanteur du groupe, David Lee Roth, et donner plus de mordant à la guitare. Peterson, dont l'accordeur EVH propose un préréglage pour chaque morceau de ce premier album, les place tous au-dessus de cet accordage sauf On Fire, légèrement en dessous. Il place Runnin' with the Devil presque un quart de ton plus haut, You Really Got Me et Ain't Talkin' 'Bout Love un huitième de ton plus haut, et dit seulement d'Eruption qu'il est trop haut."
+      },
+      "sources": ["gw-tattoo", "gw-vh1", "peterson-evh", "gw-strobostomp", "louder-debut"]
     },
     {
-      "tuning": {
-        "unresolved": "Drop D (tuned down)"
+      "tuning": "dropCSharp",
+      "note": {
+        "en": "In 2009 he said he had always been into down tuning, from the first record to Unchained.",
+        "es": "En 2009 dijo que siempre le había gustado bajar la afinación, desde el primer disco hasta Unchained.",
+        "de": "2009 sagte er, er habe schon immer gern tiefer gestimmt, vom ersten Album bis Unchained.",
+        "fr": "En 2009, il disait avoir toujours aimé accorder plus bas, depuis le premier album jusqu'à Unchained."
       },
-      "asWritten": "Drop D (tuned down)"
+      "sources": ["hl-unchained", "gw-wolfgang-2009"]
+    },
+    {
+      "tuning": "standard",
+      "note": {
+        "en": "Guitar World writes that he often used standard tuning for the band's keyboard-oriented songs, so that he could use open strings and open chords.",
+        "es": "Guitar World escribe que a menudo usaba la afinación estándar en las canciones del grupo con más peso de los teclados, para poder tocar cuerdas al aire y acordes abiertos.",
+        "de": "Laut Guitar World nahm er für die keyboardlastigen Songs der Band oft Standardstimmung, um leere Saiten und offene Akkorde spielen zu können.",
+        "fr": "D'après Guitar World, il prenait souvent l'accordage standard pour les morceaux du groupe construits autour des claviers, afin de pouvoir jouer des cordes à vide et des accords ouverts."
+      },
+      "sources": ["gw-tattoo", "gw-final-rig"]
     }
   ],
   "songs": [
     {
+      "title": "Runnin' with the Devil",
+      "tuning": "halfStepDown",
+      "sources": ["hl-runnin", "peterson-evh", "louder-debut"]
+    },
+    {
       "title": "Eruption",
       "tuning": "halfStepDown",
-      "asWritten": "Eb Standard"
+      "sources": ["hl-eruption", "peterson-evh", "louder-debut"]
     },
     {
-      "title": "Jump",
+      "title": "You Really Got Me",
       "tuning": "halfStepDown",
-      "asWritten": "Eb Standard"
-    },
-    {
-      "title": "Panama",
-      "tuning": "halfStepDown",
-      "asWritten": "Eb Standard"
-    },
-    {
-      "title": "Hot for Teacher",
-      "tuning": "halfStepDown",
-      "asWritten": "Eb Standard"
+      "sources": ["hl-you-really-got-me", "peterson-evh", "louder-debut"]
     },
     {
       "title": "Ain't Talkin' 'Bout Love",
       "tuning": "halfStepDown",
-      "asWritten": "Eb Standard"
+      "note": {
+        "en": "Hal Leonard's transcription notes that the recording sounds a quarter step sharp, more than Peterson's figure.",
+        "es": "La transcripción de Hal Leonard indica que la grabación suena un cuarto de tono alta, más de lo que mide Peterson.",
+        "de": "Die Transkription von Hal Leonard vermerkt, dass die Aufnahme einen Viertelton zu hoch klingt, mehr als Peterson gemessen hat.",
+        "fr": "La transcription de Hal Leonard précise que l'enregistrement sonne un quart de ton trop haut, plus que la mesure de Peterson."
+      },
+      "sources": ["hl-aint-talkin", "peterson-evh", "louder-debut"]
     },
     {
-      "title": "Running with the Devil",
+      "title": "Dance the Night Away",
       "tuning": "halfStepDown",
-      "asWritten": "Eb Standard"
+      "note": {
+        "en": "From Van Halen II.",
+        "es": "Del disco Van Halen II.",
+        "de": "Aus Van Halen II.",
+        "fr": "Extrait de Van Halen II."
+      },
+      "sources": ["hl-dance"]
     },
     {
-      "title": "Unchained",
-      "tuning": "dropCSharp",
-      "asWritten": "Drop Db (Drop D down half step)"
+      "title": "Everybody Wants Some!!",
+      "tuning": "halfStepDown",
+      "note": {
+        "en": "Women and Children First (1980), by Guitar World's list of the gear on the recording.",
+        "es": "Del disco Women and Children First (1980), según la lista de equipo que da Guitar World para esa grabación.",
+        "de": "Aus Women and Children First (1980), laut Guitar Worlds Equipmentliste zu dieser Aufnahme.",
+        "fr": "Extrait de Women and Children First (1980), d'après la liste du matériel de cet enregistrement dressée par Guitar World."
+      },
+      "sources": ["gw-ewsome"]
     },
     {
       "title": "Mean Street",
       "tuning": "halfStepDown",
-      "asWritten": "Eb Standard"
+      "note": {
+        "en": "From Fair Warning.",
+        "es": "Del disco Fair Warning.",
+        "de": "Aus Fair Warning.",
+        "fr": "Extrait de Fair Warning."
+      },
+      "sources": ["hl-mean-street"]
+    },
+    {
+      "title": "Panama",
+      "tuning": "halfStepDown",
+      "note": {
+        "en": "From the album 1984. Hal Leonard's transcription for one guitar does not name a recording.",
+        "es": "Del disco 1984. La transcripción de Hal Leonard para una sola guitarra no indica qué grabación sigue.",
+        "de": "Aus dem Album 1984. Die Transkription von Hal Leonard für eine Gitarre nennt keine Aufnahme.",
+        "fr": "Extrait de l'album 1984. La transcription de Hal Leonard pour une seule guitare ne précise pas l'enregistrement suivi."
+      },
+      "sources": ["hl-panama", "gw-1984"]
+    },
+    {
+      "title": "Unchained",
+      "tuning": "dropCSharp",
+      "note": {
+        "en": "Hal Leonard's transcription of this Fair Warning song has guitar 1 in drop D tuned down a half step, and a second guitar, not shown on page 1, a plain half step down.",
+        "es": "La transcripción de Hal Leonard de esta canción de Fair Warning pone la guitarra 1 en drop D bajado medio tono, y una segunda guitarra, que no aparece en la primera página, simplemente medio tono abajo.",
+        "de": "Die Transkription von Hal Leonard zu diesem Song von Fair Warning notiert Gitarre 1 in Drop D, einen Halbton tiefer, und eine zweite Gitarre, die auf Seite 1 nicht vorkommt, einfach einen Halbton tiefer.",
+        "fr": "La transcription de Hal Leonard de ce morceau de Fair Warning met la guitare 1 en drop D descendu d'un demi-ton, et une deuxième guitare, absente de la première page, simplement un demi-ton plus bas."
+      },
+      "sources": ["hl-unchained"]
+    },
+    {
+      "title": "Tattoo",
+      "tuning": "standard",
+      "note": {
+        "en": "The first single from A Different Kind of Truth (2012), on which most of the other songs are a half step down.",
+        "es": "Primer sencillo de A Different Kind of Truth (2012), un disco en el que casi todas las demás canciones van medio tono abajo.",
+        "de": "Die erste Single aus A Different Kind of Truth (2012), auf dem die meisten anderen Songs einen Halbton tiefer gestimmt sind.",
+        "fr": "Premier single d'A Different Kind of Truth (2012), un album dont la plupart des autres morceaux sont un demi-ton plus bas."
+      },
+      "sources": ["gw-tattoo"]
+    },
+    {
+      "title": "I'll Wait",
+      "tuning": "standard",
+      "note": {
+        "en": "Live on the 2015 tour, on a Matte Red Wolfgang USA tuned to standard, one of four guitars he brought for the song. The source does not give the tuning of the album recording.",
+        "es": "En directo en la gira de 2015, con una Wolfgang USA rojo mate afinada en estándar, una de las cuatro guitarras que llevaba para esta canción. La fuente no da la afinación de la grabación del disco.",
+        "de": "Live auf der Tour 2015, auf einer Wolfgang USA in Mattrot in Standardstimmung, einer von vier Gitarren, die er für den Song dabeihatte. Die Stimmung der Albumaufnahme nennt die Quelle nicht.",
+        "fr": "En concert sur la tournée de 2015, sur une Wolfgang USA rouge mat accordée en standard, l'une des quatre guitares qu'il emportait pour ce morceau. La source ne donne pas l'accordage de l'enregistrement de l'album."
+      },
+      "sources": ["gw-final-rig"]
     }
   ],
-  "strings": [],
-  "legacy": {
-    "bio": "Edward Lodewijk Van Halen (1955-2020) single-handedly changed rock guitar in 1978 with Van Halen's debut album. His two-handed tapping technique, dive bombs, and aggressive picking revolutionized guitar playing. A classically trained pianist, Eddie brought a musical sophistication to hard rock that influenced generations. He designed his own guitars, invented the 'Frankenstein' guitar, and developed the EVH brand with innovative amplifier and guitar designs. Van Halen sold over 80 million albums worldwide. Eddie died of cancer in 2020, leaving an irreplaceable legacy.",
-    "gearNotes": "Eddie tuned down to Eb standard for most of Van Halen's catalog - he famously said E standard felt like 'rubber band city' and preferred the feel of half-step down tuning. His early string gauges (.009-.040) were exceptionally light for rock, enabling his fluid legato and tapping. He modified everything about his guitars, from routing bodies for different pickups to creating his own bridges. His 'brown sound' came from modified Marshall amplifiers, Variac voltage reducers, and his precise picking technique. The Floyd Rose tremolo system became essential to his style.",
-    "stringBrand": "Fender 150XL (early), Ernie Ball (later), EVH Premium Strings",
-    "stringGauge": ".009-.040 (early career), .009-.042 or .009-.046 (later)"
+  "strings": [
+    {
+      "brand": "Fender",
+      "set": "F-150XL",
+      "gauges": [0.009, 0.011, 0.015, 0.024, 0.032, 0.04],
+      "note": {
+        "en": "Nickel wrap, the set Guitar World lists for Everybody Wants Some!! In 1978 he told the writer Steven Rosen that he used Fender strings in these gauges.",
+        "es": "Entorchado de níquel, el juego que da Guitar World para Everybody Wants Some!! En 1978 le dijo al periodista Steven Rosen que usaba cuerdas Fender con estos calibres.",
+        "de": "Nickelumwickelt, der Satz, den Guitar World für Everybody Wants Some!! nennt. 1978 sagte er dem Journalisten Steven Rosen, er spiele Fender-Saiten in diesen Stärken.",
+        "fr": "Filé nickel, le jeu qu'indique Guitar World pour Everybody Wants Some!! En 1978, il disait au journaliste Steven Rosen utiliser des cordes Fender dans ces tirants."
+      },
+      "sources": ["gw-ewsome", "louder-1978"]
+    }
+  ],
+  "text": {
+    "summary": {
+      "en": "Eddie Van Halen usually tuned a half step down in Van Halen, and the tuner maker Peterson puts every track of the 1978 debut but one, Runnin' with the Devil and Eruption among them, a little sharp of that tuning. Unchained is in drop D tuned down a half step, and Tattoo (2012) is in standard tuning. On Women and Children First (1980) he used Fender F-150XL strings, .009 to .040, the gauges he had named in 1978.",
+      "es": "Eddie Van Halen solía afinar medio tono abajo en Van Halen, y el fabricante de afinadores Peterson pone todos los temas del debut de 1978 menos uno, entre ellos Runnin' with the Devil y Eruption, algo por encima de esa afinación. Unchained va en drop D bajado medio tono, y Tattoo (2012) en afinación estándar. En Women and Children First (1980) usó cuerdas Fender F-150XL de .009 a .040, los mismos calibres que había citado en 1978.",
+      "de": "Eddie Van Halen stimmte bei Van Halen meist einen Halbton tiefer, und der Stimmgerätehersteller Peterson setzt alle Songs des Debüts von 1978 bis auf einen, darunter Runnin' with the Devil und Eruption, etwas über diese Stimmung. Unchained steht in Drop D, einen Halbton tiefer, Tattoo (2012) in Standardstimmung. Auf Women and Children First (1980) spielte er Saiten von Fender, F-150XL, .009 bis .040, dieselben Stärken, die er 1978 genannt hatte.",
+      "fr": "Eddie Van Halen s'accordait habituellement un demi-ton plus bas dans Van Halen, et le fabricant d'accordeurs Peterson place tous les morceaux du premier album de 1978 sauf un, dont Runnin' with the Devil et Eruption, un peu au-dessus de cet accordage. Unchained est en drop D descendu d'un demi-ton, et Tattoo (2012) en accordage standard. Sur Women and Children First (1980), il utilisait des cordes Fender F-150XL en .009-.040, les mêmes tirants qu'il citait déjà en 1978.",
+      "sources": ["gw-tattoo", "peterson-evh", "gw-strobostomp", "louder-debut", "hl-runnin", "hl-eruption", "hl-unchained", "gw-ewsome", "louder-1978"]
+    },
+    "setup": [
+      {
+        "en": "In 1978 he said light gauges kept his Strat-style guitar in tune best, and that a factory set worked better than the heavier bottom strings with light top strings he had tried before. On the vibrato he ran four of the five springs and bought a looser spring from Fender.",
+        "es": "En 1978 dijo que los calibres ligeros eran los que mejor mantenían afinada su guitarra tipo Strat, y que un juego de fábrica funcionaba mejor que las graves gruesas con agudas finas que había probado antes. En el vibrato montaba cuatro de los cinco muelles y compraba a Fender un muelle más blando.",
+        "de": "1978 sagte er, mit dünnen Saitenstärken halte seine Gitarre im Strat-Stil die Stimmung am besten, und ein fertiger Satz funktioniere besser als die dicken Basssaiten mit dünnen Diskantsaiten, die er vorher ausprobiert hatte. Im Vibrato hatte er vier der fünf Federn eingehängt, und er kaufte bei Fender eine weichere Feder.",
+        "fr": "En 1978, il disait que des tirants légers étaient ce qui gardait le mieux l'accord sur sa guitare de type Strat, et qu'un jeu du commerce marchait mieux que les graves épais avec des aigus fins qu'il avait essayés avant. Sur le vibrato, il montait quatre des cinq ressorts et achetait chez Fender un ressort plus souple.",
+        "sources": ["louder-1978", "gp-1978"]
+      },
+      {
+        "en": "Talking to Total Guitar in 2016 about his early guitars, he said a vibrato goes out of tune only because of friction. He wound the strings up through the peg hole rather than down, so there was no tension between nut and peg, cut wider slots in a brass nut and oiled them, and removed the Strat's string retainers.",
+        "es": "Hablando con Total Guitar en 2016 de sus primeras guitarras, dijo que un vibrato solo se desafina por el rozamiento. Enrollaba las cuerdas hacia arriba en la clavija en lugar de hacia abajo, para que no hubiera tensión entre la cejuela y la clavija, abrió más las ranuras de una cejuela de latón y las lubricó con aceite, y quitó las guías de cuerdas de la Strat.",
+        "de": "Im Gespräch mit Total Guitar sagte er 2016 über seine frühen Gitarren, ein Vibrato verstimme sich nur durch Reibung. Er wickelte die Saiten an der Mechanik nach oben statt nach unten auf, damit zwischen Sattel und Mechanik keine Spannung entstand, feilte die Kerben eines Messingsattels breiter und ölte sie, und entfernte die Saitenniederhalter der Strat.",
+        "fr": "En parlant de ses premières guitares à Total Guitar en 2016, il expliquait qu'un vibrato ne se désaccorde qu'à cause des frottements. Il enroulait les cordes vers le haut sur la mécanique plutôt que vers le bas, pour qu'il n'y ait aucune tension entre le sillet et la mécanique, avait élargi les fentes d'un sillet en laiton et les huilait, et avait retiré les guide-cordes de la Strat.",
+        "sources": ["mr-last"]
+      },
+      {
+        "en": "Tom Weber, his guitar tech from 2007 to 2020, was asked to set up a guitar the way Eddie would like it when he applied for the job. He set the intonation flat to allow for Eddie's strong left hand, and temper-tuned the guitar at the fifth position, which left the high D# string 14 cents flat but in tune with the other strings.",
+        "es": "A Tom Weber, su técnico de guitarras de 2007 a 2020, le pidieron al optar al puesto que preparara una guitarra como le gustaría a Eddie. Ajustó la octavación algo baja para compensar la fuerza de su mano izquierda y afinó la guitarra temperando en la quinta posición, con lo que la primera cuerda, en Re#, quedaba 14 cents baja pero afinada con las demás.",
+        "de": "Tom Weber, von 2007 bis 2020 sein Gitarrentechniker, sollte bei seiner Bewerbung eine Gitarre so einstellen, wie Eddie sie mögen würde. Er stellte die Oktavreinheit etwas zu tief ein, um Eddies kräftige linke Hand auszugleichen, und stimmte die Gitarre in der fünften Lage temperiert, sodass die hohe Dis-Saite 14 Cent zu tief, aber mit den anderen Saiten sauber war.",
+        "fr": "Quand il a postulé, Tom Weber, son technicien guitare de 2007 à 2020, a dû régler une guitare comme Eddie l'aimerait. Il a réglé les octaves un peu bas pour compenser la poigne de sa main gauche, et a accordé la guitare en tempérant à la cinquième position, ce qui laissait la corde de Ré# aiguë 14 cents trop basse mais juste par rapport aux autres.",
+        "sources": ["gw-weber-job"]
+      },
+      {
+        "en": "On A Different Kind of Truth (2012) he played his Wolfgang Stealth on nearly everything apart from As Is, for which he used a D2H Drop 2 Hell guitar, and he recorded the whole album on one set of strings, replacing only two that broke. Guitar World's gear list for Tattoo gives nickel-plated steel strings, .009 to .046.",
+        "es": "En A Different Kind of Truth (2012) tocó casi todo con su Wolfgang Stealth, salvo As Is, que grabó con una guitarra D2H Drop 2 Hell, y grabó el disco entero con un solo juego de cuerdas, cambiando solo dos que se rompieron. La lista de equipo de Guitar World para Tattoo da cuerdas de acero niquelado de .009 a .046.",
+        "de": "Auf A Different Kind of Truth (2012) spielte er fast alles auf seiner Wolfgang Stealth, außer As Is, für das er eine D2H-Gitarre (Drop 2 Hell) nahm, und er nahm das ganze Album mit einem einzigen Satz Saiten auf, nur zwei gerissene wurden ersetzt. Guitar Worlds Equipmentliste zu Tattoo nennt Saiten aus vernickeltem Stahl, .009 bis .046.",
+        "fr": "Sur A Different Kind of Truth (2012), il a joué presque tout sur sa Wolfgang Stealth, sauf As Is, enregistré sur une guitare D2H Drop 2 Hell, et il a enregistré tout l'album avec un seul jeu de cordes, en ne remplaçant que deux cordes cassées. La liste du matériel de Guitar World pour Tattoo donne des cordes en acier nickelé, en .009-.046.",
+        "sources": ["gw-adkot", "gw-tattoo"]
+      }
+    ]
   }
 }
