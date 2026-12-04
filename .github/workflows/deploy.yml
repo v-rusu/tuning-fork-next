@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
     inputs:
       indexnow_all:
-        description: 'IndexNow: submit every URL of the sitemap, not only the new ones'
+        description: 'IndexNow: submit every URL of the sitemap, not only the new ones and those with a new lastmod'
         type: boolean
         default: false
 
@@ -94,10 +94,12 @@ jobs:
         id: deployment
         uses: actions/deploy-pages@v4
 
-  # Announces the pages this deployment added. It starts only after the deploy
-  # job succeeded, so it can neither block nor undo the deployment, and
-  # continue-on-error keeps a failure here from failing the run: it shows as
-  # a failed job with a warning annotation and the response in the log.
+  # Announces the pages this deployment added, and those whose sitemap
+  # <lastmod> it changed (a sourced artist whose `checked` date moved). It
+  # starts only after the deploy job succeeded, so it can neither block nor
+  # undo the deployment, and continue-on-error keeps a failure here from
+  # failing the run: it shows as a failed job with a warning annotation and
+  # the response in the log.
   indexnow:
     needs: deploy
     if: needs.deploy.result == 'success'
@@ -123,7 +125,7 @@ jobs:
           name: indexnow-sitemaps
           path: ${{ runner.temp }}/sitemaps
 
-      - name: Submit new URLs to IndexNow
+      - name: Submit new and changed URLs to IndexNow
         env:
           INDEXNOW_ALL: ${{ inputs.indexnow_all }}
         run: |
