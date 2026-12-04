@@ -2,113 +2,302 @@
   "name": "Zakk Wylde",
   "bands": [],
   "genre": "metal",
-  "checked": "2026-01-21",
-  "status": "legacy",
+  "checked": "2026-12-04",
+  "status": "sourced",
   "sources": [
     {
-      "id": "s1",
-      "url": "https://stringjoy.com/zakk-wyldes-guitar-string-gauges/"
+      "id": "hl-miracle-man",
+      "url": "https://www.sheetmusicdirect.com/en-US/se/ID_No/159706/Product.aspx",
+      "title": "Miracle Man, guitar tab transcription, page 1",
+      "publisher": "Hal Leonard (Sheet Music Direct)",
+      "read": "2026-12-04"
     },
     {
-      "id": "s2",
-      "url": "https://www.jimdunlop.com/zakk-wylde-string-lab-electric-guitar-strings-10-60/"
+      "id": "hl-mama",
+      "url": "https://www.sheetmusicdirect.com/en-US/se/ID_No/20750/Product.aspx",
+      "title": "Mama, I'm Coming Home, guitar tab transcription, page 1",
+      "publisher": "Hal Leonard (Sheet Music Direct)",
+      "read": "2026-12-04"
     },
     {
-      "id": "s3",
-      "url": "https://www.ghsstrings.com/products/10914-zakk-wylde-signature"
+      "id": "mr-nmt",
+      "url": "https://www.musicradar.com/news/zakk-wylde-ozzy-osbourne-no-more-tears-interview",
+      "title": "Zakk Wylde on stepping up for Ozzy Osbourne's No More Tears",
+      "publisher": "MusicRadar",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "hl-stillborn",
+      "url": "https://www.sheetmusicdirect.com/en-US/se/ID_No/92304/Product.aspx",
+      "title": "Stillborn, guitar tab transcription, page 1",
+      "publisher": "Hal Leonard (Sheet Music Direct)",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "gw-nmt",
+      "url": "https://www.guitarworld.com/features/the-secrets-behind-zakk-wyldes-guitar-tone-on-ozzy-osbournes-no-more-tears",
+      "title": "Zakk Wylde's guitar tone on Ozzy Osbourne's No More Tears: how he got his sound",
+      "publisher": "Guitar World",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "hl-no-more-tears",
+      "url": "https://www.sheetmusicdirect.com/en-US/se/ID_No/197591/Product.aspx",
+      "title": "No More Tears, guitar tab transcription, page 1",
+      "publisher": "Hal Leonard (Sheet Music Direct)",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "gp-2018",
+      "url": "https://www.guitarplayer.com/players/zakk-wylde-on-developing-terrifying-technique-kick-ass-tones-and-their-own-style",
+      "title": "Zakk Wylde on Developing Terrifying Technique, Kick-Ass Tones, and Their Own Style",
+      "publisher": "Guitar Player",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "hl-suicide-messiah",
+      "url": "https://www.sheetmusicdirect.com/en-US/se/ID_No/92297/Product.aspx",
+      "title": "Suicide Messiah, guitar tab transcription, page 1",
+      "publisher": "Hal Leonard (Sheet Music Direct)",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "am-2006",
+      "url": "https://australianmusician.com.au/zakk-wylde/",
+      "title": "Zakk Wylde",
+      "publisher": "Australian Musician",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "gw-pantera",
+      "url": "https://www.guitarworld.com/features/zakk-wylde-pantera-gear-list",
+      "title": "Zakk Wylde's Pantera guitar gear: a complete rundown",
+      "publisher": "Guitar World",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "pg-2014",
+      "url": "https://www.premierguitar.com/gear/no-rest-for-the-wylde",
+      "title": "No Rest for the Wylde",
+      "publisher": "Premier Guitar",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "pg-2016",
+      "url": "https://www.premierguitar.com/artists/zakk-wylde-still-no-rest-for-the-wicked",
+      "title": "Zakk Wylde: Still No Rest for the Wicked",
+      "publisher": "Premier Guitar",
+      "read": "2026-12-04"
     }
   ],
   "tunings": [
     {
       "tuning": "halfStepDown",
-      "asWritten": "Eb Standard"
+      "note": {
+        "en": "Hal Leonard's transcriptions of Miracle Man, from No Rest for the Wicked, and Mama, I'm Coming Home, from No More Tears, are a half step down, and so is Black Label Society's Stillborn. MusicRadar's interview with him on No More Tears also gives Mama as tuned half a step down.",
+        "es": "Las transcripciones de Hal Leonard de Miracle Man, de No Rest for the Wicked, y de Mama, I'm Coming Home, de No More Tears, están medio tono abajo, igual que Stillborn, de Black Label Society. La entrevista de MusicRadar con él sobre No More Tears también indica que Mama está afinada medio tono abajo.",
+        "de": "Die Transkriptionen von Hal Leonard für Miracle Man von No Rest for the Wicked und Mama, I'm Coming Home von No More Tears stehen einen Halbton tiefer, ebenso Stillborn von Black Label Society. Auch das Interview von MusicRadar mit ihm über No More Tears gibt Mama als einen Halbton tiefer gestimmt an.",
+        "fr": "Les transcriptions de Hal Leonard de Miracle Man, tiré de No Rest for the Wicked, et de Mama, I'm Coming Home, tiré de No More Tears, sont un demi-ton plus bas, tout comme Stillborn de Black Label Society. L'interview de MusicRadar avec lui sur No More Tears indique aussi que Mama est accordé un demi-ton plus bas."
+      },
+      "sources": ["hl-miracle-man", "hl-mama", "hl-stillborn", "mr-nmt"]
     },
     {
       "tuning": "dropCSharp",
-      "asWritten": "Drop Db"
+      "note": {
+        "en": "No More Tears. Guitar World's list of his gear on the song gives C# G# C# F# A# D#, and Hal Leonard's transcription has guitars 1 to 5 in drop D tuned down a half step.",
+        "es": "No More Tears. La lista de Guitar World del equipo que usó en la canción da Do# Sol# Do# Fa# La# Re#, y la transcripción de Hal Leonard pone las guitarras 1 a 5 en drop D bajado medio tono.",
+        "de": "No More Tears. Die Liste von Guitar World mit seiner Ausrüstung für den Song nennt Cis Gis Cis Fis Ais Dis, und die Transkription von Hal Leonard hat die Gitarren 1 bis 5 in Drop D, einen Halbton tiefer.",
+        "fr": "No More Tears. La liste de Guitar World du matériel utilisé sur le morceau donne Do# Sol# Do# Fa# La# Ré#, et la transcription de Hal Leonard met les guitares 1 à 5 en drop D descendu d'un demi-ton."
+      },
+      "sources": ["gw-nmt", "hl-no-more-tears"]
+    },
+    {
+      "tuning": { "label": "AADGBE", "notes": ["A", "A", "D", "G", "B", "E"] },
+      "note": {
+        "en": "In a 2018 interview he said that on the first album he dropped the low E string to A, so he had two A strings on the bottom. The interview does not say which album.",
+        "es": "En una entrevista de 2018 contó que en el primer disco bajó la sexta cuerda de Mi a La, así que tenía dos cuerdas La abajo. La entrevista no dice de qué disco se trata.",
+        "de": "In einem Interview von 2018 sagte er, dass er auf dem ersten Album die tiefe E-Saite auf A heruntergestimmt habe, sodass er unten zwei A-Saiten hatte. Welches Album gemeint ist, sagt das Interview nicht.",
+        "fr": "Dans une interview de 2018, il racontait avoir descendu la corde de Mi grave en La sur le premier album, ce qui lui donnait deux cordes de La en bas. L'interview ne précise pas de quel album il s'agit."
+      },
+      "sources": ["gp-2018"]
+    },
+    {
+      "tuning": { "label": "BADGBE", "notes": ["B", "A", "D", "G", "B", "E"] },
+      "note": {
+        "en": "In the same interview he said that on the early records he dropped only the low E string, to B, and left the other strings as they were, so the scale patterns stayed the same.",
+        "es": "En la misma entrevista dijo que en los primeros discos solo bajaba la sexta cuerda, de Mi a Si, y dejaba las demás como estaban, así que las escalas se tocaban con las mismas posiciones.",
+        "de": "Im selben Interview sagte er, dass er auf den frühen Platten nur die tiefe E-Saite auf H heruntergestimmt und die übrigen Saiten gelassen habe, sodass die Tonleitermuster gleich blieben.",
+        "fr": "Dans la même interview, il expliquait que sur les premiers disques il ne descendait que la corde de Mi grave, en Si, et laissait les autres cordes telles quelles, si bien que les doigtés de gammes restaient les mêmes."
+      },
+      "sources": ["gp-2018"]
+    },
+    {
+      "tuning": "dropC",
+      "note": {
+        "en": "Suicide Messiah, in Hal Leonard's transcription: drop D tuned down a whole step.",
+        "es": "Suicide Messiah, según la transcripción de Hal Leonard: drop D bajado un tono.",
+        "de": "Suicide Messiah, laut der Transkription von Hal Leonard: Drop D, einen Ganzton tiefer.",
+        "fr": "Suicide Messiah, d'après la transcription de Hal Leonard : drop D descendu d'un ton."
+      },
+      "sources": ["hl-suicide-messiah"]
     },
     {
       "tuning": "fullStepDown",
-      "asWritten": "D Standard"
+      "note": {
+        "en": "In a 2006 interview about the album Shot to Hell he said they now always tuned everything a whole step down rather than a half step.",
+        "es": "En una entrevista de 2006 sobre el disco Shot to Hell dijo que ahora siempre afinaban todo un tono abajo, y no medio tono.",
+        "de": "In einem Interview von 2006 über das Album Shot to Hell sagte er, sie stimmten inzwischen immer alles einen Ganzton statt einen Halbton tiefer.",
+        "fr": "Dans une interview de 2006 sur l'album Shot to Hell, il disait qu'ils accordaient désormais toujours tout un ton plus bas plutôt qu'un demi-ton."
+      },
+      "sources": ["am-2006"]
     },
     {
-      "tuning": {
-        "unresolved": "Drop A"
+      "tuning": "cSharpStandard",
+      "note": {
+        "en": "Before the release of Grimmest Hits, Black Label Society's tenth album, he said he had tuned it to C#, the Black Sabbath tuning, and that anything involving piano is always in standard tuning. His guitars for the Pantera shows were tuned to C# standard as well.",
+        "es": "Antes de que saliera Grimmest Hits, el décimo disco de Black Label Society, dijo que lo había afinado en Do#, la afinación de Black Sabbath, y que todo lo que lleva piano va siempre en afinación estándar. Sus guitarras para los conciertos de Pantera también estaban en Do# estándar.",
+        "de": "Vor dem Erscheinen von Grimmest Hits, dem zehnten Album von Black Label Society, sagte er, er habe es auf C# gestimmt, die Black-Sabbath-Stimmung, und alles mit Klavier sei immer in Standardstimmung. Auch seine Gitarren für die Pantera-Konzerte waren auf C#-Standard gestimmt.",
+        "fr": "Avant la sortie de Grimmest Hits, le dixième album de Black Label Society, il disait s'être accordé en C#, l'accordage de Black Sabbath, pour ce disque, et que tout ce qui comporte du piano est toujours en accordage standard. Ses guitares pour les concerts de Pantera étaient elles aussi en C# standard."
       },
-      "asWritten": "Drop A"
+      "sources": ["gp-2018", "gw-pantera"]
     }
   ],
   "songs": [
     {
-      "title": "No More Tears",
-      "tuning": "fullStepDown",
-      "note": {
-        "en": "Ozzy"
-      },
-      "asWritten": "D Standard (Ozzy)"
-    },
-    {
-      "title": "Mama, I'm Coming Home",
-      "tuning": "standard",
-      "note": {
-        "en": "Ozzy"
-      },
-      "asWritten": "E Standard (Ozzy)"
-    },
-    {
-      "title": "Fire It Up",
-      "tuning": "dropCSharp",
-      "note": {
-        "en": "BLS"
-      },
-      "asWritten": "Drop Db (BLS)"
-    },
-    {
-      "title": "Stillborn",
-      "tuning": "dropCSharp",
-      "note": {
-        "en": "BLS"
-      },
-      "asWritten": "Drop Db (BLS)"
-    },
-    {
-      "title": "In This River",
-      "tuning": "standard",
-      "note": {
-        "en": "BLS"
-      },
-      "asWritten": "E Standard (BLS)"
-    },
-    {
-      "title": "Suicide Messiah",
-      "tuning": "dropCSharp",
-      "note": {
-        "en": "BLS"
-      },
-      "asWritten": "Drop Db (BLS)"
-    },
-    {
       "title": "Miracle Man",
       "tuning": "halfStepDown",
       "note": {
-        "en": "Ozzy"
+        "en": "Ozzy Osbourne, No Rest for the Wicked.",
+        "es": "De Ozzy Osbourne, del disco No Rest for the Wicked.",
+        "de": "Ozzy Osbourne, aus No Rest for the Wicked.",
+        "fr": "Ozzy Osbourne, extrait de No Rest for the Wicked."
       },
-      "asWritten": "Eb Standard (Ozzy)"
+      "sources": ["hl-miracle-man"]
     },
     {
-      "title": "Concrete Jungle",
+      "title": "Mama, I'm Coming Home",
+      "tuning": "halfStepDown",
+      "note": {
+        "en": "Ozzy Osbourne, No More Tears. MusicRadar's interview with him gives it as tuned half a step down, and Hal Leonard's transcription agrees.",
+        "es": "De Ozzy Osbourne, del disco No More Tears. La entrevista de MusicRadar con él la da afinada medio tono abajo, y la transcripción de Hal Leonard coincide.",
+        "de": "Ozzy Osbourne, aus No More Tears. Das Interview von MusicRadar mit ihm gibt den Song als einen Halbton tiefer gestimmt an, die Transkription von Hal Leonard ebenso.",
+        "fr": "Ozzy Osbourne, extrait de No More Tears. L'interview de MusicRadar avec lui le donne accordé un demi-ton plus bas, et la transcription de Hal Leonard va dans le même sens."
+      },
+      "sources": ["mr-nmt", "hl-mama"]
+    },
+    {
+      "title": "No More Tears",
       "tuning": "dropCSharp",
       "note": {
-        "en": "BLS"
+        "en": "Ozzy Osbourne, No More Tears. In Hal Leonard's transcription guitars 6 and 7 are tuned a plain half step down.",
+        "es": "De Ozzy Osbourne, del disco No More Tears. En la transcripción de Hal Leonard, las guitarras 6 y 7 están simplemente medio tono abajo.",
+        "de": "Ozzy Osbourne, aus No More Tears. In der Transkription von Hal Leonard sind die Gitarren 6 und 7 einfach einen Halbton tiefer gestimmt.",
+        "fr": "Ozzy Osbourne, extrait de No More Tears. Dans la transcription de Hal Leonard, les guitares 6 et 7 sont simplement accordées un demi-ton plus bas."
       },
-      "asWritten": "Drop Db (BLS)"
+      "sources": ["gw-nmt", "hl-no-more-tears"]
+    },
+    {
+      "title": "Stillborn",
+      "tuning": "halfStepDown",
+      "note": {
+        "en": "Black Label Society.",
+        "es": "De Black Label Society.",
+        "de": "Von Black Label Society.",
+        "fr": "Black Label Society."
+      },
+      "sources": ["hl-stillborn"]
+    },
+    {
+      "title": "Suicide Messiah",
+      "tuning": "dropC",
+      "note": {
+        "en": "Black Label Society.",
+        "es": "De Black Label Society.",
+        "de": "Von Black Label Society.",
+        "fr": "Black Label Society."
+      },
+      "sources": ["hl-suicide-messiah"]
     }
   ],
-  "strings": [],
-  "legacy": {
-    "bio": "Jeffery Phillip Wielandt (born 1967), known as Zakk Wylde, became Ozzy Osbourne's guitarist at 19, a position he held for most of three decades. His aggressive style combines pinch harmonics, wide vibrato, and classical-influenced patterns. Black Label Society, his own band, channels Southern rock and metal. Wylde's work ethic and practice routine are legendary - he still practices scales for hours daily. His signature bullseye Gibson Les Paul design became one of metal's most recognizable guitars. Beyond metal, he's a skilled pianist and has explored country music. Wylde remains one of metal's most consistent and influential players.",
-    "gearNotes": "Wylde uses heavy gauge strings (.010-.060 typically) for his down-tuned work, going even heavier (.011-.070) for extreme drop tunings. His signature Dunlop and GHS strings are designed for stability in dropped tunings. The EMG pickups in his signature Les Pauls handle the heavy strings without muddiness. Wylde's picking attack is extremely aggressive, requiring durable strings. His use of the wah pedal (often leaving it in a fixed position for a midrange boost) contributes to his cutting tone. The heavy bottom strings maintain definition even in drop A tuning.",
-    "stringBrand": "Dunlop (String Lab), GHS Boomers (Signature)",
-    "stringGauge": ".010-.060 (heavy), .011-.070 (extra heavy for extreme drop tunings)"
+  "strings": [
+    {
+      "brand": "GHS",
+      "set": "Boomers",
+      "gauges": [0.01, 0.013, 0.017, 0.036, 0.052, 0.06],
+      "note": {
+        "en": "On No More Tears, in drop C#, as Guitar World listed his gear for the song.",
+        "es": "En No More Tears, en drop C#, según la lista de Guitar World del equipo que usó en la canción.",
+        "de": "Auf No More Tears in Drop C#, laut der Liste von Guitar World mit seiner Ausrüstung für den Song.",
+        "fr": "Sur No More Tears, en drop C#, d'après la liste de Guitar World du matériel utilisé sur le morceau."
+      },
+      "sources": ["gw-nmt"]
+    },
+    {
+      "brand": "Dunlop",
+      "gauges": [0.01, 0.052],
+      "range": true,
+      "note": {
+        "en": "Signature strings in Premier Guitar's 2014 list of his gear, .010-.052 or .010-.056 depending on the tuning.",
+        "es": "Cuerdas signature en la lista de su equipo que publicó Premier Guitar en 2014, .010-.052 o .010-.056 según la afinación.",
+        "de": "Signature-Saiten in der Liste seiner Ausrüstung von Premier Guitar aus dem Jahr 2014, .010-.052 oder .010-.056 je nach Stimmung.",
+        "fr": "Cordes signature dans la liste de son matériel publiée par Premier Guitar en 2014, en .010-.052 ou .010-.056 selon l'accordage."
+      },
+      "sources": ["pg-2014"]
+    },
+    {
+      "brand": "Wylde Audio",
+      "gauges": [0.01, 0.046],
+      "range": true,
+      "note": {
+        "en": "In Premier Guitar's 2016 list of his gear, together with a .010-.052 set.",
+        "es": "En la lista de su equipo que publicó Premier Guitar en 2016, junto con un juego .010-.052.",
+        "de": "In der Liste seiner Ausrüstung von Premier Guitar aus dem Jahr 2016, zusammen mit einem Satz .010-.052.",
+        "fr": "Dans la liste de son matériel publiée par Premier Guitar en 2016, avec un jeu en .010-.052."
+      },
+      "sources": ["pg-2016"]
+    },
+    {
+      "brand": "Dunlop",
+      "gauges": [0.01, 0.013, 0.017, 0.032, 0.042, 0.052],
+      "note": {
+        "en": "For the Pantera shows, on his guitars in C# standard, as Guitar World listed his gear in 2023.",
+        "es": "Para los conciertos de Pantera, en sus guitarras en Do# estándar, según la lista de su equipo que publicó Guitar World en 2023.",
+        "de": "Für die Pantera-Konzerte, auf seinen Gitarren in C#-Standard, laut der Liste seiner Ausrüstung von Guitar World aus dem Jahr 2023.",
+        "fr": "Pour les concerts de Pantera, sur ses guitares en C# standard, d'après la liste de son matériel publiée par Guitar World en 2023."
+      },
+      "sources": ["gw-pantera"]
+    }
+  ],
+  "text": {
+    "summary": {
+      "en": "Zakk Wylde's songs with Ozzy Osbourne listed here are a half step down, and on No More Tears he dropped the low string further, to C#, with GHS Boomers from .010 to .060. In 2006 he said he now tuned everything a whole step down. He tuned to C# standard for Black Label Society's Grimmest Hits, and his guitars for the Pantera shows were in C# standard with Dunlop .010-.052 strings.",
+      "es": "Las canciones de Zakk Wylde con Ozzy Osbourne que aparecen aquí están afinadas medio tono abajo, y en No More Tears bajó además la sexta cuerda hasta Do#, con cuerdas GHS Boomers de .010 a .060. En 2006 dijo que ya afinaba todo un tono abajo. Para Grimmest Hits, de Black Label Society, afinó en Do# estándar, y en los conciertos de Pantera sus guitarras iban en Do# estándar con cuerdas Dunlop .010-.052.",
+      "de": "Zakk Wyldes hier aufgeführte Songs mit Ozzy Osbourne sind einen Halbton tiefer gestimmt, und auf No More Tears stimmte er die tiefe Saite zusätzlich bis auf Cis herunter, mit GHS Boomers von .010 bis .060. 2006 sagte er, er stimme inzwischen alles einen Ganzton tiefer. Für Grimmest Hits von Black Label Society stimmte er auf C#-Standard, und bei den Pantera-Konzerten waren seine Gitarren in C#-Standard mit Dunlop-Saiten .010-.052 gestimmt.",
+      "fr": "Les morceaux de Zakk Wylde avec Ozzy Osbourne cités ici sont accordés un demi-ton plus bas, et sur No More Tears il descendait en plus la corde grave jusqu'au Do#, avec des GHS Boomers de .010 à .060. En 2006, il disait accorder désormais tout un ton plus bas. Pour Grimmest Hits, de Black Label Society, il s'est accordé en C# standard, et pour les concerts de Pantera ses guitares étaient en C# standard avec des cordes Dunlop en .010-.052.",
+      "sources": ["hl-miracle-man", "hl-mama", "gw-nmt", "am-2006", "gp-2018", "gw-pantera"]
+    },
+    "setup": [
+      {
+        "en": "In 2006 he said that tuning down makes the songs heavier and is easier on his voice when he sings the high parts night after night. In the same interview he explained that a song in D on the piano is played in C on the guitar live.",
+        "es": "En 2006 dijo que afinar más grave hace que las canciones suenen más pesadas y le cuida la voz cuando canta las partes agudas noche tras noche. En la misma entrevista explicó que una canción que está en Re al piano se toca en directo en Do con la guitarra.",
+        "de": "2006 sagte er, dass tieferes Stimmen die Songs schwerer klingen lässt und seine Stimme schont, wenn er Abend für Abend die hohen Parts singt. Im selben Interview erklärte er, dass ein Song, der am Klavier in D steht, live auf der Gitarre in C gespielt wird.",
+        "fr": "En 2006, il expliquait qu'accorder plus bas rend les morceaux plus lourds et ménage sa voix quand il chante les parties aiguës soir après soir. Dans la même interview, il précisait qu'un morceau en Ré au piano se joue en Do à la guitare sur scène.",
+        "sources": ["am-2006"]
+      },
+      {
+        "en": "Guitar World's account of his rhythm tone on No More Tears credits, among other things, heavy-gauge strings on the low E, A and D. The GHS Boomers set listed for the song runs from .010 to .060, with the .060 on the dropped low string.",
+        "es": "El análisis de Guitar World sobre su sonido rítmico en No More Tears atribuye parte de él a cuerdas de calibre grueso en Mi, La y Re graves. El juego GHS Boomers que da para la canción va de .010 a .060, con la .060 en la sexta cuerda bajada.",
+        "de": "Guitar World führt seinen Rhythmussound auf No More Tears unter anderem auf dicke Saiten auf tiefem E, A und D zurück. Der für den Song genannte Satz GHS Boomers reicht von .010 bis .060, mit der .060 auf der heruntergestimmten tiefen Saite.",
+        "fr": "L'analyse que fait Guitar World de sa rythmique sur No More Tears en attribue une part à des cordes de gros tirant sur les Mi, La et Ré graves. Le jeu GHS Boomers indiqué pour le morceau va de .010 à .060, avec la .060 sur la corde grave descendue.",
+        "sources": ["gw-nmt"]
+      },
+      {
+        "en": "His guitar tech Stephen Murillo said in 2023 that about 95 percent of the rig Wylde used with Pantera was what he records and tours with all the time. The Wylde Audio guitars for those shows were tuned to C# standard, with EMG 81/85 pickups and a Floyd Rose.",
+        "es": "Su técnico de guitarras, Stephen Murillo, dijo en 2023 que cerca del 95 por ciento del equipo que usaba con Pantera era el mismo con el que graba y sale de gira siempre. Las guitarras Wylde Audio de esos conciertos estaban en Do# estándar, con pastillas EMG 81/85 y un Floyd Rose.",
+        "de": "Sein Gitarrentechniker Stephen Murillo sagte 2023, etwa 95 Prozent seines Rigs bei Pantera seien das, womit er immer aufnimmt und tourt. Die Wylde-Audio-Gitarren für diese Konzerte waren auf C#-Standard gestimmt, mit EMG-81/85-Tonabnehmern und einem Floyd Rose.",
+        "fr": "Son technicien guitare, Stephen Murillo, disait en 2023 qu'environ 95 pour cent du matériel qu'il utilisait avec Pantera était celui avec lequel il enregistre et tourne en permanence. Les guitares Wylde Audio de ces concerts étaient accordées en C# standard, avec des micros EMG 81/85 et un Floyd Rose.",
+        "sources": ["gw-pantera"]
+      }
+    ]
   }
 }
