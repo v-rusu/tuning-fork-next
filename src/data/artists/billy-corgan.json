@@ -2,92 +2,200 @@
   "name": "Billy Corgan",
   "bands": ["Smashing Pumpkins"],
   "genre": "grunge_alt_rock",
-  "checked": "2026-01-21",
-  "status": "legacy",
+  "checked": "2026-12-04",
+  "status": "sourced",
   "sources": [
     {
-      "id": "s1",
-      "url": "https://www.reddit.com/r/SmashingPumpkins/comments/1e9vyhe/billy_corgan_guitar_bends/"
+      "id": "gw-1995",
+      "url": "https://www.guitarworld.com/features/smashing-pumpkins-mellon-collie-1995-interview",
+      "title": "\"All we ever wanted to do in this band is kick people's ass\": The Smashing Pumpkins on '80s Marshalls, epic guitar arrangements and their essential pedals",
+      "publisher": "Guitar World",
+      "read": "2026-12-04"
     },
     {
-      "id": "s2",
-      "url": "https://www.guitarguitar.co.uk/news/140740/"
+      "id": "hl-1979",
+      "url": "https://www.sheetmusicdirect.com/en-US/se/ID_No/54735/Product.aspx",
+      "title": "1979, guitar tab transcription, page 1",
+      "publisher": "Hal Leonard (Sheet Music Direct)",
+      "read": "2026-12-04"
     },
     {
-      "id": "s3",
-      "url": "https://equipboard.com/pros/billy-corgan"
+      "id": "mr-mayonaise",
+      "url": "https://www.musicradar.com/how-to/smashing-pumpkins-guitar-lesson-mayonaise-siamese-dream",
+      "title": "Guitar lesson: learn to play Smashing Pumpkins song Mayonaise from their classic album Siamese Dream",
+      "publisher": "MusicRadar",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "vulture-2020",
+      "url": "https://www.vulture.com/article/best-worst-pumpkin-chord-iest-songs-smashing-pumpkins.html",
+      "title": "The Best, Worst, and Pumpkin Chord-iest of Smashing Pumpkins, According to Billy Corgan",
+      "publisher": "Vulture",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "pg-2012",
+      "url": "https://www.premierguitar.com/gear/rig-rundown-smashing-pumpkins-billy-corgan",
+      "title": "Rig Rundown - Smashing Pumpkins' Billy Corgan",
+      "publisher": "Premier Guitar",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "pg-2022",
+      "url": "https://www.premierguitar.com/videos/rig-rundown/the-smashing-pumpkins",
+      "title": "Rig Rundown: The Smashing Pumpkins [2022]",
+      "publisher": "Premier Guitar",
+      "read": "2026-12-04"
     }
   ],
   "tunings": [
     {
       "tuning": "halfStepDown",
-      "asWritten": "Eb Standard"
+      "note": {
+        "en": "Corgan said in 1995 that everything on Mellon Collie and the Infinite Sadness was tuned down a half step.",
+        "es": "Corgan dijo en 1995 que todo Mellon Collie and the Infinite Sadness estaba afinado medio tono abajo.",
+        "de": "Corgan sagte 1995, dass auf Mellon Collie and the Infinite Sadness alles einen Halbton tiefer gestimmt war.",
+        "fr": "Corgan disait en 1995 que tout Mellon Collie and the Infinite Sadness était accordé un demi-ton plus bas."
+      },
+      "sources": ["gw-1995", "hl-1979", "mr-mayonaise", "pg-2012", "pg-2022"]
+    },
+    {
+      "tuning": "dropCSharp",
+      "note": {
+        "en": "Drop D tuned down a half step. Corgan said in 1995 that, with the whole album a half step down, the drop D songs on Mellon Collie were really in C sharp.",
+        "es": "Drop D con todo medio tono más abajo. Corgan dijo en 1995 que, al ir todo el disco medio tono abajo, las canciones en drop D de Mellon Collie en realidad estaban en Do#.",
+        "de": "Drop D, einen Halbton tiefer gestimmt. Corgan sagte 1995, weil das ganze Album einen Halbton tiefer lag, standen die Drop-D-Songs auf Mellon Collie eigentlich in Cis.",
+        "fr": "Drop D accordé un demi-ton plus bas. Corgan disait en 1995 que, tout l'album étant un demi-ton plus bas, les morceaux en drop D de Mellon Collie étaient en fait en Do#."
+      },
+      "sources": ["gw-1995"]
     },
     {
       "tuning": "standard",
-      "asWritten": "E Standard"
-    },
-    {
-      "tuning": "dropD",
-      "asWritten": "Drop D"
+      "note": {
+        "en": "On stage: most of the 2012 set, and his black Reverend Z-One signature in 2022.",
+        "es": "En directo: la mayor parte del concierto en 2012 y su Reverend Z-One signature negra en 2022.",
+        "de": "Live: der größte Teil des Sets 2012 und seine schwarze Reverend Z-One Signature 2022.",
+        "fr": "Sur scène : la plus grande partie du set en 2012, et sa Reverend Z-One signature noire en 2022."
+      },
+      "sources": ["pg-2012", "pg-2022"]
     },
     {
       "tuning": "cSharpStandard",
-      "asWritten": "C# Standard"
+      "note": {
+        "en": "His 1994 Gibson Les Paul Special on the 2022 tour.",
+        "es": "Su Gibson Les Paul Special de 1994 en la gira de 2022.",
+        "de": "Seine Gibson Les Paul Special von 1994 auf der Tour 2022.",
+        "fr": "Sa Gibson Les Paul Special de 1994 sur la tournée 2022."
+      },
+      "sources": ["pg-2022"]
     }
   ],
   "songs": [
     {
       "title": "1979",
       "tuning": "halfStepDown",
-      "asWritten": "Eb Standard"
-    },
-    {
-      "title": "Bullet with Butterfly Wings",
-      "tuning": "halfStepDown",
-      "asWritten": "Eb Standard"
-    },
-    {
-      "title": "Today",
-      "tuning": "halfStepDown",
-      "asWritten": "Eb Standard"
-    },
-    {
-      "title": "Cherub Rock",
-      "tuning": "halfStepDown",
-      "asWritten": "Eb Standard"
-    },
-    {
-      "title": "Zero",
-      "tuning": "halfStepDown",
-      "asWritten": "Eb Standard"
-    },
-    {
-      "title": "Disarm",
-      "tuning": "halfStepDown",
-      "asWritten": "Eb Standard"
-    },
-    {
-      "title": "Tonight, Tonight",
-      "tuning": "halfStepDown",
-      "asWritten": "Eb Standard"
+      "note": {
+        "en": "Hal Leonard's transcription is a half step down. On the 2022 tour he played it on his 1972 ES-335, kept in E flat standard.",
+        "es": "La transcripción de Hal Leonard va medio tono abajo. En la gira de 2022 la tocaba con su ES-335 de 1972, afinada en Mi♭ estándar.",
+        "de": "Hal Leonards Transkription ist einen Halbton tiefer gestimmt. Auf der Tour 2022 spielte er den Song auf seiner ES-335 von 1972, die in Es-Standard gestimmt bleibt.",
+        "fr": "La transcription de Hal Leonard est un demi-ton plus bas. Sur la tournée 2022, il la jouait sur sa ES-335 de 1972, accordée en Mi♭ standard."
+      },
+      "sources": ["hl-1979", "pg-2022"]
     },
     {
       "title": "Mayonaise",
       "tuning": "halfStepDown",
-      "asWritten": "Eb Standard"
+      "note": {
+        "en": "Siamese Dream (1993). From Matt Webster's lesson for MusicRadar, which has Corgan's part a half step down and James Iha's in Eb Bb Bb Gb Bb D.",
+        "es": "Siamese Dream (1993). Según la lección de Matt Webster para MusicRadar, que pone la parte de Corgan medio tono abajo y la de James Iha en Mi♭ Si♭ Si♭ Sol♭ Si♭ Re.",
+        "de": "Siamese Dream (1993). Nach Matt Websters Lektion für MusicRadar, in der Corgans Part einen Halbton tiefer gestimmt ist und der von James Iha in Es B B Ges B D.",
+        "fr": "Siamese Dream (1993). D'après la leçon de Matt Webster pour MusicRadar, qui donne la partie de Corgan un demi-ton plus bas et celle de James Iha en Mi♭ Si♭ Si♭ Sol♭ Si♭ Ré."
+      },
+      "sources": ["mr-mayonaise"]
     },
     {
-      "title": "Rhinoceros",
-      "tuning": "standard",
-      "asWritten": "E Standard"
+      "title": "Jellybelly",
+      "tuning": "dropCSharp",
+      "note": {
+        "en": "Corgan in 1995, asked about detuning for songs like Jellybelly. In a 2020 interview with Vulture he described the guitar on it as tuned a half step down, to an open C sharp chord.",
+        "es": "Lo dijo Corgan en 1995, cuando le preguntaron por las afinaciones bajas en canciones como Jellybelly. En una entrevista de 2020 con Vulture contó que la guitarra va medio tono abajo, afinada en un acorde abierto de Do#.",
+        "de": "Corgan 1995 auf die Frage nach tieferen Stimmungen für Songs wie Jellybelly. In einem Interview mit Vulture 2020 sagte er, die Gitarre sei einen Halbton tiefer auf einen offenen Cis-Akkord gestimmt.",
+        "fr": "Corgan en 1995, interrogé sur les accordages plus graves de morceaux comme Jellybelly. Dans un entretien avec Vulture en 2020, il disait que la guitare y est accordée un demi-ton plus bas, sur un accord de Do# à vide."
+      },
+      "sources": ["gw-1995", "vulture-2020"]
     }
   ],
-  "strings": [],
-  "legacy": {
-    "bio": "William Patrick Corgan (born 1967) founded the Smashing Pumpkins in 1988, creating a sound that merged heavy metal riffs with dream-pop atmospherics. His layered guitar approach - often recording dozens of guitar tracks - created the dense 'wall of sound' on albums like Siamese Dream and Mellon Collie. A perfectionist notorious for recording most guitar and bass parts himself, Corgan's sonic vision dominated the '90s alternative scene. The band has sold over 30 million albums. Despite lineup changes and breakups, Corgan continues to lead various incarnations of the Pumpkins.",
-    "gearNotes": "Corgan's use of Eb tuning allowed for heavier tones while maintaining playability with light .009 gauge strings. His signature sound comes from layering multiple guitar parts with different tones - clean, distorted, with various effects - rather than from string choice. The Big Muff distortion pedal is essential to his sound. Corgan's Reverend signature guitar features his preferred specifications. He's meticulous about changing strings frequently, as the sweat from performances quickly degrades tone. His 'Gish' Strat and various Les Pauls feature throughout SP's catalog.",
-    "stringBrand": "Ernie Ball",
-    "stringGauge": ".009-.042"
+  "strings": [
+    {
+      "brand": "Ernie Ball",
+      "set": "Regular Slinky",
+      "gauges": [0.01, 0.046],
+      "range": true,
+      "note": {
+        "en": "On his Reverend Z-One signature in standard tuning, 2022 tour.",
+        "es": "En su Reverend Z-One signature con afinación estándar, gira de 2022.",
+        "de": "Auf seiner Reverend Z-One Signature in Standardstimmung, Tour 2022.",
+        "fr": "Sur sa Reverend Z-One signature en accordage standard, tournée 2022."
+      },
+      "sources": ["pg-2022"]
+    },
+    {
+      "brand": "Ernie Ball",
+      "set": "Power Slinky",
+      "gauges": [0.011, 0.048],
+      "range": true,
+      "note": {
+        "en": "On the Reverend Z-One he keeps in E flat standard, 2022 tour.",
+        "es": "En la Reverend Z-One que tiene en Mi♭ estándar, gira de 2022.",
+        "de": "Auf der Reverend Z-One, die er in Es-Standard gestimmt hat, Tour 2022.",
+        "fr": "Sur la Reverend Z-One qu'il garde en Mi♭ standard, tournée 2022."
+      },
+      "sources": ["pg-2022"]
+    },
+    {
+      "brand": "Ernie Ball",
+      "set": "Not Even Slinky",
+      "gauges": [0.012, 0.056],
+      "range": true,
+      "note": {
+        "en": "On his 1994 Gibson Les Paul Special in C# standard, 2022 tour.",
+        "es": "En su Gibson Les Paul Special de 1994 en Do# estándar, gira de 2022.",
+        "de": "Auf seiner Gibson Les Paul Special von 1994 in C#-Standard, Tour 2022.",
+        "fr": "Sur sa Gibson Les Paul Special de 1994 en C# standard, tournée 2022."
+      },
+      "sources": ["pg-2022"]
+    }
+  ],
+  "text": {
+    "summary": {
+      "en": "Billy Corgan said in 1995 that everything on Mellon Collie and the Infinite Sadness was tuned down a half step, so its drop D songs were really in drop C#. On the 2022 tour his Reverend signature guitars were in standard with Ernie Ball Regular Slinky, .010 to .046, and a half step down with Power Slinky, .011 to .048, while his 1994 Les Paul Special was in C# standard with Not Even Slinky, .012 to .056.",
+      "es": "Billy Corgan dijo en 1995 que todo Mellon Collie and the Infinite Sadness estaba afinado medio tono abajo, así que sus canciones en drop D en realidad iban en drop C#. En la gira de 2022 sus Reverend signature estaban en afinación estándar con Ernie Ball Regular Slinky, de .010 a .046, y medio tono abajo con Power Slinky, de .011 a .048, mientras que su Les Paul Special de 1994 iba en Do# estándar con Not Even Slinky, de .012 a .056.",
+      "de": "Billy Corgan sagte 1995, dass auf Mellon Collie and the Infinite Sadness alles einen Halbton tiefer gestimmt war, die Drop-D-Songs also eigentlich in Drop C# standen. Auf der Tour 2022 waren seine Reverend-Signature-Gitarren in Standardstimmung mit Ernie Ball Regular Slinky (.010 bis .046) und einen Halbton tiefer mit Power Slinky (.011 bis .048) gestimmt, seine Les Paul Special von 1994 in C#-Standard mit Not Even Slinky (.012 bis .056).",
+      "fr": "Billy Corgan disait en 1995 que tout Mellon Collie and the Infinite Sadness était accordé un demi-ton plus bas, si bien que ses morceaux en drop D étaient en fait en drop C#. Sur la tournée 2022, ses Reverend signature étaient en accordage standard avec des Ernie Ball Regular Slinky .010-.046, et un demi-ton plus bas avec des Power Slinky .011-.048, tandis que sa Les Paul Special de 1994 était en C# standard avec des Not Even Slinky .012-.056.",
+      "sources": ["gw-1995", "pg-2022"]
+    },
+    "setup": [
+      {
+        "en": "In 1995 Corgan said they tuned Mellon Collie down a half step only to make the music a little lower. For a lot of the album he used the same '57 reissue Stratocaster he had played on most of Siamese Dream.",
+        "es": "En 1995 Corgan dijo que bajaron Mellon Collie medio tono solo para que la música sonara un poco más grave. En buena parte del disco usó la misma Stratocaster reedición del 57 con la que había tocado casi todo Siamese Dream.",
+        "de": "1995 sagte Corgan, sie hätten Mellon Collie nur einen Halbton tiefer gestimmt, damit die Musik etwas tiefer klingt. Für vieles auf dem Album nahm er dieselbe '57-Reissue-Stratocaster, auf der er den Großteil von Siamese Dream gespielt hatte.",
+        "fr": "En 1995, Corgan disait qu'ils avaient descendu Mellon Collie d'un demi-ton simplement pour que la musique soit un peu plus grave. Sur une bonne partie de l'album, il a joué la même Stratocaster réédition 57 que sur la plupart de Siamese Dream.",
+        "sources": ["gw-1995"]
+      },
+      {
+        "en": "On the 2012 tour he played most of the set on his Fender signature Stratocasters with DiMarzio pickups, tuned to E, and the songs in E flat on a mid-'70s Stratocaster from the Mellon Collie era, Premier Guitar reported.",
+        "es": "En la gira de 2012 tocaba la mayor parte del concierto con sus Stratocaster signature de Fender con pastillas DiMarzio, afinadas en Mi, y las canciones en Mi♭ con una Stratocaster de mediados de los 70 de la época de Mellon Collie, según Premier Guitar.",
+        "de": "Auf der Tour 2012 spielte er laut Premier Guitar den größten Teil des Sets auf seinen Fender-Signature-Stratocasters mit DiMarzio-Pickups in E-Stimmung und die Songs in Es auf einer Stratocaster aus der Mitte der 70er, die er schon zu Mellon-Collie-Zeiten spielte.",
+        "fr": "Sur la tournée 2012, il jouait la plus grande partie du set sur ses Stratocaster signature Fender à micros DiMarzio, accordées en Mi, et les morceaux en Mi♭ sur une Stratocaster du milieu des années 70 datant de l'époque de Mellon Collie, d'après Premier Guitar.",
+        "sources": ["pg-2012"]
+      },
+      {
+        "en": "He toured in 2022 with two of his signature Yamaha LJ16BC acoustics, one in E and one in E flat standard.",
+        "es": "En la gira de 2022 llevaba dos de sus acústicas signature Yamaha LJ16BC, una en Mi y otra en Mi♭ estándar.",
+        "de": "Auf der Tour 2022 hatte er zwei seiner Signature-Akustikgitarren Yamaha LJ16BC dabei, eine in E und eine in Es-Standard.",
+        "fr": "En tournée en 2022, il avait deux de ses acoustiques signature Yamaha LJ16BC, l'une en Mi et l'autre en Mi♭ standard.",
+        "sources": ["pg-2022"]
+      }
+    ]
   }
 }
