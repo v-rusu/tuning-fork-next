@@ -2,8 +2,9 @@
 /**
  * The main column of a `sourced` artist page (`ArtistPage.astro`): the
  * summary; "Tunings and songs", each of the artist's tunings in the file's
- * order with the songs in it; the strings; the setup notes; the numbered
- * Sources list. Every statement cites the numbers of its sources
+ * order with the songs in it, headed "Tunings" instead when the artist has no
+ * songs; the strings; the setup notes; the numbered Sources list. Every
+ * statement cites the numbers of its sources
  * (`Cite.astro`); the loader refuses a sourced file with a statement without
  * one. Texts are the artist file's, in the page's language.
  *
@@ -32,6 +33,9 @@ const where = (field: string) => `${artist.file} ${field}`;
 const tunerPath = (slug: string) => getLocalizedPath(`/tools/tuner/guitar/${slug}`, locale);
 
 const summary = { text: localized(text.summary.text, locale, where('text.summary')), sources: text.summary.sources };
+
+/** The section's heading names only what is under it: no songs, no "and songs". */
+const tuningsHeading = t(artist.songs.length > 0 ? 'tuningsAndSongs' : 'tunings');
 
 /** Each tuning with its notes, its note, the tuner link of a site tuning, and the songs in it. */
 const tunings = tuningsWithSongs(artist).map(({ tuning, songs }) => {
@@ -85,7 +89,7 @@ const corrections = around('corrections', 'email');
 
 <!-- Tunings and songs -->
 <section>
-  <h2 class="text-xl font-semibold text-white mb-4">{t('tuningsAndSongs')}</h2>
+  <h2 class="text-xl font-semibold text-white mb-4">{tuningsHeading}</h2>
   <ul class="space-y-4">
     {tunings.map((tuning) => (
       <li class="bg-tuner-card rounded-lg p-5">
