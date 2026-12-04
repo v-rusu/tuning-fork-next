@@ -1,6 +1,5 @@
 {
   "section": "Canciones",
-  "allSongs": "Todas las canciones",
   "heading": {
     "one": "{song} ({band}): afinación de guitarra",
     "other": "{song} ({band}): afinaciones de guitarra"
@@ -96,7 +95,7 @@
   },
   "index": {
     "heading": "Afinaciones de guitarra por canción",
-    "intro": "Canciones con página propia, ordenadas por grupo, cada una con las afinaciones de las partes de guitarra que recoge. La página de cada canción dice quién tocó cada parte y cita las fuentes.",
+    "intro": "Canciones con página propia, ordenadas por grupo, cada una con las afinaciones de las partes de guitarra que figuran en su página. La página de cada canción dice quién tocó cada parte y cita las fuentes.",
     "title": {
       "one": [
         "Afinaciones de guitarra de {count} canción"

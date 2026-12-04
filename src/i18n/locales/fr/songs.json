@@ -1,6 +1,5 @@
 {
   "section": "Morceaux",
-  "allSongs": "Tous les morceaux",
   "heading": {
     "one": "{song} ({band}) : accordage de guitare",
     "other": "{song} ({band}) : accordages de guitare"
@@ -96,7 +95,7 @@
   },
   "index": {
     "heading": "Accordages de guitare par morceau",
-    "intro": "Les morceaux qui ont leur propre page, classés par groupe, chacun avec les accordages des parties de guitare qu'elle présente. La page de chaque morceau indique qui a joué chaque partie et cite les sources.",
+    "intro": "Les morceaux qui ont leur propre page, classés par groupe, chacun avec les accordages des parties de guitare présentées sur sa page. La page de chaque morceau indique qui a joué chaque partie et cite les sources.",
     "title": {
       "one": [
         "Accordages de guitare de {count} morceau"

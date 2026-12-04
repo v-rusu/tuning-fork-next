@@ -1,6 +1,5 @@
 {
   "section": "Songs",
-  "allSongs": "All songs",
   "heading": {
     "one": "{song} by {band}: guitar tuning",
     "other": "{song} by {band}: guitar tunings"

@@ -1,6 +1,5 @@
 {
   "section": "Songs",
-  "allSongs": "Alle Songs",
   "heading": {
     "one": "{song} ({band}): Gitarrenstimmung",
     "other": "{song} ({band}): Gitarrenstimmungen"
