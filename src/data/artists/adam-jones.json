@@ -2,89 +2,242 @@
   "name": "Adam Jones",
   "bands": ["Tool"],
   "genre": "metal",
-  "checked": "2026-01-21",
-  "status": "legacy",
+  "checked": "2026-12-04",
+  "status": "sourced",
   "sources": [
     {
-      "id": "s1",
-      "url": "https://www.guitarguitar.co.uk/news/142408/"
+      "id": "gp-2001",
+      "url": "https://www.guitarplayer.com/players/adam-jones-tool-lateralus",
+      "title": "“I went to high school with Tom Morello, and we had a band. When I joined, I was the best person in it, but when Tom went to college, he started practicing. When he came back, he was too good for me!”: Tool's Adam Jones on Silverbursts and “evil” tones",
+      "publisher": "Guitar Player",
+      "read": "2026-12-04"
     },
     {
-      "id": "s2",
-      "url": "https://www.guitarworld.com/lessons/artist-lessons/adam-jones-drop-d-riffs"
+      "id": "gw-2019",
+      "url": "https://www.guitarworld.com/artists/tools-adam-jones-talks-everything-fear-inoculum-the-agonizing-wait-the-colossal-tones-and-those-signature-pull-offs",
+      "title": "Tool's Adam Jones talks everything Fear Inoculum: the agonizing wait, the colossal tones and those signature pull-offs",
+      "publisher": "Guitar World",
+      "read": "2026-12-04"
     },
     {
-      "id": "s3",
-      "url": "https://www.uberproaudio.com/who-plays-what/141-tools-adam-jones-guitar-gear-rig-and-equipment"
+      "id": "gw-2025",
+      "url": "https://www.guitarworld.com/artists/guitarists/tool-adam-jones-black-sabbath-back-to-the-beginning",
+      "title": "Adam Jones on Tony Iommi’s influence and what took Tool so long to join Black Sabbath’s last hurrah",
+      "publisher": "Guitar World",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "gw-jambi",
+      "url": "https://www.guitarworld.com/artists/the-secrets-behind-adam-jones-guitar-tone-on-tools-jambi",
+      "title": "The secrets behind Adam Jones' guitar tone on Tool's Jambi",
+      "publisher": "Guitar World",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "gw-2014",
+      "url": "https://www.guitarworld.com/gw-archive/dear-guitar-hero-adam-jones-tool-talks-tone-gear-videos-bands-anonymity-time-between-albums-and-more",
+      "title": "Dear Guitar Hero: Adam Jones of Tool Talks Tone, Gear, Videos, the Band's Anonymity, Time Between Albums and More",
+      "publisher": "Guitar World",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "eb-sthb",
+      "url": "https://www.ernieball.com/guitar-strings/electric-guitar-strings/slinky-nickel-wound-electric-guitar-strings/6-string/P02215",
+      "title": "Skinny Top Heavy Bottom Slinky Nickel Wound Electric Guitar Strings 10-52 Gauge",
+      "publisher": "Ernie Ball",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "hl-schism",
+      "url": "https://www.sheetmusicdirect.com/en-US/se/ID_No/20135/Product.aspx",
+      "title": "Schism, guitar tab transcription, page 1",
+      "publisher": "Hal Leonard (Sheet Music Direct)",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "hl-sober",
+      "url": "https://www.sheetmusicdirect.com/en-US/se/ID_No/492211/Product.aspx",
+      "title": "Sober, single-guitar tab transcription, page 1",
+      "publisher": "Hal Leonard (Sheet Music Direct)",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "hl-stinkfist",
+      "url": "https://www.sheetmusicdirect.com/en-US/se/ID_No/98551/Product.aspx",
+      "title": "Stinkfist, guitar tab transcription, page 1",
+      "publisher": "Hal Leonard (Sheet Music Direct)",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "hl-forty-six-and-2",
+      "url": "https://www.sheetmusicdirect.com/en-US/se/ID_No/98550/Product.aspx",
+      "title": "Forty Six & 2, guitar tab transcription, page 1",
+      "publisher": "Hal Leonard (Sheet Music Direct)",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "hl-jimmy",
+      "url": "https://www.sheetmusicdirect.com/en-US/se/ID_No/98548/Product.aspx",
+      "title": "Jimmy, guitar tab transcription, page 1",
+      "publisher": "Hal Leonard (Sheet Music Direct)",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "mn-aenema",
+      "url": "https://www.musicnotes.com/sheetmusic/tool/aenema/MN0107231",
+      "title": "Aenema, guitar tab transcription, page 1",
+      "publisher": "Musicnotes",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "hl-prison-sex",
+      "url": "https://www.sheetmusicdirect.com/en-US/se/ID_No/98847/Product.aspx",
+      "title": "Prison Sex, guitar tab transcription, page 1",
+      "publisher": "Hal Leonard (Sheet Music Direct)",
+      "read": "2026-12-04"
     }
   ],
   "tunings": [
     {
       "tuning": "dropD",
-      "asWritten": "Drop D"
+      "note": {
+        "en": "In 2001 he said he used drop D for an evil tone, and in 2025 that Black Sabbath's Tony Iommi is why he is obsessed with it.",
+        "es": "En 2001 dijo que usaba el drop D por su sonido malvado, y en 2025 que Tony Iommi, de Black Sabbath, es la razón de que esté obsesionado con esa afinación.",
+        "de": "2001 sagte er, er nutze Drop D wegen des bösen Klangs, und 2025, Tony Iommi von Black Sabbath sei der Grund, warum er von dieser Stimmung besessen ist.",
+        "fr": "En 2001, il disait utiliser le drop D pour sa sonorité maléfique, et en 2025 que Tony Iommi, de Black Sabbath, est la raison de son obsession pour cet accordage."
+      },
+      "sources": ["gp-2001", "gw-2025"]
     },
     {
-      "tuning": "dropB",
-      "asWritten": "Drop B"
+      "tuning": { "label": "BADGBE", "notes": ["B1", "A2", "D3", "G3", "B3", "E4"] },
+      "note": {
+        "en": "Only the low string goes down, to B. Jones calls it drop B, as does Hal Leonard's transcription of Prison Sex.",
+        "es": "Solo baja la sexta cuerda, a Si. Jones la llama drop B, igual que la transcripción de Prison Sex de Hal Leonard.",
+        "de": "Nur die tiefe Saite wird heruntergestimmt, auf H. Jones nennt das Drop B, ebenso die Transkription von Prison Sex bei Hal Leonard.",
+        "fr": "Seule la corde grave descend, en Si. Jones l'appelle drop B, tout comme la transcription de Prison Sex chez Hal Leonard."
+      },
+      "sources": ["gp-2001", "gw-2019", "hl-prison-sex"]
+    },
+    {
+      "tuning": { "label": "BEDGBE", "notes": ["B1", "E2", "D3", "G3", "B3", "E4"] },
+      "note": {
+        "en": "The low E goes down to B and the A string down to E, which he called drop-B/E in 2001. He found it by wondering how an E would sound next to the low B of Prison Sex.",
+        "es": "La sexta cuerda baja a Si y la quinta a Mi, lo que en 2001 llamó drop-B/E. Dio con ella al preguntarse cómo sonaría un Mi junto al Si grave de Prison Sex.",
+        "de": "Die tiefe E-Saite geht auf H und die A-Saite auf E, was er 2001 Drop-B/E nannte. Er kam darauf, als er sich fragte, wie ein E neben dem tiefen H von Prison Sex klingen würde.",
+        "fr": "La corde de Mi grave descend en Si et celle de La en Mi, ce qu'il appelait drop-B/E en 2001. Il y est arrivé en se demandant comment sonnerait un Mi à côté du Si grave de Prison Sex."
+      },
+      "sources": ["gp-2001"]
     }
   ],
   "songs": [
     {
       "title": "Schism",
       "tuning": "dropD",
-      "asWritten": "Drop D"
-    },
-    {
-      "title": "Lateralus",
-      "tuning": "dropD",
-      "asWritten": "Drop D"
+      "note": {
+        "en": "The recording on Lateralus.",
+        "es": "La grabación del disco Lateralus.",
+        "de": "Die Aufnahme auf dem Album Lateralus.",
+        "fr": "L'enregistrement de l'album Lateralus."
+      },
+      "sources": ["hl-schism"]
     },
     {
       "title": "Sober",
       "tuning": "dropD",
-      "asWritten": "Drop D"
-    },
-    {
-      "title": "Forty Six & 2",
-      "tuning": "dropD",
-      "asWritten": "Drop D"
+      "sources": ["hl-sober"]
     },
     {
       "title": "Stinkfist",
       "tuning": "dropD",
-      "asWritten": "Drop D"
+      "sources": ["hl-stinkfist"]
     },
     {
-      "title": "Aenima",
+      "title": "Forty Six & 2",
       "tuning": "dropD",
-      "asWritten": "Drop D"
+      "sources": ["hl-forty-six-and-2"]
     },
     {
-      "title": "The Pot",
+      "title": "Ænema",
       "tuning": "dropD",
-      "asWritten": "Drop D"
+      "sources": ["mn-aenema"]
     },
     {
-      "title": "Vicarious",
+      "title": "Jimmy",
       "tuning": "dropD",
-      "asWritten": "Drop D"
+      "sources": ["hl-jimmy"]
     },
     {
-      "title": "Fear Inoculum",
+      "title": "Jambi",
       "tuning": "dropD",
-      "asWritten": "Drop D"
+      "note": {
+        "en": "From 10,000 Days, in Guitar World's list of the gear on the recording. He says the pull-off technique he uses on it started because he plays in drop D.",
+        "es": "Del disco 10,000 Days, según la lista del equipo de la grabación que da Guitar World. Él cuenta que la técnica de pull-offs que usa en el tema nació porque toca en drop D.",
+        "de": "Aus 10,000 Days, laut der Equipmentliste von Guitar World zur Aufnahme. Seine Pull-off-Technik in dem Song entstand nach eigener Aussage, weil er in Drop D spielt.",
+        "fr": "Extrait de 10,000 Days, d'après la liste du matériel de l'enregistrement dressée par Guitar World. Il explique que la technique de pull-offs qu'il y utilise vient de ce qu'il joue en drop D."
+      },
+      "sources": ["gw-jambi", "gw-2019"]
     },
     {
-      "title": "7empest",
-      "tuning": "dropB",
-      "asWritten": "Drop B"
+      "title": "Prison Sex",
+      "tuning": { "label": "BADGBE", "notes": ["B1", "A2", "D3", "G3", "B3", "E4"] },
+      "note": {
+        "en": "From Undertow (1993).",
+        "es": "Del disco Undertow (1993).",
+        "de": "Aus Undertow (1993).",
+        "fr": "Extrait d'Undertow (1993)."
+      },
+      "sources": ["hl-prison-sex", "gp-2001"]
+    },
+    {
+      "title": "Parabola",
+      "tuning": { "label": "BEDGBE", "notes": ["B1", "E2", "D3", "G3", "B3", "E4"] },
+      "sources": ["gp-2001"]
     }
   ],
-  "strings": [],
-  "legacy": {
-    "bio": "Adam Thomas Jones (born 1965) creates Tool's dense, hypnotic guitar layers. Originally a special effects artist in Hollywood (working on Jurassic Park and other films), Jones brings a visual artist's sensibility to his compositions. Tool's music features complex polyrhythms, odd time signatures, and progressive structures. Jones' playing is restrained compared to typical metal virtuosos - his parts are compositional, serving the song rather than showcasing technique. Tool has sold over 13 million albums in the US alone. Their releases are rare and meticulously crafted, with Fear Inoculum (2019) arriving 13 years after their previous album.",
-    "gearNotes": "Jones plays almost exclusively in Drop D, making it essentially his 'standard' tuning. His .010-.052 strings (Ernie Ball Skinny Top Heavy Bottom) provide flexibility on top and stability on bottom for the dropped sixth string. Recent Tool material ('7empest') uses Drop B, requiring even heavier bottom strings. Jones' Gibson Les Paul Custom and signature models through Diezel and Marshall amplifiers create Tool's thick, sustained tone. His approach emphasizes precision and composition over flash - every note is deliberate. The heavy bottom string maintains clarity in Tool's bass-heavy mix.",
-    "stringBrand": "Ernie Ball Skinny Top Heavy Bottom",
-    "stringGauge": ".010-.052"
+  "strings": [
+    {
+      "brand": "Ernie Ball",
+      "set": "Skinny Top Heavy Bottom Slinky",
+      "gauges": [0.01, 0.013, 0.017, 0.03, 0.042, 0.052],
+      "note": {
+        "en": "On the Jambi recording, in Guitar World's list of the gear. In 2014 he said his strings were the equivalent of GHS Boomers and that he thought they were this set.",
+        "es": "En la grabación de Jambi, según la lista de equipo de Guitar World. En 2014 dijo que usaba el equivalente de las GHS Boomers y que creía que eran este juego.",
+        "de": "Auf der Aufnahme von Jambi, laut der Equipmentliste von Guitar World. 2014 sagte er, er spiele das Gegenstück zu GHS Boomers, und glaube, es sei dieser Satz.",
+        "fr": "Sur l'enregistrement de Jambi, d'après la liste du matériel de Guitar World. En 2014, il disait jouer l'équivalent des GHS Boomers et pensait qu'il s'agissait de ce jeu."
+      },
+      "sources": ["gw-jambi", "gw-2014", "eb-sthb"]
+    }
+  ],
+  "text": {
+    "summary": {
+      "en": "Adam Jones says he plays in drop D, and Schism, Sober, Stinkfist, Forty Six & 2, Ænema and Jambi are in that tuning. For Prison Sex he tuned only the low string down to B (B A D G B E), and for Parabola the A string down to E as well (B E D G B E). Guitar World's gear list for Jambi gives Ernie Ball Skinny Top Heavy Bottom strings, .010-.052.",
+      "es": "Adam Jones dice que toca en drop D, y Schism, Sober, Stinkfist, Forty Six & 2, Ænema y Jambi van en esa afinación. Para Prison Sex bajó solo la sexta cuerda a Si (Si La Re Sol Si Mi), y para Parabola también la quinta a Mi (Si Mi Re Sol Si Mi). La lista de equipo que da Guitar World para Jambi indica cuerdas Ernie Ball Skinny Top Heavy Bottom de .010-.052.",
+      "de": "Adam Jones sagt, er spiele in Drop D, und Schism, Sober, Stinkfist, Forty Six & 2, Ænema und Jambi stehen in dieser Stimmung. Für Prison Sex stimmte er nur die tiefe Saite auf H herunter (H A D G H E), für Parabola zusätzlich die A-Saite auf E (H E D G H E). Die Equipmentliste von Guitar World zu Jambi nennt Saiten von Ernie Ball (Skinny Top Heavy Bottom, .010-.052).",
+      "fr": "Adam Jones dit jouer en drop D, et Schism, Sober, Stinkfist, Forty Six & 2, Ænema et Jambi sont dans cet accordage. Pour Prison Sex, il n'a descendu que la corde grave, en Si (Si La Ré Sol Si Mi), et pour Parabola aussi la corde de La, en Mi (Si Mi Ré Sol Si Mi). La liste du matériel de Guitar World pour Jambi indique des cordes Ernie Ball Skinny Top Heavy Bottom en .010-.052.",
+      "sources": ["gw-2019", "hl-schism", "hl-sober", "hl-stinkfist", "hl-forty-six-and-2", "mn-aenema", "gw-jambi", "hl-prison-sex", "gp-2001", "eb-sthb"]
+    },
+    "setup": [
+      {
+        "en": "In 2019 he had six vintage Silverburst Gibson Les Paul Customs. He said he used to bring two guitars on the road, but the band now uses drop B for Prison Sex and tunes down to drop C for The Pot, which makes it easier to sing for Maynard James Keenan, Tool's singer.",
+        "es": "En 2019 tenía seis Gibson Les Paul Custom Silverburst de época. Contó que antes llevaba dos guitarras de gira, pero que ahora el grupo usa drop B para Prison Sex y baja a drop C para The Pot, que así le resulta más fácil de cantar a Maynard James Keenan, el cantante de Tool.",
+        "de": "2019 besaß er sechs alte Gibson Les Paul Customs in Silverburst. Früher nahm er nach eigenen Worten zwei Gitarren mit auf Tour, inzwischen spielt die Band Prison Sex in Drop B und stimmt für The Pot auf Drop C herunter, weil Tool-Sänger Maynard James Keenan den Song so leichter singen kann.",
+        "fr": "En 2019, il possédait six Gibson Les Paul Custom Silverburst d'époque. Il expliquait qu'il n'emmenait autrefois que deux guitares en tournée, mais que le groupe joue désormais Prison Sex en drop B et descend en drop C pour The Pot, plus facile ainsi à chanter pour Maynard James Keenan, le chanteur de Tool.",
+        "sources": ["gw-2019", "gp-2001"]
+      },
+      {
+        "en": "He uses the thickest frets he can get, because he pulls off a lot and pushes notes sharp by pressing hard, a technique he compares to the sitar. In 2019 he still used original Seymour Duncan Super Distortion pickups and bought old ones from the 1990s when he found them.",
+        "es": "Usa los trastes más gruesos posibles, porque hace muchos pull-offs y sube la afinación de las notas apretando fuerte, una técnica que compara con la del sitar. En 2019 seguía usando pastillas Seymour Duncan Super Distortion originales y compraba las de los años noventa que encontraba.",
+        "de": "Er nimmt die dicksten Bundstäbchen, die es gibt, weil er viele Pull-offs spielt und Töne durch festes Aufdrücken höher werden lässt, eine Technik, die er mit der Sitar vergleicht. 2019 spielte er noch originale Seymour-Duncan-Super-Distortion-Tonabnehmer und kaufte alte aus den Neunzigern, wenn er welche fand.",
+        "fr": "Il prend les frettes les plus grosses possible, parce qu'il fait beaucoup de pull-offs et fait monter les notes en appuyant fort, une technique qu'il compare au sitar. En 2019, il utilisait toujours des micros Seymour Duncan Super Distortion d'origine et achetait les anciens des années 1990 quand il en trouvait.",
+        "sources": ["gw-2019"]
+      },
+      {
+        "en": "In 2001 he said he had tried DADGAD and tuning all the strings to the same note, but always went back to dropped tunings.",
+        "es": "En 2001 contó que había probado el DADGAD y afinar todas las cuerdas en la misma nota, pero que siempre volvía a las afinaciones drop.",
+        "de": "2001 erzählte er, er habe DADGAD ausprobiert und alle Saiten auf denselben Ton gestimmt, sei aber immer zu den Drop-Stimmungen zurückgekehrt.",
+        "fr": "En 2001, il racontait avoir essayé le DADGAD et l'accordage de toutes les cordes sur la même note, mais être toujours revenu aux accordages drop.",
+        "sources": ["gp-2001"]
+      }
+    ]
   }
 }
