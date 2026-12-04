@@ -133,8 +133,22 @@
       }
     },
     "guitarists": {
-      "one": "Les cordes et le matériel du guitariste figurent sur sa page : {artists}.",
-      "other": "Les cordes et le matériel de chaque guitariste figurent sur sa page : {artists}."
+      "stringsAndSetup": {
+        "one": "Les cordes et le matériel du guitariste figurent sur sa page : {artists}.",
+        "other": "Les cordes et le matériel de chaque guitariste figurent sur sa page : {artists}."
+      },
+      "setup": {
+        "one": "Les notes sur le matériel du guitariste figurent sur sa page : {artists}.",
+        "other": "Les notes sur le matériel de chaque guitariste figurent sur sa page : {artists}."
+      },
+      "strings": {
+        "one": "La marque et le tirant des cordes du guitariste figurent sur sa page : {artists}.",
+        "other": "La marque et le tirant des cordes de chaque guitariste figurent sur sa page : {artists}."
+      },
+      "names": {
+        "one": "Guitariste des parties présentées ici : {artists}.",
+        "other": "Guitaristes des parties présentées ici : {artists}."
+      }
     },
     "tunings": "Accordages par nombre de morceaux",
     "tuningHeading": "{tuning} : {songs}",

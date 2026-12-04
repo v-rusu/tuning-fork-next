@@ -133,8 +133,22 @@
       }
     },
     "guitarists": {
-      "one": "Saiten und Setup stehen auf der Seite des Gitarristen: {artists}.",
-      "other": "Saiten und Setup stehen auf der Seite des jeweiligen Gitarristen: {artists}."
+      "stringsAndSetup": {
+        "one": "Saiten und Setup stehen auf der Seite des Gitarristen: {artists}.",
+        "other": "Saiten und Setup stehen auf der Seite des jeweiligen Gitarristen: {artists}."
+      },
+      "setup": {
+        "one": "Anmerkungen zum Setup stehen auf der Seite des Gitarristen: {artists}.",
+        "other": "Anmerkungen zum Setup stehen auf der Seite des jeweiligen Gitarristen: {artists}."
+      },
+      "strings": {
+        "one": "Marke und Stärke der Saiten stehen auf der Seite des Gitarristen: {artists}.",
+        "other": "Marke und Stärke der Saiten stehen auf der Seite des jeweiligen Gitarristen: {artists}."
+      },
+      "names": {
+        "one": "Gitarrist der hier aufgeführten Parts: {artists}.",
+        "other": "Gitarristen der hier aufgeführten Parts: {artists}."
+      }
     },
     "tunings": "Stimmungen nach Anzahl der Songs",
     "tuningHeading": "{tuning}: {songs}",

@@ -133,8 +133,22 @@
       }
     },
     "guitarists": {
-      "one": "Las cuerdas y el equipo del guitarrista están en su página: {artists}.",
-      "other": "Las cuerdas y el equipo de cada guitarrista están en su página: {artists}."
+      "stringsAndSetup": {
+        "one": "Las cuerdas y el equipo del guitarrista están en su página: {artists}.",
+        "other": "Las cuerdas y el equipo de cada guitarrista están en su página: {artists}."
+      },
+      "setup": {
+        "one": "Las notas sobre el equipo del guitarrista están en su página: {artists}.",
+        "other": "Las notas sobre el equipo de cada guitarrista están en su página: {artists}."
+      },
+      "strings": {
+        "one": "La marca y el calibre de las cuerdas del guitarrista están en su página: {artists}.",
+        "other": "La marca y el calibre de las cuerdas de cada guitarrista están en su página: {artists}."
+      },
+      "names": {
+        "one": "Guitarrista de las partes que aparecen aquí: {artists}.",
+        "other": "Guitarristas de las partes que aparecen aquí: {artists}."
+      }
     },
     "tunings": "Afinaciones por número de canciones",
     "tuningHeading": "{tuning}: {songs}",

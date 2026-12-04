@@ -133,8 +133,22 @@
       }
     },
     "guitarists": {
-      "one": "Strings and setup are on the guitarist's page: {artists}.",
-      "other": "Strings and setup are on each guitarist's page: {artists}."
+      "stringsAndSetup": {
+        "one": "Strings and setup are on the guitarist's page: {artists}.",
+        "other": "Strings and setup are on each guitarist's page: {artists}."
+      },
+      "setup": {
+        "one": "Setup notes are on the guitarist's page: {artists}.",
+        "other": "Setup notes are on each guitarist's page: {artists}."
+      },
+      "strings": {
+        "one": "String brand and gauge are on the guitarist's page: {artists}.",
+        "other": "String brand and gauge are on each guitarist's page: {artists}."
+      },
+      "names": {
+        "one": "The guitar parts listed here were played by {artists}.",
+        "other": "The guitar parts listed here were played by {artists}."
+      }
     },
     "tunings": "Tunings by number of songs",
     "tuningHeading": "{tuning}: {songs}",

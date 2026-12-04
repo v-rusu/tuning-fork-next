@@ -7,7 +7,8 @@
  * Top to bottom: the link back to `/bands/`; the `<h1>` (`bandHeading`); the
  * lead (`bandLeadSentence`), how many songs the page lists and in how many
  * tunings, counted from the list; the guitarists, each linked to the artist
- * page, in a sentence that says their strings and setup are there; the
+ * page, in a sentence that names only what the page of every one of them has
+ * (strings and setup, setup, strings, or nothing: `guitaristsCase`); the
  * tunings in the order of `bandTunings` (most songs first, with the number of
  * songs in each heading, so the order shows as the count it is), each with
  * its notes from the lowest string up, the tuner link of a site tuning, and
@@ -35,7 +36,7 @@ import {
   pluralKey,
   songPath,
 } from '@/lib/seo/songs';
-import { bandPageParts, guitaristsWithoutSetup, rowArtists } from '@/lib/songs/band';
+import { bandPageParts, guitaristsCase, rowArtists } from '@/lib/songs/band';
 import { citedNumbers } from '@/lib/songs/page';
 import { pageSources } from '@/lib/songs/sources';
 import { bandTunings } from '@/lib/songs/tunings';
@@ -53,19 +54,12 @@ interface Props {
 const { locale, band } = Astro.props;
 const { t, count, around } = songsCopy(locale);
 
-// The guitarists sentence says that each one's strings and setup are on their page.
-const withoutSetup = guitaristsWithoutSetup(band);
-if (withoutSetup.length > 0) {
-  throw new Error(
-    `songs: the page of ${band.name} says each guitarist's strings and setup are on their page, but ${withoutSetup.map((artist) => artist.file).join(', ')} has no strings and no setup`,
-  );
-}
-
 const tunings = bandTunings(band);
 const { sources, cites } = pageSources(bandPageParts(tunings));
 
+// The sentence names only what the page of every guitarist it lists has.
 const guitarists = {
-  ...around(pluralKey(locale, 'band.guitarists', band.artists.length), 'artists'),
+  ...around(pluralKey(locale, `band.guitarists.${guitaristsCase(band.artists)}`, band.artists.length), 'artists'),
   parts: listParts(locale, band.artists, (artist) => artist.name).map((part) =>
     'item' in part ? { name: part.item.name, href: getLocalizedPath(`/artists/${part.item.slug}`, locale) } : { text: part.text },
   ),

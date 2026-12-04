@@ -10,7 +10,7 @@
 import { describe, expect, it } from 'vitest';
 import type { TuningRef } from '../../src/lib/data/artistModel';
 import type { SongPart } from '../../src/lib/songs/catalogue';
-import { bandCounts, bandIndex, bandPageParts, bandPageSongs, guitaristsWithoutSetup, pairKey, rowArtists } from '../../src/lib/songs/band';
+import { bandCounts, bandIndex, bandPageParts, bandPageSongs, guitaristsCase, pairKey, rowArtists } from '../../src/lib/songs/band';
 import { pageSources } from '../../src/lib/songs/sources';
 import { bandTunings } from '../../src/lib/songs/tunings';
 import { catalogueOf } from './fixtures';
@@ -83,17 +83,51 @@ describe('the band page', () => {
     expect(songs.map((song) => song.title)).toEqual(['Song One', 'Song Two', 'Song Three']);
   });
 
-  it('a guitarist without strings and without setup is reported; strings or setup alone is enough', () => {
-    const none = catalogueOf();
-    expect(guitaristsWithoutSetup(none.catalogue.bandBySlug('test-band')!).map((artist) => artist.name)).toEqual([
-      'First Player',
-      'Second Player',
-    ]);
-    const some = catalogueOf((files) => {
-      files.first.strings = [{ brand: 'A brand', gauges: [0.01, 0.046], range: true, sources: ['mag'] }];
-      files.second.text.setup = [{ en: 'Setup.', es: 'Setup (es).', de: 'Setup (de).', fr: 'Setup (fr).', sources: ['int'] }];
+});
+
+describe('what the guitarists sentence may say is on their pages', () => {
+  const STRINGS = [{ brand: 'A brand', gauges: [0.01, 0.046], range: true, sources: ['mag'] }];
+  const SETUP = [{ en: 'Setup.', es: 'Setup (es).', de: 'Setup (de).', fr: 'Setup (fr).', sources: ['mag'] }];
+  /** The case for Test Band (First Player and Second Player) after giving each file strings and setup or not. */
+  const caseOf = (first: { strings: boolean; setup: boolean }, second: { strings: boolean; setup: boolean }) => {
+    const { catalogue } = catalogueOf((files) => {
+      if (first.strings) files.first.strings = STRINGS;
+      if (first.setup) files.first.text.setup = SETUP;
+      if (second.strings) files.second.strings = STRINGS;
+      if (second.setup) files.second.text.setup = SETUP;
     });
-    expect(guitaristsWithoutSetup(some.catalogue.bandBySlug('test-band')!)).toEqual([]);
+    const band = catalogue.bandBySlug('test-band')!;
+    expect(band.artists.map((artist) => artist.name)).toEqual(['First Player', 'Second Player']);
+    return guitaristsCase(band.artists);
+  };
+  const both = { strings: true, setup: true };
+  const setupOnly = { strings: false, setup: true };
+  const stringsOnly = { strings: true, setup: false };
+  const neither = { strings: false, setup: false };
+
+  it('every guitarist with strings and setup: stringsAndSetup', () => {
+    expect(caseOf(both, both)).toBe('stringsAndSetup');
+  });
+
+  it('two guitarists, only one without strings, both with setup: setup, so the sentence promises no strings', () => {
+    expect(caseOf(both, setupOnly)).toBe('setup');
+    expect(caseOf(setupOnly, setupOnly)).toBe('setup');
+  });
+
+  it('every guitarist with strings, not every one with setup: strings', () => {
+    expect(caseOf(stringsOnly, both)).toBe('strings');
+    expect(caseOf(stringsOnly, stringsOnly)).toBe('strings');
+  });
+
+  it('neither for all of them: names, the sentence promises nothing about their pages', () => {
+    expect(caseOf(neither, neither)).toBe('names');
+    expect(caseOf(stringsOnly, setupOnly)).toBe('names');
+    expect(caseOf(both, neither)).toBe('names');
+  });
+
+  it('one guitarist: the case of that guitarist alone', () => {
+    const { first } = catalogueOf((files) => (files.first.text.setup = SETUP));
+    expect(guitaristsCase([first])).toBe('setup');
   });
 });
 

@@ -54,12 +54,25 @@ export function rowArtists(entry: BandTuningSong): Artist[] | undefined {
 }
 
 /**
- * The guitarists of the band whose artist page has no strings and no setup
- * section. The band page says that each guitarist's strings and setup are on
- * their page, so it refuses to build while this list is not empty.
+ * What the sentence that links the guitarists may say is on the page of every
+ * one of them, so that it is true of each guitarist it lists. An artist page
+ * shows the strings (under "Brand and gauge") when the file has a strings
+ * entry, and the setup (under "Setup notes") when it has a setup paragraph:
+ * - `stringsAndSetup`: every one has both;
+ * - `setup`: every one has setup, not every one has strings;
+ * - `strings`: every one has strings, not every one has setup;
+ * - `names`: neither holds for all of them; the sentence names and links
+ *   them and says nothing about their pages.
  */
-export function guitaristsWithoutSetup(band: Band): Artist[] {
-  return band.artists.filter((artist) => artist.strings.length === 0 && artist.text.setup.length === 0);
+export type GuitaristsCase = 'stringsAndSetup' | 'setup' | 'strings' | 'names';
+
+export function guitaristsCase(artists: Artist[]): GuitaristsCase {
+  const strings = artists.every((artist) => artist.strings.length > 0);
+  const setup = artists.every((artist) => artist.text.setup.length > 0);
+  if (strings && setup) return 'stringsAndSetup';
+  if (setup) return 'setup';
+  if (strings) return 'strings';
+  return 'names';
 }
 
 export interface IndexEntry {

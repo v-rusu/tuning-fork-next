@@ -7,7 +7,7 @@
 import { describe, expect, it } from 'vitest';
 import { getAllArtists } from '../../src/lib/data/artists';
 import { getAllBands, getAllSongs, getBandByName, getBandBySlug, getSongBySlug, getSongOfEntry } from '../../src/lib/data/bands';
-import { bandCounts, bandPageParts, guitaristsWithoutSetup } from '../../src/lib/songs/band';
+import { bandCounts, bandPageParts, guitaristsCase } from '../../src/lib/songs/band';
 import { bandTunings } from '../../src/lib/songs/tunings';
 
 describe('the published bands and songs', () => {
@@ -43,8 +43,18 @@ describe('the published bands and songs', () => {
     }
   });
 
-  it("every guitarist of a published band has strings or setup on the artist page, as the band page says", () => {
-    for (const band of getAllBands()) expect(guitaristsWithoutSetup(band).map((artist) => artist.file), band.name).toEqual([]);
+  it("the guitarists sentence of a band page names only what each guitarist's file has, and all that every one has", () => {
+    for (const band of getAllBands()) {
+      const chosen = guitaristsCase(band.artists);
+      const namesStrings = chosen === 'stringsAndSetup' || chosen === 'strings';
+      const namesSetup = chosen === 'stringsAndSetup' || chosen === 'setup';
+      for (const artist of band.artists) {
+        if (namesStrings) expect(artist.strings.length, `${band.name}: ${artist.file} strings`).toBeGreaterThan(0);
+        if (namesSetup) expect(artist.text.setup.length, `${band.name}: ${artist.file} setup`).toBeGreaterThan(0);
+      }
+      expect(namesStrings, `${band.name}: strings`).toBe(band.artists.every((artist) => artist.strings.length > 0));
+      expect(namesSetup, `${band.name}: setup`).toBe(band.artists.every((artist) => artist.text.setup.length > 0));
+    }
   });
 
   it('every band and song is found by its slug', () => {

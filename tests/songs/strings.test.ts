@@ -4,7 +4,9 @@
  * no published song has parts in different tunings, so `lead.tunings`,
  * `description.someTuner` and `band.partArtists` are read by no page yet, and
  * no band page has one song or one tuning (`band.lead.one.*`,
- * `band.lead.other.one`). These tests check every key in every language.
+ * `band.lead.other.one`), and every guitarist of a published band has both
+ * strings and setup (so `band.guitarists.setup`, `.strings` and `.names` are
+ * read by no page). These tests check every key in every language.
  */
 import { describe, expect, it } from 'vitest';
 import en from '../../src/i18n/locales/en/songs.json';
@@ -35,7 +37,10 @@ const PLURAL = [
   'index.description',
   'count.songs',
   'count.tunings',
-  'band.guitarists',
+  'band.guitarists.stringsAndSetup',
+  'band.guitarists.setup',
+  'band.guitarists.strings',
+  'band.guitarists.names',
   'band.partArtists',
   'band.description.lead',
   'band.description.more',
@@ -108,6 +113,23 @@ describe('the songs strings', () => {
       }
       const corrections = (file as { corrections: string }).corrections;
       expect(corrections.split('{email}').length, locale).toBe(2);
+    }
+  });
+
+  it("the guitarists sentence names only what its case allows: no strings word in setup or names, no setup word in strings or names", () => {
+    const stringsWord: Record<string, RegExp> = { en: /string/i, es: /cuerda/i, de: /saite/i, fr: /corde/i };
+    const setupWord: Record<string, RegExp> = { en: /setup/i, es: /equipo/i, de: /setup/i, fr: /matériel/i };
+    for (const [locale, file] of Object.entries(files)) {
+      for (const [path, templates] of leaves(file)) {
+        const match = /^band\.guitarists\.(\w+)\.\w+$/.exec(path);
+        if (!match) continue;
+        const names = { stringsAndSetup: [true, true], setup: [false, true], strings: [true, false], names: [false, false] }[match[1]];
+        expect(names, `${locale} ${path}`).toBeDefined();
+        for (const template of templates) {
+          expect(stringsWord[locale].test(template), `${locale} ${path}: strings`).toBe(names![0]);
+          expect(setupWord[locale].test(template), `${locale} ${path}: setup`).toBe(names![1]);
+        }
+      }
     }
   });
 
