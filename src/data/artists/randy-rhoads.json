@@ -82,10 +82,10 @@
       "title": "Crazy Train",
       "tuning": "standard",
       "note": {
-        "en": "Ozzy Osbourne, Blizzard of Ozz, the album's first single. Standard tuning in Guitar World's list of the gear on the recording.",
-        "es": "De Blizzard of Ozz, de Ozzy Osbourne, el primer single del disco. Afinación estándar en la lista de Guitar World del equipo usado en la grabación.",
-        "de": "Ozzy Osbourne, Blizzard of Ozz, die erste Single des Albums. Standardstimmung laut der Liste von Guitar World mit der Ausrüstung bei der Aufnahme.",
-        "fr": "Ozzy Osbourne, Blizzard of Ozz, le premier single de l'album. Accordage standard d'après la liste de Guitar World du matériel utilisé pour l'enregistrement."
+        "en": "The first single from Ozzy Osbourne's Blizzard of Ozz.",
+        "es": "El primer single de Blizzard of Ozz, de Ozzy Osbourne.",
+        "de": "Die erste Single aus Blizzard of Ozz von Ozzy Osbourne.",
+        "fr": "Le premier single de Blizzard of Ozz, d'Ozzy Osbourne."
       },
       "sources": ["gw-crazy-train"]
     },
