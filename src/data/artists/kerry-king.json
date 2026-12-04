@@ -176,10 +176,10 @@
       "title": "Angel of Death",
       "tuning": "halfStepDown",
       "note": {
-        "en": "From Reign in Blood.",
-        "es": "Del disco Reign in Blood.",
-        "de": "Aus Reign in Blood.",
-        "fr": "Extrait de Reign in Blood."
+        "en": "From Reign in Blood. Hal Leonard's transcription does not name the recording.",
+        "es": "Del disco Reign in Blood. La transcripción de Hal Leonard no indica de qué grabación es.",
+        "de": "Aus Reign in Blood. Die Transkription von Hal Leonard nennt die Aufnahme nicht.",
+        "fr": "Extrait de Reign in Blood. La transcription de Hal Leonard ne précise pas l'enregistrement."
       },
       "sources": ["hl-angel-of-death", "gw-2006"]
     },
@@ -197,32 +197,56 @@
     {
       "title": "Seasons in the Abyss",
       "tuning": "halfStepDown",
+      "note": {
+        "en": "Hal Leonard's transcription does not name the recording.",
+        "es": "La transcripción de Hal Leonard no indica de qué grabación es.",
+        "de": "Die Transkription von Hal Leonard nennt die Aufnahme nicht.",
+        "fr": "La transcription de Hal Leonard ne précise pas l'enregistrement."
+      },
       "sources": ["hl-seasons"]
     },
     {
       "title": "Dead Skin Mask",
       "tuning": "halfStepDown",
       "note": {
-        "en": "On the 2013 tour he played the intro with the Sustainiac in the neck of his B.C. Rich V.",
-        "es": "En la gira de 2013 tocaba la intro con el Sustainiac de la pastilla del mástil de su B.C. Rich V.",
-        "de": "Auf der Tour 2013 spielte er das Intro mit dem Sustainiac am Hals seiner B.C. Rich V.",
-        "fr": "Sur la tournée de 2013, il jouait l'intro avec le Sustainiac en position manche de sa B.C. Rich V."
+        "en": "Hal Leonard's transcription does not name the recording. On the 2013 tour he played the intro with the Sustainiac in the neck of his B.C. Rich V.",
+        "es": "La transcripción de Hal Leonard no indica de qué grabación es. En la gira de 2013 tocaba la intro con el Sustainiac de la pastilla del mástil de su B.C. Rich V.",
+        "de": "Die Transkription von Hal Leonard nennt die Aufnahme nicht. Auf der Tour 2013 spielte er das Intro mit dem Sustainiac am Hals seiner B.C. Rich V.",
+        "fr": "La transcription de Hal Leonard ne précise pas l'enregistrement. Sur la tournée de 2013, il jouait l'intro avec le Sustainiac en position manche de sa B.C. Rich V."
       },
       "sources": ["hl-dead-skin-mask", "pg-rr-2013"]
     },
     {
       "title": "War Ensemble",
       "tuning": "halfStepDown",
+      "note": {
+        "en": "Hal Leonard's transcription does not name the recording.",
+        "es": "La transcripción de Hal Leonard no indica de qué grabación es.",
+        "de": "Die Transkription von Hal Leonard nennt die Aufnahme nicht.",
+        "fr": "La transcription de Hal Leonard ne précise pas l'enregistrement."
+      },
       "sources": ["hl-war-ensemble"]
     },
     {
       "title": "Postmortem",
       "tuning": "halfStepDown",
+      "note": {
+        "en": "Hal Leonard's transcription does not name the recording.",
+        "es": "La transcripción de Hal Leonard no indica de qué grabación es.",
+        "de": "Die Transkription von Hal Leonard nennt die Aufnahme nicht.",
+        "fr": "La transcription de Hal Leonard ne précise pas l'enregistrement."
+      },
       "sources": ["hl-postmortem"]
     },
     {
       "title": "Piece by Piece",
       "tuning": "halfStepDown",
+      "note": {
+        "en": "Hal Leonard's transcription does not name the recording.",
+        "es": "La transcripción de Hal Leonard no indica de qué grabación es.",
+        "de": "Die Transkription von Hal Leonard nennt die Aufnahme nicht.",
+        "fr": "La transcription de Hal Leonard ne précise pas l'enregistrement."
+      },
       "sources": ["hl-piece-by-piece"]
     }
   ],
