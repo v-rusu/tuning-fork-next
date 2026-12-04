@@ -102,7 +102,8 @@ const featuredArtists = getFeaturedArtists(6).map((artist) => ({
   tuning: firstTuningName(locale, artist),
   genre: genreName(artist.genre),
   gauge: cardStringsText(artist),
-  songs: countOf('artists.songs', artist.songs.length),
+  // No count for an artist without songs (never "0 songs"): the card gets an empty line of the same height instead.
+  songs: artist.songs.length > 0 ? countOf('artists.songs', artist.songs.length) : undefined,
 }));
 const tuningLinks = getAllUsedTunings().map((tuning) => ({
   href: getLocalizedPath(`/browse/tuning/${tuning.slug}`, locale),
@@ -213,7 +214,7 @@ const chip = 'px-4 py-2 bg-tuner-card rounded-lg hover:bg-tuner-faded transition
               </span>
             </div>
             <p class="mt-3 text-sm text-text-secondary line-clamp-2 flex-grow">{artist.gauge}</p>
-            <p class="mt-3 text-xs text-text-secondary">{artist.songs}</p>
+            {artist.songs ? <p class="mt-3 text-xs text-text-secondary">{artist.songs}</p> : <div class="mt-3 h-4"></div>}
           </div>
         </a>
       ))}
