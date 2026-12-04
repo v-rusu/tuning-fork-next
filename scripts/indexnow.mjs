@@ -1,12 +1,13 @@
 #!/usr/bin/env node
-// Announce new pages to IndexNow (https://www.indexnow.org/documentation).
+// Announce new and changed pages to IndexNow (https://www.indexnow.org/documentation).
 // IndexNow shares each submission with every participating search engine
-// (Bing and the others listed on indexnow.org), so new pages are found
-// without waiting for the next sitemap crawl.
+// (Bing and the others listed on indexnow.org), so new and rewritten pages
+// are found without waiting for the next sitemap crawl.
 //
 //   node scripts/indexnow.mjs --previous <sitemap> [--new <sitemap>] [--all] [--dry-run]
 //
-//   --previous <sitemap>  sitemap of the deployment that was live before this one
+//   --previous <sitemap>  sitemap of the deployment that was live before this one,
+//                         compared with the new one by <loc> and <lastmod>
 //   --new <sitemap>       sitemap just built (default: dist/sitemap-index.xml)
 //   --all                 submit every URL of the new sitemap; --previous is not read
 //   --dry-run             print the requests it would send, and send nothing
@@ -15,11 +16,26 @@
 // are read by file name from the directory that holds the index, or a single
 // <urlset> file.
 //
-// Without --all it submits the URLs that are in the new sitemap and not in the
-// previous one. If the previous sitemap is missing or unreadable it submits
-// nothing: "could not read" never means "everything is new".
+// Without --all it submits a URL of the new sitemap when the previous sitemap
+// does not have it (a new address), or when it has a <lastmod> in the new
+// sitemap and the previous sitemap has a different <lastmod> for it, or none
+// (a page rewritten at the same address: today the four URLs of a sourced
+// artist whose `checked` date changed). A URL without <lastmod> in the new
+// sitemap is submitted only when it is new. Each <lastmod> is the one of the
+// same <url> element as its <loc>; in a sitemap index, the <lastmod> of a
+// <sitemap> entry is ignored. Dates are compared as points in time, so
+// 2026-12-03 and 2026-12-03T00:00:00.000Z are the same date; a <lastmod> that
+// is not a W3C Datetime is reported and treated as absent, on either side.
+// The log gives the reason for each URL, and the final count says how many
+// are new and how many have a new <lastmod>.
+//
+// If the previous sitemap is missing or unreadable it submits nothing:
+// "could not read" never means "everything changed".
 // Only http(s) URLs on the host tuningfork.co are submitted; any other <loc>
 // is reported and skipped. More than 10,000 URLs are sent in several requests.
+//
+// The reading and the comparison are in scripts/indexnow-lib.mjs, which this
+// script imports (tests/sitemap/ tests it); importing this file runs it.
 //
 // Exit status: 0 when every request got HTTP 200 or 202, when there is nothing
 // to submit, when the previous sitemap is unavailable, and after a dry run;
@@ -30,8 +46,8 @@
 // warnings and the final count are also emitted as annotations.
 
 import { readFileSync } from 'node:fs';
-import { dirname, join } from 'node:path';
 import { parseArgs } from 'node:util';
+import { changedUrls, readSitemap, siteUrl, SitemapError } from './indexnow-lib.mjs';
 
 const HOST = 'tuningfork.co';
 // The key: 8 to 128 characters of a-z, A-Z, 0-9 and '-'. It is public by
@@ -69,87 +85,6 @@ function annotate(level, message) {
   } else {
     console.log(`${level}: ${message}`);
   }
-}
-
-class SitemapError extends Error {}
-
-/** All <loc> URLs of a sitemap index (and its chunks) or of a single <urlset>. */
-function readSitemap(file) {
-  const doc = readXml(file);
-  if (doc.root === 'urlset') return doc.locs;
-  const urls = [];
-  for (const loc of doc.locs) {
-    const chunkFile = join(dirname(file), chunkFileName(loc, file));
-    const chunk = readXml(chunkFile);
-    if (chunk.root !== 'urlset') {
-      throw new SitemapError(`${chunkFile}: expected <urlset>, found <${chunk.root}>`);
-    }
-    urls.push(...chunk.locs);
-  }
-  return urls;
-}
-
-/** Root element name and <loc> values of a sitemap file. */
-function readXml(file) {
-  let text;
-  try {
-    text = readFileSync(file, 'utf8');
-  } catch (err) {
-    throw new SitemapError(`${file}: ${err.code === 'ENOENT' ? 'file not found' : err.message}`);
-  }
-  const xml = text
-    .replace(/^\uFEFF/, '')
-    .replace(/<\?[\s\S]*?\?>/g, '')
-    .replace(/<!--[\s\S]*?-->/g, '')
-    .trim();
-  const root = /^<(urlset|sitemapindex)[\s>]/.exec(xml)?.[1];
-  if (!root) throw new SitemapError(`${file}: not a sitemap (no <urlset> or <sitemapindex> root)`);
-  // A download cut short leaves a file without its closing tag.
-  if (!xml.endsWith(`</${root}>`)) throw new SitemapError(`${file}: incomplete, no closing </${root}>`);
-  let locs;
-  try {
-    locs = [...xml.matchAll(/<loc>([\s\S]*?)<\/loc>/g)].map((m) => decodeXmlText(m[1]).trim());
-  } catch (err) {
-    throw new SitemapError(`${file}: ${err.message}`);
-  }
-  // The sitemaps.org schema requires at least one <url> or <sitemap>.
-  if (locs.length === 0) throw new SitemapError(`${file}: no <loc> in <${root}>`);
-  return { root, locs };
-}
-
-function decodeXmlText(text) {
-  const cdata = /^\s*<!\[CDATA\[([\s\S]*)\]\]>\s*$/.exec(text);
-  if (cdata) return cdata[1];
-  const named = { amp: '&', lt: '<', gt: '>', quot: '"', apos: "'" };
-  return text.replace(/&(?:#x([0-9a-fA-F]+)|#([0-9]+)|(amp|lt|gt|quot|apos));/g, (_, hex, dec, name) =>
-    name ? named[name] : String.fromCodePoint(hex ? parseInt(hex, 16) : Number(dec)),
-  );
-}
-
-/** File name of a sitemap chunk listed in an index: a .xml file at the site root. */
-function chunkFileName(loc, indexFile) {
-  let name = null;
-  try {
-    name = new URL(loc).pathname.slice(1);
-  } catch {
-    // not a URL; rejected below
-  }
-  if (!name || !/^[\w-]+\.xml$/.test(name)) {
-    throw new SitemapError(`${indexFile}: cannot map index entry "${loc}" to a file`);
-  }
-  return name;
-}
-
-/** The normalised URL if it may be submitted (http or https on HOST), else null. */
-function siteUrl(loc) {
-  let url;
-  try {
-    url = new URL(loc);
-  } catch {
-    return null;
-  }
-  const scheme = url.protocol === 'https:' || url.protocol === 'http:';
-  return scheme && url.host === HOST ? url.href : null;
 }
 
 function buildRequest(urlList) {
@@ -216,21 +151,22 @@ async function main() {
     return 1;
   }
 
-  let newLocs;
+  let newSitemap;
   try {
-    newLocs = readSitemap(opts.new);
+    newSitemap = readSitemap(opts.new);
   } catch (err) {
     if (!(err instanceof SitemapError)) throw err;
     annotate('warning', `nothing submitted: new sitemap unreadable: ${err.message}`);
     return 1;
   }
-  const newUrls = new Set();
+  const newEntries = [];
   const skipped = [];
-  for (const loc of newLocs) {
-    const url = siteUrl(loc);
-    if (url) newUrls.add(url);
+  for (const { loc, lastmod } of newSitemap) {
+    const url = siteUrl(loc, HOST);
+    if (url) newEntries.push({ url, lastmod });
     else skipped.push(loc);
   }
+  const newUrls = new Set(newEntries.map((entry) => entry.url));
   console.log(`new sitemap ${opts.new}: ${newUrls.size} URLs on ${HOST}`);
   if (skipped.length > 0) {
     for (const loc of skipped) console.log(`  skipped, not a URL on ${HOST}: ${loc}`);
@@ -238,14 +174,22 @@ async function main() {
   }
 
   let urls;
+  let summary;
   if (opts.all) {
     urls = [...newUrls];
+    summary = 'every URL of the new sitemap (--all)';
     console.log(`--all: every URL of the new sitemap, previous sitemap not read`);
+    if (urls.length === 0) {
+      console.log('nothing to submit');
+      return 0;
+    }
+    console.log(`${urls.length} URLs to submit:`);
+    for (const url of urls) console.log(`  ${url}`);
   } else {
-    let previousLocs;
+    let previousSitemap;
     try {
       if (!opts.previous) throw new SitemapError('no --previous file given');
-      previousLocs = readSitemap(opts.previous);
+      previousSitemap = readSitemap(opts.previous);
     } catch (err) {
       if (!(err instanceof SitemapError)) throw err;
       annotate(
@@ -255,17 +199,30 @@ async function main() {
       );
       return 0;
     }
-    const previous = new Set(previousLocs.map((loc) => siteUrl(loc) ?? loc));
-    console.log(`previous sitemap ${opts.previous}: ${previous.size} URLs`);
-    urls = [...newUrls].filter((url) => !previous.has(url));
-  }
+    const previousEntries = previousSitemap.map(({ loc, lastmod }) => ({ url: siteUrl(loc, HOST) ?? loc, lastmod }));
+    console.log(`previous sitemap ${opts.previous}: ${new Set(previousEntries.map((entry) => entry.url)).size} URLs`);
 
-  if (urls.length === 0) {
-    console.log('nothing to submit');
-    return 0;
+    const { submit, warnings } = changedUrls(newEntries, previousEntries);
+    if (warnings.length > 0) {
+      for (const warning of warnings) console.log(`  ${warning}`);
+      annotate('warning', `${warnings.length} <lastmod> values are not W3C dates and were treated as absent: ${warnings.slice(0, 5).join('; ')}`);
+    }
+    if (submit.length === 0) {
+      console.log('nothing to submit (no new URL, no new <lastmod>)');
+      return 0;
+    }
+    const added = submit.filter((entry) => entry.reason === 'new').length;
+    summary = `${added} new, ${submit.length - added} with a new lastmod`;
+    console.log(`${submit.length} URLs to submit (${summary}):`);
+    for (const entry of submit) {
+      const why =
+        entry.reason === 'new'
+          ? 'new address'
+          : `lastmod ${entry.lastmod}, previous ${entry.previousLastmod === undefined ? 'none' : entry.previousLastmod}`;
+      console.log(`  ${entry.url}  ${why}`);
+    }
+    urls = submit.map((entry) => entry.url);
   }
-  console.log(`${urls.length} URLs to submit${opts.all ? '' : ' (in the new sitemap, not in the previous one)'}:`);
-  for (const url of urls) console.log(`  ${url}`);
 
   const batches = [];
   for (let i = 0; i < urls.length; i += MAX_URLS_PER_REQUEST) {
@@ -315,9 +272,9 @@ async function main() {
   }
 
   if (dryRun) {
-    console.log(`\ndry run: ${urls.length} URLs in ${batches.length} request(s), nothing sent`);
+    console.log(`\ndry run: ${urls.length} URLs in ${batches.length} request(s), nothing sent: ${summary}`);
   } else {
-    annotate('notice', `submitted ${submitted} URLs in ${batches.length} request(s)`);
+    annotate('notice', `submitted ${submitted} URLs in ${batches.length} request(s): ${summary}`);
   }
   return 0;
 }
