@@ -1,0 +1,38 @@
+---
+/**
+ * The numbered Sources list of a page that shows parts from several artist
+ * files (`pageSources` in `src/lib/songs/sources.ts`): one entry per URL, in
+ * the order given, each with the anchor `source-<number>` that `PageCite`
+ * links to, the title as a link, the publisher, and the language when the
+ * source is not in English.
+ */
+import type { Locale } from '@/i18n/utils';
+import type { PageSource } from '@/lib/songs/sources';
+import { languageName } from '@/components/artists/artistText';
+import { songsCopy } from './copy';
+
+interface Props {
+  locale: Locale;
+  sources: PageSource[];
+}
+
+const { locale, sources } = Astro.props;
+const { t } = songsCopy(locale);
+const items = sources.map((source) => ({
+  number: source.number,
+  href: source.url,
+  title: source.title,
+  publisher: source.publisher,
+  language: source.language && t('sourceLanguage', { language: languageName(locale, source.language) }),
+}));
+---
+<section>
+  <h2 class="text-xl font-semibold text-white mb-4">{t('sources')}</h2>
+  <ol class="space-y-2 list-decimal pl-6 text-sm text-text-secondary">
+    {items.map((source) => (
+      <li id={`source-${source.number}`} class="break-words">
+        <a href={source.href} target="_blank" rel="noopener noreferrer" class="text-primary-500 hover:text-primary-400">{source.title}</a>, {source.publisher}{source.language && <> {source.language}</>}
+      </li>
+    ))}
+  </ol>
+</section>
