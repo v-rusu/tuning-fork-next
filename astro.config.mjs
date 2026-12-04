@@ -2,6 +2,7 @@ import { defineConfig } from 'astro/config';
 import react from '@astrojs/react';
 import tailwind from '@astrojs/tailwind';
 import sitemap from '@astrojs/sitemap';
+import { lastmodSerializer, readArtistDates } from './scripts/sitemap-lastmod.mjs';
 
 const defaultLocale = 'en';
 const locales = ['en', 'es', 'de', 'fr'];
@@ -22,6 +23,13 @@ function isRedirectStub(page) {
   return redirectStubSections.has(segments[0]);
 }
 
+// Sitemap <lastmod>: the four URLs of a sourced artist get the `checked` date
+// of src/data/artists/<slug>.json, the date the page shows; every other URL
+// gets none (scripts/sitemap-lastmod.mjs). The value depends on `checked`
+// alone, never on the build time or a file date. Read here with node:fs: the
+// config cannot import src/lib/data/artists.ts, which uses import.meta.glob.
+const artistDates = readArtistDates(new URL('./src/data/artists/', import.meta.url));
+
 export default defineConfig({
   site: 'https://tuningfork.co',
   output: 'static',
@@ -36,6 +44,7 @@ export default defineConfig({
     tailwind(),
     sitemap({
       filter: (page) => !isRedirectStub(page),
+      serialize: lastmodSerializer(artistDates, { defaultLocale, locales }),
     }),
   ],
   i18n: {
