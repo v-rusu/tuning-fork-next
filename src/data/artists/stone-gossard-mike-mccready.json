@@ -36,6 +36,16 @@
   ],
   "tunings": [
     {
+      "tuning": "standard",
+      "note": {
+        "en": "In 1992 Musician described McCready as sticking to conventional tunings, and Gossard as playing Alive in standard tuning. On the 2022 tour, by Guitar World's account from footage of the shows, Gossard played a Gibson Les Paul Signature Semi Hollow on standard-tuned songs including Black and Alive.",
+        "es": "En 1992 Musician describía a McCready como un guitarrista que se ceñía a afinaciones convencionales, y a Gossard tocando Alive en afinación estándar. En la gira de 2022, según Guitar World a partir de vídeos de los conciertos, Gossard tocó una Gibson Les Paul Signature Semi Hollow en canciones en afinación estándar como Black y Alive.",
+        "de": "1992 beschrieb Musician McCready als einen Gitarristen, der bei herkömmlichen Stimmungen blieb, und Gossard als jemanden, der Alive in Standardstimmung spielte. Auf der Tour 2022 spielte Gossard laut Guitar World, das sich auf Konzertaufnahmen stützt, eine Gibson Les Paul Signature Semi Hollow bei Songs in Standardstimmung, darunter Black und Alive.",
+        "fr": "En 1992, Musician décrivait McCready comme un guitariste qui s'en tenait aux accordages conventionnels, et Gossard comme jouant Alive en accordage standard. Lors de la tournée de 2022, d'après Guitar World qui s'appuie sur des vidéos des concerts, Gossard jouait une Gibson Les Paul Signature Semi Hollow sur des morceaux en accordage standard, dont Black et Alive."
+      },
+      "sources": ["musician-1992", "gw-dark-matter-tour"]
+    },
+    {
       "tuning": "openD",
       "note": {
         "en": "Stone Gossard told Musician in 1992 that Even Flow and Oceans, from Ten, are in open D, D A D F# A D.",
@@ -64,19 +74,31 @@
         "fr": "L'accordage ouvert pour le slide que Gossard donnait pour Deep, sur Ten, et qu'il décrivait comme une sorte de La majeur. Il ne dit pas quelle guitare était accordée ainsi."
       },
       "sources": ["musician-1992"]
-    },
-    {
-      "tuning": "standard",
-      "note": {
-        "en": "In 1992 Musician described McCready as sticking to conventional tunings, and Gossard as playing Alive in standard tuning. On the 2022 tour, by Guitar World's account from footage of the shows, Gossard played a Gibson Les Paul Signature Semi Hollow on standard-tuned songs including Black and Alive.",
-        "es": "En 1992 Musician describía a McCready como un guitarrista que se ceñía a afinaciones convencionales, y a Gossard tocando Alive en afinación estándar. En la gira de 2022, según Guitar World a partir de vídeos de los conciertos, Gossard tocó una Gibson Les Paul Signature Semi Hollow en canciones en afinación estándar como Black y Alive.",
-        "de": "1992 beschrieb Musician McCready als einen Gitarristen, der bei herkömmlichen Stimmungen blieb, und Gossard als jemanden, der Alive in Standardstimmung spielte. Auf der Tour 2022 spielte Gossard laut Guitar World, das sich auf Konzertaufnahmen stützt, eine Gibson Les Paul Signature Semi Hollow bei Songs in Standardstimmung, darunter Black und Alive.",
-        "fr": "En 1992, Musician décrivait McCready comme un guitariste qui s'en tenait aux accordages conventionnels, et Gossard comme jouant Alive en accordage standard. Lors de la tournée de 2022, d'après Guitar World qui s'appuie sur des vidéos des concerts, Gossard jouait une Gibson Les Paul Signature Semi Hollow sur des morceaux en accordage standard, dont Black et Alive."
-      },
-      "sources": ["musician-1992", "gw-dark-matter-tour"]
     }
   ],
   "songs": [
+    {
+      "title": "Alive",
+      "tuning": "standard",
+      "note": {
+        "en": "On Ten, Musician describes Gossard playing the distorted main part on the verses and McCready a clean part under it, built on a barre chord at the fifth fret.",
+        "es": "En Ten, según Musician, Gossard toca la parte principal distorsionada en las estrofas y McCready una parte limpia por debajo, sobre un acorde con barra en el quinto traste.",
+        "de": "Auf Ten spielt Gossard laut Musician in den Strophen die verzerrte Hauptstimme und McCready darunter eine cleane Stimme auf Basis eines Barrégriffs im fünften Bund.",
+        "fr": "Sur Ten, d'après Musician, Gossard joue la partie principale saturée sur les couplets et McCready une partie en son clair en dessous, autour d'un barré en cinquième case."
+      },
+      "sources": ["musician-1992", "gw-dark-matter-tour"]
+    },
+    {
+      "title": "Black",
+      "tuning": "standard",
+      "note": {
+        "en": "Guitar World's report covers Gossard's guitar on the 2022 tour, not the Ten recording.",
+        "es": "El artículo de Guitar World trata de la guitarra de Gossard en la gira de 2022, no de la grabación de Ten.",
+        "de": "Der Bericht von Guitar World betrifft Gossards Gitarre auf der Tour 2022, nicht die Aufnahme auf Ten.",
+        "fr": "L'article de Guitar World porte sur la guitare de Gossard lors de la tournée de 2022, pas sur l'enregistrement de Ten."
+      },
+      "sources": ["gw-dark-matter-tour"]
+    },
     {
       "title": "Even Flow",
       "tuning": "openD",
@@ -114,44 +136,22 @@
       "title": "Deep",
       "tuning": { "label": "EAC#EAE", "notes": ["E2", "A2", "C#3", "E3", "A3", "E4"] },
       "sources": ["musician-1992"]
-    },
-    {
-      "title": "Alive",
-      "tuning": "standard",
-      "note": {
-        "en": "On Ten, Musician describes Gossard playing the distorted main part on the verses and McCready a clean part under it, built on a barre chord at the fifth fret.",
-        "es": "En Ten, según Musician, Gossard toca la parte principal distorsionada en las estrofas y McCready una parte limpia por debajo, sobre un acorde con barra en el quinto traste.",
-        "de": "Auf Ten spielt Gossard laut Musician in den Strophen die verzerrte Hauptstimme und McCready darunter eine cleane Stimme auf Basis eines Barrégriffs im fünften Bund.",
-        "fr": "Sur Ten, d'après Musician, Gossard joue la partie principale saturée sur les couplets et McCready une partie en son clair en dessous, autour d'un barré en cinquième case."
-      },
-      "sources": ["musician-1992", "gw-dark-matter-tour"]
-    },
-    {
-      "title": "Black",
-      "tuning": "standard",
-      "note": {
-        "en": "Guitar World's report covers Gossard's guitar on the 2022 tour, not the Ten recording.",
-        "es": "El artículo de Guitar World trata de la guitarra de Gossard en la gira de 2022, no de la grabación de Ten.",
-        "de": "Der Bericht von Guitar World betrifft Gossards Gitarre auf der Tour 2022, nicht die Aufnahme auf Ten.",
-        "fr": "L'article de Guitar World porte sur la guitare de Gossard lors de la tournée de 2022, pas sur l'enregistrement de Ten."
-      },
-      "sources": ["gw-dark-matter-tour"]
     }
   ],
   "strings": [],
   "text": {
     "summary": {
-      "en": "Pearl Jam guitarist Stone Gossard says Even Flow and Oceans are in open D (D A D F# A D) and Deep in E A C# E A E, and his part on Garden is in drop D, while lead guitarist Mike McCready, in Musician's words of 1992, stuck to conventional tunings. Gossard played Alive in standard tuning on Ten, and on the 2022 tour Black and Alive were among his standard-tuned songs. No source opened gives either guitarist's full set of strings; in 1992 Gossard used Ernie Ball .011s and McCready GHS .011s.",
-      "es": "Stone Gossard, guitarrista de Pearl Jam, dice que Even Flow y Oceans van en Re abierto (Re La Re Fa# La Re) y Deep en Mi La Do# Mi La Mi, y su parte en Garden va en drop D, mientras que el guitarrista solista Mike McCready, en palabras de Musician en 1992, se ceñía a afinaciones convencionales. Gossard tocó Alive en afinación estándar en Ten, y en la gira de 2022 Black y Alive estaban entre sus canciones en afinación estándar. Ninguna fuente consultada da el juego completo de cuerdas de ninguno de los dos; en 1992 Gossard usaba Ernie Ball del .011 y McCready GHS del .011.",
-      "de": "Pearl-Jam-Gitarrist Stone Gossard sagt, Even Flow und Oceans stehen in Open D (D A D Fis A D) und Deep in E A Cis E A E, seine Stimme bei Garden steht in Drop D, während Leadgitarrist Mike McCready laut Musician 1992 bei herkömmlichen Stimmungen blieb. Alive spielte Gossard auf Ten in Standardstimmung, und auf der Tour 2022 gehörten Black und Alive zu seinen Songs in Standardstimmung. Keine der eingesehenen Quellen nennt den vollständigen Saitensatz eines der beiden; 1992 spielte Gossard Ernie Ball mit .011 und McCready GHS mit .011.",
-      "fr": "Stone Gossard, guitariste de Pearl Jam, indique qu'Even Flow et Oceans sont en open D (Ré La Ré Fa# La Ré) et Deep en Mi La Do# Mi La Mi, et sa partie sur Garden est en drop D, tandis que le guitariste soliste Mike McCready, selon Musician en 1992, s'en tenait aux accordages conventionnels. Gossard jouait Alive en accordage standard sur Ten, et lors de la tournée de 2022 Black et Alive faisaient partie de ses morceaux en accordage standard. Aucune source consultée ne donne le jeu de cordes complet de l'un ou de l'autre ; en 1992, Gossard jouait des Ernie Ball en .011 et McCready des GHS en .011.",
+      "en": "Pearl Jam guitarist Stone Gossard says Even Flow and Oceans are in open D (D A D F# A D) and Deep in E A C# E A E, and his part on Garden is in drop D. Lead guitarist Mike McCready, in Musician's words of 1992, stuck to conventional tunings; Gossard played Alive in standard tuning on Ten, and on the 2022 tour Black and Alive were among his standard-tuned songs. No source opened gives either guitarist's full set of strings; in 1992 Gossard used Ernie Ball .011s and McCready GHS .011s.",
+      "es": "Stone Gossard, guitarrista de Pearl Jam, dice que Even Flow y Oceans van en Re abierto (Re La Re Fa# La Re) y Deep en Mi La Do# Mi La Mi, y que su parte en Garden va en drop D. El guitarrista solista Mike McCready, en palabras de Musician en 1992, se ceñía a afinaciones convencionales; Gossard tocó Alive en afinación estándar en Ten, y en la gira de 2022 Black y Alive estaban entre sus canciones en afinación estándar. Ninguna fuente consultada da el juego completo de cuerdas de ninguno de los dos; en 1992 Gossard usaba Ernie Ball del .011 y McCready GHS del .011.",
+      "de": "Pearl-Jam-Gitarrist Stone Gossard sagt, Even Flow und Oceans stehen in Open D (D A D Fis A D) und Deep in E A Cis E A E, und seine Stimme bei Garden steht in Drop D. Leadgitarrist Mike McCready blieb laut Musician 1992 bei herkömmlichen Stimmungen; Alive spielte Gossard auf Ten in Standardstimmung, und auf der Tour 2022 gehörten Black und Alive zu seinen Songs in Standardstimmung. Keine der eingesehenen Quellen nennt den vollständigen Saitensatz eines der beiden; 1992 spielte Gossard Ernie Ball mit .011 und McCready GHS mit .011.",
+      "fr": "Stone Gossard, guitariste de Pearl Jam, indique qu'Even Flow et Oceans sont en open D (Ré La Ré Fa# La Ré) et Deep en Mi La Do# Mi La Mi, et que sa partie sur Garden est en drop D. Le guitariste soliste Mike McCready, selon Musician en 1992, s'en tenait aux accordages conventionnels ; Gossard jouait Alive en accordage standard sur Ten, et lors de la tournée de 2022 Black et Alive faisaient partie de ses morceaux en accordage standard. Aucune source consultée ne donne le jeu de cordes complet de l'un ou de l'autre ; en 1992, Gossard jouait des Ernie Ball en .011 et McCready des GHS en .011.",
       "sources": ["musician-1992", "gw-dark-matter-tour"]
     },
     "setup": [
       {
         "en": "In 1992 Musician gave Gossard's strings as Ernie Ball .011s and McCready's as GHS .011s, without the other gauges. Gossard played Gibson Les Paul Customs then, and McCready's main guitar was a Fender '62 Stratocaster reissue.",
         "es": "En 1992 Musician daba como cuerdas de Gossard unas Ernie Ball del .011 y como las de McCready unas GHS del .011, sin los demás calibres. Gossard tocaba entonces Gibson Les Paul Custom, y la guitarra principal de McCready era una reedición de la Fender Stratocaster del 62.",
-        "de": "1992 nannte Musician als Gossards Saiten Ernie Ball mit .011 und als McCreadys GHS mit .011, ohne die übrigen Saitenstärken. Gossard spielte damals Gibson Les Paul Customs, McCreadys Hauptgitarre war eine Fender-Stratocaster-Reissue von 1962.",
+        "de": "1992 nannte Musician als Gossards Saiten Ernie Ball mit .011 und als McCreadys GHS mit .011, ohne die übrigen Saitenstärken. Gossard spielte damals Gibson Les Paul Customs, McCreadys Hauptgitarre war eine Neuauflage der Fender Stratocaster von 1962.",
         "fr": "En 1992, Musician donnait comme cordes de Gossard des Ernie Ball en .011 et comme celles de McCready des GHS en .011, sans les autres tirants. Gossard jouait alors des Gibson Les Paul Custom, et la guitare principale de McCready était une réédition de la Fender Stratocaster de 1962.",
         "sources": ["musician-1992"]
       },

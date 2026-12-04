@@ -2,6 +2,8 @@
 
 Data: `src/data/artists/stone-gossard-mike-mccready.json` (`status: sourced`). Checked 2026-12-04; every source below was opened on that date and the sentence quoted is the one the fact rests on. One page for Pearl Jam's two guitarists: every tuning note, song note and setup paragraph says which of the two it is about, as its source does, and says so when the source does not tell. Only tunings, strings, guitars and published accounts of the recordings and tours are used.
 
+Order of the tunings: no source says which tuning either guitarist used most, so the order is the one that reads best for someone looking for Pearl Jam's tuning. Standard comes first: it is the only tuning the sources give for both guitarists (McCready's conventional tunings and Gossard's Alive in Musician in 1992, Gossard's standard-tuned songs on the 2022 tour in Guitar World). Then open D, drop D and E A C# E A E, Gossard's tunings for songs of Ten. The page prints each song under its tuning in the order of `tunings`; the `songs` array follows the same order. The summary keeps Gossard's own account of his tunings first, then McCready's conventional tunings and the standard-tuned songs, in three sentences.
+
 The 1992 magazine article the old file cited through a fan archive's copy (http://fivehorizons.com/archive/articles/musc0792.shtml) is Alan di Perna's "Pearl Jam, Untuned" in Musician, July 1992, pages 79 and 80. The issue was found as a scan at World Radio History (musician-1992); every fact from it rests on that scan, read with pdf.js (`extract.mjs`), and page 80's gear box was also rendered to an image and read by eye, since the scan's text layer garbles the gauges.
 
 ## Claims
