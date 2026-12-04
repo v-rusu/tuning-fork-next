@@ -122,10 +122,10 @@
     {
       "tuning": "halfStepDown",
       "note": {
-        "en": "Craig Hopkins's account of his gear says his Number One Stratocaster was always tuned down a half step. His tech René Martinez also remembered his guitar tuned to E-flat.",
-        "es": "Según la descripción de su equipo que hace Craig Hopkins, su Stratocaster Number One siempre estaba afinada medio tono abajo. Su técnico René Martinez también recordaba su guitarra afinada en Mi♭.",
-        "de": "Laut Craig Hopkins' Beschreibung seiner Ausrüstung war seine Stratocaster Number One immer einen Halbton tiefer gestimmt. Auch sein Techniker René Martinez erinnerte sich an seine Gitarre in Es-Stimmung.",
-        "fr": "D'après la description de son matériel par Craig Hopkins, sa Stratocaster Number One était toujours accordée un demi-ton plus bas. Son technicien René Martinez se souvenait lui aussi de sa guitare accordée en Mi♭."
+        "en": "Craig Hopkins's account of his gear says his Number One Stratocaster was always tuned down a half step. His tech René Martinez also remembered his guitar tuned a half step down.",
+        "es": "Según la descripción de su equipo que hace Craig Hopkins, su Stratocaster Number One siempre estaba afinada medio tono abajo. Su técnico René Martinez también recordaba su guitarra afinada medio tono abajo.",
+        "de": "Laut Craig Hopkins' Beschreibung seiner Ausrüstung war seine Stratocaster Number One immer einen Halbton tiefer gestimmt. Auch sein Techniker René Martinez erinnerte sich, dass seine Gitarre einen Halbton tiefer gestimmt war.",
+        "fr": "D'après la description de son matériel par Craig Hopkins, sa Stratocaster Number One était toujours accordée un demi-ton plus bas. Son technicien René Martinez se souvenait lui aussi de sa guitare accordée un demi-ton plus bas."
       },
       "sources": ["pg-gear-gallery", "mr-martinez", "hl-pride-and-joy", "hl-texas-flood", "hl-couldnt-stand-the-weather"]
     }
@@ -307,10 +307,10 @@
     },
     "setup": [
       {
-        "en": "René Martinez, his guitar tech from 1985, asked him once about the E-flat tuning, and Stevie said he couldn't sing in E. Martinez also set the action high, raising the strings with the screws at the bridge until he ran out of thread. Craig Hopkins gives the action of Number One at the 12th fret as 5/64 inch on the high E and 7/64 inch on the low E.",
-        "es": "René Martinez, su técnico de guitarras desde 1985, le preguntó una vez por la afinación en Mi♭, y Stevie le dijo que no podía cantar en Mi. Martinez también le ponía la acción alta: subía las cuerdas con los tornillos del puente hasta quedarse sin rosca. Craig Hopkins da para la Number One una acción en el traste 12 de 5/64 de pulgada en la primera y 7/64 de pulgada en la sexta.",
-        "de": "René Martinez, ab 1985 sein Gitarrentechniker, fragte ihn einmal nach der Es-Stimmung, und Stevie sagte, in E könne er nicht singen. Martinez stellte auch die Saitenlage hoch ein und drehte die Saiten mit den Schrauben an der Brücke so weit hoch, bis das Gewinde zu Ende war. Craig Hopkins gibt die Saitenlage der Number One am 12. Bund mit 5/64 Zoll auf der hohen und 7/64 Zoll auf der tiefen E-Saite an.",
-        "fr": "René Martinez, son technicien guitare à partir de 1985, l'a interrogé un jour sur l'accordage en Mi♭, et Stevie lui a répondu qu'il ne pouvait pas chanter en Mi. Martinez réglait aussi l'action haute, en remontant les cordes avec les vis du chevalet jusqu'au bout du filetage. Craig Hopkins donne pour la Number One une action à la 12e case de 5/64 de pouce sur le Mi aigu et de 7/64 de pouce sur le Mi grave.",
+        "en": "René Martinez, his guitar tech from 1985, asked him once about tuning a half step down, and Stevie said he couldn't sing in E, it had to be in E-flat. Martinez also set the action high, raising the strings with the screws at the bridge until he ran out of thread. Craig Hopkins gives the action of Number One at the 12th fret as 5/64 inch on the high E and 7/64 inch on the low E.",
+        "es": "René Martinez, su técnico de guitarras desde 1985, le preguntó una vez por esa afinación medio tono abajo, y Stevie le dijo que no podía cantar en Mi, que tenía que ser en Mi♭. Martinez también le ponía la acción alta: subía las cuerdas con los tornillos del puente hasta quedarse sin rosca. Craig Hopkins da para la Number One una acción en el traste 12 de 5/64 de pulgada en la primera y 7/64 de pulgada en la sexta.",
+        "de": "René Martinez, ab 1985 sein Gitarrentechniker, sprach ihn einmal darauf an, dass er einen Halbton tiefer stimmte, und Stevie sagte, in E könne er nicht singen, es müsse Es sein. Martinez stellte auch die Saitenlage hoch ein und drehte die Saiten mit den Schrauben an der Brücke so weit hoch, bis das Gewinde zu Ende war. Craig Hopkins gibt die Saitenlage der Number One am 12. Bund mit 5/64 Zoll auf der hohen und 7/64 Zoll auf der tiefen E-Saite an.",
+        "fr": "René Martinez, son technicien guitare à partir de 1985, l'a interrogé un jour sur cet accordage un demi-ton plus bas, et Stevie lui a répondu qu'il ne pouvait pas chanter en Mi, qu'il fallait que ce soit en Mi♭. Martinez réglait aussi l'action haute, en remontant les cordes avec les vis du chevalet jusqu'au bout du filetage. Craig Hopkins donne pour la Number One une action à la 12e case de 5/64 de pouce sur le Mi aigu et de 7/64 de pouce sur le Mi grave.",
         "sources": ["mr-martinez", "pg-gear-gallery"]
       },
       {
