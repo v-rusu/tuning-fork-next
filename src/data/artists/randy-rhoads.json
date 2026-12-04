@@ -61,7 +61,7 @@
       "note": {
         "en": "Guitar World writes that he tuned to concert pitch, A440, on Blizzard of Ozz, and lists standard tuning for Crazy Train.",
         "es": "Guitar World escribe que en Blizzard of Ozz afinaba a la altura de concierto, La 440, y da afinación estándar para Crazy Train.",
-        "de": "Laut Guitar World stimmte er auf Blizzard of Ozz auf Kammerton, 440 Hz, und für Crazy Train nennt das Magazin Standardstimmung.",
+        "de": "Laut Guitar World stimmte er bei Blizzard of Ozz auf den Kammerton von 440 Hz, und für Crazy Train nennt das Magazin Standardstimmung.",
         "fr": "D'après Guitar World, il s'accordait au diapason, La 440, sur Blizzard of Ozz, et le magazine indique l'accordage standard pour Crazy Train."
       },
       "sources": ["gw-in-deep", "gw-crazy-train"]
@@ -69,12 +69,12 @@
     {
       "tuning": "halfStepDown",
       "note": {
-        "en": "In February 1982 he said they had tuned down a half step to record Diary of a Madman. Live, some songs were tuned down and some were not, so he used different guitars tuned for each.",
-        "es": "En febrero de 1982 dijo que habían bajado medio tono para grabar Diary of a Madman. En directo, unas canciones iban medio tono abajo y otras no, así que usaba guitarras distintas afinadas para cada caso.",
-        "de": "Im Februar 1982 sagte er, sie hätten für die Aufnahmen zu Diary of a Madman einen Halbton tiefer gestimmt. Live waren manche Songs tiefer gestimmt und andere nicht, deshalb spielte er verschiedene, jeweils passend gestimmte Gitarren.",
-        "fr": "En février 1982, il disait qu'ils s'étaient accordés un demi-ton plus bas pour enregistrer Diary of a Madman. En concert, certains morceaux étaient un demi-ton plus bas et d'autres non, si bien qu'il utilisait des guitares différentes, accordées pour chacun."
+        "en": "In February 1982 he said they had tuned down a half step to record Diary of a Madman. Live, some songs were tuned down and some were not, so he used different guitars tuned for each. Hal Leonard transcribes the three Ozzy Osbourne songs below in this tuning, and names the album only for Flying High Again.",
+        "es": "En febrero de 1982 dijo que habían bajado medio tono para grabar Diary of a Madman. En directo, unas canciones iban medio tono abajo y otras no, así que usaba guitarras distintas afinadas para cada caso. Hal Leonard transcribe en esta afinación las tres canciones de Ozzy Osbourne que siguen, y solo indica el disco en Flying High Again.",
+        "de": "Im Februar 1982 sagte er, sie hätten für die Aufnahmen zu Diary of a Madman einen Halbton tiefer gestimmt. Live waren manche Songs tiefer gestimmt und andere nicht, deshalb spielte er verschiedene, jeweils passend gestimmte Gitarren. Hal Leonard transkribiert die drei Songs von Ozzy Osbourne darunter in dieser Stimmung und nennt nur bei Flying High Again das Album.",
+        "fr": "En février 1982, il disait qu'ils s'étaient accordés un demi-ton plus bas pour enregistrer Diary of a Madman. En concert, certains morceaux étaient un demi-ton plus bas et d'autres non, si bien qu'il utilisait des guitares différentes, accordées pour chacun. Hal Leonard transcrit dans cet accordage les trois morceaux d'Ozzy Osbourne ci-dessous, et ne précise l'album que pour Flying High Again."
       },
-      "sources": ["gw-clinic", "gw-in-deep"]
+      "sources": ["gw-clinic", "gw-in-deep", "hl-flying-high-again", "hl-over-the-mountain", "hl-diary"]
     }
   ],
   "songs": [
@@ -93,33 +93,21 @@
       "title": "Flying High Again",
       "tuning": "halfStepDown",
       "note": {
-        "en": "Ozzy Osbourne, Diary of a Madman, by Hal Leonard's transcription.",
-        "es": "De Diary of a Madman, de Ozzy Osbourne, según la transcripción de Hal Leonard.",
-        "de": "Ozzy Osbourne, Diary of a Madman, laut der Transkription von Hal Leonard.",
-        "fr": "Ozzy Osbourne, Diary of a Madman, d'après la transcription de Hal Leonard."
+        "en": "From the album Diary of a Madman.",
+        "es": "Del disco Diary of a Madman.",
+        "de": "Vom Album Diary of a Madman.",
+        "fr": "Extrait de l'album Diary of a Madman."
       },
       "sources": ["hl-flying-high-again"]
     },
     {
       "title": "Over the Mountain",
       "tuning": "halfStepDown",
-      "note": {
-        "en": "An Ozzy Osbourne song. Hal Leonard's transcription names no album.",
-        "es": "Una canción de Ozzy Osbourne. La transcripción de Hal Leonard no indica el disco.",
-        "de": "Ein Song von Ozzy Osbourne. Die Transkription von Hal Leonard nennt kein Album.",
-        "fr": "Un morceau d'Ozzy Osbourne. La transcription de Hal Leonard ne précise pas l'album."
-      },
       "sources": ["hl-over-the-mountain"]
     },
     {
       "title": "Diary of a Madman",
       "tuning": "halfStepDown",
-      "note": {
-        "en": "An Ozzy Osbourne song. Hal Leonard's transcription names no album.",
-        "es": "Una canción de Ozzy Osbourne. La transcripción de Hal Leonard no indica el disco.",
-        "de": "Ein Song von Ozzy Osbourne. Die Transkription von Hal Leonard nennt kein Album.",
-        "fr": "Un morceau d'Ozzy Osbourne. La transcription de Hal Leonard ne précise pas l'album."
-      },
       "sources": ["hl-diary"]
     }
   ],
