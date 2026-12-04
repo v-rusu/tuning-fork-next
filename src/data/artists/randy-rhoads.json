@@ -2,78 +2,172 @@
   "name": "Randy Rhoads",
   "bands": [],
   "genre": "metal",
-  "checked": "2026-01-21",
-  "status": "legacy",
+  "checked": "2026-12-04",
+  "status": "sourced",
   "sources": [
     {
-      "id": "s1",
-      "url": "https://www.jeffperrinmusic.com/blog/string-gauges-of-50-legendary-guitar-players/"
+      "id": "gw-in-deep",
+      "url": "https://www.guitarworld.com/lessons/deep-andy-aledort-ozzy-osbournes-i-dont-know-video-lesson",
+      "title": "How to Play Ozzy Osbourne's “I Don't Know”",
+      "publisher": "Guitar World",
+      "read": "2026-12-04"
     },
     {
-      "id": "s2",
-      "url": "https://www.guitarguitar.co.uk/news/142212/"
+      "id": "gw-crazy-train",
+      "url": "https://www.guitarworld.com/artists/guitarists/the-secrets-behind-randy-rhoads-guitar-tone-on-ozzy-osbournes-crazy-train-and-how-to-nail-it-on-a-budget",
+      "title": "Randy Rhoads’ guitar tone on Ozzy Osbourne’s Crazy Train: secrets behind the sound",
+      "publisher": "Guitar World",
+      "read": "2026-12-04"
     },
     {
-      "id": "s3",
-      "url": "https://equipboard.com/pros/randy-rhoads"
+      "id": "gw-clinic",
+      "url": "https://www.guitarworld.com/lessons/complete-randy-rhoads-guitar-clinic-february-1982",
+      "title": "Learn Randy Rhoads' warm-up exercises and more in this complete 1982 guitar clinic",
+      "publisher": "Guitar World",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "hl-flying-high-again",
+      "url": "https://www.sheetmusicdirect.com/en-US/se/ID_No/62974/Product.aspx",
+      "title": "Flying High Again, guitar tab transcription, page 1",
+      "publisher": "Hal Leonard (Sheet Music Direct)",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "hl-over-the-mountain",
+      "url": "https://www.sheetmusicdirect.com/en-US/se/ID_No/62975/Product.aspx",
+      "title": "Over the Mountain, guitar tab transcription, page 1",
+      "publisher": "Hal Leonard (Sheet Music Direct)",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "hl-diary",
+      "url": "https://www.sheetmusicdirect.com/en-US/se/ID_No/74117/Product.aspx",
+      "title": "Diary of a Madman, guitar tab transcription, page 1",
+      "publisher": "Hal Leonard (Sheet Music Direct)",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "gw-1982",
+      "url": "https://www.guitarworld.com/features/randy-rhoads-first-guitar-world-interview-1982",
+      "title": "Randy Rhoads on joining Ozzy Osbourne & classical influences",
+      "publisher": "Guitar World",
+      "read": "2026-12-04"
     }
   ],
   "tunings": [
     {
       "tuning": "standard",
-      "asWritten": "E Standard"
+      "note": {
+        "en": "Guitar World writes that he tuned to concert pitch, A440, on Blizzard of Ozz, and lists standard tuning for Crazy Train.",
+        "es": "Guitar World escribe que en Blizzard of Ozz afinaba a la altura de concierto, La 440, y da afinación estándar para Crazy Train.",
+        "de": "Laut Guitar World stimmte er auf Blizzard of Ozz auf Kammerton, 440 Hz, und für Crazy Train nennt das Magazin Standardstimmung.",
+        "fr": "D'après Guitar World, il s'accordait au diapason, La 440, sur Blizzard of Ozz, et le magazine indique l'accordage standard pour Crazy Train."
+      },
+      "sources": ["gw-in-deep", "gw-crazy-train"]
+    },
+    {
+      "tuning": "halfStepDown",
+      "note": {
+        "en": "In February 1982 he said they had tuned down a half step to record Diary of a Madman. Live, some songs were tuned down and some were not, so he used different guitars tuned for each.",
+        "es": "En febrero de 1982 dijo que habían bajado medio tono para grabar Diary of a Madman. En directo, unas canciones iban medio tono abajo y otras no, así que usaba guitarras distintas afinadas para cada caso.",
+        "de": "Im Februar 1982 sagte er, sie hätten für die Aufnahmen zu Diary of a Madman einen Halbton tiefer gestimmt. Live waren manche Songs tiefer gestimmt und andere nicht, deshalb spielte er verschiedene, jeweils passend gestimmte Gitarren.",
+        "fr": "En février 1982, il disait qu'ils s'étaient accordés un demi-ton plus bas pour enregistrer Diary of a Madman. En concert, certains morceaux étaient un demi-ton plus bas et d'autres non, si bien qu'il utilisait des guitares différentes, accordées pour chacun."
+      },
+      "sources": ["gw-clinic", "gw-in-deep"]
     }
   ],
   "songs": [
     {
       "title": "Crazy Train",
       "tuning": "standard",
-      "asWritten": "E Standard"
-    },
-    {
-      "title": "Mr. Crowley",
-      "tuning": "standard",
-      "asWritten": "E Standard"
-    },
-    {
-      "title": "Dee",
-      "tuning": "standard",
       "note": {
-        "en": "Classical"
+        "en": "Ozzy Osbourne, Blizzard of Ozz, the album's first single. Standard tuning in Guitar World's list of the gear on the recording.",
+        "es": "De Blizzard of Ozz, de Ozzy Osbourne, el primer single del disco. Afinación estándar en la lista de Guitar World del equipo usado en la grabación.",
+        "de": "Ozzy Osbourne, Blizzard of Ozz, die erste Single des Albums. Standardstimmung laut der Liste von Guitar World mit der Ausrüstung bei der Aufnahme.",
+        "fr": "Ozzy Osbourne, Blizzard of Ozz, le premier single de l'album. Accordage standard d'après la liste de Guitar World du matériel utilisé pour l'enregistrement."
       },
-      "asWritten": "E Standard (Classical)"
+      "sources": ["gw-crazy-train"]
     },
     {
       "title": "Flying High Again",
-      "tuning": "standard",
-      "asWritten": "E Standard"
+      "tuning": "halfStepDown",
+      "note": {
+        "en": "Ozzy Osbourne, Diary of a Madman, by Hal Leonard's transcription.",
+        "es": "De Diary of a Madman, de Ozzy Osbourne, según la transcripción de Hal Leonard.",
+        "de": "Ozzy Osbourne, Diary of a Madman, laut der Transkription von Hal Leonard.",
+        "fr": "Ozzy Osbourne, Diary of a Madman, d'après la transcription de Hal Leonard."
+      },
+      "sources": ["hl-flying-high-again"]
     },
     {
       "title": "Over the Mountain",
-      "tuning": "standard",
-      "asWritten": "E Standard"
-    },
-    {
-      "title": "Revelation (Mother Earth)",
-      "tuning": "standard",
-      "asWritten": "E Standard"
-    },
-    {
-      "title": "S.A.T.O.",
-      "tuning": "standard",
-      "asWritten": "E Standard"
+      "tuning": "halfStepDown",
+      "note": {
+        "en": "An Ozzy Osbourne song. Hal Leonard's transcription names no album.",
+        "es": "Una canción de Ozzy Osbourne. La transcripción de Hal Leonard no indica el disco.",
+        "de": "Ein Song von Ozzy Osbourne. Die Transkription von Hal Leonard nennt kein Album.",
+        "fr": "Un morceau d'Ozzy Osbourne. La transcription de Hal Leonard ne précise pas l'album."
+      },
+      "sources": ["hl-over-the-mountain"]
     },
     {
       "title": "Diary of a Madman",
-      "tuning": "standard",
-      "asWritten": "E Standard"
+      "tuning": "halfStepDown",
+      "note": {
+        "en": "An Ozzy Osbourne song. Hal Leonard's transcription names no album.",
+        "es": "Una canción de Ozzy Osbourne. La transcripción de Hal Leonard no indica el disco.",
+        "de": "Ein Song von Ozzy Osbourne. Die Transkription von Hal Leonard nennt kein Album.",
+        "fr": "Un morceau d'Ozzy Osbourne. La transcription de Hal Leonard ne précise pas l'album."
+      },
+      "sources": ["hl-diary"]
     }
   ],
-  "strings": [],
-  "legacy": {
-    "bio": "Randall William Rhoads (1956-1982) merged classical music with heavy metal in ways that permanently changed guitar. Joining Ozzy Osbourne's solo band at 23, he recorded two landmark albums before dying in a plane crash at 25. Rhoads was classically trained and continued taking lessons throughout his career, incorporating baroque and classical concepts into metal. His harmonic approach, technical precision, and compositional sophistication elevated metal guitar beyond blues-based pentatonics. The brief glimpse of his potential makes his loss even more poignant. He influenced the neoclassical metal movement that followed.",
-    "gearNotes": "Rhoads used standard E tuning exclusively - his heavy sound came from technique and amplification, not detuning. He played Jackson guitars (the Randy Rhoads model was one of the first signature guitars) through Marshall amplifiers. His string gauges were moderate (.009-.042 or .010-.046), prioritizing playability for his classical-influenced runs. Rhoads' precise technique required consistent string tension and action. His vibrato was wide and controlled, influenced by classical violin technique. The white Jackson V and offset V designs became iconic in metal. He practiced relentlessly, even during tours.",
-    "stringBrand": "Various (no signature set - died before string endorsements were common)",
-    "stringGauge": ".009-.042 or .010-.046"
+  "strings": [
+    {
+      "brand": "GHS",
+      "set": "Boomers",
+      "gauges": [0.01, 0.046],
+      "range": true,
+      "note": {
+        "en": "On Crazy Train, in Guitar World's list of the gear on the recording. Another Guitar World article gives a .009-.042 set for Blizzard of Ozz and .010-.046 for Diary of a Madman, without a brand.",
+        "es": "En Crazy Train, según la lista de Guitar World del equipo usado en la grabación. Otro artículo de Guitar World da un juego .009-.042 para Blizzard of Ozz y .010-.046 para Diary of a Madman, sin marca.",
+        "de": "Auf Crazy Train, laut der Liste von Guitar World mit der Ausrüstung bei der Aufnahme. Ein anderer Artikel von Guitar World nennt für Blizzard of Ozz einen Satz .009-.042 und für Diary of a Madman .010-.046, ohne Marke.",
+        "fr": "Sur Crazy Train, d'après la liste de Guitar World du matériel utilisé pour l'enregistrement. Un autre article de Guitar World donne un jeu .009-.042 pour Blizzard of Ozz et .010-.046 pour Diary of a Madman, sans marque."
+      },
+      "sources": ["gw-crazy-train", "gw-in-deep"]
+    }
+  ],
+  "text": {
+    "summary": {
+      "en": "Randy Rhoads played in standard tuning on Ozzy Osbourne's Blizzard of Ozz, Crazy Train included, and tuned down a half step for Diary of a Madman, by his own account. Hal Leonard transcribes Flying High Again, Over the Mountain and the song Diary of a Madman a half step down. Guitar World lists GHS Boomers, .010-.046, for Crazy Train, and in 1982 he said he used GHS strings, 10s or 11s.",
+      "es": "Randy Rhoads tocó en afinación estándar en Blizzard of Ozz, de Ozzy Osbourne, Crazy Train incluida, y bajó medio tono para Diary of a Madman, según contó él mismo. Hal Leonard transcribe Flying High Again, Over the Mountain y la canción Diary of a Madman medio tono abajo. Guitar World da cuerdas GHS Boomers .010-.046 para Crazy Train, y en 1982 él dijo que usaba cuerdas GHS de calibre 10 u 11.",
+      "de": "Randy Rhoads spielte auf Blizzard of Ozz von Ozzy Osbourne in Standardstimmung, Crazy Train eingeschlossen, und stimmte für Diary of a Madman nach eigener Aussage einen Halbton tiefer. Hal Leonard transkribiert Flying High Again, Over the Mountain und den Song Diary of a Madman einen Halbton tiefer. Guitar World nennt für Crazy Train GHS Boomers in .010-.046, und 1982 sagte er, er spiele GHS-Saiten in 10 oder 11.",
+      "fr": "Randy Rhoads jouait en accordage standard sur Blizzard of Ozz d'Ozzy Osbourne, Crazy Train compris, et s'est accordé un demi-ton plus bas pour Diary of a Madman, selon ses propres mots. Hal Leonard transcrit Flying High Again, Over the Mountain et le morceau Diary of a Madman un demi-ton plus bas. Guitar World indique des GHS Boomers en .010-.046 pour Crazy Train, et en 1982 il disait utiliser des cordes GHS en 10 ou en 11.",
+      "sources": ["gw-in-deep", "gw-crazy-train", "gw-clinic", "hl-flying-high-again", "hl-over-the-mountain", "hl-diary", "gw-1982"]
+    },
+    "setup": [
+      {
+        "en": "He said a miscalibrated tuner during the Diary of a Madman sessions got him to like the sound a half step down for some of the songs. He had never tuned down before, and found it gave the chords a heavier, meaner sound.",
+        "es": "Contó que durante la grabación de Diary of a Madman el afinador estaba mal calibrado y que así le empezó a gustar cómo sonaban algunas canciones medio tono abajo. Nunca antes había bajado la afinación, y le parecía que los acordes sonaban más pesados y más duros.",
+        "de": "Er erzählte, bei den Aufnahmen zu Diary of a Madman sei das Stimmgerät falsch kalibriert gewesen, und so habe ihm bei einigen Songs der Klang einen Halbton tiefer gefallen. Vorher hatte er nie tiefer gestimmt, und die Akkorde klangen so schwerer und fieser.",
+        "fr": "Il racontait que pendant l'enregistrement de Diary of a Madman, l'accordeur était mal étalonné, et qu'il s'était mis à aimer le son un demi-ton plus bas sur certains morceaux. Il ne s'était jamais accordé plus bas avant, et trouvait que les accords sonnaient plus lourds et plus méchants.",
+        "sources": ["gw-clinic"]
+      },
+      {
+        "en": "In 1982 he told Guitar World he put small frets on all his guitars and used GHS strings, 10s or 11s.",
+        "es": "En 1982 le contó a Guitar World que ponía trastes finos en todas sus guitarras y usaba cuerdas GHS de calibre 10 u 11.",
+        "de": "1982 erzählte er Guitar World, er lasse auf alle seine Gitarren kleine Bünde setzen und spiele GHS-Saiten in 10 oder 11.",
+        "fr": "En 1982, il expliquait à Guitar World qu'il faisait poser de petites frettes sur toutes ses guitares et qu'il utilisait des cordes GHS en 10 ou en 11.",
+        "sources": ["gw-1982"]
+      },
+      {
+        "en": "On his Charvel Flying V he used Grover Jackson's tremolo units, which he found very good, though he thought only a Floyd Rose might be perfect. His polka-dot Flying V, which was not a Charvel, gave him tuning problems all the time.",
+        "es": "En su Charvel Flying V usaba los trémolos de Grover Jackson, que le parecían muy buenos, aunque pensaba que solo un Floyd Rose podía ser perfecto. Su Flying V de lunares, que no era una Charvel, le daba problemas de afinación constantemente.",
+        "de": "Auf seiner Charvel Flying V spielte er die Vibratos von Grover Jackson, die er sehr gut fand, auch wenn seiner Meinung nach höchstens ein Floyd Rose perfekt war. Seine gepunktete Flying V, keine Charvel, verstimmte sich ständig.",
+        "fr": "Sur sa Charvel Flying V, il utilisait les vibratos de Grover Jackson, qu'il trouvait très bons, même si selon lui seul un Floyd Rose était peut-être parfait. Sa Flying V à pois, qui n'était pas une Charvel, lui posait sans cesse des problèmes d'accordage.",
+        "sources": ["gw-clinic"]
+      }
+    ]
   }
 }
