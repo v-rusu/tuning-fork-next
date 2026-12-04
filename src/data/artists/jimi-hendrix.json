@@ -2,79 +2,205 @@
   "name": "Jimi Hendrix",
   "bands": [],
   "genre": "classic_rock",
-  "checked": "2026-01-21",
-  "status": "legacy",
+  "checked": "2026-12-04",
+  "status": "sourced",
   "sources": [
     {
-      "id": "s1",
-      "url": "https://stringjoy.com/jimi-hendrixs-guitar-string-gauges/"
+      "id": "hl-little-wing",
+      "url": "https://www.sheetmusicdirect.com/en-US/se/ID_No/74120/Product.aspx",
+      "title": "Little Wing, guitar tab transcription, page 1",
+      "publisher": "Hal Leonard (Sheet Music Direct)",
+      "read": "2026-12-04"
     },
     {
-      "id": "s2",
-      "url": "https://www.guitarworld.com/features/secrets-of-jimi-hendrixs-guitar-setup-roger-mayer-interview"
+      "id": "hl-voodoo-child",
+      "url": "https://www.sheetmusicdirect.com/en-US/se/ID_No/2130019/Product.aspx",
+      "title": "Voodoo Child (Slight Return), guitar tab transcription, page 1",
+      "publisher": "Hal Leonard (Sheet Music Direct)",
+      "read": "2026-12-04"
     },
     {
-      "id": "s3",
-      "url": "https://www.fender.com/products/jimi-hendrix-voodoo-child-electric-guitar-strings"
+      "id": "hl-red-house",
+      "url": "https://www.sheetmusicdirect.com/en-US/se/ID_No/422095/Product.aspx",
+      "title": "Red House (Olympic Studios, London, April 1967), guitar tab transcription, page 1",
+      "publisher": "Hal Leonard (Sheet Music Direct)",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "hl-red-house-1969",
+      "url": "https://www.sheetmusicdirect.com/en-US/se/ID_No/422091/Product.aspx",
+      "title": "Red House (Royal Albert Hall, London, February 24, 1969), guitar tab transcription, page 1",
+      "publisher": "Hal Leonard (Sheet Music Direct)",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "hl-red-house-1970",
+      "url": "https://www.sheetmusicdirect.com/en-US/se/ID_No/88584/Product.aspx",
+      "title": "Red House (Berkeley Community Theater, May 30, 1970), guitar tab transcription, page 1",
+      "publisher": "Hal Leonard (Sheet Music Direct)",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "hl-crosstown-traffic",
+      "url": "https://www.sheetmusicdirect.com/en-US/se/ID_No/53676/Product.aspx",
+      "title": "Crosstown Traffic, guitar tab transcription, page 1",
+      "publisher": "Hal Leonard (Sheet Music Direct)",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "hl-watchtower",
+      "url": "https://www.sheetmusicdirect.com/en-US/se/ID_No/162183/Product.aspx",
+      "title": "All Along the Watchtower, guitar tab transcription, page 1",
+      "publisher": "Hal Leonard (Sheet Music Direct)",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "gibson-purple-haze",
+      "url": "https://www.gibson.com/en-eu/blogs/gibson-gazette/jimi-hendrix-experience-purple-haze",
+      "title": "The greatest guitar solos of all time—Jamie Humphries teaches “Purple Haze” by the Jimi Hendrix Experience",
+      "publisher": "Gibson",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "gp-1968",
+      "url": "https://www.guitarplayer.com/players/jimi-hendrix-guitar-player-interview-1968",
+      "title": "Jimi Hendrix talks technique, songwriting, making records and more in this 1968 Guitar Player interview",
+      "publisher": "Guitar Player",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "gw-mayer",
+      "url": "https://www.guitarworld.com/features/secrets-of-jimi-hendrixs-guitar-setup-roger-mayer-interview",
+      "title": "The secrets of Jimi Hendrix's guitar setup: Roger Mayer reveals what made the guitar hero's Strat tone sing",
+      "publisher": "Guitar World",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "fender-voodoo-child",
+      "url": "https://eu.fender.com/products/jimi-hendrix-voodoo-child-electric-guitar-strings",
+      "title": "Jimi Hendrix Voodoo Child Electric Guitar Strings",
+      "publisher": "Fender",
+      "read": "2026-12-04"
     }
   ],
   "tunings": [
     {
       "tuning": "halfStepDown",
-      "asWritten": "Eb Standard (Half-step down)"
+      "note": {
+        "en": "Jamie Humphries's Purple Haze lesson for Gibson says that many of his songs were tuned down a half step.",
+        "es": "La lección de Jamie Humphries sobre Purple Haze para Gibson dice que muchas de sus canciones iban medio tono abajo.",
+        "de": "Laut Jamie Humphries' Lektion zu Purple Haze für Gibson waren viele seiner Songs einen Halbton tiefer gestimmt.",
+        "fr": "La leçon de Jamie Humphries sur Purple Haze pour Gibson indique que beaucoup de ses morceaux étaient accordés un demi-ton plus bas."
+      },
+      "sources": ["hl-little-wing", "hl-voodoo-child", "hl-red-house", "hl-crosstown-traffic", "hl-watchtower", "gibson-purple-haze"]
     },
     {
       "tuning": "standard",
-      "asWritten": "E Standard"
+      "sources": ["gibson-purple-haze"]
     }
   ],
   "songs": [
     {
-      "title": "Purple Haze",
-      "tuning": "standard",
-      "asWritten": "E Standard"
-    },
-    {
-      "title": "Hey Joe",
-      "tuning": "standard",
-      "asWritten": "E Standard"
-    },
-    {
-      "title": "Foxy Lady",
-      "tuning": "standard",
-      "asWritten": "E Standard"
-    },
-    {
-      "title": "The Wind Cries Mary",
-      "tuning": "standard",
-      "asWritten": "E Standard"
+      "title": "Little Wing",
+      "tuning": "halfStepDown",
+      "sources": ["hl-little-wing"]
     },
     {
       "title": "Voodoo Child (Slight Return)",
       "tuning": "halfStepDown",
-      "asWritten": "Eb Standard"
-    },
-    {
-      "title": "Little Wing",
-      "tuning": "halfStepDown",
-      "asWritten": "Eb Standard"
+      "sources": ["hl-voodoo-child"]
     },
     {
       "title": "Red House",
       "tuning": "halfStepDown",
-      "asWritten": "Eb Standard"
+      "note": {
+        "en": "Hal Leonard's transcriptions of the studio recording (Olympic Studios, April 1967) and of the concerts at the Royal Albert Hall (February 24, 1969) and in Berkeley (May 30, 1970) are all in this tuning.",
+        "es": "Las transcripciones de Hal Leonard de la grabación de estudio (Olympic Studios, abril de 1967) y de los conciertos del Royal Albert Hall (24 de febrero de 1969) y de Berkeley (30 de mayo de 1970) están todas en esta afinación.",
+        "de": "Hal Leonards Transkriptionen der Studioaufnahme (Olympic Studios, April 1967) und der Konzerte in der Royal Albert Hall (24. Februar 1969) und in Berkeley (30. Mai 1970) stehen alle in dieser Stimmung.",
+        "fr": "Les transcriptions de Hal Leonard de l'enregistrement studio (Olympic Studios, avril 1967) et des concerts au Royal Albert Hall (24 février 1969) et à Berkeley (30 mai 1970) sont toutes dans cet accordage."
+      },
+      "sources": ["hl-red-house", "hl-red-house-1969", "hl-red-house-1970"]
+    },
+    {
+      "title": "Crosstown Traffic",
+      "tuning": "halfStepDown",
+      "sources": ["hl-crosstown-traffic"]
     },
     {
       "title": "All Along the Watchtower",
       "tuning": "halfStepDown",
-      "asWritten": "Eb Standard"
+      "note": {
+        "en": "In Hal Leonard's transcription, three of the six guitar parts also have a capo at the 2nd fret.",
+        "es": "En la transcripción de Hal Leonard, tres de las seis guitarras llevan además cejilla en el segundo traste.",
+        "de": "In Hal Leonards Transkription haben drei der sechs Gitarrenstimmen zusätzlich einen Kapodaster im 2. Bund.",
+        "fr": "Dans la transcription de Hal Leonard, trois des six parties de guitare ont en plus un capodastre en 2e case."
+      },
+      "sources": ["hl-watchtower"]
+    },
+    {
+      "title": "Purple Haze",
+      "tuning": "standard",
+      "note": {
+        "en": "From Jamie Humphries's lesson for Gibson, which says that unlike many of his songs it is not tuned down a half step.",
+        "es": "Según la lección de Jamie Humphries para Gibson, que dice que, a diferencia de muchas de sus canciones, esta no va medio tono abajo.",
+        "de": "Nach Jamie Humphries' Lektion für Gibson, die sagt, dass dieser Song anders als viele seiner Songs nicht einen Halbton tiefer gestimmt ist.",
+        "fr": "D'après la leçon de Jamie Humphries pour Gibson, qui précise que, contrairement à beaucoup de ses morceaux, celui-ci n'est pas accordé un demi-ton plus bas."
+      },
+      "sources": ["gibson-purple-haze"]
     }
   ],
-  "strings": [],
-  "legacy": {
-    "bio": "James Marshall Hendrix (1942-1970) revolutionized electric guitar playing in ways that still influence musicians today. A left-handed player who played right-handed guitars flipped upside down, Hendrix pioneered the use of feedback, distortion, and wah-wah pedals as musical elements. His innovative approach to the Stratocaster, combined with Marshall amplifiers, created tones never heard before. Despite a career spanning only four years before his death at 27, Hendrix recorded three landmark studio albums and became the highest-paid performer at Woodstock 1969. His influence extends beyond rock into funk, metal, and experimental music.",
-    "gearNotes": "Hendrix tuned down a half-step to Eb for easier bending and to better match his vocal range. His unusual string setup (heavy high strings, light low strings) was the opposite of conventional wisdom, allowing for thick rhythm tones while maintaining easy lead bending. He famously played right-handed Stratocasters flipped upside down, which affected the string break angle over the nut and bridge, contributing to his unique tone. Roger Mayer, his effects guru, custom-built string sets for him.",
-    "stringBrand": "Fender Rock 'n' Roll 150 (Custom gauges built by Roger Mayer)",
-    "stringGauge": ".010, .013, .015, .026, .032, .038 (Heavy-high, light-low setup)"
+  "strings": [
+    {
+      "brand": "Fender",
+      "gauges": [0.01, 0.013, 0.015, 0.026, 0.032, 0.038],
+      "note": {
+        "en": "Guitar Player wrote in 1968 that he used Fender light-gauge strings. The gauges are the ones Roger Mayer gave Guitar World. Fender's Jimi Hendrix Voodoo Child set has the same gauges.",
+        "es": "Guitar Player escribió en 1968 que usaba cuerdas Fender de calibre ligero. Los calibres son los que Roger Mayer dio a Guitar World. El juego Jimi Hendrix Voodoo Child de Fender tiene los mismos calibres.",
+        "de": "Guitar Player schrieb 1968, dass er leichte Fender-Saiten spielte. Die Saitenstärken hat Roger Mayer gegenüber Guitar World genannt. Fenders Satz Jimi Hendrix Voodoo Child hat dieselben Stärken.",
+        "fr": "Guitar Player écrivait en 1968 qu'il utilisait des cordes Fender en tirant léger. Les tirants sont ceux que Roger Mayer a donnés à Guitar World. Le jeu Jimi Hendrix Voodoo Child de Fender a les mêmes tirants."
+      },
+      "sources": ["gp-1968", "gw-mayer", "fender-voodoo-child"]
+    }
+  ],
+  "text": {
+    "summary": {
+      "en": "Jimi Hendrix tuned down a half step, Eb Ab Db Gb Bb Eb from low to high, on Little Wing, Voodoo Child (Slight Return), Red House, Crosstown Traffic and All Along the Watchtower. Purple Haze is in standard tuning, according to a Gibson lesson on the song. In 1968 he used Fender light-gauge strings, and Roger Mayer, who looked after his gear at many gigs, gave the gauges as .010, .013, .015, .026, .032 and .038.",
+      "es": "Jimi Hendrix tocó Little Wing, Voodoo Child (Slight Return), Red House, Crosstown Traffic y All Along the Watchtower con la guitarra afinada medio tono abajo, Mi♭ La♭ Re♭ Sol♭ Si♭ Mi♭ de grave a agudo. Purple Haze, según una lección de Gibson sobre el tema, va en afinación estándar. En 1968 usaba cuerdas Fender de calibre ligero, y Roger Mayer, que se ocupaba de su equipo en muchos conciertos, dio los calibres: .010, .013, .015, .026, .032 y .038.",
+      "de": "Jimi Hendrix spielte Little Wing, Voodoo Child (Slight Return), Red House, Crosstown Traffic und All Along the Watchtower einen Halbton tiefer gestimmt, von tief nach hoch Es As Des Ges B Es. Purple Haze steht laut einer Gibson-Lektion zu dem Song in Standardstimmung. 1968 spielte er leichte Fender-Saiten, und Roger Mayer, der sich bei vielen Konzerten um seine Ausrüstung kümmerte, nannte die Stärken .010, .013, .015, .026, .032 und .038.",
+      "fr": "Jimi Hendrix a joué Little Wing, Voodoo Child (Slight Return), Red House, Crosstown Traffic et All Along the Watchtower avec une guitare accordée un demi-ton plus bas, Mi♭ La♭ Ré♭ Sol♭ Si♭ Mi♭ du grave à l'aigu. Purple Haze est en accordage standard, d'après une leçon de Gibson consacrée au morceau. En 1968, il utilisait des cordes Fender en tirant léger, et Roger Mayer, qui s'occupait de son matériel sur beaucoup de concerts, a donné les tirants : .010, .013, .015, .026, .032 et .038.",
+      "sources": [
+        "hl-little-wing",
+        "hl-voodoo-child",
+        "hl-red-house",
+        "hl-crosstown-traffic",
+        "hl-watchtower",
+        "gibson-purple-haze",
+        "gp-1968",
+        "gw-mayer"
+      ]
+    },
+    "setup": [
+      {
+        "en": "He was left-handed and played right-handed Stratocasters turned upside down and restrung for a left-hander, as Guitar Player described in 1968. Roger Mayer said that flipping the guitar reversed the string lengths, which changed how much strength it took to bend the strings, and that this was one of the reasons they tuned the guitar down a little.",
+        "es": "Era zurdo y tocaba Stratocaster de diestro, dadas la vuelta y encordadas para zurdo, como contaba Guitar Player en 1968. Roger Mayer explicó que al dar la vuelta a la guitarra se invertían las longitudes de las cuerdas, lo que cambiaba la fuerza necesaria para los bendings, y que esa era una de las razones por las que bajaban un poco la afinación.",
+        "de": "Er war Linkshänder und spielte Rechtshänder-Stratocasters, umgedreht und für Linkshänder neu besaitet, wie Guitar Player 1968 beschrieb. Roger Mayer erklärte, dass sich beim Umdrehen die Saitenlängen umkehrten, was die Kraft für Bendings veränderte, und dass sie die Gitarre unter anderem deshalb etwas tiefer stimmten.",
+        "fr": "Gaucher, il jouait des Stratocaster de droitier retournées et recordées pour gaucher, comme le décrivait Guitar Player en 1968. Roger Mayer expliquait qu'en retournant la guitare, les longueurs de corde s'inversaient, ce qui changeait la force nécessaire pour les bends, et que c'était une des raisons pour lesquelles ils accordaient la guitare un peu plus bas.",
+        "sources": ["gp-1968", "gw-mayer"]
+      },
+      {
+        "en": "The set had a .015 for the G string instead of a .017. By Roger Mayer's account a .017 makes the guitar sound very G-heavy, and the gauges were chosen so that the guitar responded evenly from string to string.",
+        "es": "El juego llevaba una .015 en la cuerda de Sol en lugar de una .017. Según Roger Mayer, con una .017 la guitarra suena demasiado cargada en el Sol, y los calibres se eligieron para que la guitarra respondiera por igual en todas las cuerdas.",
+        "de": "Der Satz hatte auf der G-Saite eine .015 statt einer .017. Nach Roger Mayer klingt die Gitarre mit einer .017 sehr G-lastig, und die Stärken waren so gewählt, dass die Gitarre auf allen Saiten gleichmäßig ansprach.",
+        "fr": "Le jeu avait une .015 en corde de Sol au lieu d'une .017. Selon Roger Mayer, avec une .017 la guitare sonne trop chargée sur le Sol, et les tirants étaient choisis pour que la guitare réponde de façon égale d'une corde à l'autre.",
+        "sources": ["gw-mayer"]
+      },
+      {
+        "en": "There were no electronic tuners then, so at gigs Mayer often checked whether the guitars were in tune by holding the headstock against his ear. He said a strong red spotlight on stage could pull a guitar out of tune. Hendrix told Guitar Player in 1968 that the band tuned up between every song.",
+        "es": "Entonces no había afinadores electrónicos, así que en los conciertos Mayer solía comprobar la afinación apoyando la pala de la guitarra contra la oreja. Contaba que un foco rojo potente en el escenario podía desafinar una guitarra. Hendrix dijo a Guitar Player en 1968 que el grupo afinaba entre canción y canción.",
+        "de": "Elektronische Stimmgeräte gab es damals nicht, deshalb prüfte Mayer bei Konzerten die Stimmung oft, indem er die Kopfplatte ans Ohr hielt. Ein starker roter Scheinwerfer auf der Bühne konnte nach seinen Worten eine Gitarre verstimmen. Hendrix sagte 1968 zu Guitar Player, dass die Band zwischen den Songs jedes Mal nachstimmte.",
+        "fr": "Les accordeurs électroniques n'existaient pas encore, alors en concert Mayer vérifiait souvent l'accord en collant la tête de la guitare contre son oreille. Selon lui, un projecteur rouge puissant sur scène pouvait désaccorder une guitare. Hendrix disait à Guitar Player en 1968 que le groupe s'accordait entre chaque morceau.",
+        "sources": ["gw-mayer", "gp-1968"]
+      }
+    ]
   }
 }

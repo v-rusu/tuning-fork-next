@@ -1,97 +1,353 @@
 {
   "name": "Tony Iommi",
-  "bands": ["Black Sabbath"],
+  "bands": [
+    "Black Sabbath"
+  ],
   "genre": "metal",
-  "checked": "2026-01-21",
-  "status": "legacy",
+  "checked": "2026-12-04",
+  "status": "sourced",
   "sources": [
     {
-      "id": "s1",
-      "url": "https://stringjoy.com/tony-iommis-guitar-string-gauges/"
+      "id": "gp-six-ways",
+      "url": "https://www.guitarplayer.com/lessons/tony-iommi-heavy-metal-guitar",
+      "title": "Six Ways Tony Iommi Broke the Rulebook and Invented Heavy Metal Guitar",
+      "publisher": "Guitar Player",
+      "read": "2026-12-04"
     },
     {
-      "id": "s2",
-      "url": "https://www.labella.com/artists/tony-iommi/"
+      "id": "gw-determination",
+      "url": "https://www.guitarworld.com/features/tony-iommi-ive-always-had-determination-i-had-to-go-against-all-the-people-who-said-youre-never-going-to-be-able-to-play-guitar",
+      "title": "Tony Iommi on fingertips, Jethro Tull and his Monkey SG",
+      "publisher": "Guitar World",
+      "read": "2026-12-04"
     },
     {
-      "id": "s3",
-      "url": "https://www.guitarguitar.co.uk/news/142375/"
+      "id": "ls-paranoid",
+      "url": "https://www.loudersound.com/features/black-sabbath-story-behind-paranoid",
+      "title": "Black Sabbath: the story behind the Paranoid album",
+      "publisher": "Louder",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "gw-paranoid-lesson",
+      "url": "https://www.guitarworld.com/lessons/heaven-hell-overcoming-overwhelming-odds-and-right-way-play-paranoid",
+      "title": "Tony Iommi on Overwhelming Odds and the Right Way to Play “Paranoid”",
+      "publisher": "Guitar World",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "gp-1974",
+      "url": "https://www.guitarplayer.com/players/tony-iommi-discusses-custom-sgs-how-he-re-learned-guitar-after-a-devastating-injury-and-more-in-1974-gp-interview",
+      "title": "GP Flashback: Tony Iommi, October 1974",
+      "publisher": "Guitar Player",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "ls-master-of-reality",
+      "url": "https://www.loudersound.com/features/black-sabbath-madness-behind-master-of-reality",
+      "title": "Black Sabbath: the madness behind Master Of Reality",
+      "publisher": "Louder",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "labella-artist",
+      "url": "https://www.labella.com/artists/tony-iommi/",
+      "title": "Tony Iommi",
+      "publisher": "La Bella",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "hl-children-of-the-grave",
+      "url": "https://www.sheetmusicdirect.com/en-US/se/ID_No/58934/Product.aspx",
+      "title": "Children of the Grave, guitar tab transcription, page 1",
+      "publisher": "Hal Leonard (Sheet Music Direct)",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "mn-into-the-void",
+      "url": "https://www.musicnotes.com/sheetmusic/black-sabbath/into-the-void/MN0116016",
+      "title": "Into the Void, guitar tab, page 1 (publisher's preview)",
+      "publisher": "Musicnotes",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "hl-sabbath-bloody-sabbath",
+      "url": "https://www.sheetmusicdirect.com/en-US/se/ID_No/58937/Product.aspx",
+      "title": "Sabbath, Bloody Sabbath, guitar tab transcription, page 1",
+      "publisher": "Hal Leonard (Sheet Music Direct)",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "mn-heaven-and-hell",
+      "url": "https://www.musicnotes.com/sheetmusic/black-sabbath/heaven-and-hell/MN0093140",
+      "title": "Heaven and Hell, guitar tab, page 1 (publisher's preview)",
+      "publisher": "Musicnotes",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "gw-10-riffs",
+      "url": "https://www.guitarworld.com/artists/iron-man-tony-iommis-10-greatest-riffs",
+      "title": "Tony Iommi's 10 best Black Sabbath riffs",
+      "publisher": "Guitar World",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "tg-wisdom",
+      "url": "https://www.musicradar.com/totalguitar/gallery-the-wisdom-of-iommi-515749",
+      "title": "The Wisdom Of Iommi",
+      "publisher": "Total Guitar (MusicRadar)",
+      "read": "2026-12-04"
     }
   ],
   "tunings": [
     {
       "tuning": "standard",
       "note": {
-        "en": "early"
+        "en": "Black Sabbath's first two albums, Black Sabbath and Paranoid (both 1970), are in standard tuning, Guitar Player says. Iommi himself says the first album was in regular tuning.",
+        "es": "Los dos primeros discos de Black Sabbath, Black Sabbath y Paranoid (ambos de 1970), están en afinación estándar, según Guitar Player. El propio Iommi dice que el primer disco se grabó con afinación normal.",
+        "de": "Die ersten beiden Alben von Black Sabbath, Black Sabbath und Paranoid (beide 1970), sind laut Guitar Player in Standardstimmung. Iommi selbst sagt, das erste Album sei in normaler Stimmung entstanden.",
+        "fr": "Les deux premiers albums de Black Sabbath, Black Sabbath et Paranoid (tous deux de 1970), sont en accordage standard, selon Guitar Player. Iommi dit lui-même que le premier album était en accordage normal."
       },
-      "asWritten": "E Standard (early)"
+      "sources": [
+        "gp-six-ways",
+        "gw-determination",
+        "ls-paranoid",
+        "ls-master-of-reality"
+      ]
     },
     {
-      "tuning": "halfStepDown",
-      "asWritten": "D# Standard"
+      "tuning": "fullStepDown",
+      "note": {
+        "en": "On stage, well before Master of Reality, according to Guitar Player. In 1974 Iommi said the band tuned to D live to get more depth.",
+        "es": "En directo, bastante antes de Master of Reality, según Guitar Player. En 1974 Iommi contaba que el grupo afinaba en Re en los conciertos para ganar profundidad.",
+        "de": "Live, schon lange vor Master of Reality, laut Guitar Player. 1974 erklärte Iommi, die Band stimme auf der Bühne auf D, um mehr Tiefe zu bekommen.",
+        "fr": "En concert, bien avant Master of Reality, d'après Guitar Player. En 1974, Iommi expliquait que le groupe s'accordait en Ré sur scène pour gagner en profondeur."
+      },
+      "sources": [
+        "gp-six-ways",
+        "gp-1974"
+      ]
     },
     {
       "tuning": "cSharpStandard",
-      "asWritten": "C# Standard"
+      "note": {
+        "en": "From Master of Reality (1971), three half steps down: C# F# B E G# C#. On stage he plays the songs from that album on a guitar with heavier strings.",
+        "es": "Desde Master of Reality (1971), tres semitonos abajo: Do# Fa# Si Mi Sol# Do#. En directo toca las canciones de ese disco con una guitarra de cuerdas más gruesas.",
+        "de": "Ab Master of Reality (1971), drei Halbtöne tiefer: Cis Fis H E Gis Cis. Live spielt er die Songs dieses Albums auf einer Gitarre mit dickeren Saiten.",
+        "fr": "À partir de Master of Reality (1971), trois demi-tons plus bas : Do# Fa# Si Mi Sol# Do#. En concert, il joue les morceaux de cet album sur une guitare montée en cordes plus grosses."
+      },
+      "sources": [
+        "gw-determination",
+        "ls-master-of-reality",
+        "gp-six-ways",
+        "labella-artist"
+      ]
+    },
+    {
+      "tuning": "halfStepDown",
+      "note": {
+        "en": "By the time Black Sabbath recorded Heaven and Hell with Ronnie James Dio, Guitar Player says, they were back to a half step down. La Bella lists his live string gauges for this tuning, which it calls D#.",
+        "es": "Cuando Black Sabbath grabó Heaven and Hell con Ronnie James Dio, según Guitar Player, ya habían vuelto a medio tono abajo. La Bella publica los calibres que usa en directo para esta afinación, a la que llama Re#.",
+        "de": "Als Black Sabbath Heaven and Hell mit Ronnie James Dio aufnahmen, waren sie laut Guitar Player wieder bei einem Halbton tiefer. La Bella listet seine Live-Saitenstärken für diese Stimmung auf, die der Hersteller „Dis“ nennt.",
+        "fr": "Quand Black Sabbath a enregistré Heaven and Hell avec Ronnie James Dio, d'après Guitar Player, le groupe était revenu à un demi-ton plus bas. La Bella donne ses tirants de scène pour cet accordage, qu'il appelle Ré#."
+      },
+      "sources": [
+        "gp-six-ways",
+        "labella-artist"
+      ]
     }
   ],
   "songs": [
     {
-      "title": "Iron Man",
-      "tuning": {
-        "unresolved": "E Standard (early), later C#"
-      },
-      "asWritten": "E Standard (early), later C#"
-    },
-    {
-      "title": "Paranoid",
+      "title": "Black Sabbath",
       "tuning": "standard",
-      "asWritten": "E Standard"
+      "note": {
+        "en": "The opening track of the 1970 debut album. Guitar Player says the first two albums are in standard tuning, and Iommi says the first album was in regular tuning.",
+        "es": "La canción que abre el primer disco, de 1970. Guitar Player dice que los dos primeros discos están en afinación estándar, e Iommi dice que el primero se grabó con afinación normal.",
+        "de": "Der Eröffnungssong des Debütalbums von 1970. Laut Guitar Player sind die ersten beiden Alben in Standardstimmung, und Iommi sagt, das erste sei in normaler Stimmung entstanden.",
+        "fr": "Le morceau d'ouverture du premier album, en 1970. Guitar Player dit que les deux premiers albums sont en accordage standard, et Iommi que le premier était en accordage normal."
+      },
+      "sources": [
+        "gp-six-ways",
+        "gw-determination"
+      ]
     },
     {
       "title": "War Pigs",
       "tuning": "standard",
-      "asWritten": "E Standard"
+      "note": {
+        "en": "The first song on Paranoid, the second album, which Guitar Player says is in standard tuning like the first.",
+        "es": "La primera canción de Paranoid, el segundo disco, que según Guitar Player está en afinación estándar, como el primero.",
+        "de": "Der erste Song auf Paranoid, dem zweiten Album, das laut Guitar Player wie das erste in Standardstimmung ist.",
+        "fr": "Le premier morceau de Paranoid, le deuxième album, qui est en accordage standard comme le premier, selon Guitar Player."
+      },
+      "sources": [
+        "ls-paranoid",
+        "gp-six-ways"
+      ]
     },
     {
-      "title": "Black Sabbath",
+      "title": "Paranoid",
       "tuning": "standard",
       "note": {
-        "en": "tritone riff"
+        "en": "The title track of the second album, which Guitar Player says is in standard tuning. Iommi plays the E5 of the riff on the 6th and 5th strings at the 12th fret, not on the 5th and 4th strings at the 7th fret, as nearly everyone, transcribers included, assumes.",
+        "es": "La canción que da título al segundo disco, que según Guitar Player está en afinación estándar. Iommi toca el Mi5 del riff en las cuerdas 6.ª y 5.ª en el traste 12, no en la 5.ª y la 4.ª en el traste 7, como supone casi todo el mundo, transcriptores incluidos.",
+        "de": "Der Titelsong des zweiten Albums, das laut Guitar Player in Standardstimmung ist. Iommi greift das E5 des Riffs auf der 6. und 5. Saite im 12. Bund, nicht auf der 5. und 4. Saite im 7. Bund, wie fast alle annehmen, auch Transkribenten.",
+        "fr": "Le morceau-titre du deuxième album, en accordage standard selon Guitar Player. Iommi joue le Mi5 du riff sur les cordes 6 et 5 à la 12e case, pas sur les cordes 5 et 4 à la 7e case comme le croient presque tous, transcripteurs compris."
       },
-      "asWritten": "E Standard (tritone riff)"
+      "sources": [
+        "ls-paranoid",
+        "gp-six-ways",
+        "gw-paranoid-lesson"
+      ]
     },
     {
-      "title": "N.I.B.",
+      "title": "Iron Man",
       "tuning": "standard",
-      "asWritten": "E Standard"
-    },
-    {
-      "title": "Sweet Leaf",
-      "tuning": "cSharpStandard",
-      "asWritten": "C# Standard"
+      "note": {
+        "en": "On Paranoid, the second album, which Guitar Player says is in standard tuning.",
+        "es": "Del segundo disco, Paranoid, que según Guitar Player está en afinación estándar.",
+        "de": "Auf Paranoid, dem zweiten Album, das laut Guitar Player in Standardstimmung ist.",
+        "fr": "Sur Paranoid, le deuxième album, en accordage standard selon Guitar Player."
+      },
+      "sources": [
+        "ls-paranoid",
+        "gp-six-ways"
+      ]
     },
     {
       "title": "Children of the Grave",
       "tuning": "cSharpStandard",
-      "asWritten": "C# Standard"
+      "sources": [
+        "hl-children-of-the-grave"
+      ]
     },
     {
       "title": "Into the Void",
       "tuning": "cSharpStandard",
-      "asWritten": "C# Standard"
+      "note": {
+        "en": "From Master of Reality. Guitar Player names it among the songs in this tuning.",
+        "es": "De Master of Reality. Guitar Player la cita entre las canciones con esta afinación.",
+        "de": "Von Master of Reality. Guitar Player nennt ihn unter den Songs in dieser Stimmung.",
+        "fr": "Sur Master of Reality. Guitar Player le cite parmi les morceaux dans cet accordage."
+      },
+      "sources": [
+        "mn-into-the-void",
+        "gp-six-ways"
+      ]
     },
     {
-      "title": "Symptom of the Universe",
+      "title": "Sabbath Bloody Sabbath",
       "tuning": "cSharpStandard",
-      "asWritten": "C# Standard"
+      "sources": [
+        "hl-sabbath-bloody-sabbath"
+      ]
+    },
+    {
+      "title": "Heaven and Hell",
+      "tuning": "halfStepDown",
+      "note": {
+        "en": "The title track of the album recorded with Ronnie James Dio.",
+        "es": "La canción que da título al disco grabado con Ronnie James Dio.",
+        "de": "Der Titelsong des Albums, das mit Ronnie James Dio entstand.",
+        "fr": "Le morceau-titre de l'album enregistré avec Ronnie James Dio."
+      },
+      "sources": [
+        "mn-heaven-and-hell",
+        "gp-six-ways"
+      ]
     }
   ],
-  "strings": [],
-  "legacy": {
-    "bio": "Anthony Frank Iommi (born 1948) is the godfather of heavy metal guitar. After losing the tips of two fingers in an industrial accident at age 17, he nearly quit guitar. Instead, he created thimble-like prosthetics and adjusted his technique, inadvertently developing the heavy, detuned sound that became metal. Black Sabbath's first albums invented the heavy metal genre. Iommi's tritone-laden riffs on songs like 'Black Sabbath' and 'Symptom of the Universe' influenced every metal guitarist who followed. Despite numerous lineup changes, Iommi remained Sabbath's constant. He was knighted in 2025.",
-    "gearNotes": "Iommi's fingertip injury forced two innovations: light gauge strings (to reduce fingertip pressure) and down-tuning (to lower tension further). His banjo-light string gauges (.008-.032 for D# tuning) would be impossibly floppy for most players, but combined with his detuning, they feel playable. The lighter touch required by his injury contributed to Sabbath's dark, sustained tone. His Gibson SG became synonymous with doom metal. Iommi's La Bella signature strings replicate his exact unusual gauges. His technique compensates for the light strings through precise picking and amp saturation.",
-    "stringBrand": "La Bella (Signature Series)",
-    "stringGauge": ".008, .008, .011, .018w, .024, .032 (D# tuning), .009, .010, .012, .020w, .032, .042 (C# tuning)"
+  "strings": [
+    {
+      "brand": "La Bella",
+      "gauges": [
+        0.008,
+        0.008,
+        0.011,
+        0.018,
+        0.024,
+        0.032
+      ],
+      "note": {
+        "en": "La Bella's list for his live guitars tuned a half step down. Iommi's own account is that on stage he has generally used eights since the early days: .008, .011, .016 down to .032.",
+        "es": "La lista de La Bella para sus guitarras de directo afinadas medio tono abajo. Según el propio Iommi, en directo ha usado casi siempre un juego del .008 desde los primeros tiempos: .008, .011, .016 y así hasta el .032.",
+        "de": "La Bellas Liste für seine Live-Gitarren, die einen Halbton tiefer gestimmt sind. Iommi selbst sagt, er habe live seit den frühen Tagen meist 8er-Sätze gespielt: .008, .011, .016 bis hinunter zur .032.",
+        "fr": "La liste de La Bella pour ses guitares de scène accordées un demi-ton plus bas. D'après Iommi lui-même, il joue en général du .008 sur scène depuis les débuts : .008, .011, .016 et ainsi de suite jusqu'au .032."
+      },
+      "sources": [
+        "labella-artist",
+        "gw-determination"
+      ]
+    },
+    {
+      "brand": "La Bella",
+      "gauges": [
+        0.009,
+        0.01,
+        0.012,
+        0.02,
+        0.032,
+        0.042
+      ],
+      "note": {
+        "en": "La Bella's list for his live guitars in C#. Iommi says that on stage the songs from Master of Reality need a guitar with thicker strings.",
+        "es": "La lista de La Bella para sus guitarras de directo en Do#. Iommi dice que en directo las canciones de Master of Reality necesitan una guitarra con cuerdas más gruesas.",
+        "de": "La Bellas Liste für seine Live-Gitarren in Cis. Iommi sagt, für die Songs von Master of Reality brauche er live eine Gitarre mit dickeren Saiten.",
+        "fr": "La liste de La Bella pour ses guitares de scène en Do#. Iommi dit que sur scène, les morceaux de Master of Reality demandent une guitare montée en cordes plus grosses."
+      },
+      "sources": [
+        "labella-artist",
+        "gw-determination"
+      ]
+    }
+  ],
+  "text": {
+    "summary": {
+      "en": "Tony Iommi recorded the first two Black Sabbath albums in standard tuning and, from Master of Reality (1971), tuned three half steps down to C# F# B E G# C#. By Heaven and Hell the band was back to a half step down. La Bella lists his live string gauges as .008 to .032 for the half-step-down guitars and .009 to .042 for C#.",
+      "es": "Tony Iommi grabó los dos primeros discos de Black Sabbath en afinación estándar y, a partir de Master of Reality (1971), bajó tres semitonos, a Do# Fa# Si Mi Sol# Do#. Para Heaven and Hell el grupo había vuelto a medio tono abajo. La Bella publica sus calibres de directo: del .008 al .032 para las guitarras afinadas medio tono abajo y del .009 al .042 para Do#.",
+      "de": "Tony Iommi spielte die ersten beiden Black-Sabbath-Alben in Standardstimmung ein und stimmte ab Master of Reality (1971) drei Halbtöne tiefer, auf Cis Fis H E Gis Cis. Bei Heaven and Hell war die Band wieder bei einem Halbton tiefer. La Bella nennt seine Live-Saitenstärken: .008 bis .032 für die Gitarren einen Halbton tiefer und .009 bis .042 für Cis.",
+      "fr": "Tony Iommi a enregistré les deux premiers albums de Black Sabbath en accordage standard puis, à partir de Master of Reality (1971), est descendu de trois demi-tons, en Do# Fa# Si Mi Sol# Do#. Pour Heaven and Hell, le groupe était revenu à un demi-ton plus bas. La Bella donne ses tirants de scène : du .008 au .032 pour les guitares accordées un demi-ton plus bas et du .009 au .042 pour le Do#.",
+      "sources": [
+        "gp-six-ways",
+        "gw-determination",
+        "ls-master-of-reality",
+        "labella-artist"
+      ]
+    },
+    "setup": [
+      {
+        "en": "After losing the tips of the middle and ring fingers of his fretting hand in an industrial accident at 17, Iommi tuned lower and used light strings, so that he could bend them with the thimbles he made for those fingers. Light sets were not made at the time, so he used banjo strings until Picato in Wales made sets for him.",
+        "es": "Tras perder las yemas de los dedos medio y anular de la mano con la que pisa las cuerdas en un accidente laboral a los 17 años, Iommi bajó la afinación y usó cuerdas finas para poder hacer bendings con los dedales que se fabricó para esos dedos. Entonces no se fabricaban juegos ligeros, así que usó cuerdas de banjo hasta que Picato, en Gales, le hizo juegos a medida.",
+        "de": "Nachdem er mit 17 bei einem Arbeitsunfall die Kuppen von Mittel- und Ringfinger seiner Greifhand verloren hatte, stimmte Iommi tiefer und zog dünne Saiten auf, damit er sie mit den selbst gemachten Fingerhüten auf diesen Fingern ziehen konnte. Leichte Sätze gab es damals nicht, also spielte er Banjosaiten, bis Picato in Wales Sätze für ihn anfertigte.",
+        "fr": "Après avoir perdu à 17 ans, dans un accident du travail, le bout du majeur et de l'annulaire de la main qui appuie sur les cordes, Iommi s'est accordé plus bas et a monté des cordes fines, pour pouvoir les tirer avec les dés qu'il s'était fabriqués pour ces doigts. Les jeux légers n'existaient pas encore, il a donc utilisé des cordes de banjo jusqu'à ce que Picato, au pays de Galles, lui fabrique des jeux.",
+        "sources": [
+          "gw-10-riffs",
+          "labella-artist",
+          "gp-1974",
+          "tg-wisdom"
+        ]
+      },
+      {
+        "en": "In 1974 he combined Ernie Ball light gauge strings for the top two strings with Picato light gauge for the other four, and changed strings twice a week, never right before a show. His bridge set the strings higher than usual, which also kept the light strings from rattling against the fretboard. With strings that light, he says, the guitar was always hard to tune.",
+        "es": "En 1974 combinaba cuerdas Ernie Ball de calibre ligero para las dos más agudas con Picato ligeras para las otras cuatro, y las cambiaba dos veces por semana, nunca justo antes de un concierto. Su puente dejaba las cuerdas más altas de lo normal, lo que además evitaba que las cuerdas finas trastearan contra el diapasón. Con cuerdas tan finas, dice, la guitarra siempre costaba de afinar.",
+        "de": "1974 kombinierte er leichte Ernie-Ball-Saiten für die beiden hohen Saiten mit leichten Picato-Saiten für die übrigen vier und wechselte zweimal pro Woche, nie direkt vor einem Auftritt. Seine Brücke legte die Saiten höher als üblich, was auch verhinderte, dass die dünnen Saiten auf dem Griffbrett schnarrten. Mit so dünnen Saiten, sagt er, sei die Gitarre immer schwer zu stimmen gewesen.",
+        "fr": "En 1974, il associait des Ernie Ball en tirant léger pour les deux cordes aiguës à des Picato légères pour les quatre autres, et changeait ses cordes deux fois par semaine, jamais juste avant un concert. Son chevalet montait les cordes plus haut que d'habitude, ce qui empêchait aussi les cordes fines de friser contre la touche. Avec des cordes aussi fines, dit-il, la guitare était toujours difficile à accorder.",
+        "sources": [
+          "gp-1974",
+          "gw-determination"
+        ]
+      },
+      {
+        "en": "Iommi says the band tuned down on Master of Reality to get more power and a fatter sound. On stage he uses different gauges for different songs: the songs from that album need a guitar with thicker strings, and otherwise it has generally been eights since the early days.",
+        "es": "Iommi cuenta que en Master of Reality bajaron la afinación para tener más pegada y un sonido más gordo. En directo usa calibres distintos según la canción: las de ese disco piden una guitarra con cuerdas más gruesas y, por lo demás, desde el principio ha usado casi siempre juegos del .008.",
+        "de": "Laut Iommi stimmte die Band auf Master of Reality tiefer, um mehr Druck und einen fetteren Sound zu bekommen. Live nimmt er für verschiedene Songs verschiedene Saitenstärken: Die Songs dieses Albums brauchen eine Gitarre mit dickeren Saiten, ansonsten meist 8er-Sätze, schon seit den frühen Tagen.",
+        "fr": "Iommi raconte que le groupe s'est accordé plus bas sur Master of Reality pour avoir plus de puissance et un son plus gras. Sur scène, il change de tirant selon les morceaux : ceux de cet album demandent une guitare montée en cordes plus grosses, et pour le reste c'est en général du .008 depuis les débuts.",
+        "sources": [
+          "ls-master-of-reality",
+          "gw-determination"
+        ]
+      }
+    ]
   }
 }

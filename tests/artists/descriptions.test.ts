@@ -4,7 +4,9 @@
  * when it would be too long, at the length limits in the four languages. The
  * templates are the real `seo` strings of the locale files; `fill` and the
  * length rule are those of `src/lib/seo/meta-core.ts` (which the tests cannot
- * import: it reads the locale files through the `@/` alias).
+ * import: it reads the locale files through the `@/` alias). The French lead
+ * says "d'" before a name that starts with a vowel and "de" otherwise; en, es
+ * and de are checked against the code as it was before that rule.
  */
 import { describe, expect, it } from 'vitest';
 import en from '../../src/i18n/locales/en.json';
@@ -14,6 +16,7 @@ import fr from '../../src/i18n/locales/fr.json';
 import { instruments } from '../../src/lib/data/instruments';
 import {
   sourcedDescriptionCandidates,
+  startsWithVowel,
   tuningListForms,
   type DescriptionStrings,
   type SourcedDescriptionInput,
@@ -27,8 +30,8 @@ const MAX_DESCRIPTION = 160;
 const length = (text: string) => [...text].length;
 const fits = (text: string) => length(text) >= MIN_DESCRIPTION && length(text) <= MAX_DESCRIPTION;
 
-function strings(locale: Locale): DescriptionStrings {
-  const seo = LOCALES[locale].seo as Record<string, unknown>;
+/** The `seo` templates of a locale file, or of `seo` when given (a locale's namespace with a key changed). */
+function strings(locale: Locale, seo = LOCALES[locale].seo as Record<string, unknown>): DescriptionStrings {
   return {
     templates: (key) => {
       const value = key.split('.').reduce<unknown>((node, part) => (node as Record<string, unknown> | undefined)?.[part], seo);
@@ -124,7 +127,7 @@ describe('sourced artist description: at the length limits, in four languages', 
   }
 });
 
-describe('sourced artist description: the two sourced artists, as built', () => {
+describe('sourced artist description: Kurt Cobain and Thurston Moore, as built', () => {
   const kurt = (locale: Locale): SourcedDescriptionInput => ({
     name: 'Kurt Cobain',
     tunings: ['fullStepDown', 'standard', 'halfStepDown', 'dropCSharp'].map(
@@ -156,5 +159,119 @@ describe('sourced artist description: the two sourced artists, as built', () => 
     ['fr', 'Accordages de Thurston Moore : CGDGCD, F#F#F#F#EB, GABDEG, ACCGG#C, F#F#GGAA et 3 autres. Cordes : .012-.054. Morceaux par accordage, avec leurs sources.'],
   ] as const)('Thurston Moore, %s', (locale, expected) => {
     expect(describe_(locale, moore)).toBe(expected);
+  });
+});
+
+/**
+ * `sourcedDescriptionCandidates` as it was before the French lead changed: the
+ * lead filled with the name as it is. Used to show that en, es and de did not
+ * change, and that French changed only in "de" before a vowel.
+ */
+function candidatesBefore(locale: Locale, input: SourcedDescriptionInput, s: DescriptionStrings): string[] {
+  const plural = new Intl.PluralRules(locale).select(input.tunings.length) === 'one' ? 'one' : 'other';
+  const lead = s.templates(`artistTuningsLead.${plural}`)[0];
+  const key = `artistSourcedDescription.${input.preset ? 'preset' : 'noPreset'}${input.gauge === undefined ? 'NoStrings' : ''}`;
+  return tuningListForms(locale, input.tunings, s).flatMap((form) =>
+    s.templates(key).map((template) =>
+      s.fill(template, {
+        lead: s.fill(lead, { name: input.name, tunings: form }),
+        ...(input.gauge === undefined ? {} : { gauge: input.gauge }),
+      }),
+    ),
+  );
+}
+
+/** The French `seo` namespace with the lead as it was before: "de {name}" for every name. */
+const frBefore = {
+  ...(fr.seo as Record<string, unknown>),
+  artistTuningsLead: { one: 'Accordage de {name} : {tunings}', other: 'Accordages de {name} : {tunings}' },
+};
+
+/** Names and what the French lead puts before the tunings. */
+const FRENCH_NAMES = [
+  ['Eric Clapton', "d'Eric Clapton"], // a vowel
+  ['Adam Test', "d'Adam Test"],
+  ['Éric Test', "d'Éric Test"], // an accented vowel
+  ['eddie test', "d'eddie test"], // a lower-case vowel: nothing in the model stops a name starting with one
+  ['Kurt Cobain', 'de Kurt Cobain'], // a consonant
+  ['Hank Test', 'de Hank Test'], // h: no elision (a foreign name)
+  ['Yngwie Test', 'de Yngwie Test'], // y: no elision
+] as const;
+
+/** Lists of tunings: one, two, four, and every site tuning (cut by the rule). */
+const tuningLists = (locale: Locale) => {
+  const names = tuningNames(locale);
+  return [names.slice(0, 1), names.slice(0, 2), names.slice(0, 4), [...names].sort((a, b) => length(b) - length(a))];
+};
+
+describe('sourced artist description: the French lead, "de" or "d\'"', () => {
+  it('a vowel is a, e, i, o or u, accented or not, in either case; not h or y', () => {
+    for (const name of ['Eric', 'Adam', 'Ian', 'Ozzy', 'Ulrich', 'Éric', 'Ève', 'Ïan', 'Ôscar', 'Über', 'eddie', 'éric']) {
+      expect(startsWithVowel(name), name).toBe(true);
+    }
+    for (const name of ['Kurt', 'Hank', 'Yngwie', 'yngwie', 'hank', 'Zakk', '"Dimebag"']) {
+      expect(startsWithVowel(name), name).toBe(false);
+    }
+  });
+
+  for (const [name, ofName] of FRENCH_NAMES) {
+    it(`${name}: "${ofName}", one tuning and several`, () => {
+      const one = describe_('fr', { name, tunings: ['Drop D'], gauge: '.010-.046', preset: true });
+      expect(one?.startsWith(`Accordage ${ofName} : Drop D. `), one).toBe(true);
+      const several = describe_('fr', { name, tunings: ['Drop D', 'Standard', 'Open G'], gauge: '.010-.046', preset: true });
+      expect(several?.startsWith(`Accordages ${ofName} : Drop D, Standard et Open G. `), several).toBe(true);
+    });
+  }
+
+  it('French changes only in "de" before a vowel: same candidates, same order, same length rule', () => {
+    for (const [name, ofName] of FRENCH_NAMES) {
+      for (const tunings of tuningLists('fr')) {
+        for (const entry of CASES) {
+          const input: SourcedDescriptionInput = { name, tunings, gauge: entry.strings ? '.010-.046' : undefined, preset: entry.preset };
+          const before = candidatesBefore('fr', input, strings('fr', frBefore));
+          const expected = startsWithVowel(name) ? before.map((text) => text.replace(`de ${name}`, ofName)) : before;
+          expect(sourcedDescriptionCandidates('fr', input, strings('fr')), `${name}, ${tunings.length} tunings, ${entry.key}`).toEqual(expected);
+        }
+      }
+    }
+  });
+
+  for (const locale of ['en', 'es', 'de'] as const) {
+    it(`${locale} is untouched: every candidate as before, for every kind of name`, () => {
+      for (const [name] of FRENCH_NAMES) {
+        for (const tunings of tuningLists(locale)) {
+          for (const entry of CASES) {
+            const input: SourcedDescriptionInput = { name, tunings, gauge: entry.strings ? '.010-.046' : undefined, preset: entry.preset };
+            expect(sourcedDescriptionCandidates(locale, input, strings(locale)), `${name}, ${tunings.length} tunings, ${entry.key}`).toEqual(
+              candidatesBefore(locale, input, strings(locale)),
+            );
+          }
+        }
+      }
+    });
+  }
+
+  it.each([
+    // en, es and de as the build before the French change wrote them.
+    ['en', "Eric Clapton's tunings: Standard and Open G. Strings: .010-.046. Songs sorted by tuning, each with its source, and a tuner set up to match."],
+    ['es', 'Afinaciones de Eric Clapton: Estándar y Sol abierto. Cuerdas: .010-.046. Canciones por afinación, cada una con su fuente, y un afinador ya ajustado.'],
+    ['de', 'Stimmungen von Eric Clapton: Standard und Open G. Saiten: .010-.046. Dazu die Songs nach Stimmung, jeweils mit Quelle, und ein fertig eingestelltes Stimmgerät.'],
+    ['fr', "Accordages d'Eric Clapton : Standard et Open G. Cordes : .010-.046. Les morceaux classés par accordage, chacun avec sa source, et un accordeur déjà réglé."],
+  ] as const)('Eric Clapton as built, %s', (locale, expected) => {
+    const tunings = ['standard', 'openG'].map(
+      (id) => (LOCALES[locale].tunings as Record<string, string>)[id] ?? guitar.tunings.find((tuning) => tuning.id === id)!.name,
+    );
+    expect(describe_(locale, { name: 'Eric Clapton', tunings, gauge: '.010-.046', preset: true })).toBe(expected);
+  });
+
+  it('a lead with {ofName} needs both forms, whatever the name: a missing one fails the build', () => {
+    const input: SourcedDescriptionInput = { name: 'Kurt Cobain', tunings: ['Drop D'], gauge: '.010-.046', preset: true };
+    const lead = fr.seo.artistTuningsLead;
+    const withoutVowel = { ...(fr.seo as Record<string, unknown>), artistTuningsLead: { ...lead, ofName: { other: lead.ofName.other } } };
+    expect(() => sourcedDescriptionCandidates('fr', input, strings('fr', withoutVowel))).toThrow('missing seo.artistTuningsLead.ofName.vowel in fr');
+    const withoutForms = { ...(fr.seo as Record<string, unknown>), artistTuningsLead: { one: lead.one, other: lead.other } };
+    expect(() => sourcedDescriptionCandidates('fr', input, strings('fr', withoutForms))).toThrow('missing seo.artistTuningsLead.ofName');
+    const enWithPlaceholder = { ...(en.seo as Record<string, unknown>), artistTuningsLead: { one: 'Tuning {ofName}: {tunings}', other: 'Tunings {ofName}: {tunings}' } };
+    expect(() => sourcedDescriptionCandidates('en', input, strings('en', enWithPlaceholder))).toThrow('missing seo.artistTuningsLead.ofName');
   });
 });

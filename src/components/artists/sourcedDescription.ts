@@ -9,7 +9,16 @@
  *
  * The wording, in the `seo` namespace:
  * - `artistTuningsLead.one` / `.other`: "{name}'s tuning: {tunings}", with the
- *   singular for one tuning;
+ *   singular for one tuning. A language whose word before the name changes
+ *   with the name's first letter writes `{ofName}` instead of the word and
+ *   `{name}`, and gives both forms in `artistTuningsLead.ofName.vowel` and
+ *   `.other`, each with `{name}`: French "Accordages {ofName} : {tunings}" with
+ *   "d'{name}" and "de {name}", so "Accordages d'Eric Clapton" and "Accordages
+ *   de Kurt Cobain". `vowel` is used when the name starts with a, e, i, o or u,
+ *   accented or not, in either case ("Eric", "Éric"); `other` otherwise,
+ *   including before h and y ("de Hank", "de Yngwie"). Both forms are read
+ *   whenever the lead has `{ofName}`, so a missing one fails the build. A lead
+ *   without `{ofName}` (en, es, de) is filled with the name as it is;
  * - `artistTuningsMore.one` / `.other`: "{count} more", the last item of a cut list;
  * - `artistSourcedDescription.<case>`: the sentences around it, `{lead}` and
  *   `{gauge}`, preferred first. The case is `preset` when the first tuning is a
@@ -60,15 +69,33 @@ export function tuningListForms(locale: string, tunings: string[], strings: Desc
   return forms;
 }
 
+/** True when the name starts with a, e, i, o or u, accented or not, in either case; not h or y. */
+export function startsWithVowel(name: string): boolean {
+  // NFD writes "É" as "E" and a combining accent, so the accent is not the first character.
+  return /^[aeiou]/i.test(name.normalize('NFD'));
+}
+
+/**
+ * The values of the lead's placeholders other than `{tunings}`: `{name}`, and
+ * `{ofName}` when the lead has it (see `artistTuningsLead.ofName` above).
+ */
+function leadParams(lead: string, name: string, strings: DescriptionStrings): Record<string, string> {
+  if (!lead.includes('{ofName}')) return { name };
+  const vowel = strings.templates('artistTuningsLead.ofName.vowel')[0];
+  const other = strings.templates('artistTuningsLead.ofName.other')[0];
+  return { name, ofName: strings.fill(startsWithVowel(name) ? vowel : other, { name }) };
+}
+
 /** Every candidate description, in the order of the rule; the caller takes the first that fits. */
 export function sourcedDescriptionCandidates(locale: string, input: SourcedDescriptionInput, strings: DescriptionStrings): string[] {
   const lead = strings.templates(`artistTuningsLead.${pluralForm(locale, input.tunings.length)}`)[0];
+  const params = leadParams(lead, input.name, strings);
   const key = `artistSourcedDescription.${input.preset ? 'preset' : 'noPreset'}${input.gauge === undefined ? 'NoStrings' : ''}`;
   const sentences = strings.templates(key);
   return tuningListForms(locale, input.tunings, strings).flatMap((form) =>
     sentences.map((template) =>
       strings.fill(template, {
-        lead: strings.fill(lead, { name: input.name, tunings: form }),
+        lead: strings.fill(lead, { ...params, tunings: form }),
         ...(input.gauge === undefined ? {} : { gauge: input.gauge }),
       }),
     ),

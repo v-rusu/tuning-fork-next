@@ -568,7 +568,7 @@
     "tuningHeading": "{tuning} tuning",
     "genreHeading": "{genre} guitarists",
     "openTuner": "Open the {tuning} tuner",
-    "tuningArtists": "Guitarists with songs in {tuning} tuning",
+    "tuningArtists": "Guitarists who used {tuning} tuning",
     "empty": "No guitarists listed.",
     "genreDescriptions": {
       "classic_rock": "Rock guitar from the 1960s to the 1980s, much of it rooted in the blues.",

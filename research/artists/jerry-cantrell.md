@@ -1,0 +1,76 @@
+# Jerry Cantrell: research note
+
+Data: `src/data/artists/jerry-cantrell.json` (`status: sourced`). Checked 2026-12-04; every source below was opened on that date and the sentence quoted is the one the fact rests on. Only tunings, strings, setup and published accounts of the recordings are used. He is living; nothing about his private life is on the page.
+
+Hal Leonard sources are the publisher's page-1 preview images on Sheet Music Direct, read by eye. Man in the Box, Rooster, Would?, Nutshell, Grind, Sludge Factory and Nothin' Song are sharp high-resolution renders (1276 px wide); Down in a Hole, No Excuses and Them Bones are low-resolution previews (522 px), enlarged with a canvas crop to read the tuning line.
+
+## Claims
+
+| Fact on the page | Source id | URL | Supporting sentence |
+| --- | --- | --- | --- |
+| Half step down (`halfStepDown`) is what he calls standard Alice in Chains tuning, the tuning of his primary G&L Rampage; his second Rampage is in drop D down a half step (`dropCSharp`, Db Ab Db Gb Bb Eb) | gw-facelift | https://www.guitarworld.com/features/jerry-cantrell-facelift | "Cantrell’s primary Rampage is tuned to what he calls “standard Alice in Chains tuning”: standard tuning one half step down (Eb Ab Db Gb Bb Eb)." and "A second Rampage that he purchased shortly after he acquired the first is in drop D tuning down one half step (Db Ab Db Gb Bb Eb)." |
+| The Facelift article dates from 2009 | gw-facelift | https://www.guitarworld.com/features/jerry-cantrell-facelift | "Originally published in Guitar World, December 2009" |
+| In 2009 he said the two original Rampages are heard on every record he had made | gw-facelift | https://www.guitarworld.com/features/jerry-cantrell-facelift | "I’ve bought plenty of other Rampages over the years, but the original two are still my favorites," and "They are heard on every record that I’ve ever done, and they are the guitars that I play the most." |
+| He replaced the weak locking nut of the Rampage with a Floyd Rose nut | gw-facelift | https://www.guitarworld.com/features/jerry-cantrell-facelift | "The signature model will feature a few tweaks I came up with simply because some elements of the original design were weak." and "So I replaced the nut with a Floyd Rose, which is a lot sturdier and more stable." |
+| The stock Kahler let the low E fall out of its saddle; the tremolo was countersunk, which added string tension and kept the string in place | gw-facelift | https://www.guitarworld.com/features/jerry-cantrell-facelift | "the guitar came stock with a Kahler tremolo system, and the low E string would fall out of the saddle when you pushed the tremolo bar all the way down." and "The solution was to countersink the tremolo, which put more tension on the strings and kept the E string sitting securely in the saddle." |
+| He preferred the Kahler to a Floyd Rose: as a heavy-handed rhythm player he pushed down too hard when muting on a Floyd and raised the pitch | gw-facelift | https://www.guitarworld.com/features/jerry-cantrell-facelift | "that never really worked for me because I’m a very heavy-handed rhythm player," and "Whenever I’d mute with a Floyd, I’d always push down too hard and inadvertently raise the pitch of the strings." and "That doesn’t happen with the Kahler." |
+| The Brighten interview dates from 2021 | gw-brighten | https://www.guitarworld.com/features/jerry-cantrell-brighten-tg | The dateline "Published 24 November 2021" and "On his new solo album, Brighten, he’s embracing country music" |
+| He doesn't think the band has ever recorded at regular pitch | gw-brighten | https://www.guitarworld.com/features/jerry-cantrell-brighten-tg | "I don’t think we’ve ever recorded in regular pitch, to be honest." |
+| He learned drop D from Eddie Van Halen's Unchained and was already tuning a half step down when the band formed; the dropped string is a step and a half below standard | gw-brighten | https://www.guitarworld.com/features/jerry-cantrell-brighten-tg | "I have to give Eddie Van Halen all the credit. I learned drop D because of Unchained." and "As we were forming the band, I was already messing with tuning a half step down anyway. So when you drop that lower string further, it’s a note and a half from standard." |
+| The dropped string adds thickness and sludge, for heavy songs such as Dam That River and lighter ones too (setup paragraph and the Dam That River note) | gw-brighten | https://www.guitarworld.com/features/jerry-cantrell-brighten-tg | "And that adds a ton of thickness and sludge – it can make you way more brutal sounding for the heavier shit, like Dam That River, but even on the lighter stuff, too." |
+| Open C# (C# G# C# F G# C#, described tuning with the octaves C#2 G#2 C#3 F3 G#3 C#4, which follow from open D tuned down a half step; the site has open D but not open D tuned down a half step) and the four songs he recorded in it: Over Now, Nothin' Song, Hurt a Long Time, Atone | gw-brighten | https://www.guitarworld.com/features/jerry-cantrell-brighten-tg | The question: "And it sounds like you’re using an open C# tuning (C#, G#, C#, F, G#, C#), which we’ve heard before on tracks like Over Now." His answer: "That is absolutely correct." and "It’s the fourth track I’ve recorded with that particular tuning – there’s Over Now, Nothin’ Song, Hurt A Long Time and now Atone." |
+| He likes the hypnotic drone of the tuning; on Atone it almost puts you in a trance, which is what he was going for | gw-brighten | https://www.guitarworld.com/features/jerry-cantrell-brighten-tg | "There’s a hypnotic drone to it – I’ve always been a big fan of that." and "The tuning almost puts you in a trance, which is what I was going for with Atone" |
+| Atone is from his solo album Brighten (the interview is about Brighten and calls Atone the new song) | gw-brighten | https://www.guitarworld.com/features/jerry-cantrell-brighten-tg | "Speaking of Songwriters, the acoustic you’re playing in the video for the new song Atone has certainly sparked a lot of speculation" |
+| Nothin' Song: Hal Leonard writes it as open D tuned down a half step (low to high Db Ab Db F Ab Db, the same notes as C# G# C# F G# C#) | hl-nothin-song | https://www.sheetmusicdirect.com/en-US/se/ID_No/165548/Product.aspx | Image, read by eye: page 1 of Hal Leonard's guitar tab transcription (preview https://s3.amazonaws.com/halleonard-pagepreviews/HL_DDS_1154657v5QT78FJy1.png), tuning legend: "Open D Tuning, Tune Down 1/2 Step: 1 = Db 4 = Db 2 = Ab 5 = Ab 3 = F 6 = Db" (the string numbers are circled in the image). |
+| Man in the Box is a half step down | hl-man-in-the-box | https://www.sheetmusicdirect.com/en-US/se/ID_No/65360/Product.aspx | Image, read by eye: page 1 of Hal Leonard's guitar tab transcription (preview https://s3.amazonaws.com/halleonard-pagepreviews/HL_DDS_0000000000095641.png), tuning line: "Tune down 1/2 step: (low to high) E♭-A♭-D♭-G♭-B♭-E♭". |
+| Rooster is a half step down | hl-rooster | https://www.sheetmusicdirect.com/en-US/se/ID_No/166457/Product.aspx | Image, read by eye: page 1 of Hal Leonard's guitar tab transcription (preview https://s3.amazonaws.com/halleonard-pagepreviews/HL_DDS_11611673NEp2TS220.png), tuning legend: "Tune down 1/2 step: 6 = E♭ 3 = G♭ 5 = A♭ 2 = B♭ 4 = D♭ 1 = E♭" (string numbers circled). |
+| Would? (Dirt) is a half step down | hl-would | https://www.sheetmusicdirect.com/en-US/se/ID_No/184120/Product.aspx | Image, read by eye: page 1 of Hal Leonard's guitar tab transcription (preview https://s3.amazonaws.com/halleonard-pagepreviews/HL_DDS_1241821YTtwW0im1H.png), headed "from Alice in Chains - Dirt", tuning line: "Tune down 1/2 step: (low to high) E♭-A♭-D♭-G♭-B♭-E♭". |
+| Down in a Hole: Hal Leonard's transcription of the MTV Unplugged version is a half step down | hl-down-in-a-hole | https://www.sheetmusicdirect.com/en-US/se/ID_No/68749/Product.aspx | Image, read by eye: page 1 of Hal Leonard's guitar tab transcription (preview https://s3.amazonaws.com/halleonard-pagepreviews/HL_DDS_0000000000014671.png), headed "from Alice in Chains - Unplugged", tuning line: "Tune down 1/2 step: (low to high) Eb-Ab-Db-Gb-Bb-Eb". Low resolution: the words are legible, the string names are blurred. |
+| Down in a Hole, Them Bones, Dam That River: MusicRadar's lesson on Dirt teaches the album half a step down, with Them Bones and Dam That River in drop D♭. A lesson shows the fingering, not the pitch of the record; the page says so for Down in a Hole and does not rest a song on the lesson alone | mr-dirt | https://www.musicradar.com/how-to/alice-in-chains-dirt-guitar-lesson-jerry-cantrell | "Jerry always tunes his guitar 1/2 a step down, but Them Bones/Dam That River areh in Drop Db so you'll need to detune your 6th (low Eb) string down a further step for that one." The lesson's list includes "4. Down In A Hole" (the typo "areh" is the source's). |
+| No Excuses is a half step down | hl-no-excuses | https://www.sheetmusicdirect.com/en-US/se/ID_No/65380/Product.aspx | Image, read by eye: page 1 of Hal Leonard's guitar tab transcription (preview https://s3.amazonaws.com/halleonard-pagepreviews/HL_DDS_0000000000234440.png), tuning line: "Tune down 1/2 step: (low to high) Eb-Ab-Db-Gb-Bb-Eb". Low resolution: the words are legible, the string names are blurred. |
+| Nutshell is a half step down | hl-nutshell | https://www.sheetmusicdirect.com/en-US/se/ID_No/1722282/Product.aspx | Image, read by eye: page 1 of Hal Leonard's guitar tab transcription (preview https://s3.amazonaws.com/halleonard-pagepreviews/HL_DDS_1572G6It4XWkj1.png), tuning legend: "Tune Down 1/2 Step: 1 = E♭ 4 = D♭ 2 = B♭ 5 = A♭ 3 = G♭ 6 = E♭" (string numbers circled). |
+| Grind is a half step down | hl-grind | https://www.sheetmusicdirect.com/en-US/se/ID_No/165070/Product.aspx | Image, read by eye: page 1 of Hal Leonard's guitar tab transcription (preview https://s3.amazonaws.com/halleonard-pagepreviews/HL_DDS_1152586k5VapULw50.png), tuning line: "Tune down 1/2 step: (low to high) E♭-A♭-D♭-G♭-B♭-E♭". |
+| Them Bones (Dirt) is in drop D tuned down a half step | hl-them-bones | https://www.sheetmusicdirect.com/en-US/se/ID_No/71904/Product.aspx | Image, read by eye: page 1 of Hal Leonard's guitar tab transcription (preview https://s3.amazonaws.com/halleonard-pagepreviews/HL_DDS_0000000000528300.png), headed "from Alice in Chains - Dirt", tuning line: "Drop D tuning, down 1/2 step: (low to high) Db-Ab-Db-Gb-Bb-Eb". Low resolution: enlarged seven times, the words read as quoted; the string names are blurred. |
+| Sludge Factory is in drop D tuned down a half step | hl-sludge-factory | https://www.sheetmusicdirect.com/en-US/se/ID_No/165508/Product.aspx | Image, read by eye: page 1 of Hal Leonard's guitar tab transcription (preview https://s3.amazonaws.com/halleonard-pagepreviews/HL_DDS_11546606WNy53cw7Q.png), tuning legend: "Drop D Tuning, Tune Down 1/2 Step: 1 = E♭ 4 = D♭ 2 = B♭ 5 = A♭ 3 = G♭ 6 = D♭" (string numbers circled). |
+| Ernie Ball RPS .010-.046, in Premier Guitar's 2024 list of his gear | pg-2024 | https://www.premierguitar.com/features/artist-features/jerry-cantrell-i-want-blood | "Electric: Ernie Ball RPS (.010–.046)" under the heading "Strings & Picks"; dateline "Oct 31, 2024" |
+| Ernie Ball's String Theory page on him features Regular Slinky 10-46 | eb-string-theory | https://www.ernieball.com/stringtheory/jerry-cantrell | "Featured Strings" followed by "Regular Slinky Nickel Wound 10-46 Gauge" |
+
+How the tunings are listed. The two tunings he names are site tunings: `halfStepDown` and `dropCSharp` (drop D tuned down a half step). Open D tuned down a half step is not a site tuning, so it is written by its notes as the interview gives them, with octaves (C#2 G#2 C#3 F3 G#3 C#4): Hal Leonard writes it as open D (D2 A2 D3 F#3 A3 D4) tuned down a half step, so the string order makes them certain. It is a semitone below a site tuning, not a tuning between two pitches, so it is not listed as `openD`. None is called his main tuning; "primary" on the page describes a guitar, as the source does.
+
+## Old data that was wrong
+
+- Drop B among his tunings (old label "Drop Cb"): no source opened this session gives it. Dropped.
+- Angry Chair in Drop Db: no source opened states its tuning. MusicRadar's lesson names only Them Bones and Dam That River as drop D♭, which would put Angry Chair a half step down, but that is an inference from a lesson, not a statement. Left out.
+- The old biography paragraph, which mentioned a death in the band, is gone; the page has no biography.
+
+## Old data that was right
+
+- Half step down and drop C# (the old "Drop Db") among his tunings (gw-facelift, gw-brighten).
+- Man in the Box, Rooster, Would?, Down in a Hole and No Excuses a half step down (Hal Leonard transcriptions).
+- Them Bones, Dam That River and Sludge Factory in drop C# (hl-them-bones, gw-brighten, hl-sludge-factory).
+- Ernie Ball .010-.046 strings (pg-2024, eb-string-theory).
+- The old gear note's "Eb standard is 'standard tuning' for Alice in Chains" (gw-facelift).
+
+## Left out and why
+
+Songs:
+- Angry Chair: see above.
+- Rain When I Die and the other Dirt songs in MusicRadar's lesson: only the lesson's general statement covers them, and no other source opened states their tuning.
+- We Die Young: named in the Facelift article as one of his songs, with no tuning.
+- Down in a Hole's album version: no transcription of it was opened. The page lists the song from Hal Leonard's MTV Unplugged transcription and says the lesson teaches the album version.
+
+Facts:
+- His amps, effects and pickups: outside the page's scope (tunings, strings and setup only).
+- The Rampage's Seymour Duncan pickup swap: gear, not setup of tuning or strings. Not used.
+- The String Theory page's transcript ("the first set of strings I ever got ever got were Ernie Ball's as well"): a statement about his first strings, not about what he plays. Not used.
+
+Sources tried that did not count:
+- Premier Guitar's "Jerry Cantrell's Epic Rig Rundown [2024]" and the older "Rig Rundown - Alice in Chains' Jerry Cantrell": no tuning or strings statement about him in the saved text (the "Ernie Ball Paradigm Slinky" line on some Premier Guitar pages belongs to another player's gear box on the same page).
+- Guitar World's 1996 interview on the self-titled album, its Black Gives Way to Blue interview, its two I Want Blood interviews and its rig article, MusicRadar's interview with him and Premier Guitar's "Playing Dumb" interview: opened, no statement about his tuning or strings.
+- Premier Guitar's "Electric Etudes: Alice in Chains": a lesson in his style, in drop D; it teaches fingering in the style, not the tuning of any record. Not used.
+
+Sources that could not be opened:
+- https://www.ernieball.com/stringtheory/jerry-cantrell answered 403 to curl; it was opened in headless Chromium instead and the rendered page saved (eb-string-theory). The Canadian Ernie Ball site also answered 403.
+- An American Musical Supply 2025 interview with him: HTTP 405.
+- Sheet Music Direct search pages (HTTP 403 to curl and in headless Chromium). Product pages were found through web search and the related-product links on product pages.
+- The old sources s1 (a reddit thread) and s2 (https://www.guitarguitar.co.uk/news/141772/, a shop's blog): a forum thread and a shop blog were not used.

@@ -2,88 +2,312 @@
   "name": "Jerry Cantrell",
   "bands": ["Alice in Chains"],
   "genre": "grunge_alt_rock",
-  "checked": "2026-01-21",
-  "status": "legacy",
+  "checked": "2026-12-04",
+  "status": "sourced",
   "sources": [
     {
-      "id": "s1",
-      "url": "https://www.reddit.com/r/AliceInChains/comments/ht1p5i/does_jerry_cantrell_know_what_standard_tuning_is/"
+      "id": "gw-facelift",
+      "url": "https://www.guitarworld.com/features/jerry-cantrell-facelift",
+      "title": "Jerry Cantrell: Facelift",
+      "publisher": "Guitar World",
+      "read": "2026-12-04"
     },
     {
-      "id": "s2",
-      "url": "https://www.guitarguitar.co.uk/news/141772/"
+      "id": "gw-brighten",
+      "url": "https://www.guitarworld.com/features/jerry-cantrell-brighten-tg",
+      "title": "Jerry Cantrell: I'm a guitar player who loves kickass riffs",
+      "publisher": "Guitar World",
+      "read": "2026-12-04"
     },
     {
-      "id": "s3",
-      "url": "https://www.ernieball.com/stringtheory/jerry-cantrell"
+      "id": "hl-man-in-the-box",
+      "url": "https://www.sheetmusicdirect.com/en-US/se/ID_No/65360/Product.aspx",
+      "title": "Man in the Box, guitar tab transcription, page 1",
+      "publisher": "Hal Leonard (Sheet Music Direct)",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "hl-rooster",
+      "url": "https://www.sheetmusicdirect.com/en-US/se/ID_No/166457/Product.aspx",
+      "title": "Rooster, guitar tab transcription, page 1",
+      "publisher": "Hal Leonard (Sheet Music Direct)",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "hl-would",
+      "url": "https://www.sheetmusicdirect.com/en-US/se/ID_No/184120/Product.aspx",
+      "title": "Would?, guitar tab transcription, page 1",
+      "publisher": "Hal Leonard (Sheet Music Direct)",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "hl-down-in-a-hole",
+      "url": "https://www.sheetmusicdirect.com/en-US/se/ID_No/68749/Product.aspx",
+      "title": "Down in a Hole, guitar tab transcription, page 1",
+      "publisher": "Hal Leonard (Sheet Music Direct)",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "mr-dirt",
+      "url": "https://www.musicradar.com/how-to/alice-in-chains-dirt-guitar-lesson-jerry-cantrell",
+      "title": "Learn to play every song from the classic Alice In Chains album Dirt on guitar",
+      "publisher": "MusicRadar",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "hl-no-excuses",
+      "url": "https://www.sheetmusicdirect.com/en-US/se/ID_No/65380/Product.aspx",
+      "title": "No Excuses, guitar tab transcription, page 1",
+      "publisher": "Hal Leonard (Sheet Music Direct)",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "hl-nutshell",
+      "url": "https://www.sheetmusicdirect.com/en-US/se/ID_No/1722282/Product.aspx",
+      "title": "Nutshell, guitar tab transcription, page 1",
+      "publisher": "Hal Leonard (Sheet Music Direct)",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "hl-grind",
+      "url": "https://www.sheetmusicdirect.com/en-US/se/ID_No/165070/Product.aspx",
+      "title": "Grind, guitar tab transcription, page 1",
+      "publisher": "Hal Leonard (Sheet Music Direct)",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "hl-them-bones",
+      "url": "https://www.sheetmusicdirect.com/en-US/se/ID_No/71904/Product.aspx",
+      "title": "Them Bones, guitar tab transcription, page 1",
+      "publisher": "Hal Leonard (Sheet Music Direct)",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "hl-sludge-factory",
+      "url": "https://www.sheetmusicdirect.com/en-US/se/ID_No/165508/Product.aspx",
+      "title": "Sludge Factory, guitar tab transcription, page 1",
+      "publisher": "Hal Leonard (Sheet Music Direct)",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "hl-nothin-song",
+      "url": "https://www.sheetmusicdirect.com/en-US/se/ID_No/165548/Product.aspx",
+      "title": "Nothin' Song, guitar tab transcription, page 1",
+      "publisher": "Hal Leonard (Sheet Music Direct)",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "pg-2024",
+      "url": "https://www.premierguitar.com/features/artist-features/jerry-cantrell-i-want-blood",
+      "title": "Alice in Chains' Jerry Cantrell Elevates His Hard-Rock Legacy",
+      "publisher": "Premier Guitar",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "eb-string-theory",
+      "url": "https://www.ernieball.com/stringtheory/jerry-cantrell",
+      "title": "Jerry Cantrell, String Theory",
+      "publisher": "Ernie Ball",
+      "read": "2026-12-04"
     }
   ],
   "tunings": [
     {
       "tuning": "halfStepDown",
-      "asWritten": "Eb Standard"
+      "note": {
+        "en": "What he calls standard Alice in Chains tuning, and the tuning of his primary G&L Rampage. In 2021 he said he doesn't think the band has ever recorded at regular pitch.",
+        "es": "Lo que él llama la afinación estándar de Alice in Chains, y la de su G&L Rampage principal. En 2021 dijo que no cree que la banda haya grabado nunca en la afinación normal.",
+        "de": "Das, was er die Standardstimmung von Alice in Chains nennt, und die Stimmung seiner wichtigsten G&L Rampage. 2021 sagte er, er glaube nicht, dass die Band jemals in normaler Stimmung aufgenommen hat.",
+        "fr": "Ce qu'il appelle l'accordage standard d'Alice in Chains, et celui de sa G&L Rampage principale. En 2021, il disait ne pas croire que le groupe ait jamais enregistré en accordage normal."
+      },
+      "sources": ["gw-facelift", "gw-brighten"]
     },
     {
       "tuning": "dropCSharp",
-      "asWritten": "Drop Db"
+      "note": {
+        "en": "With the guitar already a half step down, the dropped low string sits a step and a half below standard, as he puts it. His second G&L Rampage is tuned this way.",
+        "es": "Con la guitarra ya medio tono abajo, la sexta cuerda bajada queda un tono y medio por debajo de la afinación estándar, como él mismo explica. Su segunda G&L Rampage está afinada así.",
+        "de": "Da die Gitarre schon einen Halbton tiefer steht, liegt die heruntergestimmte tiefe Saite, wie er es beschreibt, anderthalb Töne unter Standard. Seine zweite G&L Rampage ist so gestimmt.",
+        "fr": "La guitare étant déjà un demi-ton plus bas, la corde grave descendue se retrouve un ton et demi sous le standard, comme il l'explique. Sa deuxième G&L Rampage est accordée ainsi."
+      },
+      "sources": ["gw-brighten", "gw-facelift"]
     },
     {
-      "tuning": "dropB",
-      "asWritten": "Drop Cb"
+      "tuning": { "label": "C#G#C#FG#C#", "notes": ["C#2", "G#2", "C#3", "F3", "G#3", "C#4"] },
+      "note": {
+        "en": "Open D tuned down a half step, as Hal Leonard writes it for Nothin' Song. In 2021 he named four songs he had recorded in it and said he likes the hypnotic drone it gives.",
+        "es": "Re abierto bajado medio tono, como lo escribe Hal Leonard para Nothin' Song. En 2021 nombró cuatro canciones que había grabado con ella y dijo que le gusta el bordón hipnótico que da.",
+        "de": "Open D, einen Halbton tiefer, so schreibt es Hal Leonard für Nothin' Song. 2021 nannte er vier Songs, die er in dieser Stimmung aufgenommen hatte, und sagte, er möge den hypnotischen Bordun, den sie erzeugt.",
+        "fr": "Open D descendu d'un demi-ton, comme l'écrit Hal Leonard pour Nothin' Song. En 2021, il citait quatre morceaux qu'il avait enregistrés dans cet accordage et disait aimer le bourdon hypnotique qu'il donne."
+      },
+      "sources": ["gw-brighten", "hl-nothin-song"]
     }
   ],
   "songs": [
     {
       "title": "Man in the Box",
       "tuning": "halfStepDown",
-      "asWritten": "Eb Standard"
+      "sources": ["hl-man-in-the-box"]
     },
     {
       "title": "Rooster",
       "tuning": "halfStepDown",
-      "asWritten": "Eb Standard"
+      "sources": ["hl-rooster"]
     },
     {
       "title": "Would?",
       "tuning": "halfStepDown",
-      "asWritten": "Eb Standard"
-    },
-    {
-      "title": "Them Bones",
-      "tuning": "dropCSharp",
-      "asWritten": "Drop Db"
-    },
-    {
-      "title": "Dam That River",
-      "tuning": "dropCSharp",
-      "asWritten": "Drop Db"
+      "note": {
+        "en": "Dirt.",
+        "es": "Del disco Dirt.",
+        "de": "Aus Dirt.",
+        "fr": "Extrait de Dirt."
+      },
+      "sources": ["hl-would"]
     },
     {
       "title": "Down in a Hole",
       "tuning": "halfStepDown",
-      "asWritten": "Eb Standard"
-    },
-    {
-      "title": "Angry Chair",
-      "tuning": "dropCSharp",
-      "asWritten": "Drop Db"
+      "note": {
+        "en": "Hal Leonard's transcription is of the MTV Unplugged version. MusicRadar's lesson on Dirt teaches the album version a half step down, which shows the fingering rather than the pitch of the record.",
+        "es": "La transcripción de Hal Leonard es de la versión de MTV Unplugged. La lección de MusicRadar sobre Dirt enseña la versión del disco medio tono abajo, lo que muestra la digitación, no la altura de la grabación.",
+        "de": "Die Transkription von Hal Leonard gibt die Version von MTV Unplugged wieder. Die Lektion von MusicRadar zu Dirt bringt die Albumversion einen Halbton tiefer bei. Das zeigt die Griffe, nicht die Tonhöhe der Aufnahme.",
+        "fr": "La transcription de Hal Leonard est celle de la version MTV Unplugged. La leçon de MusicRadar sur Dirt enseigne la version de l'album un demi-ton plus bas, ce qui renseigne sur le doigté, pas sur la hauteur de l'enregistrement."
+      },
+      "sources": ["hl-down-in-a-hole", "mr-dirt"]
     },
     {
       "title": "No Excuses",
       "tuning": "halfStepDown",
-      "asWritten": "Eb Standard"
+      "sources": ["hl-no-excuses"]
+    },
+    {
+      "title": "Nutshell",
+      "tuning": "halfStepDown",
+      "sources": ["hl-nutshell"]
+    },
+    {
+      "title": "Grind",
+      "tuning": "halfStepDown",
+      "sources": ["hl-grind"]
+    },
+    {
+      "title": "Them Bones",
+      "tuning": "dropCSharp",
+      "note": {
+        "en": "Dirt. Hal Leonard's transcription has drop D tuned down a half step.",
+        "es": "Del disco Dirt. La transcripción de Hal Leonard la pone en drop D bajado medio tono.",
+        "de": "Aus Dirt. Die Transkription von Hal Leonard steht in Drop D, einen Halbton tiefer.",
+        "fr": "Extrait de Dirt. La transcription de Hal Leonard est en drop D descendu d'un demi-ton."
+      },
+      "sources": ["hl-them-bones", "mr-dirt"]
+    },
+    {
+      "title": "Dam That River",
+      "tuning": "dropCSharp",
+      "note": {
+        "en": "He names it as a heavy song that gets its weight from the dropped low string.",
+        "es": "Él mismo la cita como canción pesada que saca su peso de la sexta cuerda bajada.",
+        "de": "Er nennt ihn als schweren Song, der sein Gewicht von der heruntergestimmten tiefen Saite bekommt.",
+        "fr": "Il le cite lui-même comme un morceau lourd qui tient son poids de la corde grave descendue."
+      },
+      "sources": ["gw-brighten", "mr-dirt"]
     },
     {
       "title": "Sludge Factory",
       "tuning": "dropCSharp",
-      "asWritten": "Drop Db"
+      "sources": ["hl-sludge-factory"]
+    },
+    {
+      "title": "Over Now",
+      "tuning": { "label": "C#G#C#FG#C#", "notes": ["C#2", "G#2", "C#3", "F3", "G#3", "C#4"] },
+      "note": {
+        "en": "In his own words, one of the songs he recorded in this tuning.",
+        "es": "Según él mismo, una de las canciones que grabó con esta afinación.",
+        "de": "Nach seinen eigenen Worten einer der Songs, die er in dieser Stimmung aufgenommen hat.",
+        "fr": "Selon ses propres mots, l'un des morceaux qu'il a enregistrés dans cet accordage."
+      },
+      "sources": ["gw-brighten"]
+    },
+    {
+      "title": "Nothin' Song",
+      "tuning": { "label": "C#G#C#FG#C#", "notes": ["C#2", "G#2", "C#3", "F3", "G#3", "C#4"] },
+      "note": {
+        "en": "Hal Leonard writes it as open D tuned down a half step, and he names it among his songs in this tuning.",
+        "es": "Hal Leonard la escribe como Re abierto bajado medio tono, y él la nombra entre sus canciones con esta afinación.",
+        "de": "Hal Leonard notiert ihn als Open D, einen Halbton tiefer, und er selbst zählt ihn zu seinen Songs in dieser Stimmung.",
+        "fr": "Hal Leonard le note en Open D descendu d'un demi-ton, et il le cite parmi ses morceaux dans cet accordage."
+      },
+      "sources": ["hl-nothin-song", "gw-brighten"]
+    },
+    {
+      "title": "Hurt a Long Time",
+      "tuning": { "label": "C#G#C#FG#C#", "notes": ["C#2", "G#2", "C#3", "F3", "G#3", "C#4"] },
+      "note": {
+        "en": "In his own words, one of the songs he recorded in this tuning.",
+        "es": "Según él mismo, una de las canciones que grabó con esta afinación.",
+        "de": "Nach seinen eigenen Worten einer der Songs, die er in dieser Stimmung aufgenommen hat.",
+        "fr": "Selon ses propres mots, l'un des morceaux qu'il a enregistrés dans cet accordage."
+      },
+      "sources": ["gw-brighten"]
+    },
+    {
+      "title": "Atone",
+      "tuning": { "label": "C#G#C#FG#C#", "notes": ["C#2", "G#2", "C#3", "F3", "G#3", "C#4"] },
+      "note": {
+        "en": "From his solo album Brighten. He said the tuning almost puts you in a trance, which is what he was going for.",
+        "es": "De su disco en solitario Brighten. Dijo que la afinación casi te pone en trance, que era justo lo que buscaba.",
+        "de": "Von seinem Soloalbum Brighten. Er sagte, die Stimmung versetze einen fast in Trance, und genau darauf habe er es angelegt.",
+        "fr": "Extrait de son album solo Brighten. Il disait que l'accordage met presque en transe, et que c'était exactement ce qu'il cherchait."
+      },
+      "sources": ["gw-brighten"]
     }
   ],
-  "strings": [],
-  "legacy": {
-    "bio": "Jerry Fulton Cantrell Jr. (born 1966) is the primary songwriter and guitarist of Alice in Chains, one of grunge's most influential bands. His heavy riffs combined with Layne Staley's (and later William DuVall's) vocals created a dark, sludgy sound distinct from Seattle peers. Cantrell's use of the talk box and wah pedal became signature elements. After Staley's death in 2002, Cantrell continued with solo work and eventually reformed Alice in Chains. His riff-writing influenced countless metal and alternative bands. Alice in Chains has sold over 30 million albums worldwide.",
-    "gearNotes": "Cantrell has stated that Eb standard is 'standard tuning' for Alice in Chains - essentially everything is down a half-step. He uses remarkably light .010 gauge strings even for Drop Db tuning, proving heavy tones don't require heavy strings. His G&L Rampage guitars and later his signature models feature hot pickups that compensate for lighter string tension. Cantrell's riffs often emphasize semitones and dissonant intervals that define the AIC sound. His use of the Dunlop wah and talk box (heard on 'Man in the Box') became integral to the band's identity.",
-    "stringBrand": "Ernie Ball",
-    "stringGauge": ".010-.046"
+  "strings": [
+    {
+      "brand": "Ernie Ball",
+      "set": "RPS",
+      "gauges": [0.01, 0.046],
+      "range": true,
+      "note": {
+        "en": "Premier Guitar's 2024 list of his gear. Ernie Ball's String Theory page on him features Regular Slinky 10-46.",
+        "es": "Según la lista de su equipo que publicó Premier Guitar en 2024. La página String Theory de Ernie Ball dedicada a él destaca las Regular Slinky 10-46.",
+        "de": "Laut der Liste seiner Ausrüstung von Premier Guitar aus dem Jahr 2024. Die String-Theory-Seite von Ernie Ball über ihn stellt Regular Slinky 10-46 vor.",
+        "fr": "D'après la liste de son matériel publiée par Premier Guitar en 2024. La page String Theory qu'Ernie Ball lui consacre met en avant les Regular Slinky 10-46."
+      },
+      "sources": ["pg-2024", "eb-string-theory"]
+    }
+  ],
+  "text": {
+    "summary": {
+      "en": "Jerry Cantrell tunes a half step down, which he calls standard Alice in Chains tuning, and drops the low string further, to C#, for songs such as Them Bones and Dam That River. For Nothin' Song and Atone he uses open D tuned down a half step. Premier Guitar's 2024 list of his gear gives Ernie Ball RPS .010-.046 strings.",
+      "es": "Jerry Cantrell afina medio tono abajo, lo que él llama la afinación estándar de Alice in Chains, y baja más la sexta cuerda, hasta Do#, en canciones como Them Bones y Dam That River. En Nothin' Song y Atone usa Re abierto bajado medio tono. La lista de su equipo que publicó Premier Guitar en 2024 da cuerdas Ernie Ball RPS .010-.046.",
+      "de": "Jerry Cantrell stimmt einen Halbton tiefer, was er die Standardstimmung von Alice in Chains nennt, und stimmt für Songs wie Them Bones und Dam That River die tiefe Saite weiter bis auf Cis herunter. Für Nothin' Song und Atone nimmt er Open D, einen Halbton tiefer. Die Liste seiner Ausrüstung von Premier Guitar aus dem Jahr 2024 nennt Saiten von Ernie Ball, RPS .010-.046.",
+      "fr": "Jerry Cantrell s'accorde un demi-ton plus bas, ce qu'il appelle l'accordage standard d'Alice in Chains, et descend encore la corde grave jusqu'au Do# pour des morceaux comme Them Bones et Dam That River. Pour Nothin' Song et Atone, il utilise l'Open D descendu d'un demi-ton. La liste de son matériel publiée par Premier Guitar en 2024 donne des cordes Ernie Ball RPS en .010-.046.",
+      "sources": ["gw-facelift", "gw-brighten", "hl-them-bones", "hl-nothin-song", "pg-2024"]
+    },
+    "setup": [
+      {
+        "en": "He learned drop D from Eddie Van Halen's Unchained and was already tuning a half step down when Alice in Chains formed. He says the dropped string adds a ton of thickness and sludge, which suits heavier songs such as Dam That River but adds weight to the lighter ones too.",
+        "es": "Aprendió el drop D por Unchained, de Eddie Van Halen, y ya afinaba medio tono abajo cuando se formó Alice in Chains. Dice que la cuerda bajada añade muchísimo cuerpo y densidad, algo que encaja con canciones pesadas como Dam That River, pero que también da peso a las más ligeras.",
+        "de": "Drop D lernte er durch Unchained von Eddie Van Halen, und als Alice in Chains sich gründete, stimmte er schon einen Halbton tiefer. Er sagt, die heruntergestimmte Saite bringe jede Menge Masse und Dreck in den Sound. Das passe zu schwereren Songs wie Dam That River, gebe aber auch den leichteren Gewicht.",
+        "fr": "Il a appris le drop D grâce à Unchained d'Eddie Van Halen, et il s'accordait déjà un demi-ton plus bas quand Alice in Chains s'est formé. Selon lui, la corde descendue ajoute énormément d'épaisseur et de crasse au son, ce qui convient aux morceaux lourds comme Dam That River mais donne aussi du poids aux plus légers.",
+        "sources": ["gw-brighten"]
+      },
+      {
+        "en": "His two original G&L Rampages are tuned differently, the first a half step down and the second in drop D down a half step. In 2009 he said they were heard on every record he had made.",
+        "es": "Sus dos G&L Rampage originales tienen afinaciones distintas: la primera va medio tono abajo y la segunda en drop D bajado medio tono. En 2009 dijo que se oían en todos los discos que había grabado.",
+        "de": "Seine zwei originalen G&L Rampages sind unterschiedlich gestimmt, die erste einen Halbton tiefer, die zweite in Drop D, einen Halbton tiefer. 2009 sagte er, sie seien auf jeder Platte zu hören, die er gemacht habe.",
+        "fr": "Ses deux G&L Rampage d'origine ne sont pas accordées pareil, la première un demi-ton plus bas, la seconde en drop D descendu d'un demi-ton. En 2009, il disait qu'on les entendait sur tous les disques qu'il avait enregistrés.",
+        "sources": ["gw-facelift"]
+      },
+      {
+        "en": "He replaced the weak locking nut of the Rampage with a Floyd Rose nut. The stock Kahler let the low E fall out of its saddle when he pushed the bar all the way down, so the tremolo was countersunk, which put more tension on the strings and kept the string in place. He preferred the Kahler to a Floyd Rose because, as a heavy-handed rhythm player, he pushed down too hard when muting on a Floyd and raised the pitch of the strings.",
+        "es": "Cambió la cejuela de bloqueo de la Rampage, que era débil, por una de Floyd Rose. Con el Kahler de serie, la sexta cuerda se salía de la silleta cuando bajaba la palanca a fondo, así que se embutió el trémolo en el cuerpo, lo que dio más tensión a las cuerdas y mantuvo la cuerda en su sitio. Prefería el Kahler a un Floyd Rose porque toca la rítmica con mano dura y, al apagar las cuerdas sobre un Floyd, apretaba demasiado y subía la afinación.",
+        "de": "Den schwachen Klemmsattel der Rampage ersetzte er durch einen Floyd-Rose-Sattel. Beim serienmäßigen Kahler sprang die tiefe E-Saite aus dem Reiter, wenn er den Hebel ganz nach unten drückte. Deshalb wurde das Tremolo tiefer in den Korpus eingelassen, was die Saitenspannung erhöhte und die Saite an ihrem Platz hielt. Den Kahler zog er einem Floyd Rose vor, weil er als Rhythmusspieler mit harter Hand beim Abdämpfen auf einem Floyd zu fest drückte und die Saiten höher klangen.",
+        "fr": "Il a remplacé le sillet de blocage de la Rampage, trop fragile, par un sillet Floyd Rose. Avec le Kahler d'origine, la corde de Mi grave sortait de son pontet quand il enfonçait la barre à fond, et le vibrato a donc été encastré plus profondément, ce qui a augmenté la tension des cordes et maintenu la corde en place. Il préférait le Kahler à un Floyd Rose parce que, rythmicien à la main lourde, il appuyait trop fort en étouffant les cordes sur un Floyd et les faisait monter.",
+        "sources": ["gw-facelift"]
+      }
+    ]
   }
 }
