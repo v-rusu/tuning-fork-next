@@ -24,12 +24,13 @@
  *   `{gauge}`, preferred first. The case is `preset` when the first tuning is a
  *   site tuning (the page has a tuner set up to match, and only then may the
  *   text say so), else `noPreset`; with `NoStrings` when the artist has no
- *   strings entry; with `NoSongs` after that when the artist has no songs (the
- *   page lists none, so the text says what it has instead: the gauges of each
- *   strings entry, the notes of each tuning, the sources). Eight cases:
- *   `preset`, `noPreset`, `presetNoStrings`, `noPresetNoStrings`, and
- *   `presetNoSongs`, `noPresetNoSongs`, `presetNoStringsNoSongs`,
- *   `noPresetNoStringsNoSongs`. The `NoSongs` templates never name songs.
+ *   strings entry; with `NoSongs` after that when the artist has no songs
+ *   (`hasSongs` false). Eight cases: `preset`, `noPreset`, `presetNoStrings`,
+ *   `noPresetNoStrings`, and `presetNoSongs`, `noPresetNoSongs`,
+ *   `presetNoStringsNoSongs`, `noPresetNoStringsNoSongs`. A page without songs
+ *   lists none, so the `NoSongs` templates never name songs: they name what the
+ *   page has instead (the gauges of each set where there are strings, the
+ *   notes of each tuning, the sources, the tuner in the `preset` ones).
  *
  * The rule that cuts a long list: candidates come fullest list first. Every
  * tuning named, in the file's order, joined as the language lists things
