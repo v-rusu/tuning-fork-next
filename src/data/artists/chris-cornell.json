@@ -105,7 +105,7 @@
     },
     {
       "id": "mn-pretty-noose",
-      "url": "https://www.musicnotes.com/sheetmusic/MN0100883/73649",
+      "url": "https://www.musicnotes.com/sheetmusic/soundgarden/pretty-noose/MN0100883",
       "title": "Pretty Noose, guitar tab transcription, page 1",
       "publisher": "Musicnotes",
       "read": "2026-12-04"
@@ -198,6 +198,7 @@
     {
       "title": "Black Hole Sun",
       "tuning": "dropD",
+      "band": "Soundgarden",
       "note": {
         "en": "The studio recording on Superunknown. Hal Leonard's transcription names Cornell's guitar part, and Guitar World's list of the gear on the recording also gives drop D.",
         "es": "La grabación de estudio de Superunknown. La transcripción de Hal Leonard indica cuál es la parte de guitarra de Cornell, y la lista de equipo que da Guitar World para esa grabación también indica drop D.",
@@ -209,6 +210,7 @@
     {
       "title": "Outshined",
       "tuning": "dropD",
+      "band": "Soundgarden",
       "note": {
         "en": "Hal Leonard's transcription for one guitar does not say whose part it follows.",
         "es": "La transcripción de Hal Leonard para una sola guitarra no dice de quién es la parte que sigue.",
@@ -220,6 +222,7 @@
     {
       "title": "Spoonman",
       "tuning": "dropD",
+      "band": "Soundgarden",
       "note": {
         "en": "Superunknown. Hal Leonard's transcription gives one tuning for all three guitar parts and does not say who plays which.",
         "es": "Del disco Superunknown. La transcripción de Hal Leonard da una sola afinación para las tres partes de guitarra y no dice quién toca cada una.",
@@ -231,6 +234,7 @@
     {
       "title": "Jesus Christ Pose",
       "tuning": "dropD",
+      "band": "Soundgarden",
       "note": {
         "en": "The music is credited to all four members. Hal Leonard's transcription for one guitar does not say whose part it follows.",
         "es": "La música está acreditada a los cuatro miembros. La transcripción de Hal Leonard para una sola guitarra no dice de quién es la parte que sigue.",
@@ -242,6 +246,7 @@
     {
       "title": "Rusty Cage",
       "tuning": { "label": "BADGBE", "notes": ["B1", "A2", "D3", "G3", "B3", "E4"] },
+      "band": "Soundgarden",
       "note": {
         "en": "Kim Thayil recalls Cornell dropping the low string to B to write songs such as this one, in the Badmotorfinger era.",
         "es": "Kim Thayil recuerda que Cornell bajaba la sexta cuerda a Si para componer canciones como esta, en la época de Badmotorfinger.",
@@ -253,6 +258,7 @@
     {
       "title": "Mind Riot",
       "tuning": { "label": "EEEEEE", "notes": ["E2", "E2", "E3", "E3", "E4", "E4"] },
+      "band": "Soundgarden",
       "note": {
         "en": "Badmotorfinger. Kim Thayil says the tuning was Cornell's idea.",
         "es": "Del disco Badmotorfinger. Kim Thayil cuenta que la afinación fue idea de Cornell.",
@@ -264,6 +270,7 @@
     {
       "title": "My Wave",
       "tuning": { "label": "EEBBBB", "notes": ["E2", "E2", "B2", "B3", "B3", "B3"] },
+      "band": "Soundgarden",
       "note": {
         "en": "Superunknown. Hal Leonard's transcription and Cornell's own account give this tuning; a 2025 Guitar World article gives E E B B B E.",
         "es": "Del disco Superunknown. La transcripción de Hal Leonard y lo que contó el propio Cornell dan esta afinación; un artículo de Guitar World de 2025 da Mi Mi Si Si Si Mi.",
@@ -275,6 +282,7 @@
     {
       "title": "The Day I Tried to Live",
       "tuning": { "label": "EEBBBB", "notes": ["E2", "E2", "B2", "B3", "B3", "B3"] },
+      "band": "Soundgarden",
       "note": {
         "en": "Superunknown, in Hal Leonard's transcription. Kim Thayil recalls Cornell and Ben Shepherd using this tuning on the album; a 2025 Guitar World article gives E E B B B E.",
         "es": "Del disco Superunknown, según la transcripción de Hal Leonard. Kim Thayil recuerda que Cornell y Ben Shepherd usaron esta afinación en ese disco; un artículo de Guitar World de 2025 da Mi Mi Si Si Si Mi.",
@@ -286,6 +294,7 @@
     {
       "title": "Been Away Too Long",
       "tuning": { "label": "EEBBBB", "notes": ["E2", "E2", "B2", "B3", "B3", "B3"] },
+      "band": "Soundgarden",
       "note": {
         "en": "He found the riff on an old Gretsch hollowbody that was already in this tuning.",
         "es": "El riff le salió con una vieja Gretsch de caja hueca que ya estaba en esta afinación.",
@@ -297,6 +306,7 @@
     {
       "title": "Burden in My Hand",
       "tuning": { "label": "CGCGGE", "notes": ["C2", "G2", "C3", "G3", "G3", "E4"] },
+      "band": "Soundgarden",
       "note": {
         "en": "Hal Leonard's transcription for one guitar does not say whose part it follows.",
         "es": "La transcripción de Hal Leonard para una sola guitarra no dice de quién es la parte que sigue.",
@@ -308,6 +318,7 @@
     {
       "title": "Pretty Noose",
       "tuning": { "label": "CGCGGE", "notes": ["C2", "G2", "C3", "G3", "G3", "E4"] },
+      "band": "Soundgarden",
       "note": {
         "en": "Musicnotes' transcription gives this tuning, and MusicRadar's lesson teaches both Cornell's and Kim Thayil's parts in it.",
         "es": "La transcripción de Musicnotes da esta afinación, y la lección de MusicRadar enseña con ella tanto la parte de Cornell como la de Kim Thayil.",

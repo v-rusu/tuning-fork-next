@@ -1,0 +1,201 @@
+{
+  "section": "Songs",
+  "heading": {
+    "one": "{song} by {band}: guitar tuning",
+    "other": "{song} by {band}: guitar tunings"
+  },
+  "lead": {
+    "onePart": "{artist} played {song} in {tuning} tuning.",
+    "oneTuning": {
+      "one": "{artists} played {song} in {tuning} tuning.",
+      "other": "{artists} played {song} in {tuning} tuning."
+    },
+    "tunings": "The guitar parts listed below were played in different tunings: {tunings}."
+  },
+  "openTuner": "Open the tuner",
+  "parts": "Guitar parts",
+  "notesFromLow": "Low to high: {notes}",
+  "sameTuning": {
+    "one": "Other songs by {band} in the same tuning",
+    "other": "Other songs by {band} in each of these tunings"
+  },
+  "sources": "Sources",
+  "sourceLanguage": "(in {language})",
+  "sourceRef": "Source {number}",
+  "corrections": "If you spot a mistake on this page, email us at {email}.",
+  "title": {
+    "oneTuning": [
+      "{song} by {band}: {tuning} Guitar Tuning",
+      "{song} by {band}: {tuning} Tuning",
+      "{song} by {band}: Guitar Tuning",
+      "{song} by {band}: Tuning"
+    ],
+    "tunings": [
+      "{song} by {band}: Guitar Tunings",
+      "{song} by {band}: Tunings"
+    ]
+  },
+  "description": {
+    "lead": {
+      "onePart": [
+        "{artist} played {song} by {band} in {tuning} tuning.",
+        "{artist} played {song} in {tuning} tuning."
+      ],
+      "oneTuning": {
+        "one": [
+          "{artists} played {song} by {band} in {tuning} tuning.",
+          "{artists} played {song} in {tuning} tuning."
+        ],
+        "other": [
+          "{artists} played {song} by {band} in {tuning} tuning.",
+          "{artists} played {song} in {tuning} tuning."
+        ]
+      },
+      "tunings": [
+        "The guitar parts of {song} by {band} listed here were played in different tunings: {tunings}.",
+        "The guitar parts of {song} by {band} listed here were played in different tunings."
+      ]
+    },
+    "tuner": {
+      "one": [
+        "{lead} The notes from low to high, a tuner set up to match, and the source.",
+        "{lead} Notes from low to high, a matching tuner, and the source.",
+        "{lead} With a tuner set up to match and the source.",
+        "{lead}"
+      ],
+      "other": [
+        "{lead} The notes from low to high, a tuner set up to match, and the sources.",
+        "{lead} Notes from low to high, a matching tuner, and the sources.",
+        "{lead} With a tuner set up to match and the sources.",
+        "{lead}"
+      ]
+    },
+    "someTuner": {
+      "one": [
+        "{lead} The notes from low to high, the source, and a link to the tuner.",
+        "{lead} With the source and a link to the tuner.",
+        "{lead}"
+      ],
+      "other": [
+        "{lead} The notes from low to high, the sources, and a link to the tuner.",
+        "{lead} With the sources and a link to the tuner.",
+        "{lead}"
+      ]
+    },
+    "noTuner": {
+      "one": [
+        "{lead} The notes from low to high, with the source.",
+        "{lead}"
+      ],
+      "other": [
+        "{lead} The notes from low to high, with the sources.",
+        "{lead}"
+      ]
+    }
+  },
+  "index": {
+    "heading": "Guitar tunings by song",
+    "intro": "Each song's page says which guitarist played it in which tuning, gives the notes from low to high and cites where each tuning comes from. The songs are grouped by band.",
+    "title": [
+      "Guitar Tunings by Song, Sorted by Band",
+      "Guitar Tunings by Song"
+    ],
+    "description": {
+      "one": [
+        "The tunings of the guitar parts in {count} song. On its page: who played each part, the notes from low to high, and the sources."
+      ],
+      "other": [
+        "The tunings of the guitar parts in {count} songs, grouped by band. For each song: who played each part, the notes from low to high, and the sources."
+      ]
+    }
+  },
+  "bandLink": "Every song by {band} on this site, sorted by tuning",
+  "count": {
+    "songs": {
+      "one": "{count} song",
+      "other": "{count} songs"
+    },
+    "tunings": {
+      "one": "{count} tuning",
+      "other": "{count} tunings"
+    }
+  },
+  "band": {
+    "heading": "{band}: guitar tunings by song",
+    "lead": {
+      "one": {
+        "one": "{songs} song by {band} with a sourced tuning.",
+        "other": "{songs} song by {band} with guitar parts in {tunings} sourced tunings."
+      },
+      "other": {
+        "one": "{songs} songs by {band} with a sourced tuning, all in the same tuning.",
+        "other": "{songs} songs by {band} with a sourced tuning, in {tunings} tunings."
+      }
+    },
+    "guitarists": {
+      "stringsAndSetup": {
+        "one": "Strings and setup are on the guitarist's page: {artists}.",
+        "other": "Strings and setup are on each guitarist's page: {artists}."
+      },
+      "setup": {
+        "one": "Setup notes are on the guitarist's page: {artists}.",
+        "other": "Setup notes are on each guitarist's page: {artists}."
+      },
+      "strings": {
+        "one": "String brand and gauge are on the guitarist's page: {artists}.",
+        "other": "String brand and gauge are on each guitarist's page: {artists}."
+      },
+      "names": {
+        "one": "The guitar parts listed here were played by {artists}.",
+        "other": "The guitar parts listed here were played by {artists}."
+      }
+    },
+    "tunings": "Tunings by number of songs",
+    "tuningHeading": "{tuning}: {songs}",
+    "tunerLink": "{tuning} tuner",
+    "partArtists": {
+      "one": "{artists} played it in this tuning.",
+      "other": "{artists} played it in this tuning."
+    },
+    "title": [
+      "{band}: Guitar Tunings by Song",
+      "{band}: Guitar Tunings",
+      "{band}: Tunings"
+    ],
+    "description": {
+      "lead": {
+        "one": "Guitar tuning of songs by {band}: {tunings}.",
+        "other": "Guitar tunings of songs by {band}: {tunings}."
+      },
+      "more": {
+        "one": "1 more",
+        "other": "{count} more"
+      },
+      "text": [
+        "{lead} The notes of each tuning from low to high, the songs in it, and the sources.",
+        "{lead} The notes of each tuning, the songs in it, and the sources.",
+        "{lead} With the notes of each tuning and the sources.",
+        "{lead} With notes and sources.",
+        "{lead}"
+      ]
+    }
+  },
+  "bands": {
+    "section": "Bands",
+    "heading": "Guitar tunings by band",
+    "intro": "Each band below links to a page that lists its songs by tuning, with the notes of each tuning and the sources.",
+    "counts": "{songs} in {tunings}",
+    "title": [
+      "Guitar Tunings by Band, Song by Song",
+      "Guitar Tunings by Band"
+    ],
+    "description": {
+      "one": [
+        "Guitar tunings of the songs by {count} band. On its page: the songs sorted by tuning, the notes of each tuning, and the sources."
+      ],
+      "other": [
+        "Guitar tunings of the songs by {count} bands. On each band's page: its songs sorted by tuning, the notes of each tuning, and the sources."
+      ]
+    }
+  }
+}

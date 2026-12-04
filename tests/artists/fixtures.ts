@@ -69,6 +69,7 @@ const NEEDS_SOURCE = 'on a sourced artist every tuning, song, strings entry, sum
 const NEEDS_LANGUAGES = 'missing: every text and note needs en, es, de and fr';
 const ONLY_SOURCED = 'must be "sourced", the only status an artist file has (write "status": "sourced")';
 const TOP_FIELDS = 'name, bands, genre, checked, status, sources, tunings, songs, strings, text';
+export const SONG_FIELDS = 'title, tuning, band, slug, note, sources';
 
 /** One broken fixture per rule, with the exact error line. */
 export const RULE_CASES: RuleCase[] = [
@@ -254,7 +255,7 @@ export const RULE_CASES: RuleCase[] = [
   {
     rule: 'an old label (asWritten) on a song',
     files: sourcedWith((file) => (file.songs[0].asWritten = 'Drop D')),
-    message: at('songs[0].asWritten', 'unknown field (allowed: title, tuning, note, sources)'),
+    message: at('songs[0].asWritten', `unknown field (allowed: ${SONG_FIELDS})`),
   },
   {
     rule: 'an old label (asWritten) on a tuning',
@@ -285,5 +286,37 @@ export const RULE_CASES: RuleCase[] = [
     rule: 'the old texts (a legacy block)',
     files: sourcedWith((file) => (file.legacy = { bio: 'Bio.', gearNotes: 'Gear notes.', stringBrand: 'Brand', stringGauge: '.010-.046' })),
     message: at('legacy', `unknown field (allowed: ${TOP_FIELDS})`),
+  },
+  // A song's band and slug (agents.md, "Data: artists" and "Data: bands and songs").
+  {
+    rule: 'a song band that is not text',
+    files: sourcedWith((file) => (file.songs[0].band = 7)),
+    message: at('songs[0].band', "must be text: the band that recorded the song, as one of the file's bands writes it (leave band out if none)"),
+  },
+  {
+    rule: "a song band that is not one of the file's bands",
+    files: sourcedWith((file) => (file.songs[0].band = 'Test band')),
+    message: at('songs[0].band', `"Test band" is not one of the file's bands ("Test Band"): write one of them exactly`),
+  },
+  {
+    rule: 'a song band in a file without bands',
+    files: sourcedWith((file) => {
+      file.bands = [];
+      file.songs[0].band = 'Test Band';
+    }),
+    message: at('songs[0].band', `"Test Band" is not one of the file's bands, which lists none: add the band to bands first`),
+  },
+  {
+    rule: 'a song slug that is not lower-case letters and digits joined by single hyphens',
+    files: sourcedWith((file) => {
+      file.songs[0].band = 'Test Band';
+      file.songs[0].slug = 'Song--one';
+    }),
+    message: at('songs[0].slug', '"Song--one" is not a slug: lower-case ASCII letters and digits in groups joined by single hyphens, such as "black-hole-sun"'),
+  },
+  {
+    rule: 'a song slug without a band',
+    files: sourcedWith((file) => (file.songs[0].slug = 'song-one')),
+    message: at('songs[0].slug', 'allowed only on a song with a band: add band, or leave slug out'),
   },
 ];

@@ -1,0 +1,16 @@
+---
+import SongPage from '@/components/songs/SongPage.astro';
+import { getAllSongs, getSongBySlug } from '@/lib/data/bands';
+import type { Locale } from '@/i18n/utils';
+
+export function getStaticPaths() {
+  return ['es', 'de', 'fr'].flatMap((locale) =>
+    getAllSongs().map((song) => ({ params: { locale, song: song.slug } })),
+  );
+}
+
+const locale = Astro.params.locale as Locale;
+const song = getSongBySlug(Astro.params.song!);
+if (!song) throw new Error(`songs: no song for the slug "${Astro.params.song}"`);
+---
+<SongPage locale={locale} song={song} />

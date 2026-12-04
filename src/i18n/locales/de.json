@@ -447,6 +447,9 @@
       "one": "1 Gitarrist",
       "other": "{count} Gitarristen"
     },
+    "songPages": "Einige Songs haben auch eine eigene Seite, zu finden unter „{songs}“ und „{bands}“.",
+    "songsLink": "Songs und ihre Gitarrenstimmungen",
+    "bandsLink": "Bands und ihre Gitarrenstimmungen",
     "browseByGenre": "Nach Genre",
     "genrePage": "Zur Genre-Seite",
     "allArtists": "Alle Gitarristen",

@@ -2,7 +2,7 @@
   "name": "Kurt Cobain",
   "bands": ["Nirvana"],
   "genre": "grunge_alt_rock",
-  "checked": "2026-12-03",
+  "checked": "2026-12-04",
   "status": "sourced",
   "sources": [
     {
@@ -109,6 +109,104 @@
       "title": "Nirvana guitarist Kurt Cobain: his final Guitar World interview",
       "publisher": "Guitar World",
       "read": "2026-12-03"
+    },
+    {
+      "id": "hl-paper-cuts",
+      "url": "https://www.sheetmusicdirect.com/en-US/se/ID_No/172092/Product.aspx",
+      "title": "Paper Cuts, guitar tab transcription, page 1",
+      "publisher": "Hal Leonard (Sheet Music Direct)",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "hl-drain-you",
+      "url": "https://www.sheetmusicdirect.com/en-US/se/ID_No/1945053/Product.aspx",
+      "title": "Drain You, transcribed score, page 1",
+      "publisher": "Hal Leonard (Sheet Music Direct)",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "mn-stain",
+      "url": "https://www.musicnotes.com/sheetmusic/nirvana/stain/MN0093267",
+      "title": "Stain, guitar tab, page 1 (publisher's preview)",
+      "publisher": "Musicnotes",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "hl-beeswax",
+      "url": "https://www.sheetmusicdirect.com/en-US/se/ID_No/172731/Product.aspx",
+      "title": "Beeswax, guitar tab transcription, page 1",
+      "publisher": "Hal Leonard (Sheet Music Direct)",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "hl-hairspray-queen",
+      "url": "https://www.sheetmusicdirect.com/en-US/se/ID_No/172735/Product.aspx",
+      "title": "Hairspray Queen, guitar tab transcription, page 1",
+      "publisher": "Hal Leonard (Sheet Music Direct)",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "hl-aero-zeppelin",
+      "url": "https://www.sheetmusicdirect.com/en-US/se/ID_No/172730/Product.aspx",
+      "title": "Aero Zeppelin, guitar tab transcription, page 1",
+      "publisher": "Hal Leonard (Sheet Music Direct)",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "hl-serve-the-servants",
+      "url": "https://www.sheetmusicdirect.com/en-US/se/ID_No/172094/Product.aspx",
+      "title": "Serve The Servants, guitar tab transcription, page 1",
+      "publisher": "Hal Leonard (Sheet Music Direct)",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "hl-scentless-apprentice",
+      "url": "https://www.sheetmusicdirect.com/en-US/se/ID_No/413421/Product.aspx",
+      "title": "Scentless Apprentice, guitar tab transcription, page 1",
+      "publisher": "Hal Leonard (Sheet Music Direct)",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "mn-rape-me",
+      "url": "https://www.musicnotes.com/sheetmusic/nirvana/rape-me/MN0093264",
+      "title": "Rape Me, guitar tab, page 1 (publisher's preview)",
+      "publisher": "Musicnotes",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "mn-dumb",
+      "url": "https://www.musicnotes.com/sheetmusic/nirvana/dumb/MN0096535",
+      "title": "Dumb, guitar tab, page 1 (publisher's preview)",
+      "publisher": "Musicnotes",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "hl-very-ape",
+      "url": "https://www.sheetmusicdirect.com/en-US/se/ID_No/25024/Product.aspx",
+      "title": "Very Ape, guitar tab transcription, page 1",
+      "publisher": "Hal Leonard (Sheet Music Direct)",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "hl-milk-it",
+      "url": "https://www.sheetmusicdirect.com/en-US/se/ID_No/172084/Product.aspx",
+      "title": "Milk It, guitar tab transcription, page 1",
+      "publisher": "Hal Leonard (Sheet Music Direct)",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "hl-radio-friendly-unit-shifter",
+      "url": "https://www.sheetmusicdirect.com/en-US/se/ID_No/172089/Product.aspx",
+      "title": "Radio Friendly Unit Shifter, guitar tab transcription, page 1",
+      "publisher": "Hal Leonard (Sheet Music Direct)",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "hl-tourettes",
+      "url": "https://www.sheetmusicdirect.com/en-US/se/ID_No/172088/Product.aspx",
+      "title": "Tourrets (Tourette's), guitar tab transcription, page 1",
+      "publisher": "Hal Leonard (Sheet Music Direct)",
+      "read": "2026-12-04"
     }
   ],
   "tunings": [
@@ -127,37 +225,47 @@
     {
       "tuning": "dropCSharp",
       "sources": ["hl-heart-shaped-box"]
+    },
+    {
+      "tuning": "dropD",
+      "sources": ["mn-stain"]
     }
   ],
   "songs": [
     {
       "title": "Come as You Are",
       "tuning": "fullStepDown",
+      "band": "Nirvana",
       "sources": ["gw-come-as-you-are"]
     },
     {
       "title": "Lithium",
       "tuning": "fullStepDown",
+      "band": "Nirvana",
       "sources": ["gw-lithium"]
     },
     {
       "title": "Smells Like Teen Spirit",
       "tuning": "standard",
+      "band": "Nirvana",
       "sources": ["gw-slts"]
     },
     {
       "title": "Frances Farmer Will Have Her Revenge on Seattle",
       "tuning": "halfStepDown",
+      "band": "Nirvana",
       "sources": ["mr-frances-farmer"]
     },
     {
       "title": "Pennyroyal Tea",
       "tuning": "halfStepDown",
+      "band": "Nirvana",
       "sources": ["hl-pennyroyal-tea"]
     },
     {
       "title": "Heart-Shaped Box",
       "tuning": "dropCSharp",
+      "band": "Nirvana",
       "note": {
         "en": "Hal Leonard's transcription has it in drop D tuned down a half step. Fender's lessons and a Total Guitar feature on tunings give it as plain drop D.",
         "es": "La transcripción de Hal Leonard la da en drop D con todo medio tono más abajo. Las lecciones de Fender y un artículo de Total Guitar sobre afinaciones la dan en drop D normal.",
@@ -165,6 +273,96 @@
         "fr": "La transcription de Hal Leonard le donne en drop D accordé un demi-ton plus bas. Les leçons de Fender et un article de Total Guitar sur les accordages l'indiquent en drop D simple."
       },
       "sources": ["hl-heart-shaped-box", "fender-learn-nirvana", "fender-play-live", "tg-loony-tunes"]
+    },
+    {
+      "title": "Paper Cuts",
+      "tuning": "halfStepDown",
+      "band": "Nirvana",
+      "sources": ["hl-paper-cuts"]
+    },
+    {
+      "title": "Drain You",
+      "tuning": "fullStepDown",
+      "band": "Nirvana",
+      "sources": ["hl-drain-you"]
+    },
+    {
+      "title": "Stain",
+      "tuning": "dropD",
+      "band": "Nirvana",
+      "sources": ["mn-stain"]
+    },
+    {
+      "title": "Beeswax",
+      "tuning": "halfStepDown",
+      "band": "Nirvana",
+      "sources": ["hl-beeswax"]
+    },
+    {
+      "title": "Hairspray Queen",
+      "tuning": "halfStepDown",
+      "band": "Nirvana",
+      "sources": ["hl-hairspray-queen"]
+    },
+    {
+      "title": "Aero Zeppelin",
+      "tuning": "halfStepDown",
+      "band": "Nirvana",
+      "sources": ["hl-aero-zeppelin"]
+    },
+    {
+      "title": "Serve the Servants",
+      "tuning": "halfStepDown",
+      "band": "Nirvana",
+      "sources": ["hl-serve-the-servants"]
+    },
+    {
+      "title": "Scentless Apprentice",
+      "tuning": "dropCSharp",
+      "band": "Nirvana",
+      "sources": ["hl-scentless-apprentice"]
+    },
+    {
+      "title": "Rape Me",
+      "tuning": "halfStepDown",
+      "band": "Nirvana",
+      "sources": ["mn-rape-me"]
+    },
+    {
+      "title": "Dumb",
+      "tuning": "halfStepDown",
+      "band": "Nirvana",
+      "note": {
+        "en": "The In Utero recording: Musicnotes lists the transcription under that album.",
+        "es": "La grabación de In Utero, el disco en el que Musicnotes clasifica la transcripción.",
+        "de": "Die Aufnahme auf In Utero, dem Album, unter dem Musicnotes die Transkription führt.",
+        "fr": "L'enregistrement d'In Utero, l'album sous lequel Musicnotes classe la transcription."
+      },
+      "sources": ["mn-dumb"]
+    },
+    {
+      "title": "Very Ape",
+      "tuning": "halfStepDown",
+      "band": "Nirvana",
+      "sources": ["hl-very-ape"]
+    },
+    {
+      "title": "Milk It",
+      "tuning": "halfStepDown",
+      "band": "Nirvana",
+      "sources": ["hl-milk-it"]
+    },
+    {
+      "title": "Radio Friendly Unit Shifter",
+      "tuning": "halfStepDown",
+      "band": "Nirvana",
+      "sources": ["hl-radio-friendly-unit-shifter"]
+    },
+    {
+      "title": "Tourette's",
+      "tuning": "halfStepDown",
+      "band": "Nirvana",
+      "sources": ["hl-tourettes"]
     }
   ],
   "strings": [

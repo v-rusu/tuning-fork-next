@@ -10,6 +10,10 @@
  * numbers in the Sources list. Texts in the page's language. No tuning is
  * called the main one: no source has to say which one an artist used most.
  *
+ * The bands under the `<h1>` are the file's `bands`, in its order: a band
+ * with a band file (`getBandByName`) links to its band page, any other is
+ * text. The similar guitarists, like the cards, show the bands as text.
+ *
  * Chrome: `artists` namespace (`./copy.ts`). App tuning and genre names:
  * `src/lib/i18n/names.ts`. Artist data as text: `./artistText.ts`. Title,
  * description and `<h1>`: `src/lib/seo/meta.ts`.
@@ -17,7 +21,9 @@
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import { getLocalizedPath, type Locale } from '@/i18n/utils';
 import { getSimilarArtists, type Artist } from '@/lib/data/artists';
+import { getBandByName } from '@/lib/data/bands';
 import { artistHeading, artistMeta } from '@/lib/seo/meta';
+import { bandPath } from '@/lib/seo/songs';
 import { artistJsonLd } from '@/lib/seo/structured-data';
 import { tuningName } from '@/lib/i18n/names';
 import { bandsText, firstTuningName } from './artistText';
@@ -32,7 +38,14 @@ interface Props {
 
 const { locale, artist } = Astro.props;
 const { t } = pageCopy(locale, 'artists');
-const band = bandsText(artist);
+
+/** The bands under the `<h1>`, in the file's order, each with the address of its band page when it has one. */
+const bands = artist.bands.map((name) => {
+  const published = getBandByName(name);
+  return { name, href: published && getLocalizedPath(bandPath(published), locale) };
+});
+/** Between two bands: the separator of `bandsText`, which writes the same list for the cards. */
+const bandSeparator = ', ';
 
 const similarArtists = getSimilarArtists(artist, 5).map((similar) => ({
   artist: similar,
@@ -71,8 +84,10 @@ const jsonLd = artistJsonLd(Astro.site, locale, artist);
       <h1 class="text-3xl sm:text-4xl font-bold text-white">
         {artistHeading(locale, artist)}
       </h1>
-      {band && (
-        <p class="text-xl text-text-secondary mt-1">{band}</p>
+      {bands.length > 0 && (
+        <p class="text-xl text-text-secondary mt-1">{bands.map((entry, index) => (
+          <>{index > 0 && bandSeparator}{entry.href ? <a href={entry.href} class="text-primary-500 hover:text-primary-400">{entry.name}</a> : entry.name}</>
+        ))}</p>
       )}
     </header>
 
