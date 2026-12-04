@@ -94,10 +94,10 @@
     {
       "tuning": "standard",
       "note": {
-        "en": "Guitar World wrote in 2009 that he almost always played in standard tuning. Hal Leonard's transcription of Peace Sells has you tune down a quarter step.",
-        "es": "Guitar World escribía en 2009 que tocaba casi siempre en afinación estándar. La transcripción de Peace Sells de Hal Leonard manda bajar un cuarto de tono.",
-        "de": "Guitar World schrieb 2009, er spiele fast immer in Standardstimmung. Die Transkription von Peace Sells bei Hal Leonard lässt einen Viertelton tiefer stimmen.",
-        "fr": "Guitar World écrivait en 2009 qu'il jouait presque toujours en accordage standard. La transcription de Peace Sells par Hal Leonard fait descendre d'un quart de ton."
+        "en": "Guitar World wrote in 2009 that he almost always played in standard tuning. Hal Leonard's transcription of Peace Sells, from Greatest Hits: Back to the Start, has you tune down a quarter step.",
+        "es": "Guitar World escribía en 2009 que tocaba casi siempre en afinación estándar. La transcripción de Peace Sells de Hal Leonard, del recopilatorio Greatest Hits: Back to the Start, manda bajar un cuarto de tono.",
+        "de": "Guitar World schrieb 2009, er spiele fast immer in Standardstimmung. Die Transkription von Peace Sells bei Hal Leonard, aus Greatest Hits: Back to the Start, lässt einen Viertelton tiefer stimmen.",
+        "fr": "Guitar World écrivait en 2009 qu'il jouait presque toujours en accordage standard. La transcription de Peace Sells par Hal Leonard, tirée de Greatest Hits: Back to the Start, fait descendre d'un quart de ton."
       },
       "sources": ["gw-endgame", "hl-peace-sells"]
     },
@@ -126,56 +126,26 @@
     {
       "title": "Peace Sells",
       "tuning": "standard",
-      "note": {
-        "en": "The version on Greatest Hits: Back to the Start. Hal Leonard's transcription has you tune down a quarter step.",
-        "es": "La versión de Greatest Hits: Back to the Start. La transcripción de Hal Leonard manda bajar un cuarto de tono.",
-        "de": "Die Fassung auf Greatest Hits: Back to the Start. Die Transkription von Hal Leonard lässt einen Viertelton tiefer stimmen.",
-        "fr": "La version de Greatest Hits: Back to the Start. La transcription de Hal Leonard fait descendre d'un quart de ton."
-      },
       "sources": ["hl-peace-sells"]
     },
     {
       "title": "À Tout le Monde",
       "tuning": "halfStepDown",
-      "note": {
-        "en": "The version on Greatest Hits: Back to the Start, by Hal Leonard's transcription.",
-        "es": "La versión de Greatest Hits: Back to the Start, según la transcripción de Hal Leonard.",
-        "de": "Die Fassung auf Greatest Hits: Back to the Start, laut der Transkription von Hal Leonard.",
-        "fr": "La version de Greatest Hits: Back to the Start, d'après la transcription de Hal Leonard."
-      },
       "sources": ["hl-a-tout-le-monde"]
     },
     {
       "title": "Train of Consequences",
       "tuning": "halfStepDown",
-      "note": {
-        "en": "The version on Greatest Hits: Back to the Start, by Hal Leonard's transcription.",
-        "es": "La versión de Greatest Hits: Back to the Start, según la transcripción de Hal Leonard.",
-        "de": "Die Fassung auf Greatest Hits: Back to the Start, laut der Transkription von Hal Leonard.",
-        "fr": "La version de Greatest Hits: Back to the Start, d'après la transcription de Hal Leonard."
-      },
       "sources": ["hl-train"]
     },
     {
       "title": "Angry Again",
       "tuning": "halfStepDown",
-      "note": {
-        "en": "The version on Greatest Hits: Back to the Start, by Hal Leonard's transcription.",
-        "es": "La versión de Greatest Hits: Back to the Start, según la transcripción de Hal Leonard.",
-        "de": "Die Fassung auf Greatest Hits: Back to the Start, laut der Transkription von Hal Leonard.",
-        "fr": "La version de Greatest Hits: Back to the Start, d'après la transcription de Hal Leonard."
-      },
       "sources": ["hl-angry-again"]
     },
     {
       "title": "Prince of Darkness",
       "tuning": "fullStepDown",
-      "note": {
-        "en": "The version on Greatest Hits: Back to the Start, by Hal Leonard's transcription.",
-        "es": "La versión de Greatest Hits: Back to the Start, según la transcripción de Hal Leonard.",
-        "de": "Die Fassung auf Greatest Hits: Back to the Start, laut der Transkription von Hal Leonard.",
-        "fr": "La version de Greatest Hits: Back to the Start, d'après la transcription de Hal Leonard."
-      },
       "sources": ["hl-prince"]
     }
   ],
