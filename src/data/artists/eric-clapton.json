@@ -86,11 +86,23 @@
     {
       "title": "Running on Faith",
       "tuning": "openG",
+      "note": {
+        "en": "From Hal Leonard's transcription for one guitar, played with a slide. It does not say which recording it follows.",
+        "es": "Sale de la transcripción de Hal Leonard para una sola guitarra, tocada con slide. No dice qué grabación sigue.",
+        "de": "Aus Hal Leonards Transkription für eine Gitarre, mit Slide gespielt. Welcher Aufnahme sie folgt, steht nicht dabei.",
+        "fr": "D'après la transcription de Hal Leonard pour une seule guitare, jouée au slide. Elle ne dit pas quel enregistrement elle suit."
+      },
       "sources": ["hl-running-on-faith"]
     },
     {
       "title": "Rollin' and Tumblin'",
       "tuning": "openG",
+      "note": {
+        "en": "From Hal Leonard's transcription for one guitar, played with a slide. It does not say which recording it follows.",
+        "es": "Sale de la transcripción de Hal Leonard para una sola guitarra, tocada con slide. No dice qué grabación sigue.",
+        "de": "Aus Hal Leonards Transkription für eine Gitarre, mit Slide gespielt. Welcher Aufnahme sie folgt, steht nicht dabei.",
+        "fr": "D'après la transcription de Hal Leonard pour une seule guitare, jouée au slide. Elle ne dit pas quel enregistrement elle suit."
+      },
       "sources": ["hl-rollin-tumblin"]
     }
   ],
@@ -135,10 +147,10 @@
   ],
   "text": {
     "summary": {
-      "en": "Guitar World's gear list for Cream's Sunshine of Your Love (1967) gives standard tuning, and in 1976 Eric Clapton said he played slide in open G, D G D G B D from low to high, most of the time. Hal Leonard's transcriptions of Running on Faith and Rollin' and Tumblin' are in open G. His touring Stratocasters in 2021 were strung with Ernie Ball Regular Slinky, .010 to .046, and in 1976 he used Ernie Ball Super Slinky, .009 to .042.",
-      "es": "La lista de equipo que da Guitar World para Sunshine of Your Love de Cream (1967) indica afinación estándar, y en 1976 Eric Clapton dijo que casi siempre tocaba slide en Sol abierto, Re Sol Re Sol Si Re de grave a agudo. Las transcripciones de Hal Leonard de Running on Faith y Rollin' and Tumblin' están en Sol abierto. Sus Stratocaster de gira en 2021 llevaban Ernie Ball Regular Slinky, de .010 a .046, y en 1976 usaba Ernie Ball Super Slinky, de .009 a .042.",
-      "de": "Guitar Worlds Equipmentliste zu Creams Sunshine of Your Love (1967) nennt Standardstimmung, und 1976 sagte Eric Clapton, dass er Slide meistens in Open G spiele, von tief nach hoch D G D G H D. Hal Leonards Transkriptionen von Running on Faith und Rollin' and Tumblin' stehen in Open G. Seine Tour-Stratocasters waren 2021 mit Ernie Ball Regular Slinky (.010 bis .046) besaitet, 1976 spielte er Ernie Ball Super Slinky (.009 bis .042).",
-      "fr": "La liste du matériel que donne Guitar World pour Sunshine of Your Love de Cream (1967) indique l'accordage standard, et en 1976 Eric Clapton disait jouer le plus souvent en slide en open G, Ré Sol Ré Sol Si Ré du grave à l'aigu. Les transcriptions de Hal Leonard de Running on Faith et de Rollin' and Tumblin' sont en open G. Ses Stratocaster de tournée étaient montées en Ernie Ball Regular Slinky, .010 à .046, en 2021, et en 1976 il utilisait des Ernie Ball Super Slinky, .009 à .042.",
+      "en": "Eric Clapton recorded Cream's Sunshine of Your Love (1967) in standard tuning, and in 1976 he said he played slide in open G, D G D G B D from low to high, most of the time. Running on Faith and Rollin' and Tumblin' are transcribed in open G. His touring Stratocasters in 2021 were strung with Ernie Ball Regular Slinky, .010 to .046, and in 1976 he used Ernie Ball Super Slinky, .009 to .042.",
+      "es": "Eric Clapton grabó Sunshine of Your Love con Cream (1967) en afinación estándar, y en 1976 contó que para el slide casi siempre usaba Sol abierto, Re Sol Re Sol Si Re de grave a agudo. Running on Faith y Rollin' and Tumblin' están transcritas en Sol abierto. Sus Stratocaster de gira en 2021 llevaban Ernie Ball Regular Slinky, de .010 a .046, y en 1976 usaba Ernie Ball Super Slinky, de .009 a .042.",
+      "de": "Eric Clapton nahm Sunshine of Your Love mit Cream (1967) in Standardstimmung auf und sagte 1976, dass er Slide meistens in Open G spiele, von tief nach hoch D G D G H D. Running on Faith und Rollin' and Tumblin' sind in Open G transkribiert. Seine Tour-Stratocasters waren 2021 mit Ernie Ball Regular Slinky (.010 bis .046) besaitet, 1976 spielte er Ernie Ball Super Slinky (.009 bis .042).",
+      "fr": "Eric Clapton a enregistré Sunshine of Your Love avec Cream (1967) en accordage standard, et en 1976 il disait jouer le plus souvent en slide en open G, Ré Sol Ré Sol Si Ré du grave à l'aigu. Running on Faith et Rollin' and Tumblin' sont transcrits en open G. Ses Stratocaster de tournée étaient montées en Ernie Ball Regular Slinky, .010 à .046, en 2021, et en 1976 il utilisait des Ernie Ball Super Slinky, .009 à .042.",
       "sources": ["gw-sunshine", "gp-1976", "hl-running-on-faith", "hl-rollin-tumblin", "pg-rig-rundown"]
     },
     "setup": [
