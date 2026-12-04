@@ -451,6 +451,9 @@
       "one": "1 guitariste",
       "other": "{count} guitaristes"
     },
+    "songPages": "Certains morceaux ont aussi leur propre page, à retrouver dans « {songs} » et « {bands} ».",
+    "songsLink": "Accordages de guitare par morceau",
+    "bandsLink": "Accordages de guitare par groupe",
     "browseByGenre": "Par genre",
     "genrePage": "Page du genre",
     "allArtists": "Tous les guitaristes",

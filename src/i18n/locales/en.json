@@ -415,6 +415,9 @@
       "one": "1 guitarist",
       "other": "{count} guitarists"
     },
+    "songPages": "Some of the songs also have a page of their own: see {songs} or {bands}.",
+    "songsLink": "guitar tunings by song",
+    "bandsLink": "guitar tunings by band",
     "browseByGenre": "By genre",
     "genrePage": "Genre page",
     "allArtists": "All guitarists",
