@@ -72,4 +72,5 @@ Sources tried that did not count:
 Sources that could not be opened:
 - https://www.ernieball.com/stringtheory/jerry-cantrell answered 403 to curl; it was opened in headless Chromium instead and the rendered page saved (eb-string-theory). The Canadian Ernie Ball site also answered 403.
 - An American Musical Supply 2025 interview with him: HTTP 405.
+- Sheet Music Direct search pages (HTTP 403 to curl and in headless Chromium). Product pages were found through web search and the related-product links on product pages.
 - The old sources s1 (a reddit thread) and s2 (https://www.guitarguitar.co.uk/news/141772/, a shop's blog): a forum thread and a shop blog were not used.

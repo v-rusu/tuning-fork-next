@@ -71,4 +71,6 @@ Sources tried that did not count:
 
 Sources that could not be opened:
 - An Australian Musician page on Black Label Society's 20th anniversary: Cloudflare challenge page.
+- An AllMusic interview page on Black Label Society: HTTP 403.
+- Sheet Music Direct search pages (HTTP 403 to curl and in headless Chromium). Product pages were found through web search and the related-product links on product pages.
 - The old sources s1 (https://stringjoy.com/zakk-wyldes-guitar-string-gauges/, a string seller's blog post) and s3 (https://www.ghsstrings.com/products/10914-zakk-wylde-signature, a maker's product page) were not opened; a maker's or seller's page would not be used for the same reason as the Dunlop page.
