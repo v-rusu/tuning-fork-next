@@ -10,14 +10,19 @@
 import type { Tuning } from './instruments';
 import type { Genre } from './genres';
 
-/** The four languages every text of a `sourced` artist is written in. */
+/** The four languages every text of an artist is written in. */
 export const ARTIST_LOCALES = ['en', 'es', 'de', 'fr'] as const;
 export type ArtistLocale = (typeof ARTIST_LOCALES)[number];
 
-/** A text in the four languages. A `legacy` file may hold English only. */
+/**
+ * A text in the four languages. The loader refuses a file whose text lacks
+ * one of them; the type stays partial because the loader builds it while
+ * checking, and `localized` in `artistText.ts` throws on a missing language.
+ */
 export type LocalizedText = Partial<Record<ArtistLocale, string>>;
 
-export type ArtistStatus = 'sourced' | 'legacy';
+/** The status of every artist file: its facts come from the sources it lists. */
+export type ArtistStatus = 'sourced';
 
 // ---------------------------------------------------------------- the file
 
@@ -26,19 +31,17 @@ export type ArtistStatus = 'sourced' | 'legacy';
  * - a string: the id of a guitar tuning of the site (`instruments.ts`), such as `"dropD"`;
  * - `{ label, notes }`: a tuning the site has no tuner for, its notes from the
  *   lowest string up (five, six or seven), each a letter with `#` or `b` and
- *   the octave where it is known (`"C2"`, `"F#"`);
- * - `{ unresolved }`, legacy files only: a label of the old data that is not one
- *   tuning ("Various extended range"), kept as it was, with no notes and no link.
+ *   the octave where it is known (`"C2"`, `"F#"`).
  */
-export type FileTuningRef = string | { label: string; notes: string[] } | { unresolved: string };
+export type FileTuningRef = string | { label: string; notes: string[] };
 
 export interface FileSource {
   id: string;
   url: string;
-  title?: string;
-  publisher?: string;
+  title: string;
+  publisher: string;
   /** The date the source was read, `YYYY-MM-DD`. */
-  read?: string;
+  read: string;
   /** BCP 47 language code when the source is not in English (`"de"`). */
   language?: string;
 }
@@ -46,17 +49,14 @@ export interface FileSource {
 export interface FileTuning {
   tuning: FileTuningRef;
   note?: LocalizedText;
-  sources?: string[];
-  /** Legacy files only: the label of the old data, which the legacy page shows. */
-  asWritten?: string;
+  sources: string[];
 }
 
 export interface FileSong {
   title: string;
   tuning: FileTuningRef;
   note?: LocalizedText;
-  sources?: string[];
-  asWritten?: string;
+  sources: string[];
 }
 
 export interface FileStrings {
@@ -67,11 +67,11 @@ export interface FileStrings {
   /** True when the source names only the thinnest and the thickest gauge: `gauges` holds those two. */
   range?: boolean;
   note?: LocalizedText;
-  sources?: string[];
+  sources: string[];
 }
 
 /** A statement in the four languages and the ids of the sources that support it. */
-export type FileCitedText = LocalizedText & { sources?: string[] };
+export type FileCitedText = LocalizedText & { sources: string[] };
 
 export interface FileArtist {
   name: string;
@@ -84,28 +84,25 @@ export interface FileArtist {
   tunings: FileTuning[];
   songs: FileSong[];
   strings: FileStrings[];
-  /** `sourced` only: the summary that answers the search, and the setup notes. */
-  text?: { summary: FileCitedText; setup: FileCitedText[] };
-  /** `legacy` only: the English texts of the old data, kept as they were. */
-  legacy?: { bio: string; gearNotes: string; stringBrand: string; stringGauge: string };
+  /** The summary that answers the search, and the setup notes. */
+  text: { summary: FileCitedText; setup: FileCitedText[] };
 }
 
 // ---------------------------------------------------------------- the loaded artist
 
-/** A tuning after loading: a site tuning (with its `Tuning`), a described one, or a legacy label. */
+/** A tuning after loading: a site tuning (with its `Tuning`) or a described one. */
 export type TuningRef =
   | { kind: 'site'; tuning: Tuning }
-  | { kind: 'described'; label: string; notes: string[] }
-  | { kind: 'unresolved'; label: string };
+  | { kind: 'described'; label: string; notes: string[] };
 
 export interface ArtistSource {
   id: string;
   /** 1-based position in the artist's Sources list: the number a citation shows. */
   number: number;
   url: string;
-  title?: string;
-  publisher?: string;
-  read?: string;
+  title: string;
+  publisher: string;
+  read: string;
   language?: string;
 }
 
@@ -113,7 +110,6 @@ export interface ArtistTuning {
   ref: TuningRef;
   note?: LocalizedText;
   sources: string[];
-  asWritten?: string;
 }
 
 export interface ArtistSong {
@@ -121,7 +117,6 @@ export interface ArtistSong {
   ref: TuningRef;
   note?: LocalizedText;
   sources: string[];
-  asWritten?: string;
 }
 
 export interface ArtistStrings {
@@ -155,8 +150,7 @@ export interface Artist {
   sources: ArtistSource[];
   /**
    * In the file's order. The first is the one cards, the sidebar tuner box and
-   * "similar artists" show: a legacy page calls it the main tuning, as the old
-   * data did; a sourced page never labels any tuning the main one.
+   * "similar artists" show; no page labels any tuning the main one.
    */
   tunings: ArtistTuning[];
   /** `tunings[0]`. */
@@ -165,15 +159,13 @@ export interface Artist {
   siteTunings: Tuning[];
   songs: ArtistSong[];
   strings: ArtistStrings[];
-  text?: { summary: CitedText; setup: CitedText[] };
-  legacy?: { bio: string; gearNotes: string; stringBrand: string; stringGauge: string };
+  text: { summary: CitedText; setup: CitedText[] };
 }
 
 /** A key that is the same for two references to the same tuning (songs are grouped by it). */
 export function tuningKey(ref: TuningRef): string {
   if (ref.kind === 'site') return `site:${ref.tuning.id}`;
-  if (ref.kind === 'described') return `described:${ref.label}:${ref.notes.join(' ')}`;
-  return `unresolved:${ref.label}`;
+  return `described:${ref.label}:${ref.notes.join(' ')}`;
 }
 
 /** A gauge in inches as guitarists write it: 0.01 is ".010", 0.0105 is ".0105". */

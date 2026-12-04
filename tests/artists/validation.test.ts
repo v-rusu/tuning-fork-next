@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { ArtistDataError, loadArtistFiles } from '../../src/lib/data/artistValidation';
-import { context, FILE, RULE_CASES, validLegacy, validSourced } from './fixtures';
+import { context, FILE, RULE_CASES, validSourced } from './fixtures';
 
 /** The problems `loadArtistFiles` reports for these files; none if they load. */
 function problemsOf(files: Record<string, unknown>): string[] {
@@ -40,33 +40,48 @@ describe('artist validation: one broken fixture per rule', () => {
   });
 });
 
-describe('artist validation: a legacy file is exempt from the source and language rules only', () => {
-  it('loads with English-only notes, no source ids and bare source URLs', () => {
-    expect(problemsOf({ [FILE]: validLegacy() })).toEqual([]);
-  });
-
-  it('a legacy file whose sources have no title, publisher or date loads', () => {
-    const file = validLegacy();
-    file.sources = [{ id: 's1', url: 'https://example.com/a' }, { id: 's2', url: 'https://example.com/b' }];
-    expect(problemsOf({ [FILE]: file })).toEqual([]);
-  });
-
-  it('a legacy file still needs a URL for each source', () => {
-    const file = validLegacy();
-    delete file.sources[0].url;
-    expect(problemsOf({ [FILE]: file })).toEqual([`${FILE}: sources[0].url: missing (an http or https address)`]);
-  });
-
-  it('a legacy file still needs described tunings with notes, ascending gauges and a known genre', () => {
-    const file = validLegacy();
-    delete file.songs[1].tuning.notes;
-    file.genre = 'jazz';
-    file.strings = [{ brand: 'Brand', gauges: [0.046, 0.01, 0.013, 0.017] }];
-    expect(problemsOf({ [FILE]: file })).toEqual([
-      `${FILE}: genre: "jazz" is not a genre id of genres.ts (classic_rock, grunge_alt_rock, metal)`,
-      `${FILE}: songs[1].tuning.notes: missing: a described tuning needs its notes, from the lowest string up`,
-      `${FILE}: strings[0].gauges: must go from the thinnest string up, each gauge at least the one before`,
-    ]);
+describe('artist validation: one status, and every rule for every file', () => {
+  it('a file in the form of the first converted files ("status": "legacy") fails on every point, with no exemption', () => {
+    // Bare source links, English-only notes, no citations, old labels, an
+    // unresolved tuning and the old texts instead of `text`.
+    const file = {
+      name: 'Test Player',
+      bands: ['Test Band'],
+      genre: 'metal',
+      checked: '2026-01-21',
+      status: 'legacy',
+      sources: [{ id: 's1', url: 'https://example.com/old' }],
+      tunings: [
+        { tuning: 'halfStepDown', asWritten: 'Eb Standard' },
+        { tuning: { unresolved: 'Various extended range' }, asWritten: 'Various extended range' },
+      ],
+      songs: [{ title: 'Song one', tuning: 'halfStepDown', note: { en: 'Ozzy' }, asWritten: 'Eb Standard (Ozzy)' }],
+      strings: [],
+      legacy: { bio: 'Bio.', gearNotes: 'Gear notes.', stringBrand: 'Brand', stringGauge: '.010-.046' },
+    };
+    const NEEDS_SOURCE = 'on a sourced artist every tuning, song, strings entry, summary and paragraph cites a source';
+    const NEEDS_LANGUAGES = 'missing: every text and note needs en, es, de and fr';
+    expect(problemsOf({ [FILE]: file })).toEqual(
+      [
+        'legacy: unknown field (allowed: name, bands, genre, checked, status, sources, tunings, songs, strings, text)',
+        'status: must be "sourced", the only status an artist file has (write "status": "sourced")',
+        'sources[0].title: missing',
+        'sources[0].publisher: missing',
+        'sources[0].read: missing (the date the source was read, YYYY-MM-DD)',
+        'tunings[0].asWritten: unknown field (allowed: tuning, note, sources)',
+        `tunings[0].sources: missing: ${NEEDS_SOURCE}`,
+        'tunings[1].asWritten: unknown field (allowed: tuning, note, sources)',
+        'tunings[1].tuning: must be the id of a guitar tuning of the site ("dropD") or a described tuning { "label": ..., "notes": [...] }',
+        `tunings[1].sources: missing: ${NEEDS_SOURCE}`,
+        'songs[0].asWritten: unknown field (allowed: title, tuning, note, sources)',
+        `songs[0].note.es: ${NEEDS_LANGUAGES}`,
+        `songs[0].note.de: ${NEEDS_LANGUAGES}`,
+        `songs[0].note.fr: ${NEEDS_LANGUAGES}`,
+        `songs[0].sources: missing: ${NEEDS_SOURCE}`,
+        'text: missing: a sourced artist needs { summary, setup }',
+        'sources[0].id: "s1" is cited nowhere: on a sourced artist every source supports a statement of the file',
+      ].map((line) => `${FILE}: ${line}`),
+    );
   });
 });
 
@@ -101,18 +116,6 @@ describe('artist loader on a valid file', () => {
       text: { en: 'The summary.', es: 'The summary. (es)', de: 'The summary. (de)', fr: 'The summary. (fr)' },
       sources: ['mag', 'heft'],
     });
-    expect(artist.text?.setup).toHaveLength(1);
-    expect(artist.legacy).toBeUndefined();
-  });
-
-  it('turns a legacy file into an Artist that keeps the old labels and texts', () => {
-    const [artist] = loadArtistFiles({ [FILE]: validLegacy() }, context);
-    expect(artist.status).toBe('legacy');
-    expect(artist.firstTuning).toMatchObject({ asWritten: 'Eb Standard', ref: { kind: 'site', tuning: { id: 'halfStepDown' } } });
-    expect(artist.tunings[1].ref).toEqual({ kind: 'unresolved', label: 'Various extended range' });
-    expect(artist.siteTunings.map((tuning) => tuning.id)).toEqual(['halfStepDown']);
-    expect(artist.songs[0].note).toEqual({ en: 'Ozzy' });
-    expect(artist.legacy?.stringGauge).toBe('.010-.046');
-    expect(artist.text).toBeUndefined();
+    expect(artist.text.setup).toHaveLength(1);
   });
 });

@@ -3,6 +3,8 @@
  * cards, ties among "similar artists"): first the 30 artists of the old single
  * data file, in its order, so that those lists did not change when the data
  * was split into one file per artist; then every other artist, by name.
+ * `LEGACY_ORDER` is named for that old order of the lists only: it says
+ * nothing about an artist's data or its `status`.
  *
  * Do not add to this list: a new artist needs only its file. A slug listed here
  * without a file fails the build (`artists.ts`).

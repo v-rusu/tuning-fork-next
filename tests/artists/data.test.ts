@@ -1,8 +1,8 @@
 /**
  * The artist files as the site loads them, and the browse pages. These tests
- * check rules, not today's contents: turning a legacy artist into a sourced
- * one, or adding an artist file, needs no edit here. The behaviour of the
- * loader and of the grouping is tested on the fixtures (`./fixtures.ts`).
+ * check rules, not today's contents: changing an artist file, or adding one,
+ * needs no edit here. The behaviour of the loader and of `tuningsWithSongs`
+ * is tested on the fixtures (`./fixtures.ts`).
  */
 import { describe, expect, it } from 'vitest';
 import {
@@ -11,14 +11,13 @@ import {
   getArtistBySlug,
   getArtistsByTuning,
   getUnusedGuitarTunings,
-  groupSongsByTuning,
   guitarTunings,
   tuningsWithSongs,
 } from '../../src/lib/data/artists';
 import { LEGACY_ORDER } from '../../src/lib/data/artistOrder';
 import { loadArtistFiles } from '../../src/lib/data/artistValidation';
 import { browseStubHtml } from '../../src/pages/browse/tuning/_stub';
-import { context, FILE, validLegacy, validSourced } from './fixtures';
+import { context, FILE, validSourced } from './fixtures';
 
 /** The 30 artist URLs indexed before the model: they must not change. */
 const INDEXED_SLUGS = [
@@ -43,13 +42,8 @@ describe('the artist files', () => {
     expect(rest).toEqual([...rest].sort((a, b) => a.localeCompare(b, 'en')));
   });
 
-  it('Kurt Cobain and Thurston Moore are sourced', () => {
-    expect(getArtistBySlug('kurt-cobain')?.status).toBe('sourced');
-    expect(getArtistBySlug('thurston-moore')?.status).toBe('sourced');
-  });
-
-  it('every song of a sourced artist is shown under one of its tunings', () => {
-    for (const artist of artists.filter((a) => a.status === 'sourced')) {
+  it('every song of an artist is shown under one of its tunings', () => {
+    for (const artist of artists) {
       const shown = tuningsWithSongs(artist).flatMap((entry) => entry.songs);
       expect(shown.length, artist.slug).toBe(artist.songs.length);
     }
@@ -57,17 +51,7 @@ describe('the artist files', () => {
 });
 
 describe('songs under their tunings (fixtures)', () => {
-  it('a legacy page groups songs under their old label, in the order of their first song', () => {
-    const file = validLegacy();
-    file.songs.push({ title: 'Song three', tuning: 'halfStepDown', note: { en: 'Ozzy' }, asWritten: 'Eb Standard (Ozzy)' });
-    const [artist] = loadArtistFiles({ [FILE]: file }, context);
-    expect(groupSongsByTuning(artist).map((group) => [group.asWritten, group.songs.map((song) => song.title)])).toEqual([
-      ['Eb Standard (Ozzy)', ['Song one', 'Song three']],
-      ['Open Dm (DADFAD)', ['Song two']],
-    ]);
-  });
-
-  it('a sourced page shows each tuning in the order of the file with its songs; a tuning without songs has none', () => {
+  it('the page shows each tuning in the order of the file with its songs; a tuning without songs has none', () => {
     const file = validSourced();
     file.tunings.push({ tuning: 'standard', sources: ['mag'] });
     file.songs.unshift({ title: 'Song zero', tuning: { label: 'CGDGCD', notes: ['C2', 'G2', 'D3', 'G3', 'C4', 'D4'] }, sources: ['heft'] });
@@ -88,11 +72,6 @@ describe('songs under their tunings (fixtures)', () => {
     file.tunings.push({ tuning: 'dropD', note: { en: 'Studio', es: 'Estudio', de: 'Studio', fr: 'Studio' }, sources: ['mag'] });
     const [artist] = loadArtistFiles({ [FILE]: file }, context);
     expect(tuningsWithSongs(artist).map((entry) => entry.songs.map((song) => song.title))).toEqual([['Song one'], ['Song two'], []]);
-  });
-
-  it('a legacy artist is grouped by label only, a sourced one by tuning only', () => {
-    const [sourced] = loadArtistFiles({ [FILE]: validSourced() }, context);
-    expect(() => groupSongsByTuning(sourced)).toThrow(/legacy/);
   });
 });
 
