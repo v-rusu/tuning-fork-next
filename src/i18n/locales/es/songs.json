@@ -108,5 +108,94 @@
         "Las afinaciones de las partes de guitarra de {count} canciones, ordenadas por grupo. En cada una: quién tocó cada parte, las notas de grave a agudo y las fuentes."
       ]
     }
+  },
+  "bandLink": "Todas las canciones de {band} en este sitio, ordenadas por afinación",
+  "count": {
+    "songs": {
+      "one": "{count} canción",
+      "other": "{count} canciones"
+    },
+    "tunings": {
+      "one": "{count} afinación",
+      "other": "{count} afinaciones"
+    }
+  },
+  "band": {
+    "heading": "{band}: afinaciones de guitarra por canción",
+    "lead": {
+      "one": {
+        "one": "{songs} canción de {band} con la afinación documentada.",
+        "other": "{songs} canción de {band} cuyas partes de guitarra se tocaron con {tunings} afinaciones distintas, todas documentadas."
+      },
+      "other": {
+        "one": "{songs} canciones de {band} con la afinación documentada, todas con la misma.",
+        "other": "{songs} canciones de {band} con la afinación documentada, repartidas en {tunings} afinaciones."
+      }
+    },
+    "guitarists": {
+      "stringsAndSetup": {
+        "one": "Las cuerdas y el equipo del guitarrista están en su página: {artists}.",
+        "other": "Las cuerdas y el equipo de cada guitarrista están en su página: {artists}."
+      },
+      "setup": {
+        "one": "Las notas sobre el equipo del guitarrista están en su página: {artists}.",
+        "other": "Las notas sobre el equipo de cada guitarrista están en su página: {artists}."
+      },
+      "strings": {
+        "one": "La marca y el calibre de las cuerdas del guitarrista están en su página: {artists}.",
+        "other": "La marca y el calibre de las cuerdas de cada guitarrista están en su página: {artists}."
+      },
+      "names": {
+        "one": "Guitarrista de las partes que aparecen aquí: {artists}.",
+        "other": "Guitarristas de las partes que aparecen aquí: {artists}."
+      }
+    },
+    "tunings": "Afinaciones por número de canciones",
+    "tuningHeading": "{tuning}: {songs}",
+    "tunerLink": "Afinador: {tuning}",
+    "partArtists": {
+      "one": "{artists} la tocó con esta afinación.",
+      "other": "{artists} la tocaron con esta afinación."
+    },
+    "title": [
+      "{band}: afinaciones de guitarra por canción",
+      "{band}: afinaciones de guitarra",
+      "{band}: afinaciones"
+    ],
+    "description": {
+      "lead": {
+        "one": "Afinación de guitarra de las canciones de {band}: {tunings}.",
+        "other": "Afinaciones de guitarra de las canciones de {band}: {tunings}."
+      },
+      "more": {
+        "one": "1 más",
+        "other": "{count} más"
+      },
+      "text": [
+        "{lead} Las notas de cada afinación de grave a agudo, sus canciones y las fuentes.",
+        "{lead} Las notas de cada afinación, sus canciones y las fuentes.",
+        "{lead} Con las notas de cada afinación y las fuentes.",
+        "{lead} Con notas y fuentes.",
+        "{lead}"
+      ]
+    }
+  },
+  "bands": {
+    "section": "Grupos",
+    "heading": "Afinaciones de guitarra por grupo",
+    "intro": "Cada grupo de la lista enlaza a una página con sus canciones ordenadas por afinación, las notas de cada afinación y las fuentes.",
+    "counts": "{songs}, {tunings}",
+    "title": [
+      "Afinaciones de guitarra por grupo, canción por canción",
+      "Afinaciones de guitarra por grupo"
+    ],
+    "description": {
+      "one": [
+        "Afinaciones de guitarra de las canciones de {count} grupo. En su página: las canciones por afinación, las notas de cada afinación y las fuentes."
+      ],
+      "other": [
+        "Afinaciones de guitarra de las canciones de {count} grupos. En la página de cada grupo: sus canciones por afinación, las notas de cada afinación y las fuentes."
+      ]
+    }
   }
 }

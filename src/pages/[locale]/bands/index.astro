@@ -1,0 +1,11 @@
+---
+import BandsIndexPage from '@/components/songs/BandsIndexPage.astro';
+import type { Locale } from '@/i18n/utils';
+
+export function getStaticPaths() {
+  return ['es', 'de', 'fr'].map((locale) => ({ params: { locale } }));
+}
+
+const locale = Astro.params.locale as Locale;
+---
+<BandsIndexPage locale={locale} />

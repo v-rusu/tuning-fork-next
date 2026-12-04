@@ -7,6 +7,8 @@
 import { describe, expect, it } from 'vitest';
 import { getAllArtists } from '../../src/lib/data/artists';
 import { getAllBands, getAllSongs, getBandByName, getBandBySlug, getSongBySlug, getSongOfEntry } from '../../src/lib/data/bands';
+import { bandCounts, bandPageParts, guitaristsCase } from '../../src/lib/songs/band';
+import { bandTunings } from '../../src/lib/songs/tunings';
 
 describe('the published bands and songs', () => {
   it("every part of every published song carries that song's band and title", () => {
@@ -28,6 +30,30 @@ describe('the published bands and songs', () => {
         expect(band.songs).toContain(song);
         expect(band.artists).toContain(artist);
       });
+    }
+  });
+
+  it("a band page lists every song of the band and every part of each, once; its lead counts the band's songs", () => {
+    for (const band of getAllBands()) {
+      const tunings = bandTunings(band);
+      const parts = bandPageParts(tunings);
+      expect(new Set(parts).size, band.name).toBe(parts.length);
+      expect(new Set(parts), band.name).toEqual(new Set(band.songs.flatMap((song) => song.parts)));
+      expect(bandCounts(tunings).songs, band.name).toBe(band.songs.length);
+    }
+  });
+
+  it("the guitarists sentence of a band page names only what each guitarist's file has, and all that every one has", () => {
+    for (const band of getAllBands()) {
+      const chosen = guitaristsCase(band.artists);
+      const namesStrings = chosen === 'stringsAndSetup' || chosen === 'strings';
+      const namesSetup = chosen === 'stringsAndSetup' || chosen === 'setup';
+      for (const artist of band.artists) {
+        if (namesStrings) expect(artist.strings.length, `${band.name}: ${artist.file} strings`).toBeGreaterThan(0);
+        if (namesSetup) expect(artist.text.setup.length, `${band.name}: ${artist.file} setup`).toBeGreaterThan(0);
+      }
+      expect(namesStrings, `${band.name}: strings`).toBe(band.artists.every((artist) => artist.strings.length > 0));
+      expect(namesSetup, `${band.name}: setup`).toBe(band.artists.every((artist) => artist.text.setup.length > 0));
     }
   });
 

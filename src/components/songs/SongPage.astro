@@ -10,8 +10,11 @@
  * tunings (a button for a site tuning only); the parts in the catalogue's
  * order, each with the guitarist (linked to the artist page), the tuning and
  * its citations, the notes from low to high and the entry's own note,
- * unchanged; the band's other songs in each tuning; the page's Sources list
- * (`pageSources`); the corrections line. No date, strings, setup or image.
+ * unchanged; the band's other songs in each tuning; a line linking the band
+ * page, on every song page, with or without that section; the page's Sources
+ * list (`pageSources`); the corrections line. No date, strings, setup or
+ * image. The band's name in the `<h1>` and in the heading of the other songs
+ * stays text.
  *
  * Chrome: `songs` namespace (`./copy.ts`). Tuning names and notes:
  * `artistText.ts`. Title, description, heading and JSON-LD: `src/lib/seo/songs.ts`.
@@ -19,7 +22,7 @@
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import { getLocalizedPath, type Locale } from '@/i18n/utils';
 import { getBandBySlug, type Song } from '@/lib/data/bands';
-import { songHeading, songJsonLd, songLeadSentence, songMeta, songPath, SONGS_PATH } from '@/lib/seo/songs';
+import { bandPath, songHeading, songJsonLd, songLeadSentence, songMeta, songPath, SONGS_PATH } from '@/lib/seo/songs';
 import { citedNumbers, sameTuningSongs } from '@/lib/songs/page';
 import { pageSources } from '@/lib/songs/sources';
 import { songTunings } from '@/lib/songs/tunings';
@@ -118,6 +121,8 @@ const jsonLd = songJsonLd(Astro.site, locale, song);
           </div>
         </section>
       )}
+
+      <p><a href={getLocalizedPath(bandPath(band), locale)} class="text-primary-500 hover:text-primary-400">{t('bandLink', { band: song.band })}</a></p>
 
       <PageSources locale={locale} sources={sources} />
 

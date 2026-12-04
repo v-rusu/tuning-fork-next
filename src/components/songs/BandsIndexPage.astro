@@ -1,0 +1,52 @@
+---
+/**
+ * `/bands/` in every language, rendered by `src/pages/bands/index.astro` (en)
+ * and `src/pages/[locale]/bands/index.astro` (es, de, fr), which only set
+ * `locale`. Every published band (`getAllBands()`), by name (`bandIndex`),
+ * each a link to its page with the number of songs and tunings that page
+ * lists. No island.
+ */
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import { getLocalizedPath, type Locale } from '@/i18n/utils';
+import { getAllBands } from '@/lib/data/bands';
+import { bandPath, bandsIndexJsonLd, bandsIndexMeta, countText } from '@/lib/seo/songs';
+import { bandIndex } from '@/lib/songs/band';
+import { songsCopy } from './copy';
+
+interface Props {
+  locale: Locale;
+}
+
+const { locale } = Astro.props;
+const { t } = songsCopy(locale);
+const bands = bandIndex(getAllBands()).map(({ band, counts }) => ({
+  name: band.name,
+  href: getLocalizedPath(bandPath(band), locale),
+  counts: t('bands.counts', {
+    songs: countText(locale, 'songs', counts.songs),
+    tunings: countText(locale, 'tunings', counts.tunings),
+  }),
+}));
+
+const { title, description } = bandsIndexMeta(locale);
+const jsonLd = bandsIndexJsonLd(Astro.site, locale);
+---
+<BaseLayout title={title} description={description} locale={locale} jsonLd={jsonLd}>
+  <div class="container mx-auto px-4 py-6 sm:py-10">
+    <div class="max-w-2xl mx-auto">
+      <h1 class="text-3xl sm:text-4xl font-bold text-white">{t('bands.heading')}</h1>
+      <p class="mt-4 text-text-secondary leading-relaxed">{t('bands.intro')}</p>
+
+      <ul class="mt-10 grid grid-cols-1 sm:grid-cols-2 gap-3">
+        {bands.map((band) => (
+          <li>
+            <a href={band.href} class="block p-4 rounded-lg bg-tuner-card border border-tuner-faded/30 hover:border-primary-500 transition-colors">
+              <span class="block text-lg font-semibold text-white">{band.name}</span>
+              <span class="block text-primary-500 font-medium">{band.counts}</span>
+            </a>
+          </li>
+        ))}
+      </ul>
+    </div>
+  </div>
+</BaseLayout>
