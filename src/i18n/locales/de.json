@@ -600,7 +600,7 @@
     "tuningHeading": "{tuning}: Gitarrenstimmung",
     "genreHeading": "{genre}-Gitarristen",
     "openTuner": "Stimmgerät mit dieser Stimmung öffnen",
-    "tuningArtists": "Gitarristen mit Songs in dieser Stimmung",
+    "tuningArtists": "Gitarristen, die in dieser Stimmung spielten",
     "empty": "Keine Gitarristen eingetragen.",
     "genreDescriptions": {
       "classic_rock": "Rock der 60er- bis 80er-Jahre, oft mit Wurzeln im Blues.",
