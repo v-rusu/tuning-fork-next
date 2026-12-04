@@ -391,6 +391,23 @@
       "noPresetNoStrings": [
         "{lead}. Dazu die Songs nach Stimmung, jeweils mit der Quelle, aus der sie stammen.",
         "{lead}. Songs nach Stimmung, mit Quellen."
+      ],
+      "presetNoSongs": [
+        "{lead}. Saiten: {gauge}. Dazu die Saitenstärken jedes Satzes, jeweils mit Quelle, und ein fertig eingestelltes Stimmgerät.",
+        "{lead}. Saiten: {gauge}. Saitenstärken je Satz, mit Quellen und Stimmgerät.",
+        "{lead}. Saiten: {gauge}. Saitenstärken je Satz, mit Quellen."
+      ],
+      "noPresetNoSongs": [
+        "{lead}. Saiten: {gauge}. Dazu die Saitenstärken jedes Satzes und die Töne jeder Stimmung, jeweils mit Quelle.",
+        "{lead}. Saiten: {gauge}. Saitenstärken je Satz, mit Quellen."
+      ],
+      "presetNoStringsNoSongs": [
+        "{lead}. Dazu die Töne Saite für Saite, von tief nach hoch, jeweils mit Quelle, und ein fertig eingestelltes Stimmgerät.",
+        "{lead}. Töne von tief nach hoch, mit Quellen und Stimmgerät."
+      ],
+      "noPresetNoStringsNoSongs": [
+        "{lead}. Dazu die Töne Saite für Saite, von tief nach hoch, jeweils mit Quelle.",
+        "{lead}. Töne von tief nach hoch, mit Quellen."
       ]
     },
     "artistHeading": "{name}: Stimmung, Saiten & Gitarren-Setup",

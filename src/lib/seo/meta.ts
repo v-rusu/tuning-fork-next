@@ -303,6 +303,7 @@ export function artistMeta(locale: Locale, artist: Artist): PageMeta {
         tunings: artist.tunings.map((tuning) => (tuning.ref.kind === 'site' ? tuningName(locale, tuning.ref.tuning) : tuning.ref.label)),
         gauge: artist.strings.length > 0 ? gaugeSpan(artist.strings[0]) : undefined,
         preset,
+        hasSongs: artist.songs.length > 0,
       },
       { templates: (key) => templates(locale, 'seo', key), fill },
     );

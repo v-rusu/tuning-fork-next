@@ -391,6 +391,23 @@
       "noPresetNoStrings": [
         "{lead}. Canciones ordenadas por afinación, cada una con la fuente de la que sale.",
         "{lead}. Canciones por afinación, con fuentes."
+      ],
+      "presetNoSongs": [
+        "{lead}. Cuerdas: {gauge}. Los calibres de cada juego, con sus fuentes, y un afinador ya ajustado.",
+        "{lead}. Cuerdas: {gauge}. Calibres de cada juego, con fuentes y afinador.",
+        "{lead}. Cuerdas: {gauge}. Calibres de cada juego, con fuentes."
+      ],
+      "noPresetNoSongs": [
+        "{lead}. Cuerdas: {gauge}. Los calibres de cada juego y las notas de cada afinación, con sus fuentes.",
+        "{lead}. Cuerdas: {gauge}. Calibres de cada juego, con fuentes."
+      ],
+      "presetNoStringsNoSongs": [
+        "{lead}. Las notas de cada cuerda, de grave a agudo, con sus fuentes, y un afinador ya ajustado.",
+        "{lead}. Notas de grave a agudo, con fuentes y afinador."
+      ],
+      "noPresetNoStringsNoSongs": [
+        "{lead}. Las notas de cada cuerda, de grave a agudo, con las fuentes de cada afinación.",
+        "{lead}. Notas de grave a agudo, con fuentes."
       ]
     },
     "artistHeading": "{name}: afinación, cuerdas y equipo",

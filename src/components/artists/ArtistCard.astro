@@ -1,5 +1,11 @@
 ---
-/** One guitarist in the lists of `/artists/` and the browse pages: a link to the artist page. */
+/**
+ * One guitarist in the lists of `/artists/` and the browse pages: a link to the
+ * artist page. The last line counts the artist's songs; an artist without songs
+ * gets no count (never "0 songs"), and an empty line of the same height (`h-4`
+ * is the line height of `text-xs`) in its place, so the card stays as tall as
+ * one with the count.
+ */
 import { getLocalizedPath, type Locale } from '@/i18n/utils';
 import type { Artist } from '@/lib/data/artists';
 import { genreName } from '@/lib/i18n/names';
@@ -15,6 +21,7 @@ const { locale, artist } = Astro.props;
 const { count } = pageCopy(locale, 'artists');
 const band = bandsText(artist);
 const strings = cardStringsText(artist) ?? '';
+const songs = artist.songs.length > 0 ? count('songs', artist.songs.length) : undefined;
 ---
 <a
   href={getLocalizedPath(`/artists/${artist.slug}`, locale)}
@@ -38,8 +45,12 @@ const strings = cardStringsText(artist) ?? '';
     <p class="mt-3 text-sm text-text-secondary line-clamp-2 flex-grow">
       {strings}
     </p>
-    <div class="mt-3 text-xs text-text-secondary">
-      {count('songs', artist.songs.length)}
-    </div>
+    {songs ? (
+      <div class="mt-3 text-xs text-text-secondary">
+        {songs}
+      </div>
+    ) : (
+      <div class="mt-3 h-4"></div>
+    )}
   </div>
 </a>
