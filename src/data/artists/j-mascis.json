@@ -2,75 +2,215 @@
   "name": "J Mascis",
   "bands": ["Dinosaur Jr"],
   "genre": "grunge_alt_rock",
-  "checked": "2026-01-21",
-  "status": "legacy",
+  "checked": "2026-12-04",
+  "status": "sourced",
   "sources": [
     {
-      "id": "s1",
-      "url": "https://www.fender.com/articles/fender-performances/j-mascis"
+      "id": "pg-keeps-loud",
+      "url": "https://www.premierguitar.com/artists/j-mascis-keeps-it-loud",
+      "title": "J Mascis Keeps It Loud!",
+      "publisher": "Premier Guitar",
+      "read": "2026-12-04"
     },
     {
-      "id": "s2",
-      "url": "https://www.thomann.de/intl/squier_j_mascis_jazzmaster.htm"
+      "id": "gw-thin-lizzy",
+      "url": "https://www.guitarworld.com/features/dinosaur-jrs-j-mascis-on-being-inspired-by-thin-lizzy-and-working-with-kurt-vile",
+      "title": "Dinosaur Jr.'s J Mascis on being inspired by Thin Lizzy and working with Kurt Vile",
+      "publisher": "Guitar World",
+      "read": "2026-12-04"
     },
     {
-      "id": "s3",
-      "url": "https://www.sweetwater.com/store/detail/JazzMstIJM--squier-j-mascis-signature-jazzmaster-vintage-white-with-indian-laurel-fingerboard"
+      "id": "pg-rr-2022",
+      "url": "https://www.premierguitar.com/videos/rig-rundown/dinosaur-jr-2022",
+      "title": "Rig Rundown: Dinosaur Jr.'s J Mascis [2022]",
+      "publisher": "Premier Guitar",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "mr-rig-tour",
+      "url": "https://www.musicradar.com/news/rig-tour-dinosaur-jrs-j-mascis",
+      "title": "Rig tour: Dinosaur Jr's J Mascis",
+      "publisher": "MusicRadar",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "mr-out-there",
+      "url": "https://www.musicradar.com/how-to/dinosaur-jr-out-there-guitar-lesson-j-mascis",
+      "title": "Learn to play J Mascis's riffs and solo from Dinosaur Jr's Out There",
+      "publisher": "MusicRadar",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "hl-out-there",
+      "url": "https://www.sheetmusicdirect.com/en-US/se/ID_No/74554/Product.aspx",
+      "title": "Out There, guitar tab transcription, page 1",
+      "publisher": "Hal Leonard (Sheet Music Direct)",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "eb-regular-slinky",
+      "url": "https://www.ernieball.com/guitar-strings/electric-guitar-strings/slinky-nickel-wound-electric-guitar-strings/6-string/P02221",
+      "title": "Regular Slinky Nickel Wound Electric Guitar Strings 10-46 Gauge",
+      "publisher": "Ernie Ball",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "eb-string-theory",
+      "url": "https://www.ernieball.com/blog/music/the-top-six-things-we-learned-from-watching-ernie-ball-string-theory-featuring-j-mascis",
+      "title": "The Top Six Things We Learned From Watching Ernie Ball: String Theory Featuring J Mascis",
+      "publisher": "Ernie Ball",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "eb-stringtheory-page",
+      "url": "https://www.ernieball.com/stringtheory/j-mascis",
+      "title": "J Mascis, String Theory",
+      "publisher": "Ernie Ball",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "gw-sweep",
+      "url": "https://www.guitarworld.com/features/dinosaur-jr-j-masics-sweep-it-into-space",
+      "title": "J Mascis: \"I still use the Marshall and Hiwatt stacks... I just like the feeling of the guitar kind of hitting you in the back\"",
+      "publisher": "Guitar World",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "fender-performances",
+      "url": "https://www.fender.com/articles/fender-performances/j-mascis",
+      "title": "J Mascis on His Personal Guitars and Learning to Play",
+      "publisher": "Fender",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "pg-rr-2012",
+      "url": "https://www.premierguitar.com/gear/rig-rundown-dinosaur-jr-s-j-mascis",
+      "title": "Rig Rundown: Dinosaur Jr.'s J Mascis",
+      "publisher": "Premier Guitar",
+      "read": "2026-12-04"
     }
   ],
   "tunings": [
     {
+      "tuning": "openG",
+      "note": {
+        "en": "He calls it the Keith tuning, after Keith Richards, and used it on Goin Down in 2016 and on I Ain't in 2021.",
+        "es": "Él la llama la afinación de Keith, por Keith Richards, y la usó en Goin Down en 2016 y en I Ain't en 2021.",
+        "de": "Er nennt sie die Keith-Stimmung, nach Keith Richards, und verwendete sie 2016 bei Goin Down und 2021 bei I Ain't.",
+        "fr": "Il l'appelle l'accordage de Keith, d'après Keith Richards, et s'en est servi sur Goin Down en 2016 et sur I Ain't en 2021."
+      },
+      "sources": ["pg-keeps-loud", "gw-thin-lizzy", "pg-rr-2022"]
+    },
+    {
       "tuning": "standard",
-      "asWritten": "E Standard"
+      "note": {
+        "en": "MusicRadar's lesson teaches Out There in standard tuning with a capo at the third fret. The tuning is the lesson's: it does not say how the record was tuned.",
+        "es": "La lección de MusicRadar enseña Out There en afinación estándar con cejilla en el tercer traste. La afinación es la de la lección, que no dice cómo estaba afinado el disco.",
+        "de": "Die Lektion von MusicRadar bringt Out There in Standardstimmung mit Kapodaster im dritten Bund bei. Die Stimmung ist die der Lektion, die nicht sagt, wie bei der Aufnahme gestimmt war.",
+        "fr": "La leçon de MusicRadar enseigne Out There en accordage standard avec un capodastre en troisième case. L'accordage est celui de la leçon, qui ne dit pas comment le disque était accordé."
+      },
+      "sources": ["mr-out-there"]
     }
   ],
   "songs": [
     {
-      "title": "Freak Scene",
-      "tuning": "standard",
-      "asWritten": "E Standard"
+      "title": "Goin Down",
+      "tuning": "openG",
+      "note": {
+        "en": "The opening song of Give a Glimpse of What Yer Not. On tour in 2017 he played it on a Squier Thinline Telecaster that Fender had fitted with a jumbo-fret neck.",
+        "es": "La canción que abre Give a Glimpse of What Yer Not. En la gira de 2017 la tocaba con una Squier Telecaster Thinline a la que Fender había puesto un mástil con trastes jumbo.",
+        "de": "Der erste Song auf Give a Glimpse of What Yer Not. Auf Tour spielte er ihn 2017 auf einer Squier Thinline Telecaster, der Fender einen Hals mit Jumbo-Bünden verpasst hatte.",
+        "fr": "Le morceau d'ouverture de Give a Glimpse of What Yer Not. En tournée en 2017, il le jouait sur une Squier Telecaster Thinline à laquelle Fender avait mis un manche à frettes jumbo."
+      },
+      "sources": ["pg-keeps-loud", "mr-rig-tour"]
     },
     {
-      "title": "Feel the Pain",
-      "tuning": "standard",
-      "asWritten": "E Standard"
-    },
-    {
-      "title": "Start Choppin",
-      "tuning": "standard",
-      "asWritten": "E Standard"
-    },
-    {
-      "title": "The Wagon",
-      "tuning": "standard",
-      "asWritten": "E Standard"
-    },
-    {
-      "title": "Little Fury Things",
-      "tuning": "standard",
-      "asWritten": "E Standard"
+      "title": "I Ain't",
+      "tuning": "openG",
+      "note": {
+        "en": "The opening song of Sweep It Into Space. He played its rhythm part on a 1972 Les Paul Deluxe, and in Premier Guitar's 2022 rig rundown a guitar built from a copy of a Vox Phantom body and a Telecaster neck is kept in open G for it.",
+        "es": "La canción que abre Sweep It Into Space. Grabó la guitarra rítmica con una Les Paul Deluxe de 1972, y en el reportaje de Premier Guitar de 2022 sobre su equipo hay una guitarra hecha con una copia de cuerpo de Vox Phantom y un mástil de Telecaster que va en Sol abierto para esta canción.",
+        "de": "Der erste Song auf Sweep It Into Space. Die Rhythmusgitarre spielte er auf einer Les Paul Deluxe von 1972, und im Bericht von Premier Guitar über seine Ausrüstung von 2022 steht für diesen Song eine Gitarre aus der Kopie eines Vox-Phantom-Korpus und einem Telecaster-Hals in Open G bereit.",
+        "fr": "Le morceau d'ouverture de Sweep It Into Space. Il a joué la partie rythmique sur une Les Paul Deluxe de 1972, et dans le reportage de Premier Guitar sur son matériel en 2022, une guitare faite d'une copie de corps de Vox Phantom et d'un manche de Telecaster reste en open G pour ce morceau."
+      },
+      "sources": ["gw-thin-lizzy", "pg-rr-2022"]
     },
     {
       "title": "Out There",
       "tuning": "standard",
-      "asWritten": "E Standard"
-    },
-    {
-      "title": "Just Like Heaven",
-      "tuning": "standard",
-      "asWritten": "E Standard"
-    },
-    {
-      "title": "Get Me",
-      "tuning": "standard",
-      "asWritten": "E Standard"
+      "note": {
+        "en": "The opening song of Where You Been (1993). Hal Leonard's transcription also has both guitars capoed at the third fret, but prints no tuning line.",
+        "es": "La canción que abre Where You Been (1993). La transcripción de Hal Leonard también pone la cejilla en el tercer traste para las dos guitarras, pero no indica ninguna afinación.",
+        "de": "Der erste Song auf Where You Been (1993). Auch die Transkription von Hal Leonard setzt bei beiden Gitarren den Kapodaster in den dritten Bund, gibt aber keine Stimmung an.",
+        "fr": "Le morceau d'ouverture de Where You Been (1993). La transcription de Hal Leonard met elle aussi le capodastre en troisième case pour les deux guitares, mais n'indique aucun accordage."
+      },
+      "sources": ["mr-out-there", "hl-out-there"]
     }
   ],
-  "strings": [],
-  "legacy": {
-    "bio": "Joseph Donald Mascis Jr. (born 1965) pioneered the loud-quiet-loud dynamic that influenced Nirvana and countless others. Dinosaur Jr's combination of Neil Young-inspired solos, punk energy, and noise-pop melody was hugely influential. Mascis's extreme volume - reportedly the loudest band in rock - became their trademark. His languid vocal delivery contrasts with aggressive guitar work. After the band's breakup in 1997, Mascis pursued solo work and reformed Dinosaur Jr in 2005. His playing combines blues-based soloing with walls of feedback and fuzz, created through stacked amplifiers at crushing volumes.",
-    "gearNotes": "Mascis uses standard E tuning and medium gauge strings - his signature sound comes from volume and effects, not alternate setups. His Jazzmaster guitars (now a Squier signature model) feature the offset body and floating tremolo that contributes to his surfy-yet-heavy tone. Mascis runs multiple amplifiers simultaneously, creating his famous wall of sound. His pedalboard features numerous fuzz and distortion pedals layered together. The standard tuning and gauges prove that extreme sounds can come from conventional setups when combined with high volume and creative playing.",
-    "stringBrand": "D'Addario (or equivalent)",
-    "stringGauge": ".010-.046"
+  "strings": [
+    {
+      "brand": "Ernie Ball",
+      "set": "Regular Slinky",
+      "gauges": [0.01, 0.013, 0.017, 0.026, 0.036, 0.046],
+      "note": {
+        "en": "On all of his guitars in Premier Guitar's 2022 rig rundown. Ernie Ball wrote in 2017 that he has always played Regular Slinky; the gauges are those of the maker's page for the set.",
+        "es": "En todas sus guitarras, según el reportaje de Premier Guitar de 2022. Ernie Ball escribió en 2017 que siempre ha tocado con Regular Slinky; los calibres son los de la página del fabricante para ese juego.",
+        "de": "Auf allen seinen Gitarren, laut dem Bericht von Premier Guitar von 2022. Ernie Ball schrieb 2017, er habe schon immer Regular Slinky gespielt; die Saitenstärken stammen von der Herstellerseite des Satzes.",
+        "fr": "Sur toutes ses guitares, d'après le reportage de Premier Guitar de 2022. Ernie Ball écrivait en 2017 qu'il a toujours joué des Regular Slinky ; les tirants sont ceux de la page du fabricant pour ce jeu."
+      },
+      "sources": ["pg-rr-2022", "eb-string-theory", "eb-regular-slinky"]
+    },
+    {
+      "brand": "Ernie Ball",
+      "set": "Cobalt and RPS",
+      "gauges": [0.01, 0.046],
+      "range": true,
+      "note": {
+        "en": "In Premier Guitar's 2016 gear list: Cobalt wound strings with RPS plain strings, which have a reinforced ball end.",
+        "es": "En la lista de equipo de Premier Guitar de 2016: cuerdas entorchadas Cobalt con cuerdas lisas RPS, que llevan la bola reforzada.",
+        "de": "In der Equipmentliste von Premier Guitar von 2016: umsponnene Cobalt-Saiten mit blanken RPS-Saiten, die ein verstärktes Ballende haben.",
+        "fr": "Dans la liste du matériel de Premier Guitar de 2016 : cordes filées Cobalt avec des cordes lisses RPS, dont la boule est renforcée."
+      },
+      "sources": ["pg-keeps-loud"]
+    }
+  ],
+  "text": {
+    "summary": {
+      "en": "J Mascis played Goin Down (2016) and I Ain't (2021) in open G, which he calls the Keith tuning, and MusicRadar's lesson teaches Out There in standard tuning with a capo at the third fret. He uses a capo to find a key he can sing in, and for I Met the Stones, on Sweep It Into Space, he played a guitar tuned to C#. In Premier Guitar's 2022 rig rundown all of his guitars take Ernie Ball Regular Slinky, .010 to .046.",
+      "es": "J Mascis tocó Goin Down (2016) e I Ain't (2021) en Sol abierto, que él llama la afinación de Keith, y la lección de MusicRadar enseña Out There en afinación estándar con cejilla en el tercer traste. Usa la cejilla para dar con un tono en el que pueda cantar, y en I Met the Stones, de Sweep It Into Space, tocó una guitarra afinada en Do#. En el reportaje de Premier Guitar de 2022 todas sus guitarras llevan Ernie Ball Regular Slinky, de .010 a .046.",
+      "de": "J Mascis spielte Goin Down (2016) und I Ain't (2021) in Open G, das er die Keith-Stimmung nennt, und die Lektion von MusicRadar bringt Out There in Standardstimmung mit Kapodaster im dritten Bund bei. Den Kapodaster setzt er ein, um eine Tonart zu finden, in der er singen kann, und für I Met the Stones auf Sweep It Into Space spielte er eine auf Cis gestimmte Gitarre. Im Bericht von Premier Guitar von 2022 sind alle seine Gitarren mit Ernie Ball Regular Slinky besaitet, .010 bis .046.",
+      "fr": "J Mascis a joué Goin Down (2016) et I Ain't (2021) en open G, qu'il appelle l'accordage de Keith, et la leçon de MusicRadar enseigne Out There en accordage standard avec un capodastre en troisième case. Il se sert du capodastre pour trouver une tonalité où il peut chanter, et pour I Met the Stones, sur Sweep It Into Space, il a joué une guitare accordée en Do#. Dans le reportage de Premier Guitar de 2022, toutes ses guitares sont montées en Ernie Ball Regular Slinky, .010 à .046.",
+      "sources": ["pg-keeps-loud", "gw-thin-lizzy", "pg-rr-2022", "mr-out-there", "eb-regular-slinky"]
+    },
+    "setup": [
+      {
+        "en": "He first used a capo on Little Fury Things, from You're Living All Over Me (1987), when he realized the song was not in a good key for him to sing, and he has used one since. He has to retune every time he moves it, and Shubb capos are the only ones he has found that hold when he bends strings.",
+        "es": "La primera vez que usó cejilla fue en Little Fury Things, de You're Living All Over Me (1987), al darse cuenta de que la canción no estaba en un buen tono para cantarla, y desde entonces la sigue usando. Tiene que volver a afinar cada vez que la mueve, y las Shubb son las únicas cejillas que ha encontrado que aguantan cuando estira las cuerdas.",
+        "de": "Zum ersten Mal nahm er einen Kapodaster bei Little Fury Things von You're Living All Over Me (1987), als ihm klar wurde, dass der Song nicht in einer guten Tonart zum Singen lag, und seitdem benutzt er einen. Jedes Mal, wenn er ihn versetzt, muss er nachstimmen, und Kapodaster von Shubb sind die einzigen, die er gefunden hat, die halten, wenn er Saiten zieht.",
+        "fr": "Il s'est servi d'un capodastre pour la première fois sur Little Fury Things, de You're Living All Over Me (1987), quand il s'est rendu compte que le morceau n'était pas dans une bonne tonalité pour le chanter, et il en utilise un depuis. Il doit réaccorder chaque fois qu'il le déplace, et les Shubb sont les seuls capodastres qu'il ait trouvés qui tiennent quand il tire les cordes.",
+        "sources": ["pg-keeps-loud"]
+      },
+      {
+        "en": "Often his capo sits at the ninth fret, where many of his old guitars cannot stay in tune. For the Sweep It Into Space shows he planned to tune one of his signature Jazzmasters, fitted with a humbucker in the neck position, down to C# and use a capo for four of the album's songs, to find the best key to sing in.",
+        "es": "A menudo pone la cejilla en el noveno traste, donde muchas de sus guitarras antiguas no se mantienen afinadas. Para los conciertos de Sweep It Into Space pensaba bajar a Do# una de sus Jazzmaster signature, con una humbucker en la posición del mástil, y usar cejilla en cuatro canciones del disco, para encontrar el mejor tono para cantar.",
+        "de": "Oft sitzt sein Kapodaster im neunten Bund, wo viele seiner alten Gitarren nicht in Stimmung bleiben. Für die Konzerte zu Sweep It Into Space wollte er eine seiner Signature-Jazzmasters, die einen Humbucker in der Halsposition hat, auf Cis herunterstimmen und bei vier Songs des Albums einen Kapodaster einsetzen, um die beste Tonart zum Singen zu finden.",
+        "fr": "Son capodastre est souvent en neuvième case, là où beaucoup de ses vieilles guitares ne tiennent pas l'accord. Pour les concerts de Sweep It Into Space, il comptait descendre en Do# l'une de ses Jazzmaster signature, équipée d'un humbucker en position manche, et utiliser un capodastre sur quatre morceaux de l'album, pour trouver la meilleure tonalité pour chanter.",
+        "sources": ["gw-thin-lizzy", "gw-sweep"]
+      },
+      {
+        "en": "On the album he played I Met the Stones on an Ernie Ball Music Man St. Vincent in C#, which he found played in tune at that pitch. When he asked Fender for a guitar that would stay in tune in C#, they sent him a Telecaster with a Floyd Rose vibrato, his first six-string with one.",
+        "es": "En el disco tocó I Met the Stones con una Ernie Ball Music Man St. Vincent en Do#, que según él afinaba bien a esa altura. Cuando pidió a Fender una guitarra que se mantuviera afinada en Do#, le mandaron una Telecaster con puente Floyd Rose, su primera seis cuerdas con uno.",
+        "de": "Auf dem Album spielte er I Met the Stones auf einer Ernie Ball Music Man St. Vincent in Cis, die in dieser Lage für ihn sauber stimmte. Als er Fender um eine Gitarre bat, die in Cis in Stimmung bleibt, schickten sie ihm eine Telecaster mit Floyd-Rose-Vibrato, seine erste Sechssaitige mit einem solchen System.",
+        "fr": "Sur l'album, il a joué I Met the Stones sur une Ernie Ball Music Man St. Vincent en Do#, qui selon lui sonnait juste à cette hauteur. Quand il a demandé à Fender une guitare qui tienne l'accord en Do#, on lui a envoyé une Telecaster avec un vibrato Floyd Rose, sa première six-cordes ainsi équipée.",
+        "sources": ["pg-rr-2022"]
+      },
+      {
+        "en": "He sets his action high: Fender writes that on stage it is probably much higher than any player would be comfortable with, and he says people look at his guitar and think it is set up for slide. His 1963 Jazzmaster has a Tune-o-matic-style bridge, and by late 2021 its stock vibrato had been replaced with a Mastery. He disengages the top toggle switch and fits jumbo frets on most of his guitars.",
+        "es": "Lleva la acción alta: Fender escribe que en directo la tiene probablemente mucho más alta de lo que sería cómodo para cualquier guitarrista, y él cuenta que la gente mira su guitarra y cree que está preparada para slide. Su Jazzmaster de 1963 lleva un puente tipo Tune-o-matic, y a finales de 2021 ya había cambiado el vibrato original por un Mastery. En la mayoría de sus guitarras anula el selector superior y pone trastes jumbo.",
+        "de": "Er spielt mit hoher Saitenlage: Laut Fender liegt sie live wohl viel höher, als es irgendein Gitarrist bequem fände, und er erzählt, dass Leute seine Gitarre ansehen und meinen, sie sei für Slide eingestellt. Seine Jazzmaster von 1963 hat einen Steg im Stil der Tune-o-matic, und Ende 2021 war das originale Vibrato gegen ein Mastery getauscht. Bei den meisten seiner Gitarren legt er den oberen Schalter still und lässt Jumbo-Bünde einsetzen.",
+        "fr": "Il règle son action haut : Fender écrit qu'en concert elle est sans doute bien plus haute que ce qu'un guitariste trouverait confortable, et il raconte que les gens regardent sa guitare et la croient réglée pour le slide. Sa Jazzmaster de 1963 a un chevalet de type Tune-o-matic, et fin 2021 son vibrato d'origine avait été remplacé par un Mastery. Sur la plupart de ses guitares, il neutralise le sélecteur du haut et fait poser des frettes jumbo.",
+        "sources": ["fender-performances", "eb-stringtheory-page", "pg-rr-2012", "pg-rr-2022"]
+      }
+    ]
   }
 }
