@@ -2,87 +2,398 @@
   "name": "Dimebag Darrell",
   "bands": ["Pantera"],
   "genre": "metal",
-  "checked": "2026-01-21",
-  "status": "legacy",
+  "checked": "2026-12-04",
+  "status": "sourced",
   "sources": [
     {
-      "id": "s1",
-      "url": "https://www.reddit.com/r/Guitar/comments/89ocp3/question_dimebags_strings_in_damageplan/"
+      "id": "gw-strength",
+      "url": "https://www.guitarworld.com/lessons/guitar-strength-10-commandments-playing-guitar-style-dimebag-darrell-part-2",
+      "title": "Guitar Strength: 10 Commandments of Playing Guitar in the Style of Dimebag Darrell, Part 2",
+      "publisher": "Guitar World",
+      "read": "2026-12-04"
     },
     {
-      "id": "s2",
-      "url": "https://www.sweetwater.com/insync/picking-the-right-string-gauges-for-detuned-axes/"
+      "id": "gw-pump",
+      "url": "https://www.guitarworld.com/lessons/dimebag-darrell-how-pump-your-riffs",
+      "title": "Dimebag Darrell: How to Pump Up Your Riffs",
+      "publisher": "Guitar World",
+      "read": "2026-12-04"
     },
     {
-      "id": "s3",
-      "url": "https://www.drstrings.com/product-page/dimebag-darrell-pantera"
+      "id": "mr-cfh",
+      "url": "https://www.musicradar.com/artists/no-pro-tools-no-tricks-or-whistles-we-as-a-band-helped-change-the-production-of-heavy-metal-records-with-one-song-pantera-reinvented-their-sound-to-become-one-of-the-most-influential-metal-bands-of-all-time",
+      "title": "With one song, Pantera reinvented their sound to become one of the most influential metal bands of all time",
+      "publisher": "MusicRadar",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "hl-cowboys",
+      "url": "https://www.sheetmusicdirect.com/en-US/se/ID_No/154474/Product.aspx",
+      "title": "Cowboys From Hell, guitar tab transcription, page 1",
+      "publisher": "Hal Leonard (Sheet Music Direct)",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "hl-cemetery",
+      "url": "https://www.sheetmusicdirect.com/en-US/se/ID_No/154479/Product.aspx",
+      "title": "Cemetery Gates, guitar tab transcription, page 1",
+      "publisher": "Hal Leonard (Sheet Music Direct)",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "hl-this-love",
+      "url": "https://www.sheetmusicdirect.com/en-US/se/ID_No/154480/Product.aspx",
+      "title": "This Love, guitar tab transcription, page 1",
+      "publisher": "Hal Leonard (Sheet Music Direct)",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "hl-walk",
+      "url": "https://www.sheetmusicdirect.com/en-US/se/ID_No/154476/Product.aspx",
+      "title": "Walk, guitar tab transcription, page 1",
+      "publisher": "Hal Leonard (Sheet Music Direct)",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "gw-25",
+      "url": "https://www.guitarworld.com/features/greatest-pantera-songs-of-all-time",
+      "title": "The 25 greatest Pantera songs of all time",
+      "publisher": "Guitar World",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "hl-5-minutes",
+      "url": "https://www.sheetmusicdirect.com/en-US/se/ID_No/154472/Product.aspx",
+      "title": "5 Minutes Alone, guitar tab transcription, page 1",
+      "publisher": "Hal Leonard (Sheet Music Direct)",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "hl-im-broken",
+      "url": "https://www.sheetmusicdirect.com/en-US/se/ID_No/154468/Product.aspx",
+      "title": "I'm Broken, guitar tab transcription, page 1",
+      "publisher": "Hal Leonard (Sheet Music Direct)",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "gw-qa",
+      "url": "https://www.guitarworld.com/artists/guitarists/dimebag-darrell-reader-q-and-a",
+      "title": "When Dimebag Darrell answered readers' questions",
+      "publisher": "Guitar World",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "hl-drag",
+      "url": "https://www.sheetmusicdirect.com/en-US/se/ID_No/154470/Product.aspx",
+      "title": "Drag The Waters, guitar tab transcription, page 1",
+      "publisher": "Hal Leonard (Sheet Music Direct)",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "hl-floods",
+      "url": "https://www.sheetmusicdirect.com/en-US/se/ID_No/95993/Product.aspx",
+      "title": "Floods, guitar tab transcription, page 1",
+      "publisher": "Hal Leonard (Sheet Music Direct)",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "sd-dime",
+      "url": "https://www.seymourduncan.com/blog/artist/dimebag-darrell-of-pantera",
+      "title": "Dimebag Darrell: Reinventing the Steel with the SH-13 Dimebucker",
+      "publisher": "Seymour Duncan",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "gw-fbd",
+      "url": "https://www.guitarworld.com/features/dimebag-darrell-far-beyond-driven",
+      "title": "Dimebag Darrell on the making of Far Beyond Driven",
+      "publisher": "Guitar World",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "mr-guitarist-1994",
+      "url": "https://www.musicradar.com/news/guitars/classic-guitar-interview-dimebag-darrell-july-1994-534866",
+      "title": "Dimebag day: classic interview with Dimebag Darrell, July 1994",
+      "publisher": "Guitarist (MusicRadar)",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "sd-grady",
+      "url": "https://www.seymourduncan.com/blog/latest-updates/talking-tone-with-dimebag-darrells-tech-grady-champion",
+      "title": "Talking Tone With Dimebag Darrell's Tech Grady Champion",
+      "publisher": "Seymour Duncan",
+      "read": "2026-12-04"
     }
   ],
   "tunings": [
     {
-      "tuning": {
-        "unresolved": "D Standard (Quarter-step down from E)"
+      "tuning": "standard",
+      "note": {
+        "en": "Tuned to E but below concert pitch: his guitar tech read it as D# plus 40 cents on a Korg tuner, a little more than a quarter step flat. Hal Leonard's transcriptions have you tune down a half step to play along and note that the records sound flat of standard tuning.",
+        "es": "Afinada en Mi, pero por debajo de la altura de referencia: su técnico de guitarras la leía como Re# más 40 cents en un afinador Korg, algo más de un cuarto de tono por debajo. Las transcripciones de Hal Leonard mandan bajar medio tono para tocar con el disco y señalan que las grabaciones suenan más graves que la afinación estándar.",
+        "de": "Auf E gestimmt, aber unter Kammerton: Sein Gitarrentechniker las auf einem Korg-Stimmgerät Dis plus 40 Cent ab, also etwas mehr als einen Viertelton zu tief. Die Transkriptionen von Hal Leonard lassen zum Mitspielen einen Halbton tiefer stimmen und vermerken, dass die Aufnahmen tiefer klingen als Standardstimmung.",
+        "fr": "Accordé en Mi, mais sous le diapason : son technicien guitare lisait Ré# plus 40 cents sur un accordeur Korg, soit un peu plus d'un quart de ton trop bas. Les transcriptions de Hal Leonard font descendre d'un demi-ton pour jouer avec le disque et précisent que les enregistrements sonnent plus bas que l'accordage standard."
       },
-      "asWritten": "D Standard (Quarter-step down from E)"
+      "sources": ["gw-strength", "mr-cfh", "hl-cowboys", "hl-cemetery", "hl-this-love"]
+    },
+    {
+      "tuning": "dropD",
+      "note": {
+        "en": "On Cowboys from Hell and Vulgar Display of Power, by his own column. On Cowboys from Hell the dropped string sat at C# plus 40 cents, below concert pitch like his standard tuning.",
+        "es": "En Cowboys from Hell y Vulgar Display of Power, según su propia columna. En Cowboys from Hell la cuerda bajada quedaba en Do# más 40 cents, por debajo de la referencia, igual que su afinación estándar.",
+        "de": "Auf Cowboys from Hell und Vulgar Display of Power, laut seiner eigenen Kolumne. Auf Cowboys from Hell lag die heruntergestimmte Saite bei Cis plus 40 Cent, also wie seine Standardstimmung unter Kammerton.",
+        "fr": "Sur Cowboys from Hell et Vulgar Display of Power, d'après sa propre chronique. Sur Cowboys from Hell, la corde descendue était à Do# plus 40 cents, sous le diapason comme son accordage standard."
+      },
+      "sources": ["gw-pump", "gw-strength"]
+    },
+    {
+      "tuning": "fullStepDown",
+      "note": {
+        "en": "From Vulgar Display of Power on, also a quarter step flat. In 2000 he said most of Reinventing the Steel was recorded in this tuning.",
+        "es": "Desde Vulgar Display of Power, también un cuarto de tono por debajo. En 2000 dijo que casi todo Reinventing the Steel se grabó con esta afinación.",
+        "de": "Ab Vulgar Display of Power, ebenfalls einen Viertelton tiefer. Im Jahr 2000 sagte er, der Großteil von Reinventing the Steel sei in dieser Stimmung aufgenommen.",
+        "fr": "À partir de Vulgar Display of Power, lui aussi un quart de ton plus bas. En 2000, il disait que l'essentiel de Reinventing the Steel avait été enregistré dans cet accordage."
+      },
+      "sources": ["gw-pump", "gw-strength", "gw-25"]
     },
     {
       "tuning": "cSharpStandard",
-      "asWritten": "C# Standard"
+      "note": {
+        "en": "A favorite of his on The Great Southern Trendkill and his usual tuning by the time of Damageplan's New Found Power, as Guitar World's lesson on his style tells it. Hal Leonard notes that Drag the Waters sounds flat of this tuning.",
+        "es": "Una de sus preferidas en The Great Southern Trendkill y su afinación habitual en la época de New Found Power, el disco de Damageplan, según la lección de Guitar World sobre su estilo. Hal Leonard indica que Drag the Waters suena más grave que esta afinación.",
+        "de": "Laut der Lektion von Guitar World über seinen Stil eine seiner Lieblingsstimmungen auf The Great Southern Trendkill und zur Zeit von New Found Power, dem Album von Damageplan, seine übliche Stimmung. Hal Leonard vermerkt, dass Drag the Waters tiefer klingt als diese Stimmung.",
+        "fr": "Un de ses accordages préférés sur The Great Southern Trendkill, devenu son accordage habituel à l'époque de New Found Power, l'album de Damageplan, d'après la leçon de Guitar World sur son style. Hal Leonard précise que Drag the Waters sonne plus bas que cet accordage."
+      },
+      "sources": ["gw-strength", "hl-drag"]
+    },
+    {
+      "tuning": "dropC",
+      "note": {
+        "en": "Guitar World's lesson on his style lists it among the tunings he also used, without naming a song.",
+        "es": "La lección de Guitar World sobre su estilo la cita entre las afinaciones que también usaba, sin nombrar ninguna canción.",
+        "de": "Die Lektion von Guitar World über seinen Stil zählt sie zu den Stimmungen, die er ebenfalls nutzte, nennt aber keinen Song.",
+        "fr": "La leçon de Guitar World sur son style le cite parmi les accordages qu'il utilisait aussi, sans nommer de morceau."
+      },
+      "sources": ["gw-strength"]
     },
     {
       "tuning": "dropB",
-      "asWritten": "Drop B"
+      "note": {
+        "en": "The same lesson says he was also known to use it, again without naming a song.",
+        "es": "La misma lección dice que también se le conocía por usarla, de nuevo sin nombrar ninguna canción.",
+        "de": "Dieselbe Lektion schreibt, dass er auch diese Stimmung nutzte, wieder ohne einen Song zu nennen.",
+        "fr": "La même leçon indique qu'on lui connaissait aussi cet accordage, là encore sans nommer de morceau."
+      },
+      "sources": ["gw-strength"]
     }
   ],
   "songs": [
     {
-      "title": "Walk",
-      "tuning": "fullStepDown",
-      "asWritten": "D Standard"
-    },
-    {
       "title": "Cowboys from Hell",
-      "tuning": {
-        "unresolved": "E Standard (quarter-step down)"
+      "tuning": "standard",
+      "note": {
+        "en": "Recorded in standard tuning with his blue 1981 Dean. Hal Leonard's transcription has you tune down a half step and notes that the record sounds flat of standard tuning.",
+        "es": "Grabada en afinación estándar con su Dean azul de 1981. La transcripción de Hal Leonard manda bajar medio tono y señala que el disco suena más grave que la afinación estándar.",
+        "de": "In Standardstimmung mit seiner blauen Dean von 1981 aufgenommen. Die Transkription von Hal Leonard lässt einen Halbton tiefer stimmen und vermerkt, dass die Aufnahme tiefer klingt als Standardstimmung.",
+        "fr": "Enregistré en accordage standard avec sa Dean bleue de 1981. La transcription de Hal Leonard fait descendre d'un demi-ton et précise que le disque sonne plus bas que l'accordage standard."
       },
-      "asWritten": "E Standard (quarter-step down)"
+      "sources": ["mr-cfh", "hl-cowboys"]
     },
     {
       "title": "Cemetery Gates",
-      "tuning": "fullStepDown",
-      "asWritten": "D Standard"
+      "tuning": "standard",
+      "note": {
+        "en": "Hal Leonard's transcription has you tune down a half step and notes that the record sounds flat of standard tuning.",
+        "es": "La transcripción de Hal Leonard manda bajar medio tono y señala que el disco suena más grave que la afinación estándar.",
+        "de": "Die Transkription von Hal Leonard lässt einen Halbton tiefer stimmen und vermerkt, dass die Aufnahme tiefer klingt als Standardstimmung.",
+        "fr": "La transcription de Hal Leonard fait descendre d'un demi-ton et précise que le disque sonne plus bas que l'accordage standard."
+      },
+      "sources": ["hl-cemetery"]
     },
     {
-      "title": "Mouth for War",
+      "title": "This Love",
+      "tuning": "standard",
+      "note": {
+        "en": "Hal Leonard's transcription has you tune down a half step and notes that the record sounds flat of standard tuning.",
+        "es": "La transcripción de Hal Leonard manda bajar medio tono y señala que el disco suena más grave que la afinación estándar.",
+        "de": "Die Transkription von Hal Leonard lässt einen Halbton tiefer stimmen und vermerkt, dass die Aufnahme tiefer klingt als Standardstimmung.",
+        "fr": "La transcription de Hal Leonard fait descendre d'un demi-ton et précise que le disque sonne plus bas que l'accordage standard."
+      },
+      "sources": ["hl-this-love"]
+    },
+    {
+      "title": "Primal Concrete Sledge",
+      "tuning": "dropD",
+      "note": {
+        "en": "Cowboys from Hell, by his own column.",
+        "es": "Del disco Cowboys from Hell, según su propia columna.",
+        "de": "Aus Cowboys from Hell, laut seiner eigenen Kolumne.",
+        "fr": "Extrait de Cowboys from Hell, d'après sa propre chronique."
+      },
+      "sources": ["gw-pump"]
+    },
+    {
+      "title": "No Good (Attack the Radical)",
+      "tuning": "dropD",
+      "note": {
+        "en": "Vulgar Display of Power, by his own column.",
+        "es": "Del disco Vulgar Display of Power, según su propia columna.",
+        "de": "Aus Vulgar Display of Power, laut seiner eigenen Kolumne.",
+        "fr": "Extrait de Vulgar Display of Power, d'après sa propre chronique."
+      },
+      "sources": ["gw-pump"]
+    },
+    {
+      "title": "Walk",
       "tuning": "fullStepDown",
-      "asWritten": "D Standard"
+      "note": {
+        "en": "Guitar World says he tuned a little more than a whole step down for it. Hal Leonard's transcription notes that the record sounds flat of D standard.",
+        "es": "Según Guitar World, para esta canción bajó algo más de un tono. La transcripción de Hal Leonard señala que el disco suena más grave que la afinación de Re estándar.",
+        "de": "Laut Guitar World stimmte er dafür etwas mehr als einen Ganzton tiefer. Die Transkription von Hal Leonard vermerkt, dass die Aufnahme tiefer klingt als D-Standard.",
+        "fr": "D'après Guitar World, il descendait un peu plus d'un ton pour ce morceau. La transcription de Hal Leonard précise que le disque sonne plus bas que le Ré standard."
+      },
+      "sources": ["gw-pump", "gw-25", "hl-walk"]
+    },
+    {
+      "title": "A New Level",
+      "tuning": "fullStepDown",
+      "note": {
+        "en": "Vulgar Display of Power. Guitar World's lesson on his style names it with Walk as a song in this tuning, a quarter step flat.",
+        "es": "Del disco Vulgar Display of Power. La lección de Guitar World sobre su estilo la cita junto a Walk como canción en esta afinación, un cuarto de tono más grave.",
+        "de": "Aus Vulgar Display of Power. Die Lektion von Guitar World über seinen Stil nennt den Song zusammen mit Walk als Beispiel für diese Stimmung, einen Viertelton tiefer.",
+        "fr": "Extrait de Vulgar Display of Power. La leçon de Guitar World sur son style le cite avec Walk comme morceau dans cet accordage, un quart de ton plus bas."
+      },
+      "sources": ["gw-strength", "gw-25"]
     },
     {
       "title": "5 Minutes Alone",
       "tuning": "fullStepDown",
-      "asWritten": "D Standard"
-    },
-    {
-      "title": "Domination",
-      "tuning": "fullStepDown",
-      "asWritten": "D Standard"
+      "note": {
+        "en": "Far Beyond Driven. Hal Leonard's transcription notes that the record sounds flat of D standard.",
+        "es": "Del disco Far Beyond Driven. La transcripción de Hal Leonard señala que el disco suena más grave que la afinación de Re estándar.",
+        "de": "Aus Far Beyond Driven. Die Transkription von Hal Leonard vermerkt, dass die Aufnahme tiefer klingt als D-Standard.",
+        "fr": "Extrait de Far Beyond Driven. La transcription de Hal Leonard précise que le disque sonne plus bas que le Ré standard."
+      },
+      "sources": ["gw-strength", "hl-5-minutes"]
     },
     {
       "title": "I'm Broken",
+      "tuning": "fullStepDown",
+      "note": {
+        "en": "Far Beyond Driven. Hal Leonard's transcription notes that the record sounds flat of D standard.",
+        "es": "Del disco Far Beyond Driven. La transcripción de Hal Leonard señala que el disco suena más grave que la afinación de Re estándar.",
+        "de": "Aus Far Beyond Driven. Die Transkription von Hal Leonard vermerkt, dass die Aufnahme tiefer klingt als D-Standard.",
+        "fr": "Extrait de Far Beyond Driven. La transcription de Hal Leonard précise que le disque sonne plus bas que le Ré standard."
+      },
+      "sources": ["gw-strength", "hl-im-broken"]
+    },
+    {
+      "title": "Becoming",
+      "tuning": "fullStepDown",
+      "note": {
+        "en": "Far Beyond Driven.",
+        "es": "Del disco Far Beyond Driven.",
+        "de": "Aus Far Beyond Driven.",
+        "fr": "Extrait de Far Beyond Driven."
+      },
+      "sources": ["gw-strength"]
+    },
+    {
+      "title": "Use My Third Arm",
+      "tuning": "fullStepDown",
+      "note": {
+        "en": "Far Beyond Driven. In his own words, D standard, so everything sounds a whole step lower.",
+        "es": "Del disco Far Beyond Driven. En sus propias palabras, Re estándar, así que todo suena un tono más grave.",
+        "de": "Aus Far Beyond Driven. In seinen eigenen Worten D-Standard, sodass alles einen Ganzton tiefer klingt.",
+        "fr": "Extrait de Far Beyond Driven. Selon ses propres mots, Ré standard, si bien que tout sonne un ton plus bas."
+      },
+      "sources": ["gw-qa"]
+    },
+    {
+      "title": "Drag the Waters",
       "tuning": "cSharpStandard",
-      "asWritten": "C# Standard"
+      "note": {
+        "en": "The Great Southern Trendkill. Hal Leonard's transcription notes that the record sounds flat of this tuning.",
+        "es": "Del disco The Great Southern Trendkill. La transcripción de Hal Leonard señala que el disco suena más grave que esta afinación.",
+        "de": "Aus The Great Southern Trendkill. Die Transkription von Hal Leonard vermerkt, dass die Aufnahme tiefer klingt als diese Stimmung.",
+        "fr": "Extrait de The Great Southern Trendkill. La transcription de Hal Leonard précise que le disque sonne plus bas que cet accordage."
+      },
+      "sources": ["gw-strength", "hl-drag"]
     },
     {
       "title": "Floods",
-      "tuning": "fullStepDown",
-      "asWritten": "D Standard"
+      "tuning": "cSharpStandard",
+      "note": {
+        "en": "The Great Southern Trendkill.",
+        "es": "Del disco The Great Southern Trendkill.",
+        "de": "Aus The Great Southern Trendkill.",
+        "fr": "Extrait de The Great Southern Trendkill."
+      },
+      "sources": ["hl-floods"]
     }
   ],
-  "strings": [],
-  "legacy": {
-    "bio": "Darrell Lance Abbott (1966-2004) transformed metal guitar with Pantera's groove metal sound. His combination of heavy riffs, wild harmonics, and blues-influenced solos created a new template for extreme guitar. 'Dimebag' earned his nickname from selling marijuana for a dime. His signature squealing harmonics and dive-bomb techniques became widely imitated. After Pantera's breakup, he formed Damageplan. Tragically, Dimebag was shot and killed onstage in 2004 by a deranged fan. His influence on metal is incalculable - virtually every modern metal guitarist shows his influence. He's consistently voted among the greatest metal guitarists ever.",
-    "gearNotes": "Dimebag's tuning was unique - quarter-step down from standard (between E and Eb) on early albums, progressing to D standard and lower. He used surprisingly light strings (.009-.042 for standard, .009-.046 for dropped D) considering his heavy sound. His Dean ML guitars featured Floyd Rose tremolos essential for his dive-bomb squeals. The DR Hi-Voltage signature strings are treated for extended life. Dimebag's tone came primarily from his Randall amplifiers and Furman parametric EQ, which he used to sculpt his distinctive cutting midrange. His ability to make light strings sound massive influenced many players.",
-    "stringBrand": "DR Strings (Hi-Voltage Signature Series)",
-    "stringGauge": ".009-.042 (Standard), .009-.046 (Drop D), .009-.050 (D Standard), .011-.050 (C#)"
+  "strings": [
+    {
+      "brand": "DR",
+      "gauges": [0.009, 0.046],
+      "range": true,
+      "note": {
+        "en": "For standard and drop D, as he listed his rig in his Guitar World column. In a later interview he named the same gauges for one of his two custom DR sets.",
+        "es": "Para estándar y drop D, según la lista de su equipo que dio en su columna de Guitar World. En una entrevista posterior citó el mismo calibre para uno de sus dos juegos DR hechos a medida.",
+        "de": "Für Standard und Drop D, so stand es in der Liste seiner Ausrüstung in seiner Kolumne bei Guitar World. In einem späteren Interview nannte er dieselbe Stärke für einen seiner zwei eigens zusammengestellten DR-Sätze.",
+        "fr": "Pour le standard et le drop D, d'après la liste de son matériel donnée dans sa chronique de Guitar World. Dans une interview plus tardive, il citait le même tirant pour l'un de ses deux jeux DR sur mesure."
+      },
+      "sources": ["gw-qa", "sd-dime"]
+    },
+    {
+      "brand": "DR",
+      "gauges": [0.009, 0.011, 0.016, 0.028, 0.038, 0.05],
+      "note": {
+        "en": "For guitars tuned a whole step down. Later he said he used his heavier .009-.050 set on the lower tunings.",
+        "es": "Para las guitarras afinadas un tono abajo. Más tarde dijo que usaba su juego más grueso, .009-.050, en las afinaciones más graves.",
+        "de": "Für Gitarren, die einen Ganzton tiefer gestimmt waren. Später sagte er, er nehme den stärkeren Satz .009-.050 für die tieferen Stimmungen.",
+        "fr": "Pour les guitares accordées un ton plus bas. Plus tard, il disait utiliser son jeu plus épais, en .009-.050, pour les accordages plus graves."
+      },
+      "sources": ["gw-qa", "sd-dime"]
+    }
+  ],
+  "text": {
+    "summary": {
+      "en": "Dimebag Darrell tuned his guitars in Pantera below concert pitch. On Cowboys from Hell his standard tuning and drop D sat a little more than a quarter step flat, and the whole step down he used from Vulgar Display of Power on was a quarter step flat as well. He favored C# standard on The Great Southern Trendkill and used DR strings, .009-.046 for standard and drop D and .009-.050 for the lower tunings.",
+      "es": "En Pantera, Dimebag Darrell afinaba las guitarras por debajo de la altura de referencia. En Cowboys from Hell, la afinación estándar y el drop D quedaban algo más de un cuarto de tono por debajo, y la afinación un tono abajo que usó desde Vulgar Display of Power también iba un cuarto de tono más grave. En The Great Southern Trendkill prefería Do# estándar, y usaba cuerdas DR, .009-.046 para estándar y drop D y .009-.050 para las afinaciones más graves.",
+      "de": "Bei Pantera stimmte Dimebag Darrell seine Gitarren unter Kammerton. Auf Cowboys from Hell lagen Standard und Drop D etwas mehr als einen Viertelton zu tief, und auch die Stimmung einen Ganzton tiefer, die er ab Vulgar Display of Power spielte, lag einen Viertelton darunter. Auf The Great Southern Trendkill bevorzugte er C#-Standard, und er spielte Saiten von DR, .009-.046 für Standard und Drop D und .009-.050 für die tieferen Stimmungen.",
+      "fr": "Dans Pantera, Dimebag Darrell accordait ses guitares sous le diapason. Sur Cowboys from Hell, le standard et le drop D étaient un peu plus d'un quart de ton trop bas, et l'accordage un ton plus bas qu'il utilisait à partir de Vulgar Display of Power l'était aussi d'un quart de ton. Sur The Great Southern Trendkill, il préférait le C# standard, et il jouait des cordes DR, en .009-.046 pour le standard et le drop D et en .009-.050 pour les accordages plus graves.",
+      "sources": ["gw-strength", "gw-pump", "gw-qa", "sd-dime"]
+    },
+    "setup": [
+      {
+        "en": "In his Guitar World column he wrote that tuning the whole guitar down a step made a riff sound heavier, which is why Pantera used it for Walk. He added that Phil Anselmo would have had him play everything in it, but that it worked better once in a while. In 2000 he said the slack strings let him get big bends and a wide vibrato.",
+        "es": "En su columna de Guitar World escribió que bajar toda la guitarra un tono hacía que un riff sonara más pesado, y que por eso Pantera la usó en Walk. Añadió que, por Phil Anselmo, lo habría tocado todo así, pero que funcionaba mejor de vez en cuando. En 2000 dijo que las cuerdas destensadas le permitían bendings amplios y un vibrato ancho.",
+        "de": "In seiner Kolumne bei Guitar World schrieb er, dass ein Riff schwerer klingt, wenn man die ganze Gitarre einen Ganzton tiefer stimmt, und dass Pantera die Stimmung deshalb für Walk nahm. Ginge es nach Phil Anselmo, hätte er alles so gespielt, aber ab und zu eingesetzt wirke sie besser. Im Jahr 2000 sagte er, die lockeren Saiten erlaubten große Bendings und ein breites Vibrato.",
+        "fr": "Dans sa chronique de Guitar World, il écrivait qu'accorder toute la guitare un ton plus bas rendait un riff plus lourd, et que c'est pour cela que Pantera l'avait utilisé sur Walk. Il ajoutait que Phil Anselmo lui aurait fait tout jouer ainsi, mais que cela marchait mieux de temps en temps. En 2000, il expliquait que les cordes détendues lui permettaient de grands bends et un vibrato large.",
+        "sources": ["gw-pump", "gw-25"]
+      },
+      {
+        "en": "In 1994 he played his blue 1981 Dean on the songs in standard tuning and a brown tobacco-burst Dean on those tuned down to D. For Far Beyond Driven he moved up to a .046 on the low string.",
+        "es": "En 1994 tocaba su Dean azul de 1981 en las canciones en afinación estándar y una Dean marrón tobacco burst en las que iban un tono abajo. Para Far Beyond Driven subió a un .046 en la sexta cuerda.",
+        "de": "1994 spielte er die Songs in Standardstimmung auf seiner blauen Dean von 1981 und die auf D heruntergestimmten auf einer braunen Dean in Tobacco Burst. Für Far Beyond Driven ging er auf der tiefen Saite auf eine .046 hoch.",
+        "fr": "En 1994, il jouait les morceaux en accordage standard sur sa Dean bleue de 1981 et ceux accordés en Ré sur une Dean marron tobacco burst. Pour Far Beyond Driven, il était passé à une .046 sur la corde grave.",
+        "sources": ["gw-fbd", "mr-guitarist-1994"]
+      },
+      {
+        "en": "He liked the action set low, a little higher on the bass side to keep fret buzz down. He kept the pickups a little away from the strings, because otherwise the strings would deaden against them when he pulled back on the Floyd Rose.",
+        "es": "Le gustaba la acción baja, algo más alta en el lado de los graves para evitar trasteo. Dejaba las pastillas algo separadas de las cuerdas, porque si no, al tirar hacia atrás de la palanca del Floyd Rose, las cuerdas se apagaban contra ellas.",
+        "de": "Er mochte eine niedrige Saitenlage, auf der Bassseite etwas höher, damit nichts schnarrt. Die Tonabnehmer hielt er etwas von den Saiten weg, weil die Saiten sonst beim Zurückziehen des Floyd-Rose-Hebels auf ihnen abgedämpft wurden.",
+        "fr": "Il aimait une action basse, un peu plus haute côté graves pour éviter que ça frise. Il gardait les micros un peu à distance des cordes, sinon elles s'étouffaient contre eux quand il tirait la barre du Floyd Rose vers l'arrière.",
+        "sources": ["sd-dime"]
+      },
+      {
+        "en": "His guitar tech Grady Champion put tape along the neck pickup so the strings could not catch under it. He also put foam between the back plate and the springs, and a small piece of foam behind the nut.",
+        "es": "Su técnico de guitarras, Grady Champion, le ponía cinta a lo largo de la pastilla del mástil para que las cuerdas no se engancharan debajo. También metía espuma entre la tapa trasera y los muelles, y un trocito de espuma detrás de la cejuela.",
+        "de": "Sein Gitarrentechniker Grady Champion klebte Band entlang des Halstonabnehmers, damit sich keine Saite darunter verfängt. Außerdem legte er Schaumstoff zwischen Rückdeckel und Federn und ein kleines Stück Schaumstoff hinter den Sattel.",
+        "fr": "Son technicien guitare, Grady Champion, posait du ruban le long du micro manche pour qu'aucune corde ne se coince dessous. Il mettait aussi de la mousse entre le capot arrière et les ressorts, et un petit morceau de mousse derrière le sillet.",
+        "sources": ["sd-grady"]
+      }
+    ]
   }
 }
