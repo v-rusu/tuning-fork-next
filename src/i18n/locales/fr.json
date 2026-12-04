@@ -367,8 +367,12 @@
       ]
     },
     "artistTuningsLead": {
-      "one": "Accordage de {name} : {tunings}",
-      "other": "Accordages de {name} : {tunings}"
+      "one": "Accordage {ofName} : {tunings}",
+      "other": "Accordages {ofName} : {tunings}",
+      "ofName": {
+        "vowel": "d'{name}",
+        "other": "de {name}"
+      }
     },
     "artistTuningsMore": {
       "one": "un autre",
