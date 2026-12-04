@@ -65,7 +65,7 @@ The summary repeats facts from the rows above: the tunings (gw-death-magnetic, g
 
 - One, Fade to Black, Battery and Nothing Else Matters were listed in E standard with no source. No source opened states the tuning of their recordings: the Hal Leonard and Musicnotes previews of standard-tuned songs carry no tuning line, so they cannot be quoted for standard. Fade to Black appears on the page only in the live setup paragraph (the Variax), with no tuning claimed for the record.
 - The God That Failed (E flat) and All Nightmare Long (drop D) had no source; no source opened names their tuning. Hetfield says two songs on Death Magnetic are in drop D but does not name them, so the page lists drop D without a song.
-- The old Sad But True entry was right (see below), but its note called the tuning "D standard" without saying who states it.
+- The old gear text said he uses medium gauges in standard and goes heavier for dropped tunings; no source opened says so.
 - The biography paragraph had no sources and is gone.
 - A shop blog (stringsandbeyond.com) was a lead for the strings; a shop blog is not usable, and the strings now rest on Ernie Ball and Guitar World.
 
@@ -73,7 +73,8 @@ The summary repeats facts from the rows above: the tunings (gw-death-magnetic, g
 
 - Sad But True a whole step down (D G C F A D): Guitar World's gear list and the published tab say so.
 - Master of Puppets and Enter Sandman in standard: the Guitar World lesson (fingering) and Hammett's account of writing the Enter Sandman riff.
-- Papa Het's 11-50 set and its gauges: Ernie Ball and Guitar World.
+- Papa Het's 11-50 set and its gauges, developed with Ernie Ball over about a decade: Ernie Ball and Guitar World.
+- Lower tunings in the Black Album era: Bob Rock's account of the band tuning down to D for Sad But True.
 - Standard, a half step down, a whole step down and drop D were all tunings he used; drop C (St. Anger) was missing.
 
 ## Left out and why

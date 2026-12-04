@@ -1,84 +1,366 @@
 {
   "name": "Kirk Hammett",
-  "bands": ["Metallica"],
+  "bands": [
+    "Metallica"
+  ],
   "genre": "metal",
-  "checked": "2026-01-21",
-  "status": "legacy",
+  "checked": "2026-12-04",
+  "status": "sourced",
   "sources": [
     {
-      "id": "s1",
-      "url": "https://www.ernieball.com/stringtheory/kirk-hammett"
+      "id": "eb-stringtheory",
+      "url": "https://www.ernieball.com/stringtheory/kirk-hammett",
+      "title": "Kirk Hammett, String Theory",
+      "publisher": "Ernie Ball",
+      "read": "2026-12-04"
     },
     {
-      "id": "s2",
-      "url": "https://www.guitarworld.com/gear/kirk-hammett-five-things-we-learned-his-ernie-ball-string-theory-clip"
+      "id": "gw-string-theory",
+      "url": "https://www.guitarworld.com/gear/kirk-hammett-five-things-we-learned-his-ernie-ball-string-theory-clip",
+      "title": "Kirk Hammett: five things we learned from his Ernie Ball String Theory clip",
+      "publisher": "Guitar World",
+      "read": "2026-12-04"
     },
     {
-      "id": "s3",
-      "url": "https://www.stringsdirect.co.uk/blogs/blog/player-spotlight-kirk-hammett"
+      "id": "eb-papa-het",
+      "url": "https://www.ernieball.com/guitar-strings/electric-guitar-strings/papa-hets-signature-guitar-strings",
+      "title": "Papa Het's Hardwired Master Cores Signature Strings 11-50 Gauge",
+      "publisher": "Ernie Ball",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "gp-hardwired",
+      "url": "https://www.guitarplayer.com/players/metallicas-james-hetfield-and-kirk-hammett-talk-axe-fx-rigs-censored-songs-and-making-hardwired",
+      "title": "Metallica's James Hetfield and Kirk Hammett Talk Axe-Fx Rigs, Censored Songs and Making Hardwired...",
+      "publisher": "Guitar Player",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "mr-hardwired",
+      "url": "https://www.musicradar.com/news/guitars/metallicas-james-hetfield-and-kirk-hammett-on-their-tonal-evolution-the-art-of-the-riff-and-justice-for-lars-646024",
+      "title": "Interview: Metallica's James Hetfield and Kirk Hammett on their tonal evolution, the art of the riff and justice for Lars",
+      "publisher": "MusicRadar",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "gw-death-magnetic",
+      "url": "https://www.guitarworld.com/features/james-hetfield-death-magnetic-2008",
+      "title": "James Hetfield: “I’m on this eternal quest to get the best guitar sound in the world, but my vision of what is ‘the best’ changes every time I go into the studio”",
+      "publisher": "Guitar World",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "gw-black-album",
+      "url": "https://www.guitarworld.com/features/metallica-the-black-album",
+      "title": "Metallica’s James Hetfield and Kirk Hammett look back on 30 years of The Black Album",
+      "publisher": "Guitar World",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "gw-master-lesson",
+      "url": "https://www.guitarworld.com/lessons/how-to-play-master-of-puppets-on-guitar",
+      "title": "How to play Master of Puppets on guitar",
+      "publisher": "Guitar World",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "mn-sad-but-true",
+      "url": "https://www.musicnotes.com/sheetmusic/metallica/sad-but-true/MN0076579",
+      "title": "Sad But True, guitar tab, page 1 (publisher's preview)",
+      "publisher": "Musicnotes",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "mn-dream-no-more",
+      "url": "https://www.musicnotes.com/sheetmusic/metallica/dream-no-more/MN0170387",
+      "title": "Dream No More, guitar tab, page 1 (publisher's preview)",
+      "publisher": "Musicnotes",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "gw-load",
+      "url": "https://www.guitarworld.com/gw-archive/archive-metallicas-james-hetfield-and-kirk-hammett-discuss-their-1996-album-load",
+      "title": "From the Archive: Metallica's James Hetfield and Kirk Hammett Discuss Their 1996 Album, 'Load'",
+      "publisher": "Guitar World",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "gw-zaemisch",
+      "url": "https://www.guitarworld.com/features/metallica-chad-zaemisch-72-seasons-live-guitar-rig",
+      "title": "James Hetfield guitar tech Chad Zaemisch shows you his 72 Seasons live rig",
+      "publisher": "Guitar World",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "mn-until-it-sleeps",
+      "url": "https://www.musicnotes.com/sheetmusic/metallica/until-it-sleeps/MN0074651",
+      "title": "Until It Sleeps, piano, vocal and guitar sheet music, page 1 (publisher's preview)",
+      "publisher": "Musicnotes",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "mn-king-nothing",
+      "url": "https://www.musicnotes.com/sheetmusic/metallica/king-nothing/MN0186098",
+      "title": "King Nothing, guitar tab, page 1 (publisher's preview)",
+      "publisher": "Musicnotes",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "mn-fuel",
+      "url": "https://www.musicnotes.com/sheetmusic/metallica/fuel/MN0186096",
+      "title": "Fuel, guitar tab, page 1 (publisher's preview)",
+      "publisher": "Musicnotes",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "mn-st-anger",
+      "url": "https://www.musicnotes.com/sheetmusic/metallica/st-anger/MN0064890",
+      "title": "St. Anger, guitar tab, page 1 (publisher's preview)",
+      "publisher": "Musicnotes",
+      "read": "2026-12-04"
     }
   ],
   "tunings": [
     {
       "tuning": "standard",
-      "asWritten": "E Standard"
-    },
-    {
-      "tuning": "halfStepDown",
-      "asWritten": "Eb Standard"
+      "note": {
+        "en": "Death Magnetic (2008) is in standard tuning apart from two songs, by James Hetfield's account. Hardwired... to Self-Destruct stays in standard on many songs.",
+        "es": "Death Magnetic (2008) está en afinación estándar salvo dos canciones, según James Hetfield. Hardwired... to Self-Destruct sigue en estándar en muchas canciones.",
+        "de": "Death Magnetic (2008) ist laut James Hetfield bis auf zwei Songs in Standardstimmung. Auch auf Hardwired... to Self-Destruct bleiben viele Songs in Standard.",
+        "fr": "Death Magnetic (2008) est en accordage standard, sauf deux morceaux, d'après James Hetfield. Hardwired... to Self-Destruct reste en standard sur beaucoup de morceaux."
+      },
+      "sources": [
+        "gw-death-magnetic",
+        "gp-hardwired"
+      ]
     },
     {
       "tuning": "fullStepDown",
-      "asWritten": "D Standard"
+      "note": {
+        "en": "Sad But True and Dream No More. Hammett says both are in D tuning and that being in D may be what makes him solo the way he does on them.",
+        "es": "Sad But True y Dream No More. Hammett dice que las dos están afinadas en Re y que quizá sea eso lo que le hace tocar los solos como los toca en ellas.",
+        "de": "Sad But True und Dream No More. Hammett sagt, beide stünden in D-Stimmung, und vielleicht sei es gerade das D, das ihn auf diesen Songs so solieren lässt.",
+        "fr": "Sad But True et Dream No More. Hammett dit que les deux sont accordés en Ré et que c'est peut-être ce Ré qui lui fait jouer ses solos comme il les joue sur ces morceaux."
+      },
+      "sources": [
+        "mn-sad-but-true",
+        "mn-dream-no-more",
+        "mr-hardwired"
+      ]
+    },
+    {
+      "tuning": "halfStepDown",
+      "note": {
+        "en": "All of Load (1996). It is also the band's normal tuning live, which James Hetfield's guitar tech Chad Zaemisch calls D#.",
+        "es": "Todo Load (1996). Es también la afinación habitual del grupo en directo, la que Chad Zaemisch, técnico de guitarras de James Hetfield, llama Re#.",
+        "de": "Das ganze Album Load (1996). Live ist es auch die normale Stimmung der Band, die James Hetfields Gitarrentechniker Chad Zaemisch Dis nennt.",
+        "fr": "Tout l'album Load (1996). C'est aussi l'accordage habituel du groupe en concert, que Chad Zaemisch, technicien guitare de James Hetfield, appelle Ré#."
+      },
+      "sources": [
+        "gw-load",
+        "gw-zaemisch",
+        "gp-hardwired"
+      ]
+    },
+    {
+      "tuning": "dropC",
+      "note": {
+        "en": "St. Anger (2003).",
+        "es": "St. Anger (2003).",
+        "de": "St. Anger (2003).",
+        "fr": "St. Anger (2003)."
+      },
+      "sources": [
+        "gw-death-magnetic",
+        "mn-st-anger"
+      ]
+    },
+    {
+      "tuning": "dropD",
+      "note": {
+        "en": "Two songs on Death Magnetic (2008), by James Hetfield's account. He did not say which.",
+        "es": "Dos canciones de Death Magnetic (2008), según James Hetfield. No dijo cuáles.",
+        "de": "Zwei Songs auf Death Magnetic (2008), nach James Hetfields Aussage. Welche, sagte er nicht.",
+        "fr": "Deux morceaux de Death Magnetic (2008), d'après James Hetfield. Il n'a pas dit lesquels."
+      },
+      "sources": [
+        "gw-death-magnetic"
+      ]
     }
   ],
   "songs": [
     {
-      "title": "One (Solo)",
+      "title": "Enter Sandman",
       "tuning": "standard",
-      "asWritten": "E Standard"
+      "note": {
+        "en": "Hammett wrote the main riff and says he was in standard tuning, not drop D, when it came to him.",
+        "es": "Hammett compuso el riff principal y cuenta que estaba en afinación estándar, no en drop D, cuando le salió.",
+        "de": "Hammett hat das Hauptriff geschrieben und sagt, er sei dabei in Standardstimmung gewesen, nicht in Drop D.",
+        "fr": "Hammett a écrit le riff principal et dit qu'il était en accordage standard, pas en drop D, quand il l'a trouvé."
+      },
+      "sources": [
+        "gw-black-album"
+      ]
     },
     {
-      "title": "Enter Sandman (Solo)",
+      "title": "Master of Puppets",
       "tuning": "standard",
-      "asWritten": "E Standard"
+      "note": {
+        "en": "Guitar World's lesson teaches the riff in standard tuning.",
+        "es": "La lección de Guitar World enseña el riff en afinación estándar.",
+        "de": "Die Lektion von Guitar World bringt das Riff in Standardstimmung bei.",
+        "fr": "La leçon de Guitar World enseigne le riff en accordage standard."
+      },
+      "sources": [
+        "gw-master-lesson"
+      ]
     },
     {
-      "title": "Fade to Black (Solo)",
-      "tuning": "standard",
-      "asWritten": "E Standard"
+      "title": "Sad But True",
+      "tuning": "fullStepDown",
+      "note": {
+        "en": "The published tab gives D G C F A D, and Hammett says the song is in D tuning.",
+        "es": "La tablatura publicada da Re Sol Do Fa La Re, y Hammett dice que la canción está afinada en Re.",
+        "de": "Die veröffentlichte Tabulatur nennt D G C F A D, und Hammett sagt, der Song stehe in D-Stimmung.",
+        "fr": "La tablature éditée donne Ré Sol Do Fa La Ré, et Hammett dit que le morceau est accordé en Ré."
+      },
+      "sources": [
+        "mn-sad-but-true",
+        "mr-hardwired"
+      ]
     },
     {
-      "title": "Master of Puppets (Solo)",
-      "tuning": "standard",
-      "asWritten": "E Standard"
+      "title": "Dream No More",
+      "tuning": "fullStepDown",
+      "note": {
+        "en": "The one tuned-down song on Hardwired... to Self-Destruct, according to James Hetfield. Asked about the pause before his solo, which recalls Sad But True, Hammett said both songs are in D tuning.",
+        "es": "La única canción con la afinación bajada en Hardwired... to Self-Destruct, según James Hetfield. Cuando le preguntaron por la pausa antes de su solo, que recuerda a Sad But True, Hammett dijo que las dos canciones están afinadas en Re.",
+        "de": "Laut James Hetfield der einzige tiefer gestimmte Song auf Hardwired... to Self-Destruct. Auf die Pause vor seinem Solo angesprochen, die an Sad But True erinnert, sagte Hammett, beide Songs stünden in D-Stimmung.",
+        "fr": "Le seul morceau accordé plus bas sur Hardwired... to Self-Destruct, d'après James Hetfield. Interrogé sur la pause avant son solo, qui rappelle Sad But True, Hammett a répondu que les deux morceaux sont accordés en Ré."
+      },
+      "sources": [
+        "gp-hardwired",
+        "mr-hardwired",
+        "mn-dream-no-more"
+      ]
     },
     {
-      "title": "The Unforgiven (Solo)",
-      "tuning": "standard",
-      "asWritten": "E Standard"
+      "title": "Until It Sleeps",
+      "tuning": "halfStepDown",
+      "note": {
+        "en": "The published sheet music is written in A minor and notes that the song was recorded a half step lower.",
+        "es": "La partitura publicada está escrita en La menor e indica que la canción se grabó medio tono más abajo.",
+        "de": "Die veröffentlichten Noten stehen in a-Moll und vermerken, dass der Song einen Halbton tiefer aufgenommen wurde.",
+        "fr": "La partition publiée est écrite en La mineur et précise que le morceau a été enregistré un demi-ton plus bas."
+      },
+      "sources": [
+        "mn-until-it-sleeps"
+      ]
     },
     {
-      "title": "Nothing Else Matters (Solo)",
-      "tuning": "standard",
-      "asWritten": "E Standard"
+      "title": "King Nothing",
+      "tuning": "halfStepDown",
+      "sources": [
+        "mn-king-nothing"
+      ]
     },
     {
-      "title": "Creeping Death (Solo)",
-      "tuning": "standard",
-      "asWritten": "E Standard"
+      "title": "Fuel",
+      "tuning": "halfStepDown",
+      "sources": [
+        "mn-fuel"
+      ]
     },
     {
-      "title": "Seek & Destroy (Solo)",
-      "tuning": "standard",
-      "asWritten": "E Standard"
+      "title": "St. Anger",
+      "tuning": "dropC",
+      "note": {
+        "en": "The published tab puts all guitars in drop D tuned a whole step down: C G C F A D.",
+        "es": "La tablatura publicada pone todas las guitarras en drop D un tono más abajo: Do Sol Do Fa La Re.",
+        "de": "Die veröffentlichte Tabulatur notiert alle Gitarren in Drop D, einen Ganzton tiefer: C G C F A D.",
+        "fr": "La tablature éditée met toutes les guitares en drop D un ton plus bas : Do Sol Do Fa La Ré."
+      },
+      "sources": [
+        "mn-st-anger"
+      ]
     }
   ],
-  "strings": [],
-  "legacy": {
-    "bio": "Kirk Lee Hammett (born 1962) joined Metallica in 1983, replacing Dave Mustaine. A student of Joe Satriani, Hammett brought technical proficiency and blues influence to thrash metal soloing. His wah-drenched leads became a Metallica signature. Hammett's playing bridges the gap between pentatonic blues-rock and neoclassical shred. Beyond Metallica, he's an avid horror memorabilia collector and authored a book on his collection. His signature ESP and Gibson guitars feature his characteristic design elements. Hammett continues to evolve, incorporating more classical and jazz influences in recent work.",
-    "gearNotes": "Hammett uses a hybrid string set - light (.009) on top for easy bending during solos, heavier bottom strings (.048) to match Hetfield's rhythm attack. The top three strings come from a Super Slinky set, bottom three from a heavier set. As a lead player, Hammett needs flexibility for bends while maintaining enough tension for aggressive picking. His wah pedal is always on during solos - it's essentially part of his tone. The EMG pickups in his guitars provide consistent output regardless of string gauge. When Metallica tunes to C#, Hammett uses slightly heavier 9-42 sets.",
-    "stringBrand": "Ernie Ball (Hybrid custom set)",
-    "stringGauge": ".009, .011, .016, .026, .036, .048 (Hybrid: light top, heavy bottom)"
+  "strings": [
+    {
+      "brand": "Ernie Ball",
+      "gauges": [
+        0.01,
+        0.048
+      ],
+      "range": true,
+      "note": {
+        "en": "He mixes two sets: the top three strings from a .010 set and the bottom three from a .048 set. With .011s his hand tires over a tour, he says, and he wants heavier bass strings for a fuller sound. James Hetfield's signature set, by contrast, runs .011 to .050.",
+        "es": "Mezcla dos juegos: las tres cuerdas agudas de un juego del .010 y las tres graves de un juego del .048. Con las del .011, dice, se le cansa la mano a lo largo de una gira, y quiere graves más gruesas para que suenen más llenas. El juego de firma de James Hetfield, en cambio, va del .011 al .050.",
+        "de": "Er kombiniert zwei Sätze: die drei hohen Saiten aus einem .010er-Satz, die drei tiefen aus einem .048er-Satz. Mit .011ern ermüde ihm über eine Tour die Hand, sagt er, und bei den Basssaiten will er eine dickere Stärke für einen volleren Klang. James Hetfields Signature-Satz reicht dagegen von .011 bis .050.",
+        "fr": "Il mélange deux jeux : les trois cordes aiguës viennent d'un jeu de .010, les trois graves d'un jeu de .048. Avec des .011, dit-il, sa main se fatigue au fil d'une tournée, et il veut des graves plus grosses pour un son plus plein. Le jeu signature de James Hetfield, lui, va du .011 au .050."
+      },
+      "sources": [
+        "eb-stringtheory",
+        "gw-string-theory",
+        "eb-papa-het"
+      ]
+    }
+  ],
+  "text": {
+    "summary": {
+      "en": "Kirk Hammett has recorded with Metallica in standard tuning, a whole step down (Sad But True, Dream No More), a half step down (all of Load, and Fuel) and drop C (St. Anger), and the band tunes a half step down on stage. He uses Ernie Ball strings, taking the top three from a .010 set and the bottom three from a .048 set, because .011s tire his hand over a tour.",
+      "es": "Kirk Hammett ha grabado con Metallica en afinación estándar, un tono abajo (Sad But True, Dream No More), medio tono abajo (todo Load, y Fuel) y drop C (St. Anger), y en directo el grupo afina medio tono abajo. Usa cuerdas Ernie Ball: las tres agudas de un juego del .010 y las tres graves de un juego del .048, porque con las del .011 se le cansa la mano a lo largo de una gira.",
+      "de": "Kirk Hammett hat mit Metallica in Standardstimmung aufgenommen, einen Ganzton tiefer (Sad But True, Dream No More), einen Halbton tiefer (das ganze Album Load, dazu Fuel) und in Drop C (St. Anger); live stimmt die Band einen Halbton tiefer. Er spielt Saiten von Ernie Ball, die drei hohen aus einem .010er-Satz und die drei tiefen aus einem .048er-Satz, weil ihm mit .011ern über eine Tour die Hand ermüdet.",
+      "fr": "Kirk Hammett a enregistré avec Metallica en accordage standard, un ton plus bas (Sad But True, Dream No More), un demi-ton plus bas (tout l'album Load, plus Fuel) et en drop C (St. Anger), et en concert le groupe s'accorde un demi-ton plus bas. Il joue des cordes Ernie Ball, les trois aiguës tirées d'un jeu de .010 et les trois graves d'un jeu de .048, parce qu'avec des .011 sa main se fatigue au fil d'une tournée.",
+      "sources": [
+        "gw-death-magnetic",
+        "gp-hardwired",
+        "mn-sad-but-true",
+        "mr-hardwired",
+        "gw-load",
+        "mn-fuel",
+        "mn-st-anger",
+        "gw-zaemisch",
+        "eb-stringtheory"
+      ]
+    },
+    "setup": [
+      {
+        "en": "Hammett has played Ernie Ball Super Slinky since he was 18. He had bought a Kramer when Floyd Roses had just come out, and other strings broke as soon as he used the whammy bar; the Super Slinkys stayed in tune and did not break. He calls his attack heavy-handed and says he needs strings that take it and stay in tune.",
+        "es": "Hammett toca Ernie Ball Super Slinky desde los 18 años. Se había comprado una Kramer cuando acababan de salir los Floyd Rose, y otras cuerdas se le rompían en cuanto usaba la palanca; las Super Slinky se mantuvieron afinadas y no se rompieron. Dice que ataca las cuerdas con mano dura y que necesita cuerdas que lo aguanten sin desafinarse.",
+        "de": "Hammett spielt seit seinem 18. Lebensjahr Ernie Ball Super Slinky. Er hatte sich eine Kramer gekauft, als Floyd Roses gerade neu waren, und andere Saiten rissen, sobald er den Vibratohebel benutzte; die Super Slinkys hielten die Stimmung und rissen nicht. Er sagt, er schlage sehr hart an und brauche Saiten, die das aushalten und trotzdem die Stimmung halten.",
+        "fr": "Hammett joue des Ernie Ball Super Slinky depuis ses 18 ans. Il venait d'acheter une Kramer, à l'époque où les Floyd Rose venaient de sortir, et les autres cordes cassaient dès qu'il utilisait le vibrato ; les Super Slinky tenaient l'accord et ne cassaient pas. Il dit avoir une attaque lourde et avoir besoin de cordes qui l'encaissent sans se désaccorder.",
+        "sources": [
+          "eb-stringtheory"
+        ]
+      },
+      {
+        "en": "In a Guitar Player interview about Hardwired... to Self-Destruct, he said he uses Ernie Ball .011s at home and in the studio, when the band is at concert pitch, and goes down to .010s on the road. He plays with relatively high action because he likes the guitar to fight back against his aggressive right hand.",
+        "es": "En una entrevista con Guitar Player sobre Hardwired... to Self-Destruct, contó que usa Ernie Ball del .011 en casa y en el estudio, cuando el grupo está en afinación de concierto, y que en gira baja al .010. Lleva la acción relativamente alta porque le gusta que la guitarra le ofrezca resistencia a su mano derecha, que es muy agresiva.",
+        "de": "In einem Interview mit Guitar Player zu Hardwired... to Self-Destruct sagte er, zu Hause und im Studio, wenn die Band auf Kammerton steht, spiele er Ernie Ball .011er, auf Tour gehe er auf .010er herunter. Er spielt mit relativ hoher Saitenlage, weil die Gitarre seiner aggressiven rechten Hand etwas entgegensetzen soll.",
+        "fr": "Dans une interview à Guitar Player sur Hardwired... to Self-Destruct, il disait jouer des Ernie Ball en .011 à la maison et en studio, quand le groupe est au diapason de concert, et descendre en .010 en tournée. Il garde une action plutôt haute parce qu'il aime que la guitare résiste à sa main droite, très agressive.",
+        "sources": [
+          "gp-hardwired"
+        ]
+      },
+      {
+        "en": "He came up with the main riff of Enter Sandman while thinking of how Soundgarden used dropped tunings, but he stayed in standard. He moved between the low and high octave and added a tritone, going from A# to A.",
+        "es": "El riff principal de Enter Sandman le salió pensando en cómo usaba Soundgarden las afinaciones drop, pero se quedó en estándar. Se movía entre la octava grave y la aguda y añadió un tritono, pasando de La# a La.",
+        "de": "Das Hauptriff von Enter Sandman fiel ihm ein, als er daran dachte, wie Soundgarden Drop-Stimmungen einsetzten, er blieb aber in Standard. Er wechselte zwischen tiefer und hoher Oktave und setzte einen Tritonus dazu, von Ais nach A.",
+        "fr": "Le riff principal d'Enter Sandman lui est venu en pensant à la façon dont Soundgarden utilisait les accordages drop, mais il est resté en standard. Il passait de l'octave grave à l'octave aiguë et a ajouté un triton, de La# à La.",
+        "sources": [
+          "gw-black-album"
+        ]
+      },
+      {
+        "en": "Load is the first album on which he shares the rhythm guitars with James Hetfield, who had played them all on the earlier records. They play contrasting parts, Hetfield on the left and Hammett on the right. Asked about open tunings for slide, he said they confuse him; learning that Duane Allman played slide in standard tuning got him working on it.",
+        "es": "Load es el primer disco en el que comparte las guitarras rítmicas con James Hetfield, que las había grabado todas en los anteriores. Tocan partes distintas, Hetfield a la izquierda y Hammett a la derecha. Sobre las afinaciones abiertas para slide, dijo que le confunden; saber que Duane Allman tocaba slide en afinación estándar le animó a practicarlo.",
+        "de": "Load ist das erste Album, auf dem er sich die Rhythmusgitarren mit James Hetfield teilt, der sie auf den früheren Platten alle selbst gespielt hatte. Sie spielen gegensätzliche Parts, Hetfield links, Hammett rechts. Offene Stimmungen fürs Slidespiel verwirren ihn, sagte er; als er erfuhr, dass Duane Allman Slide in Standardstimmung spielte, fing er an, daran zu arbeiten.",
+        "fr": "Load est le premier album où il partage les guitares rythmiques avec James Hetfield, qui les avait toutes jouées sur les disques précédents. Ils jouent des parties différentes, Hetfield à gauche et Hammett à droite. Les accordages ouverts pour le slide l'embrouillent, disait-il ; apprendre que Duane Allman jouait en slide en accordage standard l'a poussé à s'y mettre.",
+        "sources": [
+          "gw-load"
+        ]
+      }
+    ]
   }
 }
