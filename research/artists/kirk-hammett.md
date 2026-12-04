@@ -16,7 +16,7 @@ Sheet music previews (ids starting `mn-`) are page-1 images that were read by ey
 | He wants heavier bass strings for a fuller sound | eb-stringtheory | same | "Obviously, you know, the bass strings, I want a heavier gauge." |
 | (same) | eb-stringtheory | same | "You know it sounds fuller when I play." |
 | James Hetfield's signature set runs .011 to .050 | eb-papa-het | https://www.ernieball.com/guitar-strings/electric-guitar-strings/papa-hets-signature-guitar-strings | "James' custom 11-50 gauge combination uses a thicker Paradigm core wire and nickel-plated steel wrap wire." |
-| He has played Ernie Ball Super Slinky since he was 18 | eb-stringtheory | same as eb-stringtheory above | "I started using Ernie Ball Super Slinkies because they didn't break." |
+| He started using Ernie Ball Super Slinky at 18 | eb-stringtheory | same as eb-stringtheory above | "I started using Ernie Ball Super Slinkies because they didn't break." |
 | (same) | eb-stringtheory | same | "I was 18 years old." |
 | He had bought a Kramer when Floyd Roses had just come out; other strings broke when he used the whammy bar | eb-stringtheory | same | "So I bought a Kramer and this is when Floyd Roses had just come out." |
 | (same) | eb-stringtheory | same | "Go to the store and buy a different pack of strings, play rehearsal, use the whammy bar, pop." |
