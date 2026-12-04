@@ -18,6 +18,20 @@ const toolLinks = [
   { path: '/notes', key: 'notes' },
 ];
 
+/**
+ * The sections "Artists" is lit on, in the desktop bar and the mobile menu:
+ * the guitarists, the browse pages, and the band and song pages, which are
+ * made from the guitarists' song entries. English paths, written out for the
+ * reason above.
+ */
+export const artistsSections = ['/artists', '/browse', '/bands', '/songs'];
+
+/** Whether a path without its locale prefix is `section` or a page under it; `/` is only itself. */
+export function inSection(pathname: string, section: string) {
+  if (section === '/') return pathname === '/';
+  return pathname === section || pathname.startsWith(section + '/');
+}
+
 interface HeaderProps {
   locale: Locale;
   messages: { nav: Record<string, string> };
@@ -39,12 +53,8 @@ export function Header({ locale, messages }: HeaderProps) {
     setPathname(getPathnameWithoutLocale(window.location.pathname));
   }, []);
 
-  const isActive = (path: string) => {
-    if (path === '/') {
-      return pathname === '/';
-    }
-    return pathname === path || pathname.startsWith(path + '/');
-  };
+  const isActive = (path: string) => inSection(pathname, path);
+  const artistsActive = artistsSections.some((section) => isActive(section));
 
   return (
     <header className="sticky top-0 z-50 bg-tuner-background/95 backdrop-blur-sm border-b border-tuner-faded/30">
@@ -79,7 +89,7 @@ export function Header({ locale, messages }: HeaderProps) {
             <a
               href={getLocalizedPath('/artists', locale)}
               className={`text-sm font-medium transition-colors ${
-                isActive('/artists') || isActive('/browse')
+                artistsActive
                   ? 'text-primary-500'
                   : 'text-text-secondary hover:text-white'
               }`}
@@ -151,7 +161,7 @@ export function Header({ locale, messages }: HeaderProps) {
                 href={getLocalizedPath('/artists', locale)}
                 onClick={() => setIsMenuOpen(false)}
                 className={`px-2 py-3 text-base font-medium rounded transition-colors ${
-                  isActive('/artists') || isActive('/browse')
+                  artistsActive
                     ? 'text-primary-500 bg-tuner-card'
                     : 'text-text-secondary hover:text-white hover:bg-tuner-card'
                 }`}
