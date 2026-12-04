@@ -225,6 +225,7 @@
     {
       "title": "Nothing to Say",
       "tuning": "dropD",
+      "band": "Soundgarden",
       "note": {
         "en": "From 1987, and the first song Soundgarden recorded in drop D.",
         "es": "De 1987, y la primera canción que Soundgarden grabó en drop D.",
@@ -236,6 +237,7 @@
     {
       "title": "Flower",
       "tuning": "dropD",
+      "band": "Soundgarden",
       "note": {
         "en": "The next song he wrote in drop D, after Nothing to Say.",
         "es": "La siguiente canción que compuso en drop D, después de Nothing to Say.",
@@ -247,6 +249,7 @@
     {
       "title": "Black Hole Sun",
       "tuning": "dropD",
+      "band": "Soundgarden",
       "note": {
         "en": "The Superunknown recording, on which he thinks he played only the chorus parts and the solos. Hal Leonard's transcription prints one drop D tuning line for all of its guitar parts.",
         "es": "La grabación de Superunknown, en la que cree que solo tocó las partes del estribillo y los solos. La transcripción de Hal Leonard pone una sola indicación de drop D para todas sus partes de guitarra.",
@@ -258,21 +261,25 @@
     {
       "title": "Outshined",
       "tuning": "dropD",
+      "band": "Soundgarden",
       "sources": ["hl-outshined", "gw-thayil-tunings"]
     },
     {
       "title": "Spoonman",
       "tuning": "dropD",
+      "band": "Soundgarden",
       "sources": ["hl-spoonman", "gw-thayil-tunings"]
     },
     {
       "title": "Jesus Christ Pose",
       "tuning": "dropD",
+      "band": "Soundgarden",
       "sources": ["hl-jesus-christ-pose", "gw-thayil-tunings"]
     },
     {
       "title": "Rusty Cage",
       "tuning": { "label": "BADGBE", "notes": ["B1", "A2", "D3", "G3", "B3", "E4"] },
+      "band": "Soundgarden",
       "note": {
         "en": "From the Badmotorfinger era. He says Soundgarden singer and guitarist Chris Cornell wrote it in drop D, and the band then took the low string three half steps further down, which brought the octave closer and made the sliding intro easier to play.",
         "es": "De la época de Badmotorfinger. Según él, Chris Cornell, cantante y guitarrista de Soundgarden, la compuso en drop D, y luego el grupo bajó la sexta cuerda tres semitonos más, con lo que la octava quedaba más a mano y la intro con deslizamientos resultaba más fácil de tocar.",
@@ -284,6 +291,7 @@
     {
       "title": "Superunknown",
       "tuning": { "label": "DGDGBE", "notes": ["D2", "G2", "D3", "G3", "B3", "E4"] },
+      "band": "Soundgarden",
       "note": {
         "en": "The title track of Superunknown, with music by Cornell and Thayil, in Hal Leonard's transcription. He played his Guild on it, and Cornell played his Les Paul on the verses.",
         "es": "El tema que da título a Superunknown, con música de Cornell y Thayil, según la transcripción de Hal Leonard. Él tocó su Guild, y Cornell su Les Paul en las estrofas.",
@@ -295,6 +303,7 @@
     {
       "title": "Birth Ritual",
       "tuning": { "label": "DGDGBE", "notes": ["D2", "G2", "D3", "G3", "B3", "E4"] },
+      "band": "Soundgarden",
       "note": {
         "en": "Soundgarden drummer Matt Cameron wrote it in this tuning.",
         "es": "Lo compuso en esta afinación Matt Cameron, el batería de Soundgarden.",
@@ -306,11 +315,13 @@
     {
       "title": "Fell on Black Days",
       "tuning": "standard",
+      "band": "Soundgarden",
       "sources": ["gw-pete-thorn"]
     },
     {
       "title": "Mailman",
       "tuning": { "label": "CGDGBE", "notes": ["C2", "G2", "D3", "G3", "B3", "E4"] },
+      "band": "Soundgarden",
       "note": {
         "en": "Superunknown. Cameron wrote the riff, Cornell did not play on it, and Thayil used a single-coil guitar, a Strat or a G&L, tuned to whatever Cameron had written it in.",
         "es": "Del disco Superunknown. Cameron compuso el riff, Cornell no tocó en ella y Thayil usó una guitarra de pastillas simples, una Strat o una G&L, afinada en lo que Cameron hubiera escrito.",
@@ -322,6 +333,7 @@
     {
       "title": "My Wave",
       "tuning": { "label": "EEBBBB", "notes": ["E2", "E2", "B2", "B3", "B3", "B3"] },
+      "band": "Soundgarden",
       "note": {
         "en": "Music by Cornell and Thayil, with this tuning in Hal Leonard's and Musicnotes' transcriptions; a 2025 Guitar World article gives E E B B B E for it.",
         "es": "Con música de Cornell y Thayil; las transcripciones de Hal Leonard y de Musicnotes dan esta afinación, y un artículo de Guitar World de 2025 da Mi Mi Si Si Si Mi.",
@@ -333,16 +345,19 @@
     {
       "title": "Head Down",
       "tuning": { "label": "CGCGGE", "notes": ["C2", "G2", "C3", "G3", "G3", "E4"] },
+      "band": "Soundgarden",
       "sources": ["gp-six-songs"]
     },
     {
       "title": "Burden in My Hand",
       "tuning": { "label": "CGCGGE", "notes": ["C2", "G2", "C3", "G3", "G3", "E4"] },
+      "band": "Soundgarden",
       "sources": ["gp-six-songs", "hl-burden"]
     },
     {
       "title": "Pretty Noose",
       "tuning": { "label": "CGCGGE", "notes": ["C2", "G2", "C3", "G3", "G3", "E4"] },
+      "band": "Soundgarden",
       "note": {
         "en": "MusicRadar's lesson teaches both his and Cornell's parts in this tuning.",
         "es": "La lección de MusicRadar enseña con esta afinación tanto su parte como la de Cornell.",
@@ -354,6 +369,7 @@
     {
       "title": "A Thousand Days Before",
       "tuning": { "label": "CGCGGE", "notes": ["C2", "G2", "C3", "G3", "G3", "E4"] },
+      "band": "Soundgarden",
       "note": {
         "en": "King Animal (2012). He started it in the mid-1990s under the working title Country Eastern, and Cornell wrote the lyrics before the album was recorded.",
         "es": "Del disco King Animal (2012). La empezó a mediados de los noventa con el título provisional Country Eastern, y Cornell le puso letra antes de grabar el disco.",

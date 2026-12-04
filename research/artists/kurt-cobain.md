@@ -71,3 +71,18 @@ No source opened states how his guitars were usually tuned on stage or across In
 - deanmarkley.com, NickelSteel page (opened in a browser; curl got 403): lists no .010 to .052 set, so the exact gauges in between are not known and the page gives the two outer gauges only.
 - fender.com pages: curl got 403; opened in headless Chromium instead (the two Fender sources above).
 - Wikipedia's article on Blew: used only to find the Seattle Weekly interview, which is cited directly.
+
+## Band of each song
+
+Each song entry's `band`, with the words of a source the entry cites that show the song is the band's recording. The sources were opened on 2026-12-04 and read as page text; the two Fender pages, which answer curl with 403, in headless Chromium. A transcription counts through its product page when it is sold under the band's name.
+
+| Song | Band | Source id | Words that show the band |
+| --- | --- | --- | --- |
+| Come as You Are | Nirvana | gw-come-as-you-are | "Along with Smells Like Teen Spirit, Nirvana’s Come As You Are is routinely voted one of the greatest guitar riffs of all time" |
+| Lithium | Nirvana | gw-lithium | "The verse progression to Lithium by Nirvana features a similar progression" |
+| Smells Like Teen Spirit | Nirvana | gw-slts | "Smells Like Teen Spirit, Nirvana’s first single from Nevermind, succeeded largely because it brought together diverse elements" |
+| Frances Farmer Will Have Her Revenge on Seattle | Nirvana | mr-frances-farmer | "I was lucky to recently visit Seattle and was so inspired I thought for this lesson we'd learn Nirvana's Frances Farmer Will Have Her Revenge On Seattle from their In Utero album." |
+| Pennyroyal Tea | Nirvana | hl-pennyroyal-tea | The product page's title, "Pennyroyal Tea by Nirvana Sheet Music for Guitar Tab at Sheet Music Direct", and its details: Artist "Nirvana", Publisher "Hal Leonard" |
+| Heart-Shaped Box | Nirvana | hl-heart-shaped-box, fender-learn-nirvana, tg-loony-tunes | hl-heart-shaped-box: the product page's title, "Heart Shaped Box by Nirvana Sheet Music for Guitar Tab at Sheet Music Direct", and Artist "Nirvana". fender-learn-nirvana: "“Heart-Shaped Box” was the first single from Nirvana’s final studio album, “In Utero.”" tg-loony-tunes, under "DADGBE (drop D)": "Nirvana, Heart Shaped Box" |
+
+No entry is unassigned.
