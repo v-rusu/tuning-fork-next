@@ -2,80 +2,174 @@
   "name": "Eric Clapton",
   "bands": [],
   "genre": "classic_rock",
-  "checked": "2026-01-21",
-  "status": "legacy",
+  "checked": "2026-12-04",
+  "status": "sourced",
   "sources": [
     {
-      "id": "s1",
-      "url": "https://whereseric.com/faq/guitar-strings-what-kind-strings-does-eric-clapton-use/"
+      "id": "gw-sunshine",
+      "url": "https://www.guitarworld.com/features/eric-clapton-cream-sunshine-of-your-love-tone",
+      "title": "The secrets behind Eric Clapton’s guitar tone on Cream’s Sunshine of Your Love",
+      "publisher": "Guitar World",
+      "read": "2026-12-04"
     },
     {
-      "id": "s2",
-      "url": "https://www.ernieball.com/guitar-strings"
+      "id": "gp-1976",
+      "url": "https://www.guitarplayer.com/guitarists/eric-clapton-revealed-why-hed-grown-tired-of-endless-guitar-solos-in-this-1976-interview-youre-just-repeating-yourself-over-and-over-again",
+      "title": "Eric Clapton revealed why he’d grown tired of endless guitar solos in this 1976 interview",
+      "publisher": "Guitar Player",
+      "read": "2026-12-04"
     },
     {
-      "id": "s3",
-      "url": "https://www.martinguitar.com/strings/acoustic/eric-clapton-guitar-strings.html"
+      "id": "hl-running-on-faith",
+      "url": "https://www.sheetmusicdirect.com/en-US/se/ID_No/339944/Product.aspx",
+      "title": "Running on Faith, guitar tab transcription (single guitar), page 1",
+      "publisher": "Hal Leonard (Sheet Music Direct)",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "hl-rollin-tumblin",
+      "url": "https://www.sheetmusicdirect.com/en-US/se/ID_No/339943/Product.aspx",
+      "title": "Rollin' and Tumblin', guitar tab transcription (single guitar), page 1",
+      "publisher": "Hal Leonard (Sheet Music Direct)",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "pg-rig-rundown",
+      "url": "https://www.premierguitar.com/videos/rig-rundown/eric-clapton",
+      "title": "Rig Rundown: Eric Clapton",
+      "publisher": "Premier Guitar",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "sc-dickson",
+      "url": "https://www.stratcollector.com/news/an-interview-with-eric-clapton-guitar-technician-lee-dickson/",
+      "title": "An Interview with Eric Clapton Guitar Technician Lee Dickson",
+      "publisher": "Strat Collector News",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "martin-claptons-choice",
+      "url": "https://www.martinguitar.com/news-041525-20-years-of-claptons-choice-strings.html",
+      "title": "Martin Guitar Celebrates 20 Years of Clapton’s Choice Strings",
+      "publisher": "Martin Guitar",
+      "read": "2026-12-04"
     }
   ],
   "tunings": [
     {
       "tuning": "standard",
-      "asWritten": "E Standard"
+      "sources": ["gw-sunshine"]
+    },
+    {
+      "tuning": "openG",
+      "note": {
+        "en": "His usual slide tuning, on acoustic and electric, by his own account in 1976. He said he preferred G because it gives more of a country sound and is more melodic.",
+        "es": "Su afinación habitual para slide, en acústica y en eléctrica, según contó él mismo en 1976. Dijo que prefería Sol porque da un sonido más country y más melódico.",
+        "de": "Nach eigener Aussage von 1976 seine übliche Slide-Stimmung, auf der Akustik- wie auf der E-Gitarre. Er zog G vor, weil es mehr nach Country klinge und melodischer sei.",
+        "fr": "Son accordage habituel pour le slide, en acoustique comme en électrique, d'après ce qu'il disait en 1976. Il préférait Sol parce que cela donne un son plus country et plus mélodique."
+      },
+      "sources": ["gp-1976", "hl-running-on-faith", "hl-rollin-tumblin"]
     }
   ],
   "songs": [
     {
-      "title": "Layla",
-      "tuning": {
-        "unresolved": "E Standard (D Standard for Derek and the Dominos version)"
-      },
-      "asWritten": "E Standard (D Standard for Derek and the Dominos version)"
-    },
-    {
-      "title": "Wonderful Tonight",
-      "tuning": "standard",
-      "asWritten": "E Standard"
-    },
-    {
-      "title": "Cocaine",
-      "tuning": "standard",
-      "asWritten": "E Standard"
-    },
-    {
-      "title": "Crossroads",
-      "tuning": "standard",
-      "asWritten": "E Standard"
-    },
-    {
-      "title": "Tears in Heaven",
-      "tuning": "standard",
-      "asWritten": "E Standard"
-    },
-    {
-      "title": "Bell Bottom Blues",
-      "tuning": "standard",
-      "asWritten": "E Standard"
-    },
-    {
-      "title": "Badge",
-      "tuning": "standard",
-      "asWritten": "E Standard"
-    },
-    {
-      "title": "White Room",
+      "title": "Sunshine of Your Love",
       "tuning": "standard",
       "note": {
-        "en": "Cream"
+        "en": "Cream, Disraeli Gears (1967), from Guitar World's list of the gear on the recording.",
+        "es": "Cream, Disraeli Gears (1967), según la lista de equipo que da Guitar World para esa grabación.",
+        "de": "Cream, Disraeli Gears (1967), laut Guitar Worlds Equipmentliste zu dieser Aufnahme.",
+        "fr": "Cream, Disraeli Gears (1967), d'après la liste du matériel de cet enregistrement dressée par Guitar World."
       },
-      "asWritten": "E Standard (Cream)"
+      "sources": ["gw-sunshine"]
+    },
+    {
+      "title": "Running on Faith",
+      "tuning": "openG",
+      "sources": ["hl-running-on-faith"]
+    },
+    {
+      "title": "Rollin' and Tumblin'",
+      "tuning": "openG",
+      "sources": ["hl-rollin-tumblin"]
     }
   ],
-  "strings": [],
-  "legacy": {
-    "bio": "Eric Patrick Clapton (born 1945) is a British guitarist who has been a dominant force in blues-rock for over six decades. Starting with the Yardbirds, then John Mayall's Bluesbreakers, Cream, Blind Faith, Derek and the Dominos, and a successful solo career, Clapton earned the nickname 'Slowhand' for his fluid, economical playing style. He's the only three-time inductee into the Rock and Roll Hall of Fame. His playing evolved from fiery blues-rock in the 1960s to a more refined, melodic approach. Clapton has sold over 280 million records worldwide and won 18 Grammy Awards.",
-    "gearNotes": "Clapton prefers a straightforward setup with low action for easy playability. His signature Stratocaster features active mid-boost circuitry developed with Fender. He switched from heavy Gibson-style guitars to Stratocasters in the 1970s, citing the lighter weight and comfort. His acoustic work, particularly on the MTV Unplugged album, showcased his fingerpicking abilities. Clapton has maintained consistent string gauges throughout his career, valuing reliability and consistency.",
-    "stringBrand": "Ernie Ball Regular Slinky (Electric), Martin Clapton's Choice (Acoustic)",
-    "stringGauge": ".010-.046 (Electric), .012-.054 Phosphor Bronze (Acoustic)"
+  "strings": [
+    {
+      "brand": "Ernie Ball",
+      "set": "Regular Slinky",
+      "gauges": [0.01, 0.046],
+      "range": true,
+      "note": {
+        "en": "On his three signature Stratocasters on tour in 2021, as his tech Dan Dearnley showed them to Premier Guitar.",
+        "es": "En sus tres Stratocaster signature de la gira de 2021, tal como las mostró su técnico Dan Dearnley a Premier Guitar.",
+        "de": "Auf seinen drei Signature-Stratocasters auf Tour 2021, wie sein Techniker Dan Dearnley sie Premier Guitar zeigte.",
+        "fr": "Sur ses trois Stratocaster signature en tournée en 2021, telles que son technicien Dan Dearnley les a montrées à Premier Guitar."
+      },
+      "sources": ["pg-rig-rundown"]
+    },
+    {
+      "brand": "Ernie Ball",
+      "set": "Super Slinky",
+      "gauges": [0.009, 0.011, 0.016, 0.024, 0.032, 0.042],
+      "note": {
+        "en": "His strings in 1976 by his own account, the same on his slide guitar as on the others.",
+        "es": "Sus cuerdas en 1976 según él mismo, las mismas en la guitarra de slide que en las demás.",
+        "de": "Seine Saiten 1976 nach eigener Aussage, auf der Slide-Gitarre dieselben wie auf den anderen.",
+        "fr": "Ses cordes en 1976 d'après lui, les mêmes sur sa guitare de slide que sur les autres."
+      },
+      "sources": ["gp-1976"]
+    },
+    {
+      "brand": "Fender",
+      "set": "Rock 'N Roll 150",
+      "gauges": [0.01, 0.013, 0.015, 0.026, 0.032, 0.038],
+      "note": {
+        "en": "On Sunshine of Your Love (1967), in Guitar World's list of the gear on the recording.",
+        "es": "En Sunshine of Your Love (1967), según la lista de equipo que da Guitar World para esa grabación.",
+        "de": "Auf Sunshine of Your Love (1967), laut Guitar Worlds Equipmentliste zu dieser Aufnahme.",
+        "fr": "Sur Sunshine of Your Love (1967), d'après la liste du matériel de cet enregistrement dressée par Guitar World."
+      },
+      "sources": ["gw-sunshine"]
+    }
+  ],
+  "text": {
+    "summary": {
+      "en": "Guitar World's gear list for Cream's Sunshine of Your Love (1967) gives standard tuning, and in 1976 Eric Clapton said he played slide in open G, D G D G B D from low to high, most of the time. Hal Leonard's transcriptions of Running on Faith and Rollin' and Tumblin' are in open G. His touring Stratocasters in 2021 were strung with Ernie Ball Regular Slinky, .010 to .046, and in 1976 he used Ernie Ball Super Slinky, .009 to .042.",
+      "es": "La lista de equipo que da Guitar World para Sunshine of Your Love de Cream (1967) indica afinación estándar, y en 1976 Eric Clapton dijo que casi siempre tocaba slide en Sol abierto, Re Sol Re Sol Si Re de grave a agudo. Las transcripciones de Hal Leonard de Running on Faith y Rollin' and Tumblin' están en Sol abierto. Sus Stratocaster de gira en 2021 llevaban Ernie Ball Regular Slinky, de .010 a .046, y en 1976 usaba Ernie Ball Super Slinky, de .009 a .042.",
+      "de": "Guitar Worlds Equipmentliste zu Creams Sunshine of Your Love (1967) nennt Standardstimmung, und 1976 sagte Eric Clapton, dass er Slide meistens in Open G spiele, von tief nach hoch D G D G H D. Hal Leonards Transkriptionen von Running on Faith und Rollin' and Tumblin' stehen in Open G. Seine Tour-Stratocasters waren 2021 mit Ernie Ball Regular Slinky (.010 bis .046) besaitet, 1976 spielte er Ernie Ball Super Slinky (.009 bis .042).",
+      "fr": "La liste du matériel que donne Guitar World pour Sunshine of Your Love de Cream (1967) indique l'accordage standard, et en 1976 Eric Clapton disait jouer le plus souvent en slide en open G, Ré Sol Ré Sol Si Ré du grave à l'aigu. Les transcriptions de Hal Leonard de Running on Faith et de Rollin' and Tumblin' sont en open G. Ses Stratocaster de tournée étaient montées en Ernie Ball Regular Slinky, .010 à .046, en 2021, et en 1976 il utilisait des Ernie Ball Super Slinky, .009 à .042.",
+      "sources": ["gw-sunshine", "gp-1976", "hl-running-on-faith", "hl-rollin-tumblin", "pg-rig-rundown"]
+    },
+    "setup": [
+      {
+        "en": "His slide guitar in 1976 was a Gibson ES-335. It had no high nut, so he raised the strings at the bridge instead, and he played it with a thick glass slide wide enough to cover all the strings.",
+        "es": "En 1976 su guitarra de slide era una Gibson ES-335. No tenía cejuela alta, así que subía las cuerdas en el puente, y la tocaba con un slide grueso de vidrio, lo bastante ancho para cubrir todas las cuerdas.",
+        "de": "Seine Slide-Gitarre war 1976 eine Gibson ES-335. Sie hatte keinen erhöhten Sattel, deshalb stellte er die Saiten an der Brücke höher, und er spielte sie mit einem dicken Bottleneck aus Glas, breit genug für alle Saiten.",
+        "fr": "En 1976, sa guitare de slide était une Gibson ES-335. Elle n'avait pas de sillet surélevé, il remontait donc les cordes au chevalet, et il en jouait avec un bottleneck en verre épais, assez large pour couvrir toutes les cordes.",
+        "sources": ["gp-1976"]
+      },
+      {
+        "en": "Guitar Player reported in 1976, from his road manager Willy Spears, that his strings were normally changed only when they broke, apart from the three high strings, which Spears sometimes changed when he felt they were going dead.",
+        "es": "Guitar Player contaba en 1976, según su road manager Willy Spears, que normalmente sus cuerdas solo se cambiaban cuando se rompían, salvo las tres agudas, que Spears cambiaba a veces cuando le parecía que se estaban apagando.",
+        "de": "Guitar Player berichtete 1976 nach Angaben seines Roadmanagers Willy Spears, dass seine Saiten normalerweise erst gewechselt wurden, wenn sie rissen. Nur die drei hohen Saiten wechselte Spears manchmal, wenn sie ihm tot vorkamen.",
+        "fr": "Guitar Player rapportait en 1976, d'après son road manager Willy Spears, que ses cordes n'étaient normalement changées que lorsqu'elles cassaient, sauf les trois aiguës, que Spears changeait parfois quand il les sentait s'éteindre.",
+        "sources": ["gp-1976"]
+      },
+      {
+        "en": "His guitar tech Lee Dickson said in 2004 that Clapton hammers the strings and needs new ones all the time. Because he bends so much, Dickson stretched new strings in without over-stretching them, so the guitar would not go out of tune. He put Ernie Ball strings on all the electric guitars and mostly Martin strings on the Martin acoustics.",
+        "es": "Su técnico de guitarras Lee Dickson contó en 2004 que Clapton castiga las cuerdas y necesita cuerdas nuevas todo el tiempo. Como hace tantos bendings, Dickson estiraba las cuerdas nuevas sin pasarse, para que la guitarra no se desafinara. Ponía cuerdas Ernie Ball en todas las eléctricas y sobre todo cuerdas Martin en las acústicas Martin.",
+        "de": "Sein Gitarrentechniker Lee Dickson sagte 2004, Clapton schlage die Saiten hart an und brauche ständig neue. Weil er so viele Bendings spielt, dehnte Dickson neue Saiten vor, ohne sie zu überdehnen, damit die Gitarre die Stimmung hielt. Auf alle E-Gitarren kamen Ernie-Ball-Saiten, auf die Martin-Akustikgitarren meist Martin-Saiten.",
+        "fr": "Son technicien guitare Lee Dickson disait en 2004 que Clapton tape fort sur les cordes et qu'il lui en faut sans cesse des neuves. Comme il fait énormément de bends, Dickson étirait les cordes neuves sans les distendre, pour que la guitare ne se désaccorde pas. Il montait des Ernie Ball sur toutes les électriques et surtout des Martin sur les acoustiques Martin.",
+        "sources": ["sc-dickson"]
+      },
+      {
+        "en": "On tour in 2021 he played three Fender Custom Shop signature Stratocasters, all with Fender's blocked vibrato bridge, Dan Dearnley told Premier Guitar. Martin says he uses its Clapton's Choice phosphor bronze strings in the studio and on stage.",
+        "es": "En la gira de 2021 tocaba tres Stratocaster signature del Fender Custom Shop, todas con el puente de vibrato bloqueado de Fender, según contó Dan Dearnley a Premier Guitar. Martin dice que usa sus cuerdas Clapton's Choice de bronce fosforado en el estudio y en directo.",
+        "de": "Auf Tour 2021 spielte er drei Signature-Stratocasters aus dem Fender Custom Shop, alle mit Fenders blockiertem Vibratosteg, wie Dan Dearnley Premier Guitar erzählte. Laut Martin spielt er im Studio und auf der Bühne Martins Clapton's Choice aus Phosphorbronze.",
+        "fr": "En tournée en 2021, il jouait trois Stratocaster signature du Fender Custom Shop, toutes avec le vibrato bloqué de Fender, comme l'a raconté Dan Dearnley à Premier Guitar. D'après Martin, il utilise en studio et sur scène ses cordes Clapton's Choice en bronze phosphoreux.",
+        "sources": ["pg-rig-rundown", "martin-claptons-choice"]
+      }
+    ]
   }
 }
