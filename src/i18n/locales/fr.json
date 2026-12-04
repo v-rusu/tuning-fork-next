@@ -446,7 +446,7 @@
   },
   "artists": {
     "title": "Accordages et cordes des guitaristes",
-    "description": "Accordages, tirants de cordes et morceaux classés par accordage, tirés de sources publiées comme les interviews, les articles matériel de la presse guitare, les pages des fabricants ou les partitions éditées. Sur chaque fiche, toutes les informations sont sourcées.",
+    "description": "Accordages, tirants de cordes et morceaux classés par accordage, tirés de sources publiées comme les interviews, les articles sur le matériel des guitaristes, les pages des fabricants ou les partitions éditées. Sur chaque fiche, toutes les informations sont sourcées.",
     "artistsCount": {
       "one": "1 guitariste",
       "other": "{count} guitaristes"
