@@ -221,28 +221,15 @@
   ],
   "strings": [
     {
-      "brand": "GHS",
-      "set": "Boomers",
-      "gauges": [0.01, 0.013, 0.017, 0.036, 0.052, 0.06],
-      "note": {
-        "en": "On No More Tears, in drop C#, as Guitar World listed his gear for the song.",
-        "es": "En No More Tears, en drop C#, según la lista de Guitar World del equipo que usó en la canción.",
-        "de": "Auf No More Tears in Drop C#, laut der Liste von Guitar World mit seiner Ausrüstung für den Song.",
-        "fr": "Sur No More Tears, en drop C#, d'après la liste de Guitar World du matériel utilisé sur le morceau."
-      },
-      "sources": ["gw-nmt"]
-    },
-    {
       "brand": "Dunlop",
-      "gauges": [0.01, 0.052],
-      "range": true,
+      "gauges": [0.01, 0.013, 0.017, 0.032, 0.042, 0.052],
       "note": {
-        "en": "Signature strings in Premier Guitar's 2014 list of his gear, .010-.052 or .010-.056 depending on the tuning.",
-        "es": "Cuerdas signature en la lista de su equipo que publicó Premier Guitar en 2014, .010-.052 o .010-.056 según la afinación.",
-        "de": "Signature-Saiten in der Liste seiner Ausrüstung von Premier Guitar aus dem Jahr 2014, .010-.052 oder .010-.056 je nach Stimmung.",
-        "fr": "Cordes signature dans la liste de son matériel publiée par Premier Guitar en 2014, en .010-.052 ou .010-.056 selon l'accordage."
+        "en": "For the Pantera shows, on his guitars in C# standard, as Guitar World listed his gear in 2023.",
+        "es": "Para los conciertos de Pantera, en sus guitarras en Do# estándar, según la lista de su equipo que publicó Guitar World en 2023.",
+        "de": "Für die Pantera-Konzerte, auf seinen Gitarren in C#-Standard, laut der Liste seiner Ausrüstung von Guitar World aus dem Jahr 2023.",
+        "fr": "Pour les concerts de Pantera, sur ses guitares en C# standard, d'après la liste de son matériel publiée par Guitar World en 2023."
       },
-      "sources": ["pg-2014"]
+      "sources": ["gw-pantera"]
     },
     {
       "brand": "Wylde Audio",
@@ -258,14 +245,27 @@
     },
     {
       "brand": "Dunlop",
-      "gauges": [0.01, 0.013, 0.017, 0.032, 0.042, 0.052],
+      "gauges": [0.01, 0.052],
+      "range": true,
       "note": {
-        "en": "For the Pantera shows, on his guitars in C# standard, as Guitar World listed his gear in 2023.",
-        "es": "Para los conciertos de Pantera, en sus guitarras en Do# estándar, según la lista de su equipo que publicó Guitar World en 2023.",
-        "de": "Für die Pantera-Konzerte, auf seinen Gitarren in C#-Standard, laut der Liste seiner Ausrüstung von Guitar World aus dem Jahr 2023.",
-        "fr": "Pour les concerts de Pantera, sur ses guitares en C# standard, d'après la liste de son matériel publiée par Guitar World en 2023."
+        "en": "Signature strings in Premier Guitar's 2014 list of his gear, .010-.052 or .010-.056 depending on the tuning.",
+        "es": "Cuerdas signature en la lista de su equipo que publicó Premier Guitar en 2014, .010-.052 o .010-.056 según la afinación.",
+        "de": "Signature-Saiten in der Liste seiner Ausrüstung von Premier Guitar aus dem Jahr 2014, .010-.052 oder .010-.056 je nach Stimmung.",
+        "fr": "Cordes signature dans la liste de son matériel publiée par Premier Guitar en 2014, en .010-.052 ou .010-.056 selon l'accordage."
       },
-      "sources": ["gw-pantera"]
+      "sources": ["pg-2014"]
+    },
+    {
+      "brand": "GHS",
+      "set": "Boomers",
+      "gauges": [0.01, 0.013, 0.017, 0.036, 0.052, 0.06],
+      "note": {
+        "en": "On No More Tears, in drop C#, as Guitar World listed his gear for the song.",
+        "es": "En No More Tears, en drop C#, según la lista de Guitar World del equipo que usó en la canción.",
+        "de": "Auf No More Tears in Drop C#, laut der Liste von Guitar World mit seiner Ausrüstung für den Song.",
+        "fr": "Sur No More Tears, en drop C#, d'après la liste de Guitar World du matériel utilisé sur le morceau."
+      },
+      "sources": ["gw-nmt"]
     }
   ],
   "text": {
