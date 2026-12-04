@@ -2,83 +2,335 @@
   "name": "Kerry King",
   "bands": ["Slayer"],
   "genre": "metal",
-  "checked": "2026-01-21",
-  "status": "legacy",
+  "checked": "2026-12-04",
+  "status": "sourced",
   "sources": [
     {
-      "id": "s1",
-      "url": "https://www.jimdunlop.com/kerry-king-artist-selected-guitar-strings-10-52/"
+      "id": "gw-2006",
+      "url": "https://www.guitarworld.com/features/slayer-reign-date",
+      "title": "Slayer: Reign Date",
+      "publisher": "Guitar World",
+      "read": "2026-12-04"
     },
     {
-      "id": "s2",
-      "url": "https://www.stringsdirect.co.uk/blogs/blog/kerry-king"
+      "id": "pg-2024",
+      "url": "https://www.premierguitar.com/artists/guitarists/kerry-king-reclaims-the-throne",
+      "title": "Slayer’s Kerry King Reclaims the Throne with His Solo Debut",
+      "publisher": "Premier Guitar",
+      "read": "2026-12-04"
     },
     {
-      "id": "s3",
-      "url": "https://equipboard.com/pros/kerry-king"
+      "id": "hl-raining-blood",
+      "url": "https://www.sheetmusicdirect.com/en-US/se/ID_No/91068/Product.aspx",
+      "title": "Raining Blood, guitar tab transcription, page 1",
+      "publisher": "Hal Leonard (Sheet Music Direct)",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "hl-raining-blood-single",
+      "url": "https://www.sheetmusicdirect.com/en-US/se/ID_No/98746/Product.aspx",
+      "title": "Raining Blood, single-guitar tab transcription, page 1",
+      "publisher": "Hal Leonard (Sheet Music Direct)",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "hl-angel-of-death",
+      "url": "https://www.sheetmusicdirect.com/en-US/se/ID_No/98751/Product.aspx",
+      "title": "Angel of Death, single-guitar tab transcription, page 1",
+      "publisher": "Hal Leonard (Sheet Music Direct)",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "hl-south-of-heaven",
+      "url": "https://www.sheetmusicdirect.com/en-US/se/ID_No/197599/Product.aspx",
+      "title": "South of Heaven, guitar tab transcription, page 1",
+      "publisher": "Hal Leonard (Sheet Music Direct)",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "hl-seasons",
+      "url": "https://www.sheetmusicdirect.com/en-US/se/ID_No/73800/Product.aspx",
+      "title": "Seasons in the Abyss, guitar tab transcription, page 1",
+      "publisher": "Hal Leonard (Sheet Music Direct)",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "pg-rr-2013",
+      "url": "https://www.premierguitar.com/gear/rig-rundown-slayer",
+      "title": "Rig Rundown: Slayer",
+      "publisher": "Premier Guitar",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "gw-rhythm",
+      "url": "https://www.guitarworld.com/lessons/slayer-metal-guitar-rhythm",
+      "title": "Slayer’s reputation as thrash’s fiercest band rested upon the guitar partnership of Jeff Hanneman and Kerry King",
+      "publisher": "Guitar World",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "tg-raining-blood",
+      "url": "https://www.musicradar.com/tuition/guitars/weekend-riff-slayer-raining-blood-613813",
+      "title": "Weekend riff: Slayer - Raining Blood",
+      "publisher": "Total Guitar (MusicRadar)",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "hl-dead-skin-mask",
+      "url": "https://www.sheetmusicdirect.com/en-US/se/ID_No/73801/Product.aspx",
+      "title": "Dead Skin Mask, guitar tab transcription, page 1",
+      "publisher": "Hal Leonard (Sheet Music Direct)",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "hl-war-ensemble",
+      "url": "https://www.sheetmusicdirect.com/en-US/se/ID_No/98756/Product.aspx",
+      "title": "War Ensemble, single-guitar tab transcription, page 1",
+      "publisher": "Hal Leonard (Sheet Music Direct)",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "hl-postmortem",
+      "url": "https://www.sheetmusicdirect.com/en-US/se/ID_No/98753/Product.aspx",
+      "title": "Postmortem, single-guitar tab transcription, page 1",
+      "publisher": "Hal Leonard (Sheet Music Direct)",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "hl-piece-by-piece",
+      "url": "https://www.sheetmusicdirect.com/en-US/se/ID_No/98754/Product.aspx",
+      "title": "Piece by Piece, single-guitar tab transcription, page 1",
+      "publisher": "Hal Leonard (Sheet Music Direct)",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "dunlop-kk",
+      "url": "https://www.jimdunlop.com/kerry-king-artist-selected-guitar-strings-10-52/",
+      "title": "Kerry King Artist-Selected Guitar Strings 10-52",
+      "publisher": "Dunlop",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "gc-2010",
+      "url": "https://www.guitar.com/features/kerry-king-interview-good-king/",
+      "title": "Kerry King Interview—It’s Good To Be King",
+      "publisher": "Guitar.com",
+      "read": "2026-12-04"
     }
   ],
   "tunings": [
     {
       "tuning": "halfStepDown",
-      "asWritten": "Eb Standard"
+      "note": {
+        "en": "In 2006 he called it D# and said it was the tuning of everything from Hell Awaits through Divine Intervention, and of four songs on Christ Illusion.",
+        "es": "En 2006 la llamaba Re# y dijo que era la afinación de todo lo que va de Hell Awaits a Divine Intervention, y de cuatro canciones de Christ Illusion.",
+        "de": "2006 nannte er sie Dis und sagte, alles von Hell Awaits bis Divine Intervention sei in dieser Stimmung, dazu vier Songs auf Christ Illusion.",
+        "fr": "En 2006, il l'appelait Ré# et disait que c'était l'accordage de tout ce qui va de Hell Awaits à Divine Intervention, et de quatre morceaux de Christ Illusion."
+      },
+      "sources": ["gw-2006", "pg-2024"]
     },
     {
       "tuning": "cSharpStandard",
-      "asWritten": "C# Standard"
+      "note": {
+        "en": "In 2006 he said Diabolus in Musica was almost all in C# standard, and that Christ Illusion used it as well.",
+        "es": "En 2006 dijo que Diabolus in Musica era casi entero en Do# estándar, y que Christ Illusion también la usaba.",
+        "de": "2006 sagte er, Diabolus in Musica sei fast ganz in C#-Standard, und auch Christ Illusion nutze die Stimmung.",
+        "fr": "En 2006, il disait que Diabolus in Musica était presque entièrement en C# standard, et que Christ Illusion l'utilisait aussi."
+      },
+      "sources": ["gw-2006", "pg-2024"]
     },
     {
-      "tuning": "dropD",
-      "asWritten": "Drop D"
+      "tuning": "dropB",
+      "note": {
+        "en": "On Christ Illusion, by his account in 2006.",
+        "es": "En Christ Illusion, según contó en 2006.",
+        "de": "Auf Christ Illusion, wie er 2006 erzählte.",
+        "fr": "Sur Christ Illusion, d'après ce qu'il racontait en 2006."
+      },
+      "sources": ["gw-2006", "pg-2024"]
+    },
+    {
+      "tuning": "standard",
+      "note": {
+        "en": "Guitar World's lesson on Slayer's rhythm guitar says the band's first album was at standard pitch.",
+        "es": "La lección de Guitar World sobre las rítmicas de Slayer dice que el primer disco del grupo estaba en afinación estándar.",
+        "de": "Die Lektion von Guitar World über die Rhythmusgitarre von Slayer schreibt, das erste Album der Band sei in Standardstimmung.",
+        "fr": "La leçon de Guitar World sur les rythmiques de Slayer indique que le premier album du groupe était en accordage standard."
+      },
+      "sources": ["gw-rhythm"]
     }
   ],
   "songs": [
     {
       "title": "Raining Blood",
       "tuning": "halfStepDown",
-      "asWritten": "Eb Standard"
+      "note": {
+        "en": "The recording on Reign in Blood, by Hal Leonard's transcription. Total Guitar's lesson also says the track is a half step down.",
+        "es": "La grabación de Reign in Blood, según la transcripción de Hal Leonard. La lección de Total Guitar también dice que el tema va medio tono abajo.",
+        "de": "Die Aufnahme auf Reign in Blood, laut der Transkription von Hal Leonard. Auch die Lektion von Total Guitar sagt, der Song sei einen Halbton tiefer gestimmt.",
+        "fr": "L'enregistrement de Reign in Blood, d'après la transcription de Hal Leonard. La leçon de Total Guitar dit aussi que le morceau est un demi-ton plus bas."
+      },
+      "sources": ["hl-raining-blood", "hl-raining-blood-single", "tg-raining-blood"]
     },
     {
       "title": "Angel of Death",
-      "tuning": "standard",
-      "asWritten": "E Standard"
+      "tuning": "halfStepDown",
+      "note": {
+        "en": "From Reign in Blood.",
+        "es": "Del disco Reign in Blood.",
+        "de": "Aus Reign in Blood.",
+        "fr": "Extrait de Reign in Blood."
+      },
+      "sources": ["hl-angel-of-death", "gw-2006"]
     },
     {
       "title": "South of Heaven",
       "tuning": "halfStepDown",
-      "asWritten": "Eb Standard"
+      "note": {
+        "en": "The recording on South of Heaven, by Hal Leonard's transcription.",
+        "es": "La grabación del disco South of Heaven, según la transcripción de Hal Leonard.",
+        "de": "Die Aufnahme auf dem Album South of Heaven, laut der Transkription von Hal Leonard.",
+        "fr": "L'enregistrement de l'album South of Heaven, d'après la transcription de Hal Leonard."
+      },
+      "sources": ["hl-south-of-heaven"]
     },
     {
       "title": "Seasons in the Abyss",
       "tuning": "halfStepDown",
-      "asWritten": "Eb Standard"
-    },
-    {
-      "title": "War Ensemble",
-      "tuning": "halfStepDown",
-      "asWritten": "Eb Standard"
+      "sources": ["hl-seasons"]
     },
     {
       "title": "Dead Skin Mask",
       "tuning": "halfStepDown",
-      "asWritten": "Eb Standard"
+      "note": {
+        "en": "On the 2013 tour he played the intro with the Sustainiac in the neck of his B.C. Rich V.",
+        "es": "En la gira de 2013 tocaba la intro con el Sustainiac de la pastilla del mástil de su B.C. Rich V.",
+        "de": "Auf der Tour 2013 spielte er das Intro mit dem Sustainiac am Hals seiner B.C. Rich V.",
+        "fr": "Sur la tournée de 2013, il jouait l'intro avec le Sustainiac en position manche de sa B.C. Rich V."
+      },
+      "sources": ["hl-dead-skin-mask", "pg-rr-2013"]
     },
     {
-      "title": "Mandatory Suicide",
+      "title": "War Ensemble",
       "tuning": "halfStepDown",
-      "asWritten": "Eb Standard"
+      "sources": ["hl-war-ensemble"]
     },
     {
       "title": "Postmortem",
-      "tuning": "standard",
-      "asWritten": "E Standard"
+      "tuning": "halfStepDown",
+      "sources": ["hl-postmortem"]
+    },
+    {
+      "title": "Piece by Piece",
+      "tuning": "halfStepDown",
+      "sources": ["hl-piece-by-piece"]
     }
   ],
-  "strings": [],
-  "legacy": {
-    "bio": "Kerry Ray King (born 1964) is Slayer's co-lead guitarist, known for his aggressive rhythm playing and chaotic, atonal solos. Slayer's extreme speed and dark themes made them one of thrash's 'Big Four' alongside Metallica, Megadeth, and Anthrax. King's playing prioritizes intensity over technical precision - his solos are intentionally dissonant and violent-sounding. His tribal tattoos and imposing stage presence made him a metal icon. Slayer disbanded in 2019 after a farewell tour. King has launched a solo project continuing his extreme metal vision. His influence on death metal and extreme music is significant.",
-    "gearNotes": "King uses lighter gauge strings than his heavy sound might suggest - .009-.042 for D# standard, .010-.046 for C# - relying on amplification and technique for heaviness. His signature Dunlop sets include an additional .052 string for drop tuning situations. The lighter gauges allow for the extremely fast picking that defines Slayer's sound. His B.C. Rich signature guitars feature EMG pickups. King's setup prioritizes playability and speed over string tension. His Marshall amplifiers provide the classic thrash distortion. Slayer's guitar tone comes from doubled rhythm tracks panned hard left and right.",
-    "stringBrand": "Dunlop (Icon Series)",
-    "stringGauge": ".009-.042 (D#), .010-.046 (C#), + .052 for drop tuning"
+  "strings": [
+    {
+      "brand": "Dunlop",
+      "set": "String Lab Kerry King",
+      "gauges": [0.01, 0.052],
+      "range": true,
+      "note": {
+        "en": "In his gear list for From Hell I Rise, his first solo album, in 2024. Dunlop's set is .010 .013 .017 .026 .036 .046 with an extra .052 for drop tunings.",
+        "es": "En la lista de su equipo para From Hell I Rise, su primer disco en solitario, en 2024. El juego de Dunlop trae .010 .013 .017 .026 .036 .046 y una .052 de más para afinaciones drop.",
+        "de": "In seiner Ausrüstungsliste für From Hell I Rise, sein erstes Soloalbum, 2024. Der Satz von Dunlop hat .010 .013 .017 .026 .036 .046 und zusätzlich eine .052 für Drop-Stimmungen.",
+        "fr": "Dans la liste de son matériel pour From Hell I Rise, son premier album solo, en 2024. Le jeu de Dunlop comprend .010 .013 .017 .026 .036 .046, plus une .052 pour les accordages drop."
+      },
+      "sources": ["pg-2024", "dunlop-kk"]
+    },
+    {
+      "brand": "Dunlop",
+      "gauges": [0.009, 0.042],
+      "range": true,
+      "note": {
+        "en": "For guitars tuned a half step down, in his 2013 Rig Rundown.",
+        "es": "Para las guitarras afinadas medio tono abajo, en su Rig Rundown de 2013.",
+        "de": "Für die Gitarren einen Halbton tiefer, in seinem Rig Rundown von 2013.",
+        "fr": "Pour les guitares accordées un demi-ton plus bas, dans son Rig Rundown de 2013."
+      },
+      "sources": ["pg-rr-2013"]
+    },
+    {
+      "brand": "Dunlop",
+      "gauges": [0.01, 0.046],
+      "range": true,
+      "note": {
+        "en": "For guitars in C# standard, in his 2013 Rig Rundown.",
+        "es": "Para las guitarras en Do# estándar, en su Rig Rundown de 2013.",
+        "de": "Für die Gitarren in C#-Standard, in seinem Rig Rundown von 2013.",
+        "fr": "Pour les guitares en C# standard, dans son Rig Rundown de 2013."
+      },
+      "sources": ["pg-rr-2013"]
+    },
+    {
+      "brand": "Dunlop",
+      "gauges": [0.01, 0.056],
+      "range": true,
+      "note": {
+        "en": "For guitars tuned to B, in his 2013 Rig Rundown.",
+        "es": "Para las guitarras afinadas en Si, en su Rig Rundown de 2013.",
+        "de": "Für die Gitarren in H, in seinem Rig Rundown von 2013.",
+        "fr": "Pour les guitares accordées en Si, dans son Rig Rundown de 2013."
+      },
+      "sources": ["pg-rr-2013"]
+    },
+    {
+      "brand": "D'Addario",
+      "gauges": [0.009, 0.042],
+      "range": true,
+      "note": {
+        "en": "For guitars tuned a half step down, as he told Guitar.com in 2010.",
+        "es": "Para las guitarras afinadas medio tono abajo, según le contó a Guitar.com en 2010.",
+        "de": "Für die Gitarren einen Halbton tiefer, wie er 2010 im Interview mit Guitar.com sagte.",
+        "fr": "Pour les guitares accordées un demi-ton plus bas, comme il l'expliquait à Guitar.com en 2010."
+      },
+      "sources": ["gc-2010"]
+    },
+    {
+      "brand": "D'Addario",
+      "gauges": [0.01, 0.046],
+      "range": true,
+      "note": {
+        "en": "For guitars in C# standard, as he told Guitar.com in 2010.",
+        "es": "Para las guitarras en Do# estándar, según le contó a Guitar.com en 2010.",
+        "de": "Für die Gitarren in C#-Standard, wie er 2010 im Interview mit Guitar.com sagte.",
+        "fr": "Pour les guitares en C# standard, comme il l'expliquait à Guitar.com en 2010."
+      },
+      "sources": ["gc-2010"]
+    }
+  ],
+  "text": {
+    "summary": {
+      "en": "Kerry King said Slayer tuned a half step down on everything from Hell Awaits (1985) through Divine Intervention (1994), and Hal Leonard transcribes Raining Blood, Angel of Death, South of Heaven and Seasons in the Abyss in that tuning. Diabolus in Musica (1998) was almost all in C# standard, and Christ Illusion (2006) mixed half step down, C# standard and drop B. In 2013 he used Dunlop sets of .009-.042 for half step down, .010-.046 for C# standard and .010-.056 for B, and in 2024 his Dunlop String Lab set, .010-.052.",
+      "es": "Kerry King contó que Slayer afinaba medio tono abajo en todo lo que va de Hell Awaits (1985) a Divine Intervention (1994), y Hal Leonard transcribe Raining Blood, Angel of Death, South of Heaven y Seasons in the Abyss en esa afinación. Diabolus in Musica (1998) fue casi entero en Do# estándar, y Christ Illusion (2006) combinó medio tono abajo, Do# estándar y drop B. En 2013 usaba juegos Dunlop de .009-.042 para medio tono abajo, .010-.046 para Do# estándar y .010-.056 para Si, y en 2024 su juego Dunlop String Lab, .010-.052.",
+      "de": "Kerry King sagte, Slayer habe alles von Hell Awaits (1985) bis Divine Intervention (1994) einen Halbton tiefer gespielt, und Hal Leonard transkribiert Raining Blood, Angel of Death, South of Heaven und Seasons in the Abyss in dieser Stimmung. Diabolus in Musica (1998) war fast ganz in C#-Standard, und Christ Illusion (2006) verband die Stimmung einen Halbton tiefer mit C#-Standard und Drop B. 2013 spielte er Dunlop-Sätze mit .009-.042 für einen Halbton tiefer, .010-.046 für C#-Standard und .010-.056 für H, 2024 seinen Dunlop-String-Lab-Satz mit .010-.052.",
+      "fr": "Kerry King a raconté que Slayer accordait un demi-ton plus bas sur tout ce qui va de Hell Awaits (1985) à Divine Intervention (1994), et Hal Leonard transcrit Raining Blood, Angel of Death, South of Heaven et Seasons in the Abyss dans cet accordage. Diabolus in Musica (1998) était presque entièrement en C# standard, et Christ Illusion (2006) mêlait un demi-ton plus bas, C# standard et drop B. En 2013, il jouait des jeux Dunlop en .009-.042 pour un demi-ton plus bas, en .010-.046 pour le C# standard et en .010-.056 pour le Si, et en 2024 son jeu Dunlop String Lab, en .010-.052.",
+      "sources": ["gw-2006", "pg-2024", "hl-raining-blood", "hl-raining-blood-single", "hl-angel-of-death", "hl-south-of-heaven", "hl-seasons", "pg-rr-2013"]
+    },
+    "setup": [
+      {
+        "en": "In 2010 he said Slayer had four tunings, one of them for seven-string songs they were not playing at the time, so he took six guitars on tour, a backup for each tuning.",
+        "es": "En 2010 contó que Slayer tenía cuatro afinaciones, una de ellas para canciones de siete cuerdas que entonces no tocaban, así que se llevaba seis guitarras de gira, una de repuesto para cada afinación.",
+        "de": "2010 erzählte er, Slayer habe vier Stimmungen, eine davon für Siebensaiter-Songs, die sie damals nicht spielten. Deshalb nahm er sechs Gitarren mit auf Tour, für jede Stimmung eine als Ersatz.",
+        "fr": "En 2010, il expliquait que Slayer avait quatre accordages, dont un pour des morceaux à sept cordes qu'ils ne jouaient pas à ce moment-là, si bien qu'il emmenait six guitares en tournée, une de secours pour chaque accordage.",
+        "sources": ["gc-2010"]
+      },
+      {
+        "en": "Guitar World noted in 2006 that the band had tried seven-string guitars and low tunings on God Hates Us All. He said Christ Illusion had no seven-string songs.",
+        "es": "Guitar World recordaba en 2006 que el grupo había probado guitarras de siete cuerdas y afinaciones graves en God Hates Us All. Él dijo que en Christ Illusion no había nada de siete cuerdas.",
+        "de": "Guitar World erinnerte 2006 daran, dass die Band auf God Hates Us All Siebensaiter und tiefe Stimmungen ausprobiert hatte. Auf Christ Illusion gebe es nichts für Siebensaiter, sagte er.",
+        "fr": "Guitar World rappelait en 2006 que le groupe avait essayé des guitares à sept cordes et des accordages graves sur God Hates Us All. Il précisait que Christ Illusion n'avait rien à sept cordes.",
+        "sources": ["gw-2006", "pg-2024"]
+      },
+      {
+        "en": "His main guitar in 2013 was his signature B.C. Rich Kerry King V, with an EMG KFK 85 in the bridge, a Sustainiac in the neck and a Kahler 2315 tremolo. For From Hell I Rise his gear list has Dean Kerry King Vs with EMG KFK pickups and Kahler tremolos, and Premier Guitar notes that he pulls the tremolo up more than he presses it down.",
+        "es": "En 2013 su guitarra principal era su B.C. Rich Kerry King V signature, con una EMG KFK 85 en el puente, un Sustainiac en el mástil y un trémolo Kahler 2315. Para From Hell I Rise, la lista de su equipo tiene Dean Kerry King V con pastillas EMG KFK y trémolos Kahler, y Premier Guitar señala que tira de la palanca hacia arriba más de lo que la empuja hacia abajo.",
+        "de": "Seine Hauptgitarre war 2013 seine Signature-B.C. Rich Kerry King V mit einem EMG KFK 85 am Steg, einem Sustainiac am Hals und einem Kahler-2315-Vibrato. Für From Hell I Rise nennt seine Ausrüstungsliste Dean Kerry King Vs mit EMG-KFK-Tonabnehmern und Kahler-Vibratos, und Premier Guitar merkt an, dass er den Vibratohebel öfter hochzieht als herunterdrückt.",
+        "fr": "En 2013, sa guitare principale était sa B.C. Rich Kerry King V signature, avec un EMG KFK 85 en position chevalet, un Sustainiac en position manche et un vibrato Kahler 2315. Pour From Hell I Rise, la liste de son matériel comprend des Dean Kerry King V avec micros EMG KFK et vibratos Kahler, et Premier Guitar note qu'il tire la barre vers le haut plus qu'il ne l'enfonce.",
+        "sources": ["pg-rr-2013", "pg-2024"]
+      }
+    ]
   }
 }
