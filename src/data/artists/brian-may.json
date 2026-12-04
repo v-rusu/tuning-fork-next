@@ -172,10 +172,10 @@
       "title": "Hammer to Fall",
       "tuning": "halfStepDown",
       "note": {
-        "en": "Hal Leonard's transcription has you tune down a half step. It does not say which recording it follows.",
-        "es": "La transcripción de Hal Leonard manda bajar medio tono. No dice qué grabación sigue.",
-        "de": "Die Transkription von Hal Leonard lässt einen Halbton tiefer stimmen. Welcher Aufnahme sie folgt, steht nicht dabei.",
-        "fr": "La transcription de Hal Leonard fait descendre d'un demi-ton. Elle ne dit pas quel enregistrement elle suit."
+        "en": "Hal Leonard's transcription of this 1984 song has you tune down a half step. It does not say which recording it follows.",
+        "es": "La transcripción de Hal Leonard de esta canción de 1984 manda bajar medio tono. No dice qué grabación sigue.",
+        "de": "Hal Leonards Transkription dieses Songs von 1984 lässt einen Halbton tiefer stimmen. Welcher Aufnahme sie folgt, steht nicht dabei.",
+        "fr": "La transcription que Hal Leonard a faite de ce morceau de 1984 fait descendre d'un demi-ton. Elle ne dit pas quel enregistrement elle suit."
       },
       "sources": ["hl-hammer-to-fall"]
     }
@@ -208,10 +208,10 @@
   ],
   "text": {
     "summary": {
-      "en": "Brian May recorded Queen's Tie Your Mother Down in standard tuning and tuned the low string down to D for The Prophet's Song, White Man and Fat Bottomed Girls. Hal Leonard transcribes Hammer to Fall a half step down. In 2014 all his guitars were strung with Optima gold strings, .009 to .042, the gauges of his signature set, and in 1976 he recorded Tie Your Mother Down with Rotosound strings, .008 to .034.",
-      "es": "Brian May grabó Tie Your Mother Down, de Queen, en afinación estándar y bajó la sexta cuerda a Re para The Prophet's Song, White Man y Fat Bottomed Girls. Hal Leonard transcribe Hammer to Fall medio tono abajo. En 2014 todas sus guitarras llevaban cuerdas Optima doradas de .009 a .042, los calibres de su juego signature, y en 1976 grabó Tie Your Mother Down con cuerdas Rotosound de .008 a .034.",
-      "de": "Brian May nahm Tie Your Mother Down von Queen in Standardstimmung auf und stimmte für The Prophet's Song, White Man und Fat Bottomed Girls die tiefe Saite auf D herunter. Hal Leonard transkribiert Hammer to Fall einen Halbton tiefer. 2014 waren alle seine Gitarren mit vergoldeten Optima-Saiten besaitet, .009 bis .042, den Stärken seines Signature-Satzes, und 1976 nahm er Tie Your Mother Down mit Rotosound-Saiten auf, .008 bis .034.",
-      "fr": "Brian May a enregistré Tie Your Mother Down, de Queen, en accordage standard et a descendu la corde grave en Ré pour The Prophet's Song, White Man et Fat Bottomed Girls. Hal Leonard transcrit Hammer to Fall un demi-ton plus bas. En 2014, toutes ses guitares étaient montées en cordes Optima dorées, .009 à .042, les tirants de son jeu signature, et en 1976 il a enregistré Tie Your Mother Down avec des cordes Rotosound, .008 à .034.",
+      "en": "Brian May recorded Queen's Tie Your Mother Down in standard tuning and tuned the low string down to D for The Prophet's Song, White Man and Fat Bottomed Girls. Hal Leonard transcribes Hammer to Fall (1984) a half step down. In 2014 all his guitars were strung with Optima gold strings, .009 to .042, the gauges of his signature set, and in 1976 he recorded Tie Your Mother Down with Rotosound strings, .008 to .034.",
+      "es": "Brian May grabó Tie Your Mother Down, de Queen, en afinación estándar y bajó la sexta cuerda a Re para The Prophet's Song, White Man y Fat Bottomed Girls. Hal Leonard transcribe Hammer to Fall (1984) medio tono abajo. En 2014 todas sus guitarras llevaban cuerdas Optima doradas de .009 a .042, los calibres de su juego signature, y en 1976 grabó Tie Your Mother Down con cuerdas Rotosound de .008 a .034.",
+      "de": "Brian May nahm Tie Your Mother Down von Queen in Standardstimmung auf und stimmte für The Prophet's Song, White Man und Fat Bottomed Girls die tiefe Saite auf D herunter. Hal Leonard transkribiert Hammer to Fall (1984) einen Halbton tiefer. 2014 waren alle seine Gitarren mit vergoldeten Optima-Saiten besaitet, .009 bis .042, den Stärken seines Signature-Satzes, und 1976 nahm er Tie Your Mother Down mit Rotosound-Saiten auf, .008 bis .034.",
+      "fr": "Brian May a enregistré Tie Your Mother Down, de Queen, en accordage standard et a descendu la corde grave en Ré pour The Prophet's Song, White Man et Fat Bottomed Girls. Hal Leonard transcrit Hammer to Fall (1984) un demi-ton plus bas. En 2014, toutes ses guitares étaient montées en cordes Optima dorées, .009 à .042, les tirants de son jeu signature, et en 1976 il a enregistré Tie Your Mother Down avec des cordes Rotosound, .008 à .034.",
       "sources": ["gw-tymd", "gp-1983", "bm-tg-2011", "hl-prophets-song", "hl-fat-bottomed-girls", "hl-hammer-to-fall", "pg-rig-rundown", "optima-2028bm"]
     },
     "setup": [
