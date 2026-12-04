@@ -2,83 +2,229 @@
   "name": "Dave Mustaine",
   "bands": ["Megadeth"],
   "genre": "metal",
-  "checked": "2026-01-21",
-  "status": "legacy",
+  "checked": "2026-12-04",
+  "status": "sourced",
   "sources": [
     {
-      "id": "s1",
-      "url": "https://www.stringsandbeyond.com/blog/the-secret-behind-legends-tones-iconic-guitarists-and-their-string-choices/"
+      "id": "gw-endgame",
+      "url": "https://www.guitarworld.com/artists/dave-mustaine-countdown-extinction",
+      "title": "Dave Mustaine: Countdown to Extinction",
+      "publisher": "Guitar World",
+      "read": "2026-12-04"
     },
     {
-      "id": "s2",
-      "url": "https://www.gibson.com/products/gibson-dave-mustaine-electric-guitar-string-set-signature-gauge"
+      "id": "hl-peace-sells",
+      "url": "https://www.sheetmusicdirect.com/en-US/se/ID_No/403139/Product.aspx",
+      "title": "Peace Sells, guitar tab transcription, page 1",
+      "publisher": "Hal Leonard (Sheet Music Direct)",
+      "read": "2026-12-04"
     },
     {
-      "id": "s3",
-      "url": "https://www.groundguitar.com/dave-mustaine-guitars-and-gear/"
+      "id": "hl-a-tout-le-monde",
+      "url": "https://www.sheetmusicdirect.com/en-US/se/ID_No/403147/Product.aspx",
+      "title": "À Tout le Monde, guitar tab transcription, page 1",
+      "publisher": "Hal Leonard (Sheet Music Direct)",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "hl-train",
+      "url": "https://www.sheetmusicdirect.com/en-US/se/ID_No/403140/Product.aspx",
+      "title": "Train of Consequences, guitar tab transcription, page 1",
+      "publisher": "Hal Leonard (Sheet Music Direct)",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "hl-angry-again",
+      "url": "https://www.sheetmusicdirect.com/en-US/se/ID_No/403149/Product.aspx",
+      "title": "Angry Again, guitar tab transcription, page 1",
+      "publisher": "Hal Leonard (Sheet Music Direct)",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "pg-megalife",
+      "url": "https://www.premierguitar.com/artists/guitarists/megadeth",
+      "title": "The Megalife of Megadeth’s Dave Mustaine",
+      "publisher": "Premier Guitar",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "hl-prince",
+      "url": "https://www.sheetmusicdirect.com/en-US/se/ID_No/403141/Product.aspx",
+      "title": "Prince of Darkness, guitar tab transcription, page 1",
+      "publisher": "Hal Leonard (Sheet Music Direct)",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "gw-gibson-strings",
+      "url": "https://www.guitarworld.com/news/gibson-dave-mustaine-signature-strings-strap",
+      "title": "Gibson ventures into the signature string market with first-ever Dave Mustaine set",
+      "publisher": "Guitar World",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "pg-final-album",
+      "url": "https://www.premierguitar.com/features/artist-features/dave-mustaine-megadeths-last-album",
+      "title": "Set the World Afire: Dave Mustaine on Megadeth's Final Album and a Lifetime of Riffs",
+      "publisher": "Premier Guitar",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "pg-rr-2022",
+      "url": "https://www.premierguitar.com/videos/rig-rundown/megadeth",
+      "title": "Rig Rundown: Megadeth [2022]",
+      "publisher": "Premier Guitar",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "pg-dystopia",
+      "url": "https://www.premierguitar.com/artists/megadeths-dave-mustaine-and-david-ellefson",
+      "title": "Megadeth’s Dave Mustaine and David Ellefson",
+      "publisher": "Premier Guitar",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "mr-cleartone",
+      "url": "https://www.musicradar.com/news/guitars/dave-mustaine-unveils-signature-cleartone-strings-581975",
+      "title": "Dave Mustaine unveils signature Cleartone strings",
+      "publisher": "MusicRadar",
+      "read": "2026-12-04"
     }
   ],
   "tunings": [
     {
       "tuning": "standard",
-      "asWritten": "E Standard"
+      "note": {
+        "en": "Guitar World wrote in 2009 that he almost always played in standard tuning. Hal Leonard's transcription of Peace Sells, from Greatest Hits: Back to the Start, has you tune down a quarter step.",
+        "es": "Guitar World escribía en 2009 que tocaba casi siempre en afinación estándar. La transcripción de Peace Sells de Hal Leonard, del recopilatorio Greatest Hits: Back to the Start, manda bajar un cuarto de tono.",
+        "de": "Guitar World schrieb 2009, er spiele fast immer in Standardstimmung. Die Transkription von Peace Sells bei Hal Leonard, aus Greatest Hits: Back to the Start, lässt einen Viertelton tiefer stimmen.",
+        "fr": "Guitar World écrivait en 2009 qu'il jouait presque toujours en accordage standard. La transcription de Peace Sells par Hal Leonard, tirée de Greatest Hits: Back to the Start, fait descendre d'un quart de ton."
+      },
+      "sources": ["gw-endgame", "hl-peace-sells"]
     },
     {
       "tuning": "halfStepDown",
-      "asWritten": "Eb Standard"
+      "note": {
+        "en": "Hal Leonard's transcriptions from Greatest Hits: Back to the Start put the songs below in this tuning.",
+        "es": "Las transcripciones de Hal Leonard del recopilatorio Greatest Hits: Back to the Start ponen en esta afinación las canciones de abajo.",
+        "de": "Die Transkriptionen von Hal Leonard aus Greatest Hits: Back to the Start setzen die Songs darunter in diese Stimmung.",
+        "fr": "Les transcriptions de Hal Leonard tirées de Greatest Hits: Back to the Start placent les morceaux ci-dessous dans cet accordage."
+      },
+      "sources": ["hl-a-tout-le-monde", "hl-train", "hl-angry-again"]
     },
     {
       "tuning": "fullStepDown",
-      "asWritten": "D Standard"
+      "note": {
+        "en": "Premier Guitar wrote that Megadeth tuned down to D standard for the first time on The Sick, the Dying… and the Dead!, and that both guitarists put their signature guitars in it. Hal Leonard's transcription of Prince of Darkness, from Greatest Hits: Back to the Start, has you tune down a whole step as well.",
+        "es": "Premier Guitar escribió que Megadeth bajó por primera vez a Re estándar en The Sick, the Dying… and the Dead!, y que los dos guitarristas pasaron a esa afinación sus guitarras signature. La transcripción de Prince of Darkness de Hal Leonard, del recopilatorio Greatest Hits: Back to the Start, también manda bajar un tono.",
+        "de": "Laut Premier Guitar stimmte Megadeth für The Sick, the Dying… and the Dead! zum ersten Mal auf D-Standard herunter, und beide Gitarristen stellten ihre Signature-Gitarren darauf um. Die Transkription von Prince of Darkness bei Hal Leonard, aus Greatest Hits: Back to the Start, lässt ebenfalls einen Ganzton tiefer stimmen.",
+        "fr": "D'après Premier Guitar, Megadeth est descendu pour la première fois en Ré standard sur The Sick, the Dying… and the Dead!, et les deux guitaristes y ont passé leurs guitares signature. La transcription de Prince of Darkness par Hal Leonard, tirée de Greatest Hits: Back to the Start, fait elle aussi descendre d'un ton."
+      },
+      "sources": ["pg-megalife", "hl-prince"]
     }
   ],
   "songs": [
     {
-      "title": "Holy Wars...The Punishment Due",
-      "tuning": "standard",
-      "asWritten": "E Standard"
-    },
-    {
-      "title": "Symphony of Destruction",
-      "tuning": "halfStepDown",
-      "asWritten": "Eb Standard"
-    },
-    {
-      "title": "Hangar 18",
-      "tuning": "standard",
-      "asWritten": "E Standard"
-    },
-    {
       "title": "Peace Sells",
       "tuning": "standard",
-      "asWritten": "E Standard"
+      "sources": ["hl-peace-sells"]
     },
     {
-      "title": "Tornado of Souls",
-      "tuning": "standard",
-      "asWritten": "E Standard"
-    },
-    {
-      "title": "Sweating Bullets",
+      "title": "À Tout le Monde",
       "tuning": "halfStepDown",
-      "asWritten": "Eb Standard"
+      "sources": ["hl-a-tout-le-monde"]
     },
     {
-      "title": "A Tout le Monde",
+      "title": "Train of Consequences",
       "tuning": "halfStepDown",
-      "asWritten": "Eb Standard"
+      "sources": ["hl-train"]
     },
     {
-      "title": "Trust",
+      "title": "Angry Again",
       "tuning": "halfStepDown",
-      "asWritten": "Eb Standard"
+      "sources": ["hl-angry-again"]
+    },
+    {
+      "title": "Prince of Darkness",
+      "tuning": "fullStepDown",
+      "sources": ["hl-prince"]
     }
   ],
-  "strings": [],
-  "legacy": {
-    "bio": "David Scott Mustaine (born 1961) co-founded Metallica before being fired for substance abuse in 1983. He channeled his anger into Megadeth, arguably thrash metal's most technically proficient band. His intricate riffing and complex arrangements pushed metal's boundaries. Despite hand injuries that nearly ended his career in 2002, Mustaine returned to form. Megadeth has sold over 50 million albums. His rivalry with Metallica fueled both bands' competitive excellence. Mustaine's playing combines speed, complexity, and aggression. He became a born-again Christian in 2002, though Megadeth's music remained heavy.",
-    "gearNotes": "Mustaine uses a .010-.052 gauge set - heavier than typical for his predominantly standard tuning work. His signature strings emphasize the heavier bottom end for tight rhythm playing while maintaining bendability on top. He's worked with multiple string companies (GHS, Cleartone, Gibson) on signature sets. His Jackson and Dean signature guitars feature his preferred specifications. Mustaine's downpicking is nearly as legendary as Hetfield's, requiring durable strings. The heavier gauges contribute to Megadeth's precise, articulate tone that contrasts with thrashier, sloppier approaches.",
-    "stringBrand": "Gibson (Signature), GHS Progressives, Cleartone",
-    "stringGauge": ".010-.052 (Signature set)"
+  "strings": [
+    {
+      "brand": "Gibson",
+      "set": "Dave Mustaine",
+      "gauges": [0.01, 0.013, 0.017, 0.03, 0.042, 0.052],
+      "note": {
+        "en": "His signature set, announced in 2024, when Guitar World reported that he had been using it on all his guitars on the band's tour. Premier Guitar lists it in his studio gear for Megadeth, the band's final studio album.",
+        "es": "Su juego signature, presentado en 2024, cuando Guitar World contó que ya lo usaba en todas sus guitarras en la gira del grupo. Premier Guitar lo incluye en su equipo de estudio para Megadeth, el último disco de estudio del grupo.",
+        "de": "Sein Signature-Satz, 2024 vorgestellt. Guitar World berichtete damals, er habe ihn auf der Tour der Band auf allen seinen Gitarren gespielt. Premier Guitar führt ihn in seiner Studioausrüstung für Megadeth, das letzte Studioalbum der Band.",
+        "fr": "Son jeu signature, présenté en 2024. Guitar World rapportait alors qu'il l'utilisait sur toutes ses guitares pendant la tournée du groupe. Premier Guitar le cite dans son matériel de studio pour Megadeth, le dernier album studio du groupe."
+      },
+      "sources": ["gw-gibson-strings", "pg-final-album"]
+    },
+    {
+      "brand": "Cleartone",
+      "gauges": [0.011, 0.054],
+      "range": true,
+      "note": {
+        "en": "Custom sets for D standard, in his 2022 gear list and Rig Rundown. His 2016 gear list gives the same gauges for D tuning.",
+        "es": "Juegos hechos a medida para Re estándar, en la lista de su equipo y el Rig Rundown de 2022. Su lista de 2016 da los mismos calibres para la afinación en Re.",
+        "de": "Eigens zusammengestellte Sätze für D-Standard, in seiner Ausrüstungsliste und im Rig Rundown von 2022. Seine Liste von 2016 nennt dieselben Stärken für die D-Stimmung.",
+        "fr": "Des jeux sur mesure pour le Ré standard, dans la liste de son matériel et le Rig Rundown de 2022. Sa liste de 2016 donne les mêmes tirants pour l'accordage en Ré."
+      },
+      "sources": ["pg-megalife", "pg-rr-2022", "pg-dystopia"]
+    },
+    {
+      "brand": "Cleartone",
+      "set": "Dave Mustaine Heavy Series",
+      "gauges": [0.01, 0.052],
+      "range": true,
+      "note": {
+        "en": "For standard tuning, in his 2022 gear list and Rig Rundown. His 2016 gear list has Cleartone .010-.052 for standard tuning, and his signature Cleartone set was announced in 2013 as .010 to .052, light on top and heavy on the bottom.",
+        "es": "Para afinación estándar, en la lista de su equipo y el Rig Rundown de 2022. Su lista de 2016 ya tiene Cleartone .010-.052 para afinación estándar, y su juego signature de Cleartone se presentó en 2013 en .010 a .052, ligero en los agudos y grueso en los graves.",
+        "de": "Für Standardstimmung, in seiner Ausrüstungsliste und im Rig Rundown von 2022. Seine Liste von 2016 nennt Cleartone .010-.052 für Standardstimmung, und sein Signature-Satz von Cleartone wurde 2013 mit .010 bis .052 vorgestellt, oben leicht und unten kräftig.",
+        "fr": "Pour l'accordage standard, dans la liste de son matériel et le Rig Rundown de 2022. Sa liste de 2016 donne du Cleartone .010-.052 pour l'accordage standard, et son jeu signature Cleartone a été présenté en 2013 en .010 à .052, léger dans les aigus et lourd dans les graves."
+      },
+      "sources": ["pg-megalife", "pg-rr-2022", "pg-dystopia", "mr-cleartone"]
+    }
+  ],
+  "text": {
+    "summary": {
+      "en": "Dave Mustaine almost always played in standard tuning, as Guitar World put it in 2009, although Hal Leonard transcribes Peace Sells a quarter step down and À Tout le Monde, Train of Consequences and Angry Again a half step down. Megadeth recorded The Sick, the Dying… and the Dead! in D standard. His Gibson signature strings, .010-.052, followed Cleartone sets, .010-.052 for standard and .011-.054 for D standard.",
+      "es": "Dave Mustaine tocaba casi siempre en afinación estándar, según Guitar World en 2009, aunque Hal Leonard transcribe Peace Sells un cuarto de tono abajo y À Tout le Monde, Train of Consequences y Angry Again medio tono abajo. Megadeth grabó The Sick, the Dying… and the Dead! en Re estándar. Sus cuerdas signature de Gibson, .010-.052, llegaron después de los juegos de Cleartone, .010-.052 para estándar y .011-.054 para Re estándar.",
+      "de": "Dave Mustaine spielte fast immer in Standardstimmung, wie Guitar World 2009 schrieb, auch wenn Hal Leonard Peace Sells einen Viertelton tiefer und À Tout le Monde, Train of Consequences und Angry Again einen Halbton tiefer transkribiert. Megadeth nahm The Sick, the Dying… and the Dead! in D-Standard auf. Seine Signature-Saiten von Gibson, .010-.052, lösten Sätze von Cleartone ab, .010-.052 für Standard und .011-.054 für D-Standard.",
+      "fr": "Dave Mustaine jouait presque toujours en accordage standard, comme l'écrivait Guitar World en 2009, même si Hal Leonard transcrit Peace Sells un quart de ton plus bas et À Tout le Monde, Train of Consequences et Angry Again un demi-ton plus bas. Megadeth a enregistré The Sick, the Dying… and the Dead! en Ré standard. Ses cordes signature Gibson, en .010-.052, ont pris la suite de jeux Cleartone, en .010-.052 pour le standard et en .011-.054 pour le Ré standard.",
+      "sources": ["gw-endgame", "hl-peace-sells", "hl-a-tout-le-monde", "hl-train", "hl-angry-again", "pg-megalife", "gw-gibson-strings", "pg-rr-2022"]
+    },
+    "setup": [
+      {
+        "en": "Asked in 2009 about playing in standard tuning, he said a guitar needs to be tuned to A440 to respond as it should, and that many low-tuned songs, played on a guitar in standard tuning, turn out to have little melody.",
+        "es": "En 2009, preguntado por la afinación estándar, dijo que la guitarra tiene que estar afinada a La 440 para responder como debe, y que muchas canciones de afinación grave, tocadas en una guitarra en estándar, resultan tener poca melodía.",
+        "de": "2009 auf die Standardstimmung angesprochen, sagte er, eine Gitarre müsse auf 440 Hz gestimmt sein, damit sie richtig anspricht. Viele tief gestimmte Songs hätten, auf einer Gitarre in Standardstimmung gespielt, kaum eine Melodie.",
+        "fr": "Interrogé en 2009 sur l'accordage standard, il disait qu'une guitare doit être accordée en La 440 pour répondre comme il faut, et que beaucoup de morceaux accordés bas, joués sur une guitare en standard, se révèlent pauvres en mélodie.",
+        "sources": ["gw-endgame"]
+      },
+      {
+        "en": "He said he had wanted to stay in standard tuning as a middle finger to people who detuned to make their songs sound better, and that the band went down to D because his neck was broken in 2012 and the plate on his throat affects his voice.",
+        "es": "Dijo que había querido seguir en afinación estándar como un desplante a quienes bajaban la afinación para que sus canciones sonaran mejor, y que el grupo bajó a Re porque se rompió el cuello en 2012 y la placa que lleva en la garganta le afecta a la voz.",
+        "de": "Er sagte, er habe in Standardstimmung bleiben wollen, als Stinkefinger gegen alle, die runterstimmen, damit ihre Songs besser klingen. Die Band sei auf D gegangen, weil er sich 2012 das Genick gebrochen habe und die Platte am Hals seine Stimme beeinträchtige.",
+        "fr": "Il disait avoir voulu rester en accordage standard comme un doigt d'honneur à ceux qui accordent plus bas pour que leurs morceaux sonnent mieux, et que le groupe est descendu en Ré parce qu'il s'était cassé le cou en 2012 et que la plaque qu'il porte sur la gorge affecte sa voix.",
+        "sources": ["pg-megalife"]
+      },
+      {
+        "en": "His signature Gibson Flying V EXP, as shown in his 2022 Rig Rundown, has a 25.5-inch scale, 24 medium jumbo frets, a Graph Tech nut, Grover Mini Rotomatic tuners and his Seymour Duncan Thrash Factor humbuckers. He played Cleartone .73 mm picks.",
+        "es": "Su Gibson Flying V EXP signature, tal como aparece en el Rig Rundown de 2022, tiene escala de 25,5 pulgadas, 24 trastes medium jumbo, cejuela Graph Tech, clavijas Grover Mini Rotomatic y sus pastillas Seymour Duncan Thrash Factor. Tocaba con púas Cleartone de 0,73 mm.",
+        "de": "Seine Signature-Gibson Flying V EXP, wie sie das Rig Rundown von 2022 zeigt, hat 25,5 Zoll Mensur, 24 Medium-Jumbo-Bünde, einen Sattel von Graph Tech, Grover-Mini-Rotomatic-Mechaniken und seine Seymour-Duncan-Thrash-Factor-Humbucker. Er spielte Cleartone-Plektren in 0,73 mm.",
+        "fr": "Sa Gibson Flying V EXP signature, telle que la montre le Rig Rundown de 2022, a un diapason de 25,5 pouces, 24 frettes medium jumbo, un sillet Graph Tech, des mécaniques Grover Mini Rotomatic et ses humbuckers Seymour Duncan Thrash Factor. Il jouait des médiators Cleartone de 0,73 mm.",
+        "sources": ["pg-rr-2022"]
+      },
+      {
+        "en": "For Megadeth, the band's final studio album, Premier Guitar lists a Gibson Flying V with an Evertune bridge next to his Flying V EXP, with Peterson strobe tuners and a Korg DTR-1 rack tuner.",
+        "es": "Para Megadeth, el último disco de estudio del grupo, Premier Guitar cita una Gibson Flying V con puente Evertune junto a su Flying V EXP, además de afinadores estroboscópicos Peterson y un afinador de rack Korg DTR-1.",
+        "de": "Für Megadeth, das letzte Studioalbum der Band, nennt Premier Guitar neben seiner Flying V EXP eine Gibson Flying V mit Evertune-Brücke, dazu Stroboskop-Stimmgeräte von Peterson und ein Korg DTR-1 im Rack.",
+        "fr": "Pour Megadeth, le dernier album studio du groupe, Premier Guitar cite une Gibson Flying V à chevalet Evertune à côté de sa Flying V EXP, avec des accordeurs stroboscopiques Peterson et un accordeur en rack Korg DTR-1.",
+        "sources": ["pg-final-album"]
+      }
+    ]
   }
 }
