@@ -447,6 +447,9 @@
       "one": "1 guitarrista",
       "other": "{count} guitarristas"
     },
+    "songPages": "Algunas canciones tienen además su propia página: las encontrarás en «{songs}» y en «{bands}».",
+    "songsLink": "Afinaciones de guitarra por canción",
+    "bandsLink": "Afinaciones de guitarra por grupo",
     "browseByGenre": "Por género",
     "genrePage": "Página del género",
     "allArtists": "Todos los guitarristas",

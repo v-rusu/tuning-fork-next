@@ -4,12 +4,17 @@
  * (en) and `src/pages/[locale]/artists/index.astro` (es, de, fr), which only
  * set `locale`. Chrome: `artists` namespace (`./copy.ts`); genre names:
  * `src/lib/i18n/names.ts`; artist data: `./artistText.ts`.
+ *
+ * Under the intro and the count, one sentence links the song index and the
+ * band index (`artists.songPages`), when the catalogue has songs.
  */
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import { getLocalizedPath, type Locale } from '@/i18n/utils';
 import { getAllArtists, getArtistsByGenre } from '@/lib/data/artists';
+import { getAllSongs } from '@/lib/data/bands';
 import { genres } from '@/lib/data/genres';
-import { artistsIndexMeta } from '@/lib/seo/meta';
+import { artistsIndexMeta, required } from '@/lib/seo/meta';
+import { BANDS_PATH, SONGS_PATH } from '@/lib/seo/songs';
 import { artistsIndexJsonLd } from '@/lib/seo/structured-data';
 import { genreName } from '@/lib/i18n/names';
 import ArtistCard from './ArtistCard.astro';
@@ -27,6 +32,37 @@ const sections = genres.map((genre) => ({
   href: getLocalizedPath(`/browse/genre/${genre.slug}`, locale),
   artists: getArtistsByGenre(genre.id),
 }));
+
+type Link = { href: string; text: string };
+
+/**
+ * An `artists` sentence with several links: its text cut at each `{name}`,
+ * which becomes the link `links[name]`. The build fails unless each name of
+ * `links` is there exactly once and no other placeholder is left.
+ */
+function withLinks(key: string, links: Record<string, Link>): (string | Link)[] {
+  const parts = required(locale, 'artists', key).split(/\{(\w+)\}/);
+  const names = parts.filter((_, index) => index % 2 === 1);
+  const expected = Object.keys(links);
+  if (names.length !== expected.length || names.some((name, index) => !Object.hasOwn(links, name) || names.indexOf(name) !== index)) {
+    const placeholders = expected.map((name) => `{${name}}`).join(' and ');
+    throw new Error(`artists.${key} in the ${locale} locale file must contain ${placeholders} once each and no other placeholder`);
+  }
+  return parts.map((part, index) => (index % 2 === 0 ? part : links[part]));
+}
+
+/**
+ * The sentence that leads to the song and band pages, each link named as its
+ * page names itself. The song pages exist only for the songs of bands with a
+ * band file, so without any the sentence would not be true and is left out.
+ */
+const songPages =
+  getAllSongs().length > 0
+    ? withLinks('songPages', {
+        songs: { href: getLocalizedPath(SONGS_PATH, locale), text: t('songsLink') },
+        bands: { href: getLocalizedPath(BANDS_PATH, locale), text: t('bandsLink') },
+      })
+    : undefined;
 
 const { title, description } = artistsIndexMeta(locale, artists);
 // The ItemList lists the artist links in the order the sections show them.
@@ -49,6 +85,9 @@ const jsonLd = artistsIndexJsonLd(
       <p class="text-sm text-primary-500 mt-2">
         {count('artistsCount', artists.length)}
       </p>
+      {songPages && (
+        <p class="text-text-secondary max-w-xl mx-auto mt-4">{songPages.map((part) => (typeof part === 'string' ? part : <a href={part.href} class="text-primary-500 hover:text-primary-400 underline underline-offset-2">{part.text}</a>))}</p>
+      )}
     </header>
 
     <!-- Browse by Genre -->
