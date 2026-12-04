@@ -133,31 +133,37 @@
     {
       "title": "Come as You Are",
       "tuning": "fullStepDown",
+      "band": "Nirvana",
       "sources": ["gw-come-as-you-are"]
     },
     {
       "title": "Lithium",
       "tuning": "fullStepDown",
+      "band": "Nirvana",
       "sources": ["gw-lithium"]
     },
     {
       "title": "Smells Like Teen Spirit",
       "tuning": "standard",
+      "band": "Nirvana",
       "sources": ["gw-slts"]
     },
     {
       "title": "Frances Farmer Will Have Her Revenge on Seattle",
       "tuning": "halfStepDown",
+      "band": "Nirvana",
       "sources": ["mr-frances-farmer"]
     },
     {
       "title": "Pennyroyal Tea",
       "tuning": "halfStepDown",
+      "band": "Nirvana",
       "sources": ["hl-pennyroyal-tea"]
     },
     {
       "title": "Heart-Shaped Box",
       "tuning": "dropCSharp",
+      "band": "Nirvana",
       "note": {
         "en": "Hal Leonard's transcription has it in drop D tuned down a half step. Fender's lessons and a Total Guitar feature on tunings give it as plain drop D.",
         "es": "La transcripción de Hal Leonard la da en drop D con todo medio tono más abajo. Las lecciones de Fender y un artículo de Total Guitar sobre afinaciones la dan en drop D normal.",
