@@ -89,3 +89,24 @@ The summary repeats facts of the rows above and cites the same sources.
 - The old file's Scribd upload of "Soundgarden Tunings": a user upload, not a source; not opened.
 - No Ernie Ball artist page for Cornell was found (web search); the Regular Slinky set rests on Guitar World's gear list alone, which gives only the outer gauges, so the entry is a range.
 - No source opened was refused: every page above answered with HTTP 200.
+
+## Band of each song
+
+Each song entry's `band`, with the words of a source the entry cites that show the song is the band's recording. The sources were opened on 2026-12-04 and read as page text. A transcription counts through its product page when it is sold under the band's name: the Sheet Music Direct pages give the band as the title's "by" and in the Artist line of the product details, with Publisher "Hal Leonard".
+
+| Song | Band | Source id | Words that show the band |
+| --- | --- | --- | --- |
+| Black Hole Sun | Soundgarden | hl-black-hole-sun, gw-bhs-tone | hl-black-hole-sun: "Black Hole Sun by Soundgarden Sheet Music for Guitar Tab at Sheet Music Direct", Artist "Soundgarden". gw-bhs-tone, the headline: "The secrets behind Chris Cornell's tone on Soundgarden's Black Hole Sun" |
+| Outshined | Soundgarden | hl-outshined | "Outshined by Soundgarden Sheet Music for Guitar Tab (Single Guitar) at Sheet Music Direct", Artist "Soundgarden" |
+| Spoonman | Soundgarden | hl-spoonman | "Spoonman by Soundgarden Sheet Music for Guitar Tab at Sheet Music Direct", Artist "Soundgarden" |
+| Jesus Christ Pose | Soundgarden | hl-jesus-christ-pose | "Jesus Christ Pose by Soundgarden Sheet Music for Guitar Tab (Single Guitar) at Sheet Music Direct", Artist "Soundgarden" |
+| Rusty Cage | Soundgarden | hl-rusty-cage | "Rusty Cage by Soundgarden Sheet Music for Guitar Tab (Single Guitar) at Sheet Music Direct", Artist "Soundgarden" |
+| Mind Riot | Soundgarden | mn-mind-riot | "Browse Mind Riot sheet music by Soundgarden." (the page's description); the one arrangement it lists is headed "Mind Riot" with "by Soundgarden" under it |
+| My Wave | Soundgarden | hl-my-wave, gw-king-animal | hl-my-wave: "My Wave by Soundgarden Sheet Music for Guitar Tab (Single Guitar) at Sheet Music Direct", Artist "Soundgarden". gw-king-animal, in the answer to the question that begins "A stylistic hallmark of Soundgarden’s music": "[This tuning can be heard on Superunknown cuts like “My Wave” and “The Day I Tried to Live.”]" |
+| The Day I Tried to Live | Soundgarden | hl-day-i-tried, gw-king-animal | hl-day-i-tried: "The Day I Tried To Live by Soundgarden Sheet Music for Guitar Tab at Sheet Music Direct", Artist "Soundgarden". gw-king-animal: the sentence quoted for My Wave |
+| Been Away Too Long | Soundgarden | tg-2012 | The interview, "Classic interview: Soundgarden's Chris Cornell and Kim Thayil talk guitar", is with the two "about their comeback album King Animal". To the question "You’re a band that’s been very experimental and adventurous with alternate tunings – what usually comes first in your writing, the tuning or the melodic idea itself?" Cornell answers "For example, for Been Away Too Long, I had an old Gretsch hollow body that was hanging on the wall in my hallway". The question is about the band's writing and the song is his example; no sentence puts the band's or the album's name beside the title. |
+| Burden in My Hand | Soundgarden | hl-burden | "Burden In My Hand by Soundgarden Sheet Music for Guitar Tab (Single Guitar) at Sheet Music Direct", Artist "Soundgarden" |
+| Pretty Noose | Soundgarden | mn-pretty-noose, mr-pretty-noose | mn-pretty-noose: "“Pretty Noose” by Soundgarden is offered as a guitar recorded versions arrangement in instantly downloadable digital sheet music." mr-pretty-noose, the headline: "Learn to play Pretty Noose by Soundgarden on guitar" |
+| Dead Wishes | unassigned | mr-unsung | "His last solo album during his life, 2015’s Higher Truth, had been directly informed not just by his solo Songbook shows" and, of that album, "standout songs Through The Window and Dead Wishes". A song of his solo album, not a Soundgarden recording, and Soundgarden is the file's only band. |
+
+https://www.musicnotes.com/sheetmusic/MN0100883/73649 serves Musicnotes' page for the title Pretty Noose (canonical https://www.musicnotes.com/sheetmusic/pretty-noose/73649), which lists the one arrangement and links to the transcription's own page, https://www.musicnotes.com/sheetmusic/soundgarden/pretty-noose/MN0100883 (its own canonical). That address is the one cited for mn-pretty-noose, here and in Kim Thayil's file, so a page that joins the two files lists the transcription once.
