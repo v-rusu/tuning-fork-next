@@ -69,7 +69,7 @@
     },
     "artists": {
       "heading": "Cómo afinan los guitarristas",
-      "text": "La afinación y el calibre de cuerdas de cada guitarrista, con sus canciones ordenadas por afinación.",
+      "text": "Las afinaciones y los calibres de cuerda que usaron los guitarristas, con canciones ordenadas por afinación y la fuente de cada dato.",
       "songs": {
         "one": "1 canción",
         "other": "{count} canciones"
@@ -345,7 +345,7 @@
       "B": "Si"
     },
     "artistsTitle": "Guitarristas: afinaciones, calibres de cuerdas y equipo",
-    "artistsDescription": "Afinaciones y calibres de cuerda de {count} guitarristas, cada uno con su ficha y sus canciones ordenadas por afinación.",
+    "artistsDescription": "Afinaciones y calibres de cuerda de {count} guitarristas, con canciones ordenadas por afinación. Cada dato sale de una fuente publicada y va citado.",
     "artistTitle": {
       "band": [
         "{name}: afinación, calibre de cuerdas y equipo ({band})",
@@ -355,15 +355,6 @@
       "noBand": [
         "{name}: afinación, calibre de cuerdas y equipo",
         "{name}: afinación y cuerdas"
-      ]
-    },
-    "artistDescription": {
-      "preset": [
-        "Afinación principal de {name}: {tuning}. Cuerdas: {gauge}. Canciones por afinación y un afinador ya ajustado.",
-        "Afinación principal de {name}: {tuning}. Cuerdas: {gauge}. Canciones por afinación y afinador."
-      ],
-      "noPreset": [
-        "Afinación principal de {name}: {tuning}. Cuerdas: {gauge}. Canciones ordenadas por afinación."
       ]
     },
     "artistTuningsLead": {
@@ -422,9 +413,9 @@
       "Guitarristas de {genre}: afinaciones y cuerdas"
     ],
     "browseGenreDescription": {
-      "one": "Un guitarrista de {genre}, {artists}, con su afinación principal y su calibre de cuerdas.",
-      "all": "{count} guitarristas de {genre}: {artists}. En cada ficha, la afinación principal y el calibre de cuerdas.",
-      "some": "{count} guitarristas de {genre}, entre ellos {artists}. En cada ficha, la afinación principal y el calibre de cuerdas."
+      "one": "Un guitarrista de {genre}, {artists}, con las afinaciones y los calibres de cuerda documentados, cada dato con su fuente.",
+      "all": "{count} guitarristas de {genre}: {artists}. Afinaciones, calibres de cuerda y canciones, cada dato con su fuente.",
+      "some": "{count} guitarristas de {genre}, entre ellos {artists}. Afinaciones, calibres de cuerda y canciones, cada dato con su fuente."
     },
     "genreNames": {
       "classic_rock": "rock clásico",
@@ -451,7 +442,7 @@
   },
   "artists": {
     "title": "Afinaciones y cuerdas de los guitarristas",
-    "description": "La afinación principal y el calibre de cuerdas de cada guitarrista, con sus canciones ordenadas por afinación.",
+    "description": "Afinaciones, calibres de cuerda y canciones ordenadas por afinación, todo sacado de fuentes publicadas como entrevistas, reportajes de equipo en revistas, páginas de fabricantes o transcripciones editadas. En cada ficha, todos los datos llevan su fuente.",
     "artistsCount": {
       "one": "1 guitarrista",
       "other": "{count} guitarristas"
@@ -463,28 +454,15 @@
       "one": "1 canción",
       "other": "{count} canciones"
     },
-    "quickFacts": "De un vistazo",
-    "primaryTuning": "Afinación principal",
-    "stringGauge": "Calibre de cuerdas",
-    "stringBrand": "Marca de cuerdas",
-    "genre": "Género",
-    "about": "Sobre {name}",
-    "songsByTuning": "Canciones por afinación",
-    "tuningGroup": {
-      "one": "{tuning}: 1 canción",
-      "other": "{tuning}: {count} canciones"
-    },
     "tunerLink": "Afinador: {tuning}",
     "stringSetup": "Cuerdas y equipo",
     "brandAndGauge": "Marca y calibre",
     "gearNotes": "Notas sobre el equipo",
     "sources": "Fuentes",
-    "lastUpdated": "Última actualización: {date}",
     "corrections": "Si ves algún error en esta página, escríbenos a {email}.",
-    "tunerHeading": "Afinación principal: {tuning}",
     "openTuner": "Abrir el afinador",
-    "otherTunings": "Otras afinaciones",
     "similarArtists": "Guitarristas parecidos",
+    "tunings": "Afinaciones",
     "tuningsAndSongs": "Afinaciones y canciones",
     "notesFromLow": "De grave a agudo: {notes}",
     "lastChecked": "Última revisión: {date}",

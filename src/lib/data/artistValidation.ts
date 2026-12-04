@@ -7,16 +7,15 @@
  * build fails naming the file and the field.
  *
  * There is no fallback anywhere: a tuning id the site does not have is an
- * error, never "the closest one"; a fact of a `sourced` artist without a
- * source is an error, never rendered without its citation. A `legacy` artist
- * is exempt from the source and language rules only.
+ * error, never "the closest one"; a fact without a source is an error, never
+ * rendered without its citation. Every file has `"status": "sourced"`, and
+ * every rule applies to every file.
  */
 import {
   ARTIST_LOCALES,
   tuningKey,
   type Artist,
   type ArtistSource,
-  type ArtistStatus,
   type ArtistStrings,
   type ArtistTuning,
   type ArtistSong,
@@ -49,12 +48,11 @@ const NOTE = /^[A-G](#|b)?\d?$/;
 const LANGUAGE = /^[a-z]{2,3}(-[A-Za-z0-9]{2,8})*$/;
 const MAX_GAUGE = 0.2;
 
-const TOP_FIELDS = ['name', 'bands', 'genre', 'checked', 'status', 'sources', 'tunings', 'songs', 'strings', 'text', 'legacy'];
+const TOP_FIELDS = ['name', 'bands', 'genre', 'checked', 'status', 'sources', 'tunings', 'songs', 'strings', 'text'];
 const SOURCE_FIELDS = ['id', 'url', 'title', 'publisher', 'read', 'language'];
-const TUNING_FIELDS = ['tuning', 'note', 'sources', 'asWritten'];
-const SONG_FIELDS = ['title', 'tuning', 'note', 'sources', 'asWritten'];
+const TUNING_FIELDS = ['tuning', 'note', 'sources'];
+const SONG_FIELDS = ['title', 'tuning', 'note', 'sources'];
 const STRINGS_FIELDS = ['brand', 'set', 'gauges', 'range', 'note', 'sources'];
-const LEGACY_FIELDS = ['bio', 'gearNotes', 'stringBrand', 'stringGauge'];
 
 type Json = Record<string, unknown>;
 const isObject = (value: unknown): value is Json => typeof value === 'object' && value !== null && !Array.isArray(value);
@@ -129,8 +127,7 @@ function checkArtist(
   }
   if (!isDate(data.checked)) problem('checked', 'must be the date the facts were last checked, YYYY-MM-DD');
   const status = data.status;
-  if (status !== 'sourced' && status !== 'legacy') problem('status', 'must be "sourced" or "legacy"');
-  const sourced = status === 'sourced';
+  if (status !== 'sourced') problem('status', 'must be "sourced", the only status an artist file has (write "status": "sourced")');
 
   // Sources
   const sourceIds = new Set<string>();
@@ -146,15 +143,12 @@ function checkArtist(
       else if (sourceIds.has(source.id)) problem(`${at}.id`, `"${source.id}" is used by two sources`);
       else sourceIds.add(source.id);
       if (!isText(source.url) || !/^https?:\/\/\S+$/.test(source.url)) problem(`${at}.url`, 'missing (an http or https address)');
-      if (sourced) {
-        if (!isText(source.title)) problem(`${at}.title`, 'missing');
-        if (!isText(source.publisher)) problem(`${at}.publisher`, 'missing');
-        if (!isDate(source.read)) problem(`${at}.read`, 'missing (the date the source was read, YYYY-MM-DD)');
-      }
       for (const field of ['title', 'publisher'] as const) {
-        if (source[field] !== undefined && !isText(source[field])) problem(`${at}.${field}`, 'must be text');
+        if (!isText(source[field])) problem(`${at}.${field}`, source[field] === undefined ? 'missing' : 'must be text');
       }
-      if (source.read !== undefined && !isDate(source.read)) problem(`${at}.read`, 'must be a date, YYYY-MM-DD');
+      if (!isDate(source.read)) {
+        problem(`${at}.read`, source.read === undefined ? 'missing (the date the source was read, YYYY-MM-DD)' : 'must be a date, YYYY-MM-DD');
+      }
       if (source.language !== undefined && (typeof source.language !== 'string' || !LANGUAGE.test(source.language) || source.language === 'en')) {
         problem(`${at}.language`, 'must be a language code such as "de", and only for a source not in English');
       }
@@ -162,15 +156,15 @@ function checkArtist(
         id: String(source.id),
         number: index + 1,
         url: String(source.url),
-        title: source.title as string | undefined,
-        publisher: source.publisher as string | undefined,
-        read: source.read as string | undefined,
+        title: source.title as string,
+        publisher: source.publisher as string,
+        read: source.read as string,
         language: source.language as string | undefined,
       });
     });
   }
 
-  const checks = { problem, sourced, sourceIds, tuningsById, legacy: status === 'legacy' };
+  const checks = { problem, sourceIds, tuningsById };
 
   // Tunings
   const tunings: ArtistTuning[] = [];
@@ -184,21 +178,19 @@ function checkArtist(
       const ref = checkTuningRef(entry.tuning, `${at}.tuning`, checks);
       const note = checkNote(entry.note, `${at}.note`, checks);
       const cited = checkSourceRefs(entry.sources, `${at}.sources`, checks);
-      const asWritten = checkAsWritten(entry.asWritten, at, checks);
-      if (ref) tunings.push({ ref, note, sources: cited, asWritten });
+      if (ref) tunings.push({ ref, note, sources: cited });
     });
   }
 
-  // Songs. On a sourced artist every song's tuning is one of its `tunings`, so
-  // the page can show each song under its tuning. Checked only when every
-  // tuning loaded, so a broken tuning is reported once, not again for its songs.
+  // Songs. Every song's tuning is one of the artist's `tunings`, so the page
+  // can show each song under its tuning. Checked only when every tuning
+  // loaded, so a broken tuning is reported once, not again for its songs.
   const tuningKeys = new Set(tunings.map((tuning) => tuningKey(tuning.ref)));
   const allTuningsLoaded = Array.isArray(data.tunings) && tunings.length > 0 && tunings.length === data.tunings.length;
   const songs: ArtistSong[] = [];
   if (!Array.isArray(data.songs)) {
     problem('songs', 'must be a list (an empty list if none)');
   } else {
-    const refByLabel = new Map<string, string>();
     data.songs.forEach((entry, index) => {
       const at = `songs[${index}]`;
       if (!isObject(entry)) return problem(at, 'must be an object { title, tuning, note, sources }');
@@ -207,20 +199,11 @@ function checkArtist(
       const ref = checkTuningRef(entry.tuning, `${at}.tuning`, checks);
       const note = checkNote(entry.note, `${at}.note`, checks);
       const cited = checkSourceRefs(entry.sources, `${at}.sources`, checks);
-      const asWritten = checkAsWritten(entry.asWritten, at, checks);
-      if (sourced && ref && allTuningsLoaded && !tuningKeys.has(tuningKey(ref))) {
-        const name = ref.kind === 'site' ? ref.tuning.id : ref.kind === 'described' ? ref.label : '';
+      if (ref && allTuningsLoaded && !tuningKeys.has(tuningKey(ref))) {
+        const name = ref.kind === 'site' ? ref.tuning.id : ref.label;
         problem(`${at}.tuning`, `"${name}" is not among the tunings of this file: a sourced artist lists every tuning its songs are in`);
       }
-      if (ref && asWritten !== undefined) {
-        // The legacy page groups songs by this label, so one label must mean one tuning.
-        const known = refByLabel.get(asWritten);
-        if (known !== undefined && known !== tuningKey(ref)) {
-          problem(`${at}.tuning`, `another song with asWritten "${asWritten}" has a different tuning`);
-        }
-        refByLabel.set(asWritten, tuningKey(ref));
-      }
-      if (ref) songs.push({ title: String(entry.title), ref, note, sources: cited, asWritten });
+      if (ref) songs.push({ title: String(entry.title), ref, note, sources: cited });
     });
   }
 
@@ -245,47 +228,35 @@ function checkArtist(
   }
 
   // Texts
-  let text: Artist['text'];
-  if (sourced) {
-    if (!isObject(data.text)) {
-      problem('text', 'missing: a sourced artist needs { summary, setup }');
-    } else {
-      unknownFields(data.text, ['summary', 'setup'], 'text', problem);
-      const summary = checkCitedText(data.text.summary, 'text.summary', checks);
-      const setup: CitedText[] = [];
-      if (!Array.isArray(data.text.setup)) problem('text.setup', 'must be a list of paragraphs (an empty list if none)');
-      else data.text.setup.forEach((entry, index) => {
-        const paragraph = checkCitedText(entry, `text.setup[${index}]`, checks);
-        if (paragraph) setup.push(paragraph);
-      });
-      if (summary) text = { summary, setup };
-    }
-    if (data.legacy !== undefined) problem('legacy', 'only a legacy artist keeps the old texts; a sourced artist has text instead');
-  } else if (status === 'legacy') {
-    if (data.text !== undefined) problem('text', 'only a sourced artist has text; a legacy artist keeps its old texts in legacy');
-    if (!isObject(data.legacy)) problem('legacy', 'missing: a legacy artist keeps { bio, gearNotes, stringBrand, stringGauge }');
-    else {
-      unknownFields(data.legacy, LEGACY_FIELDS, 'legacy', problem);
-      for (const field of LEGACY_FIELDS) if (typeof data.legacy[field] !== 'string') problem(`legacy.${field}`, 'missing');
-    }
-  }
-
-  // On a sourced artist every source supports a statement: the numbered list
-  // has no entry nothing points to. Read from the file as written, so an entry
-  // that failed another check still counts its citations.
-  if (sourced) {
-    const cited = new Set(citedIds(data));
-    const seen = new Set<string>();
-    (Array.isArray(data.sources) ? data.sources : []).forEach((source, index) => {
-      if (!isObject(source) || !isText(source.id) || seen.has(source.id)) return;
-      seen.add(source.id);
-      if (!cited.has(source.id)) {
-        problem(`sources[${index}].id`, `"${source.id}" is cited nowhere: on a sourced artist every source supports a statement of the file`);
-      }
+  let text: Artist['text'] | undefined;
+  if (!isObject(data.text)) {
+    problem('text', 'missing: a sourced artist needs { summary, setup }');
+  } else {
+    unknownFields(data.text, ['summary', 'setup'], 'text', problem);
+    const summary = checkCitedText(data.text.summary, 'text.summary', checks);
+    const setup: CitedText[] = [];
+    if (!Array.isArray(data.text.setup)) problem('text.setup', 'must be a list of paragraphs (an empty list if none)');
+    else data.text.setup.forEach((entry, index) => {
+      const paragraph = checkCitedText(entry, `text.setup[${index}]`, checks);
+      if (paragraph) setup.push(paragraph);
     });
+    if (summary) text = { summary, setup };
   }
 
-  if (!genre || !isText(name) || tunings.length === 0 || (status !== 'sourced' && status !== 'legacy')) return undefined;
+  // Every source supports a statement: the numbered list has no entry nothing
+  // points to. Read from the file as written, so an entry that failed another
+  // check still counts its citations.
+  const cited = new Set(citedIds(data));
+  const seen = new Set<string>();
+  (Array.isArray(data.sources) ? data.sources : []).forEach((source, index) => {
+    if (!isObject(source) || !isText(source.id) || seen.has(source.id)) return;
+    seen.add(source.id);
+    if (!cited.has(source.id)) {
+      problem(`sources[${index}].id`, `"${source.id}" is cited nowhere: on a sourced artist every source supports a statement of the file`);
+    }
+  });
+
+  if (!genre || !isText(name) || tunings.length === 0 || status !== 'sourced' || !text) return undefined;
   return {
     file,
     slug,
@@ -296,7 +267,7 @@ function checkArtist(
     genreId: genre.id,
     genre,
     checked: data.checked as string,
-    status: status as ArtistStatus,
+    status,
     sources,
     tunings,
     firstTuning: tunings[0],
@@ -304,7 +275,6 @@ function checkArtist(
     songs,
     strings,
     text,
-    legacy: data.legacy as Artist['legacy'],
   };
 }
 
@@ -324,8 +294,6 @@ function citedIds(data: Json): string[] {
 
 interface Checks {
   problem: (field: string, message: string) => void;
-  sourced: boolean;
-  legacy: boolean;
   sourceIds: Set<string>;
   tuningsById: Map<string, Tuning>;
 }
@@ -336,7 +304,7 @@ function unknownFields(object: Json, allowed: string[], at: string, problem: (fi
   }
 }
 
-function checkTuningRef(value: unknown, at: string, { problem, tuningsById, legacy }: Checks): TuningRef | undefined {
+function checkTuningRef(value: unknown, at: string, { problem, tuningsById }: Checks): TuningRef | undefined {
   if (typeof value === 'string') {
     const tuning = tuningsById.get(value);
     if (!tuning) {
@@ -344,18 +312,6 @@ function checkTuningRef(value: unknown, at: string, { problem, tuningsById, lega
       return undefined;
     }
     return { kind: 'site', tuning };
-  }
-  if (isObject(value) && 'unresolved' in value) {
-    if (!legacy) {
-      problem(at, 'an unresolved label is allowed in a legacy file only; give the id of a site tuning or { "label", "notes" }');
-      return undefined;
-    }
-    unknownFields(value, ['unresolved'], at, problem);
-    if (!isText(value.unresolved)) {
-      problem(`${at}.unresolved`, 'must be the label of the old data');
-      return undefined;
-    }
-    return { kind: 'unresolved', label: value.unresolved };
   }
   if (isObject(value) && ('label' in value || 'notes' in value)) {
     unknownFields(value, ['label', 'notes'], at, problem);
@@ -384,9 +340,9 @@ function checkTuningRef(value: unknown, at: string, { problem, tuningsById, lega
   return undefined;
 }
 
-function checkLocalized(value: unknown, at: string, { problem, sourced }: Checks, extra: string[] = []): LocalizedText | undefined {
+function checkLocalized(value: unknown, at: string, { problem }: Checks, extra: string[] = []): LocalizedText | undefined {
   if (!isObject(value)) {
-    problem(at, sourced ? 'must be { "en", "es", "de", "fr" }' : 'must be { "en": ... } (a legacy note may be English only)');
+    problem(at, 'must be { "en", "es", "de", "fr" }');
     return undefined;
   }
   const text: LocalizedText = {};
@@ -400,12 +356,8 @@ function checkLocalized(value: unknown, at: string, { problem, sourced }: Checks
       text[key as keyof LocalizedText] = value[key] as string;
     }
   }
-  if (sourced) {
-    for (const locale of ARTIST_LOCALES) {
-      if (value[locale] === undefined) problem(`${at}.${locale}`, 'missing: every text and note needs en, es, de and fr');
-    }
-  } else if (Object.keys(text).length === 0) {
-    problem(at, 'has no text in any language');
+  for (const locale of ARTIST_LOCALES) {
+    if (value[locale] === undefined) problem(`${at}.${locale}`, 'missing: every text and note needs en, es, de and fr');
   }
   return text;
 }
@@ -414,16 +366,16 @@ function checkNote(value: unknown, at: string, checks: Checks): LocalizedText | 
   return value === undefined ? undefined : checkLocalized(value, at, checks);
 }
 
-function checkSourceRefs(value: unknown, at: string, { problem, sourced, sourceIds }: Checks): string[] {
+function checkSourceRefs(value: unknown, at: string, { problem, sourceIds }: Checks): string[] {
   if (value === undefined) {
-    if (sourced) problem(at, 'missing: on a sourced artist every tuning, song, strings entry, summary and paragraph cites a source');
+    problem(at, 'missing: on a sourced artist every tuning, song, strings entry, summary and paragraph cites a source');
     return [];
   }
   if (!Array.isArray(value)) {
     problem(at, 'must be a list of source ids');
     return [];
   }
-  if (value.length === 0 && sourced) {
+  if (value.length === 0) {
     problem(at, 'empty: on a sourced artist every tuning, song, strings entry, summary and paragraph cites a source');
   }
   value.forEach((id, index) => {
@@ -432,15 +384,6 @@ function checkSourceRefs(value: unknown, at: string, { problem, sourced, sourceI
     }
   });
   return value.filter((id): id is string => typeof id === 'string');
-}
-
-function checkAsWritten(value: unknown, at: string, { problem, legacy }: Checks): string | undefined {
-  if (legacy) {
-    if (!isText(value)) problem(`${at}.asWritten`, 'missing: a legacy entry keeps the label of the old data');
-    return isText(value) ? value : undefined;
-  }
-  if (value !== undefined) problem(`${at}.asWritten`, 'only a legacy file keeps the old labels');
-  return undefined;
 }
 
 function checkCitedText(value: unknown, at: string, checks: Checks): CitedText | undefined {

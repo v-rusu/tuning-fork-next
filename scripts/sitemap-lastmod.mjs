@@ -1,11 +1,13 @@
 // Sitemap <lastmod> for the pages that show a date, used by the `serialize`
 // option of @astrojs/sitemap in astro.config.mjs.
 //
-// A sourced artist's page shows its `checked` date ("Last checked: December 3,
-// 2026"), so its four URLs (/artists/<slug>/ and the /es/, /de/, /fr/ copies)
-// get that date as <lastmod>. Every other URL gets none: a legacy artist's
-// page shows only a month, and the other pages show no date at all. A made-up
-// date (the build time, a file's mtime, a git date) is worse than none.
+// An artist's page shows its `checked` date ("Last checked: December 3,
+// 2026"), so the four URLs (/artists/<slug>/ and the /es/, /de/, /fr/ copies)
+// of an artist whose `status` is "sourced" get that date as <lastmod>. Every
+// other URL gets none: the other pages show no date at all, and a made-up date
+// (the build time, a file's mtime, a git date) is worse than none. The config
+// loads before the artist loader checks the files, so a file with any other
+// `status` gets no <lastmod> here, and the loader then fails the build on it.
 //
 // Plain JavaScript with no dependencies, so that astro.config.mjs can import
 // it when the config loads (it must not import src/lib/data/artists.ts, which

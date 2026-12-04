@@ -69,7 +69,7 @@
     },
     "artists": {
       "heading": "How guitarists tune",
-      "text": "The tuning and string gauge each player used, with their songs sorted by tuning.",
+      "text": "The tunings and string gauges guitarists used, with songs sorted by tuning and the source of every fact.",
       "songs": {
         "one": "1 song",
         "other": "{count} songs"
@@ -320,7 +320,7 @@
     "chordDescription": "How to play {chord} on {instrumentLower}: fret and finger for each string on one chart. Notes: {notes}.",
     "chordDescriptionNoNotes": "How to play {chord} on {instrumentLower}: fret and finger for each string on one free chart.",
     "artistsTitle": "Guitarists' Tunings, String Gauges and Setups",
-    "artistsDescription": "Tunings and string gauges of {count} guitarists. Each one has a page with their songs sorted by tuning.",
+    "artistsDescription": "Tunings and string gauges of {count} guitarists, with songs sorted by tuning. Every fact is taken from a published source and cited.",
     "artistTitle": {
       "band": [
         "{name} Tuning, String Gauge & Guitar Setup ({band})",
@@ -331,15 +331,6 @@
       "noBand": [
         "{name} Tuning, String Gauge & Guitar Setup",
         "{name} Tuning & String Gauge"
-      ]
-    },
-    "artistDescription": {
-      "preset": [
-        "{name}'s main tuning: {tuning}. Strings: {gauge}. Songs sorted by tuning, and a tuner set up to match.",
-        "{name}'s main tuning: {tuning}. Strings: {gauge}. Songs by tuning, plus a matching tuner."
-      ],
-      "noPreset": [
-        "{name}'s main tuning: {tuning}. Strings: {gauge}. Songs sorted by tuning."
       ]
     },
     "artistTuningsLead": {
@@ -395,9 +386,9 @@
     },
     "browseGenreTitle": "{genre} Guitarists: Tunings, Strings and Setups",
     "browseGenreDescription": {
-      "one": "One {genreLower} guitarist, {artists}, with the main tuning and string gauge.",
-      "all": "{count} {genreLower} guitarists: {artists}. Each card shows the main tuning and string gauge.",
-      "some": "{count} {genreLower} guitarists, among them {artists}. Each card shows the main tuning and string gauge."
+      "one": "One {genreLower} guitarist, {artists}, with the tunings and string gauges that published sources give, every fact cited.",
+      "all": "{count} {genreLower} guitarists: {artists}. Tunings, string gauges and songs, each with its source.",
+      "some": "{count} {genreLower} guitarists, among them {artists}. Tunings, string gauges and songs, each with its source."
     }
   },
   "footer": {
@@ -419,7 +410,7 @@
   },
   "artists": {
     "title": "Guitarists' tunings and strings",
-    "description": "Each guitarist's main tuning and string gauge, with their songs sorted by tuning.",
+    "description": "Tunings, string gauges and songs sorted by tuning, from published sources such as interviews, magazine gear features, makers' pages and transcriptions. Each guitarist's page cites the source of every fact.",
     "artistsCount": {
       "one": "1 guitarist",
       "other": "{count} guitarists"
@@ -431,28 +422,15 @@
       "one": "1 song",
       "other": "{count} songs"
     },
-    "quickFacts": "At a glance",
-    "primaryTuning": "Main tuning",
-    "stringGauge": "String gauge",
-    "stringBrand": "String brand",
-    "genre": "Genre",
-    "about": "About {name}",
-    "songsByTuning": "Songs by tuning",
-    "tuningGroup": {
-      "one": "{tuning}: 1 song",
-      "other": "{tuning}: {count} songs"
-    },
     "tunerLink": "{tuning} tuner",
     "stringSetup": "Strings and setup",
     "brandAndGauge": "Brand and gauge",
     "gearNotes": "Setup notes",
     "sources": "Sources",
-    "lastUpdated": "Last updated: {date}",
     "corrections": "If you spot a mistake on this page, email us at {email}.",
-    "tunerHeading": "Main tuning: {tuning}",
     "openTuner": "Open the tuner",
-    "otherTunings": "Other tunings",
     "similarArtists": "Similar guitarists",
+    "tunings": "Tunings",
     "tuningsAndSongs": "Tunings and songs",
     "notesFromLow": "Low to high: {notes}",
     "lastChecked": "Last checked: {date}",

@@ -14,7 +14,7 @@ const SITE = 'https://tuningfork.co';
 const i18n = { defaultLocale: 'en', locales: ['en', 'es', 'de', 'fr'] };
 const artists = new Map<string, { status: unknown; checked: unknown }>([
   ['kurt-cobain', { status: 'sourced', checked: '2026-12-03' }],
-  ['jimi-hendrix', { status: 'legacy', checked: '2026-11-20' }],
+  ['jimi-hendrix', { status: 'draft', checked: '2026-11-20' }],
 ]);
 const lastmod = (path: string, map = artists) => sitemapLastmod(`${SITE}${path}`, map, i18n);
 
@@ -26,8 +26,9 @@ describe('sitemapLastmod', () => {
     }
   });
 
-  it("gives a legacy artist's pages nothing, though the file has a checked date", () => {
-    // Catches a rule that dates every artist file: the legacy page shows no date.
+  it('gives nothing to the pages of a file whose status is not "sourced", though it has a checked date', () => {
+    // Catches a rule that dates every artist file: the config reads the files
+    // before the artist loader refuses one with another status.
     for (const path of ['/artists/jimi-hendrix/', '/es/artists/jimi-hendrix/', '/de/artists/jimi-hendrix/', '/fr/artists/jimi-hendrix/']) {
       expect(lastmod(path), path).toBeUndefined();
     }
@@ -124,12 +125,12 @@ describe('readArtistDates', () => {
   it('keys status and checked by the file name, and reads only .json files', () => {
     dir = mkdtempSync(join(tmpdir(), 'artist-dates-'));
     writeFileSync(join(dir, 'kurt-cobain.json'), JSON.stringify({ name: 'Somebody Else', status: 'sourced', checked: '2026-12-03' }));
-    writeFileSync(join(dir, 'jimi-hendrix.json'), JSON.stringify({ status: 'legacy', checked: '2026-11-20' }));
+    writeFileSync(join(dir, 'jimi-hendrix.json'), JSON.stringify({ status: 'draft', checked: '2026-11-20' }));
     writeFileSync(join(dir, 'notes.md'), '# not an artist');
     // The slug is the file name, not the name field: the loader requires them to agree.
     expect(readArtistDates(dir)).toEqual(
       new Map([
-        ['jimi-hendrix', { status: 'legacy', checked: '2026-11-20' }],
+        ['jimi-hendrix', { status: 'draft', checked: '2026-11-20' }],
         ['kurt-cobain', { status: 'sourced', checked: '2026-12-03' }],
       ]),
     );

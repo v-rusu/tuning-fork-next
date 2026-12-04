@@ -14,7 +14,7 @@ import { genres } from './genres';
 import { getArtistSlug } from './artistSlugs';
 import { compareArtistOrder, LEGACY_ORDER } from './artistOrder';
 import { loadArtistFiles, ArtistDataError } from './artistValidation';
-import { tuningKey, type Artist, type ArtistSong, type ArtistTuning, type TuningRef } from './artistModel';
+import { tuningKey, type Artist, type ArtistSong, type ArtistTuning } from './artistModel';
 
 export type { Artist, ArtistSong, ArtistTuning, ArtistStrings, ArtistSource, TuningRef } from './artistModel';
 
@@ -103,29 +103,6 @@ export function getFeaturedArtists(limit = 6): Artist[] {
   return genreIds.flatMap((genreId) => getArtistsByGenre(genreId).slice(0, perGenre)).slice(0, limit);
 }
 
-export interface SongGroup {
-  ref: TuningRef;
-  /** The old data's label, which the legacy page shows as the group heading. */
-  asWritten?: string;
-  songs: ArtistSong[];
-}
-
-/**
- * A legacy page's "Songs by tuning": the songs grouped under their old label
- * (`asWritten`), as the legacy page always grouped them, groups in the order
- * of their first song.
- */
-export function groupSongsByTuning(artist: Artist): SongGroup[] {
-  if (artist.status !== 'legacy') throw new Error(`${artist.file}: groupSongsByTuning is for legacy artists; a sourced page uses tuningsWithSongs`);
-  const groups = new Map<string, SongGroup>();
-  for (const song of artist.songs) {
-    const group = groups.get(song.asWritten!) ?? { ref: song.ref, asWritten: song.asWritten, songs: [] };
-    group.songs.push(song);
-    groups.set(song.asWritten!, group);
-  }
-  return [...groups.values()];
-}
-
 export interface TuningWithSongs {
   tuning: ArtistTuning;
   /** The songs in this tuning, in the file's order. */
@@ -133,10 +110,10 @@ export interface TuningWithSongs {
 }
 
 /**
- * A sourced page's "Tunings and songs": each of the artist's `tunings` in the
+ * An artist page's "Tunings and songs": each of the artist's `tunings` in the
  * file's order, with the songs in that tuning under it (a song is placed under
- * the first entry of its tuning). The loader makes sure every song of a
- * sourced artist is in one of its tunings; a song that is not throws.
+ * the first entry of its tuning). The loader makes sure every song is in one
+ * of the artist's tunings; a song that is not throws.
  */
 export function tuningsWithSongs(artist: Artist): TuningWithSongs[] {
   const placed = new Set<ArtistSong>();

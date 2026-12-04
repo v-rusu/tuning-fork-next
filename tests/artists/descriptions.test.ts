@@ -381,7 +381,7 @@ function inputOf(locale: Locale, artist: Artist): SourcedDescriptionInput {
 
 const artist = (slug: string) => {
   const found = getArtistBySlug(slug);
-  if (!found || found.status !== 'sourced') throw new Error(`no sourced artist ${slug}`);
+  if (!found) throw new Error(`no artist ${slug}`);
   return found;
 };
 

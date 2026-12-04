@@ -69,7 +69,7 @@
     },
     "artists": {
       "heading": "Comment s'accordent les guitaristes",
-      "text": "L'accordage et le tirant de cordes de chaque guitariste, avec ses morceaux classés par accordage.",
+      "text": "Les accordages et les tirants de cordes utilisés par les guitaristes, avec des morceaux classés par accordage, sources à l'appui.",
       "songs": {
         "one": "1 morceau",
         "other": "{count} morceaux"
@@ -345,7 +345,7 @@
       "B": "Si"
     },
     "artistsTitle": "Guitaristes : accordages, tirants de cordes et setups",
-    "artistsDescription": "Accordages et tirants de cordes de {count} guitaristes, avec pour chacun une fiche et ses morceaux classés par accordage.",
+    "artistsDescription": "Accordages et tirants de cordes de {count} guitaristes, avec des morceaux classés par accordage. Chaque information renvoie à une source publiée.",
     "artistTitle": {
       "band": [
         "{name} : accordage, tirant de cordes et setup ({band})",
@@ -355,15 +355,6 @@
       "noBand": [
         "{name} : accordage, tirant de cordes et setup",
         "{name} : accordage et cordes"
-      ]
-    },
-    "artistDescription": {
-      "preset": [
-        "Chez {name}, accordage principal : {tuning}. Cordes : {gauge}. Les morceaux classés par accordage et un accordeur déjà réglé.",
-        "Chez {name}, accordage principal : {tuning}. Cordes : {gauge}. Morceaux par accordage et accordeur réglé."
-      ],
-      "noPreset": [
-        "Chez {name}, accordage principal : {tuning}. Cordes : {gauge}. Les morceaux classés par accordage."
       ]
     },
     "artistTuningsLead": {
@@ -426,9 +417,9 @@
       "Guitaristes de {genre} : accordages et cordes"
     ],
     "browseGenreDescription": {
-      "one": "Un guitariste de {genre}, {artists}, avec son accordage principal et son tirant de cordes.",
-      "all": "{count} guitaristes de {genre} : {artists}. Pour chacun, l'accordage principal et le tirant de cordes.",
-      "some": "{count} guitaristes de {genre}, dont {artists}. Pour chacun, l'accordage principal et le tirant de cordes."
+      "one": "Un guitariste de {genre}, {artists}, avec les accordages et les tirants de cordes attestés, sources à l'appui.",
+      "all": "{count} guitaristes de {genre} : {artists}. Accordages, tirants de cordes et morceaux, sources à l'appui.",
+      "some": "{count} guitaristes de {genre}, dont {artists}. Accordages, tirants de cordes et morceaux, sources à l'appui."
     },
     "genreNames": {
       "classic_rock": "rock classique",
@@ -455,7 +446,7 @@
   },
   "artists": {
     "title": "Accordages et cordes des guitaristes",
-    "description": "Pour chaque guitariste, l'accordage principal et le tirant de cordes, avec les morceaux classés par accordage.",
+    "description": "Accordages, tirants de cordes et morceaux classés par accordage, tirés de sources publiées comme les interviews, les articles sur le matériel des guitaristes, les pages des fabricants ou les partitions éditées. Sur chaque fiche, toutes les informations sont sourcées.",
     "artistsCount": {
       "one": "1 guitariste",
       "other": "{count} guitaristes"
@@ -467,28 +458,15 @@
       "one": "1 morceau",
       "other": "{count} morceaux"
     },
-    "quickFacts": "En bref",
-    "primaryTuning": "Accordage principal",
-    "stringGauge": "Tirant de cordes",
-    "stringBrand": "Marque de cordes",
-    "genre": "Genre",
-    "about": "Biographie",
-    "songsByTuning": "Morceaux par accordage",
-    "tuningGroup": {
-      "one": "{tuning} : 1 morceau",
-      "other": "{tuning} : {count} morceaux"
-    },
     "tunerLink": "Accordeur : {tuning}",
     "stringSetup": "Cordes et matériel",
     "brandAndGauge": "Marque et tirant",
     "gearNotes": "Notes sur le matériel",
     "sources": "Sources",
-    "lastUpdated": "Dernière mise à jour : {date}",
     "corrections": "Si vous repérez une erreur sur cette page, écrivez-nous à {email}.",
-    "tunerHeading": "Accordage principal : {tuning}",
     "openTuner": "Ouvrir l'accordeur",
-    "otherTunings": "Autres accordages",
     "similarArtists": "Guitaristes similaires",
+    "tunings": "Accordages",
     "tuningsAndSongs": "Accordages et morceaux",
     "notesFromLow": "Du grave à l'aigu : {notes}",
     "lastChecked": "Dernière vérification : {date}",
