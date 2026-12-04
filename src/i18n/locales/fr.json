@@ -69,7 +69,7 @@
     },
     "artists": {
       "heading": "Comment s'accordent les guitaristes",
-      "text": "L'accordage et le tirant de cordes de chaque guitariste, avec ses morceaux classés par accordage.",
+      "text": "Les accordages et les tirants de cordes utilisés par les guitaristes, avec des morceaux classés par accordage, sources à l'appui.",
       "songs": {
         "one": "1 morceau",
         "other": "{count} morceaux"
@@ -345,7 +345,7 @@
       "B": "Si"
     },
     "artistsTitle": "Guitaristes : accordages, tirants de cordes et setups",
-    "artistsDescription": "Accordages et tirants de cordes de {count} guitaristes, avec pour chacun une fiche et ses morceaux classés par accordage.",
+    "artistsDescription": "Accordages et tirants de cordes de {count} guitaristes, avec des morceaux classés par accordage. Chaque information renvoie à une source publiée.",
     "artistTitle": {
       "band": [
         "{name} : accordage, tirant de cordes et setup ({band})",
@@ -417,9 +417,9 @@
       "Guitaristes de {genre} : accordages et cordes"
     ],
     "browseGenreDescription": {
-      "one": "Un guitariste de {genre}, {artists}, avec son accordage principal et son tirant de cordes.",
-      "all": "{count} guitaristes de {genre} : {artists}. Pour chacun, l'accordage principal et le tirant de cordes.",
-      "some": "{count} guitaristes de {genre}, dont {artists}. Pour chacun, l'accordage principal et le tirant de cordes."
+      "one": "Un guitariste de {genre}, {artists}, avec les accordages et les tirants de cordes attestés, sources à l'appui.",
+      "all": "{count} guitaristes de {genre} : {artists}. Accordages, tirants de cordes et morceaux, sources à l'appui.",
+      "some": "{count} guitaristes de {genre}, dont {artists}. Accordages, tirants de cordes et morceaux, sources à l'appui."
     },
     "genreNames": {
       "classic_rock": "rock classique",
@@ -446,7 +446,7 @@
   },
   "artists": {
     "title": "Accordages et cordes des guitaristes",
-    "description": "Pour chaque guitariste, l'accordage principal et le tirant de cordes, avec les morceaux classés par accordage.",
+    "description": "Accordages, tirants de cordes et morceaux classés par accordage, tirés de sources publiées comme les interviews, les articles matériel de la presse guitare, les pages des fabricants ou les partitions éditées. Sur chaque fiche, toutes les informations sont sourcées.",
     "artistsCount": {
       "one": "1 guitariste",
       "other": "{count} guitaristes"

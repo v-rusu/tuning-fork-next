@@ -69,7 +69,7 @@
     },
     "artists": {
       "heading": "So stimmen Gitarristen",
-      "text": "Stimmung und Saitenstärke der einzelnen Gitarristen, dazu ihre Songs nach Stimmung sortiert.",
+      "text": "Stimmungen und Saitenstärken, mit denen Gitarristen gespielt haben, dazu Songs nach Stimmung sortiert und zu jeder Angabe die Quelle.",
       "songs": {
         "one": "1 Song",
         "other": "{count} Songs"
@@ -345,7 +345,7 @@
       "B": "H"
     },
     "artistsTitle": "Gitarristen: Stimmungen, Saitenstärken und Setups",
-    "artistsDescription": "Stimmungen und Saitenstärken von {count} Gitarristen. Auf jeder Seite stehen die Songs nach Stimmung sortiert.",
+    "artistsDescription": "Stimmungen und Saitenstärken von {count} Gitarristen, dazu Songs nach Stimmung sortiert. Jede Angabe ist mit einer veröffentlichten Quelle belegt.",
     "artistTitle": {
       "band": [
         "{name}: Stimmung, Saitenstärke & Gitarren-Setup ({band})",
@@ -413,9 +413,9 @@
       "{genre}-Gitarristen: Stimmungen und Saiten"
     ],
     "browseGenreDescription": {
-      "one": "Ein {genre}-Gitarrist: {artists}, mit Hauptstimmung und Saitenstärke.",
-      "all": "{count} {genre}-Gitarristen: {artists}. Zu jedem die Hauptstimmung und die Saitenstärke.",
-      "some": "{count} {genre}-Gitarristen, darunter {artists}. Zu jedem die Hauptstimmung und die Saitenstärke."
+      "one": "Ein {genre}-Gitarrist: {artists}. Stimmungen und Saitenstärken, soweit sie belegt sind, mit Quellenangaben.",
+      "all": "{count} {genre}-Gitarristen: {artists}. Stimmungen, Saitenstärken und Songs, jeweils mit Quelle.",
+      "some": "{count} {genre}-Gitarristen, darunter {artists}. Stimmungen, Saitenstärken und Songs, jeweils mit Quelle."
     },
     "genreNames": {
       "classic_rock": "Classic-Rock",
@@ -442,7 +442,7 @@
   },
   "artists": {
     "title": "Stimmungen und Saiten der Gitarristen",
-    "description": "Zu jedem Gitarristen die Hauptstimmung und die Saitenstärke, dazu die Songs nach Stimmung sortiert.",
+    "description": "Stimmungen, Saitenstärken und nach Stimmung sortierte Songs aus veröffentlichten Quellen wie Interviews, Equipment-Artikeln in Gitarrenmagazinen, Herstellerseiten und Transkriptionen von Musikverlagen. Jede Angabe ist auf der Seite des Gitarristen mit ihrer Quelle belegt.",
     "artistsCount": {
       "one": "1 Gitarrist",
       "other": "{count} Gitarristen"
