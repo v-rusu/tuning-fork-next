@@ -1,0 +1,13 @@
+---
+import BandPage from '@/components/songs/BandPage.astro';
+import { getAllBands, getBandBySlug } from '@/lib/data/bands';
+
+export function getStaticPaths() {
+  return getAllBands().map((band) => ({ params: { band: band.slug } }));
+}
+
+const locale = 'en' as const;
+const band = getBandBySlug(Astro.params.band!);
+if (!band) throw new Error(`songs: no band for the slug "${Astro.params.band}"`);
+---
+<BandPage locale={locale} band={band} />

@@ -108,5 +108,80 @@
         "Die Stimmungen der Gitarrenparts von {count} Songs, nach Band sortiert. Zu jedem Song: wer welchen Part spielte, die Töne von tief nach hoch und die Quellen."
       ]
     }
+  },
+  "bandLink": "Alle Songs von {band} auf dieser Website, nach Stimmung sortiert",
+  "count": {
+    "songs": {
+      "one": "{count} Song",
+      "other": "{count} Songs"
+    },
+    "tunings": {
+      "one": "{count} Stimmung",
+      "other": "{count} Stimmungen"
+    }
+  },
+  "band": {
+    "heading": "{band}: Gitarrenstimmungen Song für Song",
+    "lead": {
+      "one": {
+        "one": "Für {songs} Song von {band} ist die Stimmung belegt.",
+        "other": "Für {songs} Song von {band} sind die Stimmungen der Gitarrenparts belegt, insgesamt {tunings} verschiedene."
+      },
+      "other": {
+        "one": "Für {songs} Songs von {band} ist die Stimmung belegt, und sie ist bei allen dieselbe.",
+        "other": "Für {songs} Songs von {band} ist die Stimmung belegt, insgesamt sind es {tunings} verschiedene Stimmungen."
+      }
+    },
+    "guitarists": {
+      "one": "Saiten und Setup stehen auf der Seite des Gitarristen: {artists}.",
+      "other": "Saiten und Setup stehen auf der Seite des jeweiligen Gitarristen: {artists}."
+    },
+    "tunings": "Stimmungen nach Anzahl der Songs",
+    "tuningHeading": "{tuning}: {songs}",
+    "tunerLink": "Stimmgerät: {tuning}",
+    "partArtists": {
+      "one": "{artists} spielte ihn in dieser Stimmung.",
+      "other": "{artists} spielten ihn in dieser Stimmung."
+    },
+    "title": [
+      "{band}: Gitarrenstimmungen Song für Song",
+      "{band}: Gitarrenstimmungen",
+      "{band}: Stimmungen"
+    ],
+    "description": {
+      "lead": {
+        "one": "Gitarrenstimmung der Songs von {band}: {tunings}.",
+        "other": "Gitarrenstimmungen der Songs von {band}: {tunings}."
+      },
+      "more": {
+        "one": "eine weitere",
+        "other": "{count} weitere"
+      },
+      "text": [
+        "{lead} Die Töne jeder Stimmung von tief nach hoch, die Songs darin und die Quellen.",
+        "{lead} Die Töne jeder Stimmung, die Songs darin und die Quellen.",
+        "{lead} Mit den Tönen jeder Stimmung und den Quellen.",
+        "{lead} Mit Tönen und Quellen.",
+        "{lead}"
+      ]
+    }
+  },
+  "bands": {
+    "section": "Bands",
+    "heading": "Bands und ihre Gitarrenstimmungen",
+    "intro": "Jede Band in der Liste führt zu einer Seite, die ihre Songs nach Stimmung ordnet, mit den Tönen jeder Stimmung und den Quellen.",
+    "counts": "{songs} in {tunings}",
+    "title": [
+      "Bands und ihre Gitarrenstimmungen, Song für Song",
+      "Bands und ihre Gitarrenstimmungen"
+    ],
+    "description": {
+      "one": [
+        "Die Gitarrenstimmungen der Songs von {count} Band. Auf ihrer Seite: die Songs nach Stimmung, die Töne jeder Stimmung und die Quellen."
+      ],
+      "other": [
+        "Die Gitarrenstimmungen der Songs von {count} Bands. Auf der Seite jeder Band: ihre Songs nach Stimmung, die Töne jeder Stimmung und die Quellen."
+      ]
+    }
   }
 }

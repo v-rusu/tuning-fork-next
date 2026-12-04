@@ -1,6 +1,7 @@
 /**
  * Headings, titles, descriptions and JSON-LD of the song pages
- * (`/songs/<slug>/`) and the song index (`/songs/`), from the `songs`
+ * (`/songs/<slug>/`), the song index (`/songs/`), the band pages
+ * (`/bands/<slug>/`) and the band index (`/bands/`), from the `songs`
  * namespace (`src/i18n/locales/<locale>/songs.json`) and the catalogue
  * (`src/lib/data/bands.ts`, `src/lib/songs/`).
  *
@@ -12,11 +13,13 @@
  * (`.one`, `.other`, or another `Intl.PluralRules` category if the file has
  * it): the heading by the song's number of tunings, the `oneTuning` lead by
  * its number of guitarists, the description by the number of sources the
- * page lists, the index's description by its number of songs.
+ * page lists, the index's description by its number of songs. The band
+ * page's lead depends on two numbers and has one whole template per pair of
+ * forms (`pluralKey2`).
  */
 import type { Locale } from '@/i18n/utils';
 import { refName } from '@/components/artists/artistText';
-import { getAllBands, getAllSongs, type Song } from '@/lib/data/bands';
+import { getAllBands, getAllSongs, type Band, type Song } from '@/lib/data/bands';
 import {
   descriptionFrom,
   fill,
@@ -28,9 +31,10 @@ import {
   type Params,
 } from '@/lib/seo/meta-core';
 import { breadcrumbList, homeTrail, itemList, pageUrl, type JsonLdNode, type PageRef } from '@/lib/seo/structured-data-core';
+import { bandCounts, bandDescriptionCandidates, bandIndex, bandPageSongs, pairKey } from '@/lib/songs/band';
 import { songIndex, songLead } from '@/lib/songs/page';
 import { pageSources } from '@/lib/songs/sources';
-import { songTunings } from '@/lib/songs/tunings';
+import { bandTunings, songTunings } from '@/lib/songs/tunings';
 
 /** The namespace of the song pages' strings, which the band pages share. */
 export const SONGS = 'songs';
@@ -41,9 +45,27 @@ export const SONGS_PATH = '/songs';
 /** The English path of a song page. */
 export const songPath = (song: Song) => `${SONGS_PATH}/${song.slug}`;
 
+/** The English path of the band index. */
+export const BANDS_PATH = '/bands';
+
+/** The English path of a band page. */
+export const bandPath = (band: Band) => `${BANDS_PATH}/${band.slug}`;
+
 /** "A and B", "A, B, and C", "A, B y C": items joined as the language lists things. */
 export const listText = (locale: Locale, items: string[]) =>
   new Intl.ListFormat(locale, { style: 'long', type: 'conjunction' }).format(items);
+
+/**
+ * `listText` in pieces, so that a page can render each item as an element (a
+ * link): `{ item }` for each item, in the order given, and `{ text }` for the
+ * words and commas between them.
+ */
+export function listParts<T>(locale: Locale, items: T[], name: (item: T) => string): ({ item: T } | { text: string })[] {
+  let next = 0;
+  return new Intl.ListFormat(locale, { style: 'long', type: 'conjunction' })
+    .formatToParts(items.map(name))
+    .map((part) => (part.type === 'element' ? { item: items[next++] } : { text: part.value }));
+}
 
 const exists = (locale: Locale, key: string) => {
   try {
@@ -62,6 +84,16 @@ const exists = (locale: Locale, key: string) => {
 export function pluralKey(locale: Locale, key: string, n: number): string {
   const form = `${key}.${new Intl.PluralRules(locale).select(n)}`;
   return exists(locale, form) ? form : `${key}.other`;
+}
+
+/**
+ * `pluralKey` for a text with two numbers: `<key>.<form of a>.<form of b>`,
+ * each form falling back to `other` when the file does not have it
+ * (`pairKey`). Every such text must have `<key>.other.other`.
+ */
+export function pluralKey2(locale: Locale, key: string, a: number, b: number): string {
+  const rules = new Intl.PluralRules(locale);
+  return pairKey(key, rules.select(a), rules.select(b), (candidate) => exists(locale, candidate));
 }
 
 const text = (locale: Locale, key: string, params: Params) => fill(required(locale, SONGS, key), params);
@@ -191,4 +223,97 @@ export function songsIndexJsonLd(site: URL | undefined, locale: Locale): JsonLdN
     group.songs.map(({ song }) => ({ name: song.title, path: songPath(song) })),
   );
   return [breadcrumbList(site, locale, songsTrail(locale)), itemList(site, locale, pages)];
+}
+
+/** The `<h1>` of a band page, also the name of its `WebPage`: "Soundgarden: guitar tunings by song". */
+export function bandHeading(locale: Locale, band: Band): string {
+  return text(locale, 'band.heading', { band: band.name });
+}
+
+/**
+ * The band page's lead: how many songs the page lists and in how many
+ * tunings, both counted from its list (`bandCounts`), one whole template per
+ * pair of plural forms, `band.lead.<songs form>.<tunings form>`. Values:
+ * `{band}`, `{songs}`, `{tunings}`.
+ */
+export function bandLeadSentence(locale: Locale, band: Band): string {
+  const counts = bandCounts(bandTunings(band));
+  return text(locale, pluralKey2(locale, 'band.lead', counts.songs, counts.tunings), {
+    band: band.name,
+    songs: counts.songs,
+    tunings: counts.tunings,
+  });
+}
+
+/** "19 songs", "1 tuning": `count.songs` or `count.tunings` in the plural form of `n`. */
+export function countText(locale: Locale, what: 'songs' | 'tunings', n: number): string {
+  return text(locale, pluralKey(locale, `count.${what}`, n), { count: n });
+}
+
+/**
+ * `/bands/<slug>/`.
+ *
+ * Title: `band.title`, the band first, shorter templates follow.
+ *
+ * Description: `band.description.lead` (by the number of tunings) names the
+ * tunings in the page's order as `{lead}` in a template of
+ * `band.description.text`. A list too long for 160 characters is cut by
+ * `bandDescriptionCandidates` (`src/lib/songs/band.ts`): the first n-1
+ * tunings and "1 more", and so on down to the first and "n-1 more", each
+ * form with every template, preferred first, before the next shorter form.
+ * No name is ever cut.
+ */
+export function bandMeta(locale: Locale, band: Band): PageMeta {
+  const names = bandTunings(band).map((tuning) => refName(locale, tuning.ref));
+  const candidates = bandDescriptionCandidates(band.name, names, {
+    templates: (key, n) => templates(locale, SONGS, n === undefined ? key : pluralKey(locale, key, n)),
+    fill,
+    list: (items) => listText(locale, items),
+  });
+  return {
+    title: titleFrom(locale, SONGS, 'band.title', { band: band.name }),
+    description: pickDescription(candidates),
+  };
+}
+
+/** `/bands/`: a title without a count, led by the words of its `<h1>`; a description by the number of bands it lists. */
+export function bandsIndexMeta(locale: Locale): PageMeta {
+  const count = getAllBands().length;
+  return {
+    title: titleFrom(locale, SONGS, 'bands.title'),
+    description: descriptionFrom(locale, SONGS, pluralKey(locale, 'bands.description', count), { count }),
+  };
+}
+
+/** Home › Bands: the band index, named as the band pages' link back shows it. */
+const bandsTrail = (locale: Locale): PageRef[] => [
+  ...homeTrail(locale),
+  { name: text(locale, 'bands.section', {}), path: BANDS_PATH },
+];
+
+/**
+ * `/bands/<slug>/`: Home › Bands › the band, a `WebPage` about the band
+ * (`MusicGroup`), named by the page's `<h1>`, and an `ItemList` of the song
+ * pages it links to, each once, in the order of their first row.
+ */
+export function bandJsonLd(site: URL | undefined, locale: Locale, band: Band): JsonLdNode[] {
+  const path = bandPath(band);
+  const songs = bandPageSongs(bandTunings(band)).map((song) => ({ name: song.title, path: songPath(song) }));
+  return [
+    breadcrumbList(site, locale, [...bandsTrail(locale), { name: band.name, path }]),
+    {
+      '@type': 'WebPage',
+      name: bandHeading(locale, band),
+      url: pageUrl(site, locale, path),
+      inLanguage: locale,
+      about: { '@type': 'MusicGroup', name: band.name },
+    },
+    itemList(site, locale, songs),
+  ];
+}
+
+/** `/bands/`: Home › Bands, and the band pages it links to, in its order. */
+export function bandsIndexJsonLd(site: URL | undefined, locale: Locale): JsonLdNode[] {
+  const pages = bandIndex(getAllBands()).map(({ band }) => ({ name: band.name, path: bandPath(band) }));
+  return [breadcrumbList(site, locale, bandsTrail(locale)), itemList(site, locale, pages)];
 }

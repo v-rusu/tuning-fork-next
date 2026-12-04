@@ -7,6 +7,8 @@
 import { describe, expect, it } from 'vitest';
 import { getAllArtists } from '../../src/lib/data/artists';
 import { getAllBands, getAllSongs, getBandByName, getBandBySlug, getSongBySlug, getSongOfEntry } from '../../src/lib/data/bands';
+import { bandCounts, bandPageParts, guitaristsWithoutSetup } from '../../src/lib/songs/band';
+import { bandTunings } from '../../src/lib/songs/tunings';
 
 describe('the published bands and songs', () => {
   it("every part of every published song carries that song's band and title", () => {
@@ -29,6 +31,20 @@ describe('the published bands and songs', () => {
         expect(band.artists).toContain(artist);
       });
     }
+  });
+
+  it("a band page lists every song of the band and every part of each, once; its lead counts the band's songs", () => {
+    for (const band of getAllBands()) {
+      const tunings = bandTunings(band);
+      const parts = bandPageParts(tunings);
+      expect(new Set(parts).size, band.name).toBe(parts.length);
+      expect(new Set(parts), band.name).toEqual(new Set(band.songs.flatMap((song) => song.parts)));
+      expect(bandCounts(tunings).songs, band.name).toBe(band.songs.length);
+    }
+  });
+
+  it("every guitarist of a published band has strings or setup on the artist page, as the band page says", () => {
+    for (const band of getAllBands()) expect(guitaristsWithoutSetup(band).map((artist) => artist.file), band.name).toEqual([]);
   });
 
   it('every band and song is found by its slug', () => {

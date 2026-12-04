@@ -1,9 +1,10 @@
 /**
  * The four `songs.json` files. The build fails on a key or placeholder that a
  * page reads and does not find, but only for the cases today's data reaches:
- * no published song has parts in different tunings, so `lead.tunings` and
- * `description.someTuner` are read by no page yet. These tests check every
- * key in every language.
+ * no published song has parts in different tunings, so `lead.tunings`,
+ * `description.someTuner` and `band.partArtists` are read by no page yet, and
+ * no band page has one song or one tuning (`band.lead.one.*`,
+ * `band.lead.other.one`). These tests check every key in every language.
  */
 import { describe, expect, it } from 'vitest';
 import en from '../../src/i18n/locales/en/songs.json';
@@ -32,7 +33,19 @@ const PLURAL = [
   'description.someTuner',
   'description.noTuner',
   'index.description',
+  'count.songs',
+  'count.tunings',
+  'band.guitarists',
+  'band.partArtists',
+  'band.description.lead',
+  'band.description.more',
+  'bands.description',
 ];
+
+/** The texts with two numbers: one whole template per pair of forms (`pluralKey2`), the band page's lead by songs and tunings. */
+const PLURAL2 = ['band.lead'];
+
+const FORM = '(?:zero|one|two|few|many|other)';
 
 describe('the songs strings', () => {
   const english = new Map(leaves(en));
@@ -67,15 +80,29 @@ describe('the songs strings', () => {
         expect(paths, `${locale} ${key}`).toContain(`${key}.one`);
         expect(paths, `${locale} ${key}`).toContain(`${key}.other`);
       }
-      const split = paths.filter((path) => /\.(zero|one|two|few|many|other)$/.test(path)).map((path) => path.replace(/\.\w+$/, ''));
-      expect([...new Set(split)].sort(), locale).toEqual([...PLURAL].sort());
+      for (const key of PLURAL2) {
+        for (const pair of ['one.one', 'one.other', 'other.one', 'other.other']) expect(paths, `${locale} ${key}`).toContain(`${key}.${pair}`);
+      }
+      const split = paths
+        .filter((path) => new RegExp(`\\.${FORM}$`).test(path))
+        .map((path) => path.replace(new RegExp(`(\\.${FORM})+$`), ''));
+      expect([...new Set(split)].sort(), locale).toEqual([...PLURAL, ...PLURAL2].sort());
+    }
+  });
+
+  it('the band lead gives no number for one tuning: one song "with a sourced tuning", several "all in the same tuning"', () => {
+    for (const [locale, file] of Object.entries(files)) {
+      for (const [path, templates] of leaves(file)) {
+        if (!/^band\.lead\.\w+\.one$/.test(path)) continue;
+        for (const template of templates) expect(template, `${locale} ${path}`).not.toContain('{tunings}');
+      }
     }
   });
 
   it('every template around a description lead has {lead}, and the corrections line has {email} once', () => {
     for (const [locale, file] of Object.entries(files)) {
       for (const [path, templates] of leaves(file)) {
-        if (/^description\.(tuner|someTuner|noTuner)\./.test(path)) {
+        if (/^description\.(tuner|someTuner|noTuner)\./.test(path) || path === 'band.description.text') {
           for (const template of templates) expect(template, `${locale} ${path}`).toContain('{lead}');
         }
       }

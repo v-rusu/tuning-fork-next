@@ -108,5 +108,80 @@
         "Les accordages des parties de guitare de {count} morceaux, classés par groupe. Pour chacun : qui a joué chaque partie, les notes du grave à l'aigu et les sources."
       ]
     }
+  },
+  "bandLink": "Tous les morceaux de {band} sur ce site, classés par accordage",
+  "count": {
+    "songs": {
+      "one": "{count} morceau",
+      "other": "{count} morceaux"
+    },
+    "tunings": {
+      "one": "{count} accordage",
+      "other": "{count} accordages"
+    }
+  },
+  "band": {
+    "heading": "{band} : accordages de guitare par morceau",
+    "lead": {
+      "one": {
+        "one": "{songs} morceau de {band} dont l'accordage est attesté par une source.",
+        "other": "{songs} morceau de {band} dont les parties de guitare ont été jouées dans {tunings} accordages différents, chacun attesté par une source."
+      },
+      "other": {
+        "one": "{songs} morceaux de {band} dont l'accordage est attesté par une source, tous dans le même accordage.",
+        "other": "{songs} morceaux de {band} dont l'accordage est attesté par une source, répartis entre {tunings} accordages."
+      }
+    },
+    "guitarists": {
+      "one": "Les cordes et le matériel du guitariste sont sur sa page : {artists}.",
+      "other": "Les cordes et le matériel de chaque guitariste sont sur sa page : {artists}."
+    },
+    "tunings": "Accordages par nombre de morceaux",
+    "tuningHeading": "{tuning} : {songs}",
+    "tunerLink": "Accordeur : {tuning}",
+    "partArtists": {
+      "one": "{artists} l'a joué dans cet accordage.",
+      "other": "{artists} l'ont joué dans cet accordage."
+    },
+    "title": [
+      "{band} : accordages de guitare par morceau",
+      "{band} : accordages de guitare",
+      "{band} : accordages"
+    ],
+    "description": {
+      "lead": {
+        "one": "Accordage de guitare des morceaux de {band} : {tunings}.",
+        "other": "Accordages de guitare des morceaux de {band} : {tunings}."
+      },
+      "more": {
+        "one": "un autre",
+        "other": "{count} autres"
+      },
+      "text": [
+        "{lead} Les notes de chaque accordage du grave à l'aigu, ses morceaux et les sources.",
+        "{lead} Les notes de chaque accordage, ses morceaux et les sources.",
+        "{lead} Avec les notes de chaque accordage et les sources.",
+        "{lead} Avec les notes et les sources.",
+        "{lead}"
+      ]
+    }
+  },
+  "bands": {
+    "section": "Groupes",
+    "heading": "Accordages de guitare par groupe",
+    "intro": "Chaque groupe de la liste mène à une page qui classe ses morceaux par accordage, avec les notes de chaque accordage et les sources.",
+    "counts": "{songs}, {tunings}",
+    "title": [
+      "Accordages de guitare par groupe, morceau par morceau",
+      "Accordages de guitare par groupe"
+    ],
+    "description": {
+      "one": [
+        "Les accordages de guitare des morceaux de {count} groupe. Sur sa page : les morceaux par accordage, les notes de chaque accordage et les sources."
+      ],
+      "other": [
+        "Les accordages de guitare des morceaux de {count} groupes. Sur la page de chaque groupe : ses morceaux par accordage, les notes de chaque accordage et les sources."
+      ]
+    }
   }
 }
