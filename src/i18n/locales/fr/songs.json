@@ -133,8 +133,8 @@
       }
     },
     "guitarists": {
-      "one": "Les cordes et le matériel du guitariste sont sur sa page : {artists}.",
-      "other": "Les cordes et le matériel de chaque guitariste sont sur sa page : {artists}."
+      "one": "Les cordes et le matériel du guitariste figurent sur sa page : {artists}.",
+      "other": "Les cordes et le matériel de chaque guitariste figurent sur sa page : {artists}."
     },
     "tunings": "Accordages par nombre de morceaux",
     "tuningHeading": "{tuning} : {songs}",
