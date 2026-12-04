@@ -41,6 +41,8 @@ Hal Leonard sources (ids starting `hl-`) are the publisher's page-1 preview imag
 | The Sky Is Crying is a half step down; the transcription is headed with the album The Sky Is Crying | hl-sky-is-crying | https://www.sheetmusicdirect.com/en-US/se/ID_No/195757/Product.aspx | Image, read by eye: page 1 of Hal Leonard's guitar tab transcription (preview https://s3.amazonaws.com/halleonard-pagepreviews/HL_DDS_1266914s1u0xKj87R.png), headed "from Stevie Ray Vaughan and Double Trouble - The Sky Is Crying", tuning line: "Tune down 1/2 step: (low to high) E♭-A♭-D♭-G♭-B♭-E♭". |
 | Little Wing is a half step down; the transcription does not say which recording | hl-little-wing | https://www.sheetmusicdirect.com/en-US/se/ID_No/2101280/Product.aspx | Image, read by eye: page 1 of Hal Leonard's guitar tab transcription (preview https://s3.amazonaws.com/halleonard-pagepreviews/HL_DDS_29094105k34u601T8.png), no album named, tuning line (no string names given): "Tune down 1/2 step". |
 
+On the page, the fact in the rows above that a transcription "does not say which recording" is written once, as the third sentence of the half-step-down tuning's note ("apart from The Sky Is Crying"), not in each song's note; Voodoo Child (Slight Return) keeps only the title fact, and The Sky Is Crying keeps its note.
+
 ## Old data that was wrong
 
 - Nothing on the tuning or the eight songs was wrong; what was missing was a source for each. The old bio and gear notes are dropped as a whole (unsourced, and the bio was about his life and death).

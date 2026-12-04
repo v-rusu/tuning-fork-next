@@ -122,10 +122,10 @@
     {
       "tuning": "halfStepDown",
       "note": {
-        "en": "Craig Hopkins's account of his gear says his Number One Stratocaster was always tuned down a half step. His tech René Martinez also remembered his guitar tuned a half step down.",
-        "es": "Según la descripción de su equipo que hace Craig Hopkins, su Stratocaster Number One siempre estaba afinada medio tono abajo. Su técnico René Martinez también recordaba su guitarra afinada medio tono abajo.",
-        "de": "Laut Craig Hopkins' Beschreibung seiner Ausrüstung war seine Stratocaster Number One immer einen Halbton tiefer gestimmt. Auch sein Techniker René Martinez erinnerte sich, dass seine Gitarre einen Halbton tiefer gestimmt war.",
-        "fr": "D'après la description de son matériel par Craig Hopkins, sa Stratocaster Number One était toujours accordée un demi-ton plus bas. Son technicien René Martinez se souvenait lui aussi de sa guitare accordée un demi-ton plus bas."
+        "en": "The gear list in Craig Hopkins's book on Vaughan's years 1983 to 1990 says his Number One Stratocaster was always tuned down a half step. His tech René Martinez also remembered his guitar tuned a half step down. The songs below are in this tuning in Hal Leonard's transcriptions, which, apart from The Sky Is Crying, do not say which recording they follow.",
+        "es": "Según la lista de equipo del libro de Craig Hopkins sobre Vaughan entre 1983 y 1990, su Stratocaster Number One siempre estaba afinada medio tono abajo. Su técnico René Martinez también recordaba su guitarra afinada medio tono abajo. Las canciones de la lista están en esta afinación en las transcripciones de Hal Leonard, que, salvo la de The Sky Is Crying, no indican qué grabación siguen.",
+        "de": "Laut der Ausrüstungsliste aus Craig Hopkins' Buch über Vaughan in den Jahren 1983 bis 1990 war seine Stratocaster Number One immer einen Halbton tiefer gestimmt. Auch sein Techniker René Martinez erinnerte sich, dass seine Gitarre einen Halbton tiefer gestimmt war. Die Songs darunter stehen in Hal Leonards Transkriptionen in dieser Stimmung; außer bei The Sky Is Crying steht nicht dabei, welcher Aufnahme sie folgen.",
+        "fr": "D'après la liste du matériel tirée du livre de Craig Hopkins sur Vaughan de 1983 à 1990, sa Stratocaster Number One était toujours accordée un demi-ton plus bas. Son technicien René Martinez se souvenait lui aussi de sa guitare accordée un demi-ton plus bas. Les morceaux ci-dessous sont dans cet accordage dans les transcriptions de Hal Leonard, qui, sauf pour The Sky Is Crying, ne disent pas quel enregistrement elles suivent."
       },
       "sources": ["pg-gear-gallery", "mr-martinez", "hl-pride-and-joy", "hl-texas-flood", "hl-couldnt-stand-the-weather"]
     }
@@ -134,122 +134,62 @@
     {
       "title": "Pride and Joy",
       "tuning": "halfStepDown",
-      "note": {
-        "en": "Hal Leonard's transcription does not say which recording it follows.",
-        "es": "La transcripción de Hal Leonard no dice qué grabación sigue.",
-        "de": "Welcher Aufnahme Hal Leonards Transkription folgt, steht nicht dabei.",
-        "fr": "La transcription de Hal Leonard ne dit pas quel enregistrement elle suit."
-      },
       "sources": ["hl-pride-and-joy"]
     },
     {
       "title": "Texas Flood",
       "tuning": "halfStepDown",
-      "note": {
-        "en": "Hal Leonard's transcription does not say which recording it follows.",
-        "es": "La transcripción de Hal Leonard no dice qué grabación sigue.",
-        "de": "Welcher Aufnahme Hal Leonards Transkription folgt, steht nicht dabei.",
-        "fr": "La transcription de Hal Leonard ne dit pas quel enregistrement elle suit."
-      },
       "sources": ["hl-texas-flood"]
     },
     {
       "title": "Rude Mood",
       "tuning": "halfStepDown",
-      "note": {
-        "en": "Hal Leonard's transcription does not say which recording it follows.",
-        "es": "La transcripción de Hal Leonard no dice qué grabación sigue.",
-        "de": "Welcher Aufnahme Hal Leonards Transkription folgt, steht nicht dabei.",
-        "fr": "La transcription de Hal Leonard ne dit pas quel enregistrement elle suit."
-      },
       "sources": ["hl-rude-mood"]
     },
     {
       "title": "Lenny",
       "tuning": "halfStepDown",
-      "note": {
-        "en": "Hal Leonard's transcription does not say which recording it follows.",
-        "es": "La transcripción de Hal Leonard no dice qué grabación sigue.",
-        "de": "Welcher Aufnahme Hal Leonards Transkription folgt, steht nicht dabei.",
-        "fr": "La transcription de Hal Leonard ne dit pas quel enregistrement elle suit."
-      },
       "sources": ["hl-lenny"]
     },
     {
       "title": "Mary Had a Little Lamb",
       "tuning": "halfStepDown",
-      "note": {
-        "en": "Hal Leonard's transcription does not say which recording it follows.",
-        "es": "La transcripción de Hal Leonard no dice qué grabación sigue.",
-        "de": "Welcher Aufnahme Hal Leonards Transkription folgt, steht nicht dabei.",
-        "fr": "La transcription de Hal Leonard ne dit pas quel enregistrement elle suit."
-      },
       "sources": ["hl-mary-had-a-little-lamb"]
     },
     {
       "title": "Couldn't Stand the Weather",
       "tuning": "halfStepDown",
-      "note": {
-        "en": "Hal Leonard's transcription does not say which recording it follows.",
-        "es": "La transcripción de Hal Leonard no dice qué grabación sigue.",
-        "de": "Welcher Aufnahme Hal Leonards Transkription folgt, steht nicht dabei.",
-        "fr": "La transcription de Hal Leonard ne dit pas quel enregistrement elle suit."
-      },
       "sources": ["hl-couldnt-stand-the-weather"]
     },
     {
       "title": "Cold Shot",
       "tuning": "halfStepDown",
-      "note": {
-        "en": "Hal Leonard's transcription does not say which recording it follows.",
-        "es": "La transcripción de Hal Leonard no dice qué grabación sigue.",
-        "de": "Welcher Aufnahme Hal Leonards Transkription folgt, steht nicht dabei.",
-        "fr": "La transcription de Hal Leonard ne dit pas quel enregistrement elle suit."
-      },
       "sources": ["hl-cold-shot"]
     },
     {
       "title": "Scuttle Buttin'",
       "tuning": "halfStepDown",
-      "note": {
-        "en": "Hal Leonard's transcription does not say which recording it follows.",
-        "es": "La transcripción de Hal Leonard no dice qué grabación sigue.",
-        "de": "Welcher Aufnahme Hal Leonards Transkription folgt, steht nicht dabei.",
-        "fr": "La transcription de Hal Leonard ne dit pas quel enregistrement elle suit."
-      },
       "sources": ["hl-scuttle-buttin"]
     },
     {
       "title": "Voodoo Child (Slight Return)",
       "tuning": "halfStepDown",
       "note": {
-        "en": "Hal Leonard prints the title as Voodoo Chile (Slight Return) and does not say which recording the transcription follows.",
-        "es": "Hal Leonard escribe el título como Voodoo Chile (Slight Return) y no dice qué grabación sigue la transcripción.",
-        "de": "Hal Leonard schreibt den Titel Voodoo Chile (Slight Return), und welcher Aufnahme die Transkription folgt, steht nicht dabei.",
-        "fr": "Hal Leonard écrit le titre Voodoo Chile (Slight Return) et ne dit pas quel enregistrement suit la transcription."
+        "en": "Hal Leonard prints the title as Voodoo Chile (Slight Return).",
+        "es": "Hal Leonard escribe el título como Voodoo Chile (Slight Return).",
+        "de": "Hal Leonard schreibt den Titel Voodoo Chile (Slight Return).",
+        "fr": "Hal Leonard écrit le titre Voodoo Chile (Slight Return)."
       },
       "sources": ["hl-voodoo-child"]
     },
     {
       "title": "Crossfire",
       "tuning": "halfStepDown",
-      "note": {
-        "en": "Hal Leonard's transcription does not say which recording it follows.",
-        "es": "La transcripción de Hal Leonard no dice qué grabación sigue.",
-        "de": "Welcher Aufnahme Hal Leonards Transkription folgt, steht nicht dabei.",
-        "fr": "La transcription de Hal Leonard ne dit pas quel enregistrement elle suit."
-      },
       "sources": ["hl-crossfire"]
     },
     {
       "title": "Tightrope",
       "tuning": "halfStepDown",
-      "note": {
-        "en": "Hal Leonard's transcription does not say which recording it follows.",
-        "es": "La transcripción de Hal Leonard no dice qué grabación sigue.",
-        "de": "Welcher Aufnahme Hal Leonards Transkription folgt, steht nicht dabei.",
-        "fr": "La transcription de Hal Leonard ne dit pas quel enregistrement elle suit."
-      },
       "sources": ["hl-tightrope"]
     },
     {
@@ -266,12 +206,6 @@
     {
       "title": "Little Wing",
       "tuning": "halfStepDown",
-      "note": {
-        "en": "Hal Leonard's transcription does not say which recording it follows.",
-        "es": "La transcripción de Hal Leonard no dice qué grabación sigue.",
-        "de": "Welcher Aufnahme Hal Leonards Transkription folgt, steht nicht dabei.",
-        "fr": "La transcription de Hal Leonard ne dit pas quel enregistrement elle suit."
-      },
       "sources": ["hl-little-wing"]
     }
   ],
@@ -291,10 +225,10 @@
   ],
   "text": {
     "summary": {
-      "en": "Stevie Ray Vaughan tuned down a half step, Eb Ab Db Gb Bb Eb from low to high, and Pride and Joy, Texas Flood, Couldn't Stand the Weather, Cold Shot and Lenny are all transcribed in that tuning. On his Number One Stratocaster, which Craig Hopkins says was always tuned this way, he used GHS Nickel Rockers, .013, .015, .019, .028, .038 and .058. In 1984 he told Guitar Player he strung his Strats with a .013 high E and a .060 or .056 low E.",
-      "es": "Stevie Ray Vaughan afinaba medio tono abajo, Mi♭ La♭ Re♭ Sol♭ Si♭ Mi♭ de grave a agudo, y Pride and Joy, Texas Flood, Couldn't Stand the Weather, Cold Shot y Lenny están transcritas en esa afinación. En su Stratocaster Number One, que según Craig Hopkins siempre estaba afinada así, usaba cuerdas GHS Nickel Rockers: .013, .015, .019, .028, .038 y .058. En 1984 contó a Guitar Player que montaba en sus Strat una primera de .013 y una sexta de .060 o .056.",
-      "de": "Stevie Ray Vaughan stimmte einen Halbton tiefer, von tief nach hoch Es As Des Ges B Es, und Pride and Joy, Texas Flood, Couldn't Stand the Weather, Cold Shot und Lenny sind in dieser Stimmung transkribiert. Auf seiner Stratocaster Number One, die laut Craig Hopkins immer so gestimmt war, spielte er GHS Nickel Rockers in .013, .015, .019, .028, .038 und .058. 1984 erzählte er Guitar Player, dass er seine Strats mit einer hohen E-Saite in .013 und einer tiefen in .060 oder .056 besaitete.",
-      "fr": "Stevie Ray Vaughan s'accordait un demi-ton plus bas, Mi♭ La♭ Ré♭ Sol♭ Si♭ Mi♭ du grave à l'aigu, et Pride and Joy, Texas Flood, Couldn't Stand the Weather, Cold Shot et Lenny sont transcrits dans cet accordage. Sur sa Stratocaster Number One, toujours accordée ainsi selon Craig Hopkins, il montait des GHS Nickel Rockers en .013, .015, .019, .028, .038 et .058. En 1984, il disait à Guitar Player monter sur ses Strat un Mi aigu en .013 et un Mi grave en .060 ou .056.",
+      "en": "Stevie Ray Vaughan tuned down a half step, Eb Ab Db Gb Bb Eb from low to high, and Pride and Joy, Texas Flood, Couldn't Stand the Weather, Cold Shot and Lenny are all transcribed in that tuning. According to Craig Hopkins's book on Vaughan's years 1983 to 1990, his Number One Stratocaster was always tuned this way and strung with GHS Nickel Rockers, .013, .015, .019, .028, .038 and .058. In 1984 he told Guitar Player he strung his Strats with a .013 high E and a .060 or .056 low E.",
+      "es": "Stevie Ray Vaughan afinaba medio tono abajo, Mi♭ La♭ Re♭ Sol♭ Si♭ Mi♭ de grave a agudo, y Pride and Joy, Texas Flood, Couldn't Stand the Weather, Cold Shot y Lenny están transcritas en esa afinación. Según el libro de Craig Hopkins sobre Vaughan entre 1983 y 1990, su Stratocaster Number One siempre estaba afinada así y llevaba cuerdas GHS Nickel Rockers: .013, .015, .019, .028, .038 y .058. En 1984 contó a Guitar Player que montaba en sus Strat una primera de .013 y una sexta de .060 o .056.",
+      "de": "Stevie Ray Vaughan stimmte einen Halbton tiefer, von tief nach hoch Es As Des Ges B Es, und Pride and Joy, Texas Flood, Couldn't Stand the Weather, Cold Shot und Lenny sind in dieser Stimmung transkribiert. Laut Craig Hopkins' Buch über Vaughan in den Jahren 1983 bis 1990 war seine Stratocaster Number One immer so gestimmt und mit GHS Nickel Rockers in .013, .015, .019, .028, .038 und .058 besaitet. 1984 erzählte er Guitar Player, dass er seine Strats mit einer hohen E-Saite in .013 und einer tiefen in .060 oder .056 besaitete.",
+      "fr": "Stevie Ray Vaughan s'accordait un demi-ton plus bas, Mi♭ La♭ Ré♭ Sol♭ Si♭ Mi♭ du grave à l'aigu, et Pride and Joy, Texas Flood, Couldn't Stand the Weather, Cold Shot et Lenny sont transcrits dans cet accordage. D'après le livre de Craig Hopkins sur Vaughan de 1983 à 1990, sa Stratocaster Number One était toujours accordée ainsi et montée avec des GHS Nickel Rockers en .013, .015, .019, .028, .038 et .058. En 1984, il disait à Guitar Player monter sur ses Strat un Mi aigu en .013 et un Mi grave en .060 ou .056.",
       "sources": [
         "hl-pride-and-joy",
         "hl-texas-flood",
