@@ -6,7 +6,9 @@
  * length rule are those of `src/lib/seo/meta-core.ts` (which the tests cannot
  * import: it reads the locale files through the `@/` alias). The French lead
  * says "d'" before a name that starts with a vowel and "de" otherwise; en, es
- * and de are checked against the code as it was before that rule.
+ * and de are checked against the code as it was before that rule. An artist
+ * without songs takes the `NoSongs` cases, which never name songs; an artist
+ * with songs gets what the build printed before those cases existed.
  */
 import { describe, expect, it } from 'vitest';
 import en from '../../src/i18n/locales/en.json';
@@ -14,6 +16,8 @@ import es from '../../src/i18n/locales/es.json';
 import de from '../../src/i18n/locales/de.json';
 import fr from '../../src/i18n/locales/fr.json';
 import { instruments } from '../../src/lib/data/instruments';
+import { getArtistBySlug, type Artist } from '../../src/lib/data/artists';
+import { gaugeSpan } from '../../src/lib/data/artistModel';
 import {
   sourcedDescriptionCandidates,
   startsWithVowel,
@@ -56,11 +60,24 @@ const tuningNames = (locale: Locale) =>
   guitar.tunings.map((tuning) => (LOCALES[locale].tunings as Record<string, string>)[tuning.id] ?? tuning.name);
 
 const CASES = [
-  { key: 'preset', preset: true, strings: true },
-  { key: 'noPreset', preset: false, strings: true },
-  { key: 'presetNoStrings', preset: true, strings: false },
-  { key: 'noPresetNoStrings', preset: false, strings: false },
+  { key: 'preset', preset: true, strings: true, songs: true },
+  { key: 'noPreset', preset: false, strings: true, songs: true },
+  { key: 'presetNoStrings', preset: true, strings: false, songs: true },
+  { key: 'noPresetNoStrings', preset: false, strings: false, songs: true },
+  { key: 'presetNoSongs', preset: true, strings: true, songs: false },
+  { key: 'noPresetNoSongs', preset: false, strings: true, songs: false },
+  { key: 'presetNoStringsNoSongs', preset: true, strings: false, songs: false },
+  { key: 'noPresetNoStringsNoSongs', preset: false, strings: false, songs: false },
 ] as const;
+
+/** The input of a case, for a name and a list of tunings. */
+const caseInput = (entry: (typeof CASES)[number], name: string, tunings: string[], gauge = '.010-.046'): SourcedDescriptionInput => ({
+  name,
+  tunings,
+  gauge: entry.strings ? gauge : undefined,
+  preset: entry.preset,
+  hasSongs: entry.songs,
+});
 
 describe('sourced artist description: the list of tunings', () => {
   it('forms of the list, fullest first: every tuning, then fewer with "N more" as the last item', () => {
@@ -76,19 +93,87 @@ describe('sourced artist description: the list of tunings', () => {
   });
 
   it('one tuning takes the singular', () => {
-    expect(describe_('en', { name: 'Test Player', tunings: ['Drop D'], gauge: '.010-.046', preset: true })).toBe(
+    expect(describe_('en', { name: 'Test Player', tunings: ['Drop D'], gauge: '.010-.046', preset: true, hasSongs: true })).toBe(
       "Test Player's tuning: Drop D. Strings: .010-.046. Songs sorted by tuning, each with its source, and a tuner set up to match.",
     );
-    expect(describe_('fr', { name: 'Test Player', tunings: ['CGDGCD'], preset: false })).toBe(
+    expect(describe_('fr', { name: 'Test Player', tunings: ['CGDGCD'], preset: false, hasSongs: true })).toBe(
       'Accordage de Test Player : CGDGCD. Les morceaux classés par accordage, chacun avec la source dont il vient.',
     );
   });
 
   it('a tuner set up to match is promised only when the first tuning is a site tuning', () => {
     for (const locale of Object.keys(LOCALES) as Locale[]) {
-      for (const key of ['noPreset', 'noPresetNoStrings']) {
-        for (const template of strings(locale).templates(`artistSourcedDescription.${key}`)) {
-          expect(template, `${locale} ${key}`).not.toMatch(/tuner|afinador|Stimmgerät|accordeur/i);
+      for (const entry of CASES.filter((entry) => !entry.preset)) {
+        for (const template of strings(locale).templates(`artistSourcedDescription.${entry.key}`)) {
+          expect(template, `${locale} ${entry.key}`).not.toMatch(/tuner|afinador|Stimmgerät|accordeur/i);
+        }
+      }
+    }
+  });
+
+  it('every template has {lead} once, {gauge} once exactly when there are strings, and no other placeholder', () => {
+    for (const locale of Object.keys(LOCALES) as Locale[]) {
+      for (const entry of CASES) {
+        const list = strings(locale).templates(`artistSourcedDescription.${entry.key}`);
+        // Preferred first, and a shorter one for when it is too long.
+        expect(list.length, `${locale} ${entry.key}`).toBeGreaterThanOrEqual(2);
+        for (const template of list) {
+          expect(template.match(/\{\w+\}/g), `${locale} ${entry.key}: ${template}`).toEqual(entry.strings ? ['{lead}', '{gauge}'] : ['{lead}']);
+        }
+      }
+    }
+  });
+
+  it('whether the artist has songs is never assumed: a missing hasSongs fails the build', () => {
+    const input = { name: 'Test Player', tunings: ['Drop D'], gauge: '.010-.046', preset: true } as SourcedDescriptionInput;
+    expect(() => sourcedDescriptionCandidates('en', input, strings('en'))).toThrow('Test Player: hasSongs must be true or false');
+  });
+});
+
+/**
+ * The words for songs each language could have used, matched against each
+ * word of a template in lower case (plurals and compounds included): en song,
+ * track, tune (not "tuner" or "tuning"); es canción, tema, pista; de Song,
+ * Lied, Stück, Titel; fr morceau, chanson, titre.
+ */
+const SONG_WORD: Record<Locale, RegExp> = {
+  en: /^(\p{L}*songs?\p{L}*|tracks?|tunes?)$/u,
+  es: /^(canci[oó]n|canciones|temas?|pistas?)$/u,
+  de: /^(\p{L}*songs?\p{L}*|lied|lieder|\p{L}*stück\p{L}*|titel)$/u,
+  fr: /^(morceaux?|chansons?|titres?)$/u,
+};
+const songWords = (locale: Locale, text: string) => (text.toLowerCase().match(/\p{L}+/gu) ?? []).filter((word) => SONG_WORD[locale].test(word));
+
+describe('sourced artist description: an artist without songs', () => {
+  it('no template of a NoSongs case has the word for songs, in any language', () => {
+    for (const locale of Object.keys(LOCALES) as Locale[]) {
+      for (const entry of CASES.filter((entry) => !entry.songs)) {
+        for (const template of strings(locale).templates(`artistSourcedDescription.${entry.key}`)) {
+          expect(songWords(locale, template), `${locale} ${entry.key}: ${template}`).toEqual([]);
+        }
+      }
+    }
+  });
+
+  it('the check finds the word: every template of the cases with songs has it', () => {
+    for (const locale of Object.keys(LOCALES) as Locale[]) {
+      for (const entry of CASES.filter((entry) => entry.songs)) {
+        for (const template of strings(locale).templates(`artistSourcedDescription.${entry.key}`)) {
+          expect(songWords(locale, template), `${locale} ${entry.key}: ${template}`).not.toEqual([]);
+        }
+      }
+    }
+  });
+
+  it('no candidate for an artist without songs names songs, with one tuning or several', () => {
+    for (const locale of Object.keys(LOCALES) as Locale[]) {
+      for (const entry of CASES.filter((entry) => !entry.songs)) {
+        for (const tunings of [['Drop D'], ['Drop D', 'Standard', 'CGDGCD']]) {
+          const candidates = sourcedDescriptionCandidates(locale, caseInput(entry, 'Test Player', tunings), strings(locale));
+          expect(candidates.length, `${locale} ${entry.key}`).toBe(
+            tunings.length * strings(locale).templates(`artistSourcedDescription.${entry.key}`).length,
+          );
+          for (const text of candidates) expect(songWords(locale, text), `${locale} ${entry.key}: ${text}`).toEqual([]);
         }
       }
     }
@@ -100,17 +185,17 @@ describe('sourced artist description: at the length limits, in four languages', 
     for (const entry of CASES) {
       it(`${locale} ${entry.key}: a short name and one short tuning still reach 70 characters`, () => {
         const shortest = [...tuningNames(locale)].sort((a, b) => length(a) - length(b))[0];
-        const text = describe_(locale, { name: 'Ace', tunings: [shortest], gauge: entry.strings ? '.010-.046' : undefined, preset: entry.preset });
+        const text = describe_(locale, caseInput(entry, 'Ace', [shortest]));
         expect(text, `${locale} ${entry.key}`).toBeDefined();
       });
 
       it(`${locale} ${entry.key}: the longest name and every site tuning are cut to the fullest list that fits`, () => {
-        const input: SourcedDescriptionInput = {
-          name: 'Stone Gossard & Mike McCready',
-          tunings: [...tuningNames(locale)].sort((a, b) => length(b) - length(a)),
-          gauge: entry.strings ? '.0105-.0525' : undefined,
-          preset: entry.preset,
-        };
+        const input = caseInput(
+          entry,
+          'Stone Gossard & Mike McCready',
+          [...tuningNames(locale)].sort((a, b) => length(b) - length(a)),
+          '.0105-.0525',
+        );
         const text = describe_(locale, input);
         expect(text, `${locale} ${entry.key}`).toBeDefined();
         const forms = tuningListForms(locale, input.tunings, strings(locale));
@@ -135,12 +220,14 @@ describe('sourced artist description: Kurt Cobain and Thurston Moore, as built',
     ),
     gauge: '.010-.052',
     preset: true,
+    hasSongs: true,
   });
   const moore: SourcedDescriptionInput = {
     name: 'Thurston Moore',
     tunings: ['CGDGCD', 'F#F#F#F#EB', 'GABDEG', 'ACCGG#C', 'F#F#GGAA', 'GGDDD#D#', 'CGDGBB', 'DD#A#D#GG'],
     gauge: '.012-.054',
     preset: false,
+    hasSongs: true,
   };
 
   it.each([
@@ -170,7 +257,8 @@ describe('sourced artist description: Kurt Cobain and Thurston Moore, as built',
 function candidatesBefore(locale: Locale, input: SourcedDescriptionInput, s: DescriptionStrings): string[] {
   const plural = new Intl.PluralRules(locale).select(input.tunings.length) === 'one' ? 'one' : 'other';
   const lead = s.templates(`artistTuningsLead.${plural}`)[0];
-  const key = `artistSourcedDescription.${input.preset ? 'preset' : 'noPreset'}${input.gauge === undefined ? 'NoStrings' : ''}`;
+  // The case as named today (the NoSongs cases came later), so that the comparison covers them too.
+  const key = `artistSourcedDescription.${input.preset ? 'preset' : 'noPreset'}${input.gauge === undefined ? 'NoStrings' : ''}${input.hasSongs ? '' : 'NoSongs'}`;
   return tuningListForms(locale, input.tunings, s).flatMap((form) =>
     s.templates(key).map((template) =>
       s.fill(template, {
@@ -216,10 +304,12 @@ describe('sourced artist description: the French lead, "de" or "d\'"', () => {
 
   for (const [name, ofName] of FRENCH_NAMES) {
     it(`${name}: "${ofName}", one tuning and several`, () => {
-      const one = describe_('fr', { name, tunings: ['Drop D'], gauge: '.010-.046', preset: true });
-      expect(one?.startsWith(`Accordage ${ofName} : Drop D. `), one).toBe(true);
-      const several = describe_('fr', { name, tunings: ['Drop D', 'Standard', 'Open G'], gauge: '.010-.046', preset: true });
-      expect(several?.startsWith(`Accordages ${ofName} : Drop D, Standard et Open G. `), several).toBe(true);
+      for (const hasSongs of [true, false]) {
+        const one = describe_('fr', { name, tunings: ['Drop D'], gauge: '.010-.046', preset: true, hasSongs });
+        expect(one?.startsWith(`Accordage ${ofName} : Drop D. `), one).toBe(true);
+        const several = describe_('fr', { name, tunings: ['Drop D', 'Standard', 'Open G'], gauge: '.010-.046', preset: true, hasSongs });
+        expect(several?.startsWith(`Accordages ${ofName} : Drop D, Standard et Open G. `), several).toBe(true);
+      }
     });
   }
 
@@ -227,7 +317,7 @@ describe('sourced artist description: the French lead, "de" or "d\'"', () => {
     for (const [name, ofName] of FRENCH_NAMES) {
       for (const tunings of tuningLists('fr')) {
         for (const entry of CASES) {
-          const input: SourcedDescriptionInput = { name, tunings, gauge: entry.strings ? '.010-.046' : undefined, preset: entry.preset };
+          const input = caseInput(entry, name, tunings);
           const before = candidatesBefore('fr', input, strings('fr', frBefore));
           const expected = startsWithVowel(name) ? before.map((text) => text.replace(`de ${name}`, ofName)) : before;
           expect(sourcedDescriptionCandidates('fr', input, strings('fr')), `${name}, ${tunings.length} tunings, ${entry.key}`).toEqual(expected);
@@ -241,7 +331,7 @@ describe('sourced artist description: the French lead, "de" or "d\'"', () => {
       for (const [name] of FRENCH_NAMES) {
         for (const tunings of tuningLists(locale)) {
           for (const entry of CASES) {
-            const input: SourcedDescriptionInput = { name, tunings, gauge: entry.strings ? '.010-.046' : undefined, preset: entry.preset };
+            const input = caseInput(entry, name, tunings);
             expect(sourcedDescriptionCandidates(locale, input, strings(locale)), `${name}, ${tunings.length} tunings, ${entry.key}`).toEqual(
               candidatesBefore(locale, input, strings(locale)),
             );
@@ -261,11 +351,11 @@ describe('sourced artist description: the French lead, "de" or "d\'"', () => {
     const tunings = ['standard', 'openG'].map(
       (id) => (LOCALES[locale].tunings as Record<string, string>)[id] ?? guitar.tunings.find((tuning) => tuning.id === id)!.name,
     );
-    expect(describe_(locale, { name: 'Eric Clapton', tunings, gauge: '.010-.046', preset: true })).toBe(expected);
+    expect(describe_(locale, { name: 'Eric Clapton', tunings, gauge: '.010-.046', preset: true, hasSongs: true })).toBe(expected);
   });
 
   it('a lead with {ofName} needs both forms, whatever the name: a missing one fails the build', () => {
-    const input: SourcedDescriptionInput = { name: 'Kurt Cobain', tunings: ['Drop D'], gauge: '.010-.046', preset: true };
+    const input: SourcedDescriptionInput = { name: 'Kurt Cobain', tunings: ['Drop D'], gauge: '.010-.046', preset: true, hasSongs: true };
     const lead = fr.seo.artistTuningsLead;
     const withoutVowel = { ...(fr.seo as Record<string, unknown>), artistTuningsLead: { ...lead, ofName: { other: lead.ofName.other } } };
     expect(() => sourcedDescriptionCandidates('fr', input, strings('fr', withoutVowel))).toThrow('missing seo.artistTuningsLead.ofName.vowel in fr');
@@ -273,5 +363,64 @@ describe('sourced artist description: the French lead, "de" or "d\'"', () => {
     expect(() => sourcedDescriptionCandidates('fr', input, strings('fr', withoutForms))).toThrow('missing seo.artistTuningsLead.ofName');
     const enWithPlaceholder = { ...(en.seo as Record<string, unknown>), artistTuningsLead: { one: 'Tuning {ofName}: {tunings}', other: 'Tunings {ofName}: {tunings}' } };
     expect(() => sourcedDescriptionCandidates('en', input, strings('en', enWithPlaceholder))).toThrow('missing seo.artistTuningsLead.ofName');
+  });
+});
+
+/** What `artistMeta` passes for a sourced artist (`src/lib/seo/meta.ts`, which the tests cannot import). */
+function inputOf(locale: Locale, artist: Artist): SourcedDescriptionInput {
+  return {
+    name: artist.name,
+    tunings: artist.tunings.map((tuning) =>
+      tuning.ref.kind === 'site' ? ((LOCALES[locale].tunings as Record<string, string>)[tuning.ref.tuning.id] ?? tuning.ref.tuning.name) : tuning.ref.label,
+    ),
+    gauge: artist.strings.length > 0 ? gaugeSpan(artist.strings[0]) : undefined,
+    preset: artist.firstTuning.ref.kind === 'site',
+    hasSongs: artist.songs.length > 0,
+  };
+}
+
+const artist = (slug: string) => {
+  const found = getArtistBySlug(slug);
+  if (!found || found.status !== 'sourced') throw new Error(`no sourced artist ${slug}`);
+  return found;
+};
+
+describe('sourced artist description: real artists from src/data/artists/', () => {
+  // These read today's files: a change to one of these artists' tunings, strings or songs changes
+  // its description, and the expected text here with it.
+  // Artists with songs, as the build printed them before the NoSongs cases existed (base 013e2fb):
+  // one tuning with strings and a tuner (Carlos Santana's case, with songs), a described first tuning,
+  // and no strings entry.
+  it.each([
+    ['stevie-ray-vaughan', 'en', "Stevie Ray Vaughan's tuning: Half Step Down. Strings: .013-.058. Songs sorted by tuning, each with its source, and a tuner set up to match."],
+    ['stevie-ray-vaughan', 'es', 'Afinación de Stevie Ray Vaughan: Medio tono abajo. Cuerdas: .013-.058. Canciones por afinación, cada una con su fuente, y un afinador ya ajustado.'],
+    ['stevie-ray-vaughan', 'de', 'Stimmung von Stevie Ray Vaughan: Halbton tiefer. Saiten: .013-.058. Dazu die Songs nach Stimmung, jeweils mit Quelle, und ein fertig eingestelltes Stimmgerät.'],
+    ['stevie-ray-vaughan', 'fr', 'Accordage de Stevie Ray Vaughan : Un demi-ton plus bas. Cordes : .013-.058. Morceaux par accordage, sources et accordeur réglé.'],
+    ['keith-richards', 'en', "Keith Richards's tunings: GDGBD, Open D, Open E, and Standard. Strings: .011-.042. Songs sorted by tuning, each with its source."],
+    ['keith-richards', 'es', 'Afinaciones de Keith Richards: GDGBD, Re abierto, Mi abierto y Estándar. Cuerdas: .011-.042. Canciones por afinación, cada una con su fuente.'],
+    ['keith-richards', 'de', 'Stimmungen von Keith Richards: GDGBD, Open D, Open E und Standard. Saiten: .011-.042. Dazu die Songs nach Stimmung, jeweils mit Quelle.'],
+    ['keith-richards', 'fr', 'Accordages de Keith Richards : GDGBD, Open D, Open E et Standard. Cordes : .011-.042. Les morceaux classés par accordage, chacun avec sa source.'],
+    ['dave-grohl', 'en', "Dave Grohl's tunings: Drop D, AADGBE, and DADGAE. Songs sorted by tuning, each with its source, and a tuner set up to match."],
+    ['dave-grohl', 'es', 'Afinaciones de Dave Grohl: Drop D, AADGBE y DADGAE. Canciones por afinación, cada una con su fuente, y un afinador ya ajustado.'],
+    ['dave-grohl', 'de', 'Stimmungen von Dave Grohl: Drop D, AADGBE und DADGAE. Dazu die Songs nach Stimmung, jeweils mit Quelle, und ein fertig eingestelltes Stimmgerät.'],
+    ['dave-grohl', 'fr', 'Accordages de Dave Grohl : Drop D, AADGBE et DADGAE. Les morceaux classés par accordage, chacun avec sa source, et un accordeur déjà réglé.'],
+  ] as const)('%s, %s: with songs, the description it had', (slug, locale, expected) => {
+    const input = inputOf(locale, artist(slug));
+    expect(input.hasSongs).toBe(true);
+    expect(describe_(locale, input)).toBe(expected);
+  });
+
+  // The first sourced artist with "songs": []: the description says what his page has instead.
+  it.each([
+    ['en', "Carlos Santana's tuning: Standard. Strings: .0095-.044. The gauges of each set, with sources, and a tuner set up to match."],
+    ['es', 'Afinación de Carlos Santana: Estándar. Cuerdas: .0095-.044. Los calibres de cada juego, con sus fuentes, y un afinador ya ajustado.'],
+    ['de', 'Stimmung von Carlos Santana: Standard. Saiten: .0095-.044. Dazu die Saitenstärken jedes Satzes, jeweils mit Quelle, und ein fertig eingestelltes Stimmgerät.'],
+    ['fr', 'Accordage de Carlos Santana : Standard. Cordes : .0095-.044. Les tirants de chaque jeu, chacun avec sa source, et un accordeur déjà réglé.'],
+  ] as const)('carlos-santana, %s: no songs, so a NoSongs description', (locale, expected) => {
+    const input = inputOf(locale, artist('carlos-santana'));
+    expect(input.hasSongs).toBe(false);
+    const text = describe_(locale, input);
+    expect(songWords(locale, text ?? '')).toEqual([]);
+    expect(text).toBe(expected);
   });
 });

@@ -367,6 +367,23 @@
       "noPresetNoStrings": [
         "{lead}. Songs sorted by tuning, each with the source it comes from.",
         "{lead}. Songs by tuning, with sources."
+      ],
+      "presetNoSongs": [
+        "{lead}. Strings: {gauge}. The gauges of each set, with sources, and a tuner set up to match.",
+        "{lead}. Strings: {gauge}. Gauges of each set, with sources and a matching tuner.",
+        "{lead}. Strings: {gauge}. Gauges of each set, with sources."
+      ],
+      "noPresetNoSongs": [
+        "{lead}. Strings: {gauge}. The gauges of each set and the notes of each tuning, with sources.",
+        "{lead}. Strings: {gauge}. Gauges of each set, with sources."
+      ],
+      "presetNoStringsNoSongs": [
+        "{lead}. The notes of each string, low to high, with sources, and a tuner set up to match.",
+        "{lead}. Notes low to high, with sources and a matching tuner."
+      ],
+      "noPresetNoStringsNoSongs": [
+        "{lead}. The notes of each string, low to high, with the sources for each tuning.",
+        "{lead}. Notes low to high, with sources."
       ]
     },
     "artistHeading": "{name} Tuning, Strings & Guitar Setup",

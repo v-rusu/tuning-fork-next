@@ -24,7 +24,12 @@
  *   `{gauge}`, preferred first. The case is `preset` when the first tuning is a
  *   site tuning (the page has a tuner set up to match, and only then may the
  *   text say so), else `noPreset`; with `NoStrings` when the artist has no
- *   strings entry.
+ *   strings entry; with `NoSongs` after that when the artist has no songs (the
+ *   page lists none, so the text says what it has instead: the gauges of each
+ *   strings entry, the notes of each tuning, the sources). Eight cases:
+ *   `preset`, `noPreset`, `presetNoStrings`, `noPresetNoStrings`, and
+ *   `presetNoSongs`, `noPresetNoSongs`, `presetNoStringsNoSongs`,
+ *   `noPresetNoStringsNoSongs`. The `NoSongs` templates never name songs.
  *
  * The rule that cuts a long list: candidates come fullest list first. Every
  * tuning named, in the file's order, joined as the language lists things
@@ -51,6 +56,8 @@ export interface SourcedDescriptionInput {
   gauge?: string;
   /** True when the first tuning is a site tuning: the page has a tuner set up to match. */
   preset: boolean;
+  /** True when the artist has at least one song: the page lists songs under their tunings, and only then may the text say so. */
+  hasSongs: boolean;
 }
 
 /** `one` or `other`: the plural form of a count of one or more in the language. */
@@ -90,7 +97,11 @@ function leadParams(lead: string, name: string, strings: DescriptionStrings): Re
 export function sourcedDescriptionCandidates(locale: string, input: SourcedDescriptionInput, strings: DescriptionStrings): string[] {
   const lead = strings.templates(`artistTuningsLead.${pluralForm(locale, input.tunings.length)}`)[0];
   const params = leadParams(lead, input.name, strings);
-  const key = `artistSourcedDescription.${input.preset ? 'preset' : 'noPreset'}${input.gauge === undefined ? 'NoStrings' : ''}`;
+  // Not a default: a caller that forgets to say whether there are songs fails the build.
+  if (typeof input.hasSongs !== 'boolean') throw new Error(`artist description: ${input.name}: hasSongs must be true or false`);
+  const key =
+    `artistSourcedDescription.${input.preset ? 'preset' : 'noPreset'}` +
+    `${input.gauge === undefined ? 'NoStrings' : ''}${input.hasSongs ? '' : 'NoSongs'}`;
   const sentences = strings.templates(key);
   return tuningListForms(locale, input.tunings, strings).flatMap((form) =>
     sentences.map((template) =>
