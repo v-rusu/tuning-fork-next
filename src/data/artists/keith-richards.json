@@ -2,120 +2,326 @@
   "name": "Keith Richards",
   "bands": ["Rolling Stones"],
   "genre": "classic_rock",
-  "checked": "2026-01-21",
-  "status": "legacy",
+  "checked": "2026-12-04",
+  "status": "sourced",
   "sources": [
     {
-      "id": "s1",
-      "url": "https://www.fundamental-changes.com/how-keith-richards-plays-in-open-g-tuning/"
+      "id": "gw-best-riffs",
+      "url": "https://www.guitarworld.com/features/the-rolling-stones-best-riffs",
+      "title": "“As soon as I pick up the guitar and play that riff, it’s one of the best feelings in the world. You just jump on the riff and it plays you”: The Rolling Stones’ 10 best guitar riffs",
+      "publisher": "Guitar World",
+      "read": "2026-12-04"
     },
     {
-      "id": "s2",
-      "url": "https://www.fachords.com/blog2014/guitar-video-lesson-keith-richards-rhythm-style/"
+      "id": "gp-fender",
+      "url": "https://www.guitarplayer.com/guitarists/keith-richards-move-to-fender-guitars",
+      "title": "Keith Richards on the player who made him move to Fender guitars",
+      "publisher": "Guitar Player",
+      "read": "2026-12-04"
     },
     {
-      "id": "s3",
-      "url": "https://iorr.org/talk/read.php?1,2599940,2600899"
+      "id": "gw-lespaul",
+      "url": "https://www.guitarworld.com/features/keith-richards-interview-electric-guitar-les-paul-leo-fender",
+      "title": "Keith Richards: “They haven't really improved the electric guitar since Les Paul and Leo Fender put their touch to it. Everything else is trying to sound like them”",
+      "publisher": "Guitar World",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "gp-cassette",
+      "url": "https://www.guitarplayer.com/guitarists/how-keith-richards-reinvented-the-rolling-stones-with-a-cassette-recorder",
+      "title": "How Keith Richards reinvented the Stones with a cassette recorder",
+      "publisher": "Guitar Player",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "gp-1992",
+      "url": "https://www.guitarplayer.com/player/keith-richards-the-complete-1992-guitar-player-interview",
+      "title": "“Five strings, three notes, two fingers and one a**hole – that's all it takes to play guitar!” Keith Richards: The complete 1992 interview",
+      "publisher": "Guitar Player",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "gw-studio-rig",
+      "url": "https://www.guitarworld.com/gear/keith-richards-guitar-tech-reveals-keefs-studio-rig",
+      "title": "Keith Richards' Guitar Tech Reveals Keef's Studio Rig",
+      "publisher": "Guitar World",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "pg-life",
+      "url": "https://www.premierguitar.com/gear/book-review-life-by-keith-richards-with-james-fox",
+      "title": "Book Review: Life by Keith Richards with James Fox",
+      "publisher": "Premier Guitar",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "gc-moments",
+      "url": "https://guitar.com/guides/essential-guide/rolling-stones-best-guitar-solos-songs-moments/",
+      "title": "The Rolling Stones’ 20 greatest guitar moments, ranked",
+      "publisher": "Guitar.com",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "hl-honky-tonk-women",
+      "url": "https://www.sheetmusicdirect.com/en-US/se/ID_No/422464/Product.aspx",
+      "title": "Honky Tonk Women, guitar tab transcription, page 1",
+      "publisher": "Hal Leonard (Sheet Music Direct)",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "gw-10-riffs",
+      "url": "https://www.guitarworld.com/features/keith-richards-10-riffs",
+      "title": "Keith Richards reveals his 10 all-time favorite Rolling Stones riffs and the stories behind them",
+      "publisher": "Guitar World",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "hl-gimme-shelter",
+      "url": "https://www.sheetmusicdirect.com/en-US/se/ID_No/412684/Product.aspx",
+      "title": "Gimme Shelter, guitar tab transcription, page 1",
+      "publisher": "Hal Leonard (Sheet Music Direct)",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "mr-gimme-shelter-lesson",
+      "url": "https://www.musicradar.com/how-to/rolling-stones-gimme-shelter-guitar-lesson",
+      "title": "How to play The Rolling Stones classic Gimme Shelter on guitar",
+      "publisher": "MusicRadar",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "reverb-micawber",
+      "url": "https://reverb.com/news/a-blackguard-named-micawber-keith-richards-no-1-fender-telecaster",
+      "title": "A Blackguard Named Micawber: Keith Richards’ No. 1 Fender Telecaster",
+      "publisher": "Reverb (Internet Archive copy)",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "gp-1983",
+      "url": "https://www.guitarplayer.com/guitarists/the-keith-richards-interview-april-1983",
+      "title": "Keith Richards: The Guitar Player Interview, 1983",
+      "publisher": "Guitar Player",
+      "read": "2026-12-04"
+    },
+    {
+      "id": "mr-five-string",
+      "url": "https://www.musicradar.com/news/keith-richards-on-the-simple-guitar-setup-at-the-heart-of-every-stones-record-somehow-that-one-extra-note-disappearing-allows-for-all-kinds-of-other-instruments-to-come-through",
+      "title": "Keith Richards on the simple guitar trick at the heart of the Rolling Stones' sound",
+      "publisher": "MusicRadar",
+      "read": "2026-12-04"
     }
   ],
   "tunings": [
     {
       "tuning": {
-        "label": "Open G (5-string)",
-        "notes": ["G", "D", "G", "B", "D"]
+        "label": "GDGBD",
+        "notes": ["G2", "D3", "G3", "B3", "D4"]
       },
-      "asWritten": "Open G (G-D-G-B-D, 5-string)"
-    },
-    {
-      "tuning": "standard",
-      "asWritten": "E Standard"
+      "note": {
+        "en": "Open G with the low E string taken off. He has said that the guitarist Ry Cooder showed him this five-string open G; Guitar World places that in 1968, when Cooder was working with the band, and calls it the tuning that became his mainstay.",
+        "es": "Sol abierto sin la sexta cuerda. Él mismo ha contado que fue el guitarrista Ry Cooder quien le enseñó este Sol abierto a cinco cuerdas; Guitar World lo sitúa en 1968, cuando Cooder trabajaba con el grupo, y dice que acabó siendo su afinación de cabecera.",
+        "de": "Open G ohne die tiefe E-Saite. Nach seinen Worten zeigte ihm der Gitarrist Ry Cooder dieses Open G auf fünf Saiten. Guitar World datiert das auf 1968, als Cooder mit der Band arbeitete, und nennt es die Stimmung, die zu seiner wichtigsten wurde.",
+        "fr": "L'open G sans la corde de Mi grave. Il a raconté que c'est le guitariste Ry Cooder qui lui a montré cet open G à cinq cordes ; Guitar World situe la scène en 1968, quand Cooder travaillait avec le groupe, et dit qu'il est devenu son accordage de base."
+      },
+      "sources": ["gw-best-riffs", "gp-fender", "gw-lespaul"]
     },
     {
       "tuning": "openD",
-      "asWritten": "Open D"
+      "note": {
+        "en": "He told Guitar Player in 1977 that he used open D on Beggars Banquet, after blues records of the 1920s and 1930s had led him to open tunings.",
+        "es": "En 1977 le contó a Guitar Player que usó Re abierto en Beggars Banquet, después de que los discos de blues de los años veinte y treinta lo llevaran a las afinaciones abiertas.",
+        "de": "1977 erzählte er Guitar Player, dass er auf Beggars Banquet Open D verwendete, nachdem ihn Bluesplatten aus den 1920er- und 1930er-Jahren zu offenen Stimmungen gebracht hatten.",
+        "fr": "En 1977, il a raconté à Guitar Player qu'il avait utilisé l'open D sur Beggars Banquet, après que des disques de blues des années 1920 et 1930 l'eurent amené aux accordages ouverts."
+      },
+      "sources": ["gp-cassette"]
     },
     {
       "tuning": "openE",
-      "asWritten": "Open E"
+      "note": {
+        "en": "In 1992 he recalled that by the time Ry Cooder came by with open G he was already working on open E and open D, trying to figure out what blues players such as Fred McDowell and Blind Willie McTell were doing.",
+        "es": "En 1992 recordaba que, cuando Ry Cooder apareció con el Sol abierto, él ya estaba trabajando con Mi abierto y Re abierto para descifrar lo que hacían bluesmen como Fred McDowell y Blind Willie McTell.",
+        "de": "1992 erinnerte er sich, dass er schon mit Open E und Open D arbeitete, als Ry Cooder mit Open G vorbeikam, um herauszufinden, was Bluesmusiker wie Fred McDowell und Blind Willie McTell spielten.",
+        "fr": "En 1992, il se souvenait qu'au moment où Ry Cooder est arrivé avec l'open G, il travaillait déjà l'open E et l'open D pour comprendre ce que faisaient des bluesmen comme Fred McDowell et Blind Willie McTell."
+      },
+      "sources": ["gp-1992"]
+    },
+    {
+      "tuning": "standard",
+      "note": {
+        "en": "Guitar World reported that the guitars brought to the Crosseyed Heart sessions in 2015 always included a few Telecasters in six-string standard tuning, such as his '59 with a rosewood neck.",
+        "es": "Según Guitar World, entre las guitarras que llegaban a las sesiones de Crosseyed Heart, en 2015, siempre había algunas Telecaster de seis cuerdas en afinación estándar, como su modelo de 1959 con diapasón de palisandro.",
+        "de": "Laut Guitar World waren unter den Gitarren für die Aufnahmen zu Crosseyed Heart 2015 immer ein paar sechssaitige Telecasters in Standardstimmung, etwa seine von 1959 mit Palisandergriffbrett.",
+        "fr": "D'après Guitar World, les guitares apportées aux séances de Crosseyed Heart, en 2015, comprenaient toujours quelques Telecaster à six cordes en accordage standard, comme sa '59 à touche en palissandre."
+      },
+      "sources": ["gw-studio-rig"]
     }
   ],
   "songs": [
     {
-      "title": "Start Me Up",
+      "title": "Honky Tonk Women",
       "tuning": {
-        "label": "Open G (5-string)",
-        "notes": ["G", "D", "G", "B", "D"]
+        "label": "GDGBD",
+        "notes": ["G2", "D3", "G3", "B3", "D4"]
       },
-      "asWritten": "Open G (5-string)"
+      "note": {
+        "en": "Released in 1969. Mick Taylor, who played lead on it, said the riffs that start it are Keith's. Hal Leonard's transcription puts both guitars in open G on six strings, D G D G B D, and does not say who plays which.",
+        "es": "Publicada en 1969. Mick Taylor, que tocó la guitarra solista, dijo que los riffs del arranque son de Keith. La transcripción de Hal Leonard pone las dos guitarras en Sol abierto con seis cuerdas, Re Sol Re Sol Si Re, y no dice quién toca cada una.",
+        "de": "Erschienen 1969. Mick Taylor, der darauf die Leadgitarre spielte, sagte, die Riffs am Anfang seien von Keith. Die Transkription von Hal Leonard setzt beide Gitarren in Open G mit sechs Saiten, D G D G H D, und sagt nicht, wer welche spielt.",
+        "fr": "Sorti en 1969. Mick Taylor, qui y jouait la guitare solo, a dit que les riffs du début sont de Keith. La transcription de Hal Leonard met les deux guitares en open G sur six cordes, Ré Sol Ré Sol Si Ré, sans dire qui joue laquelle."
+      },
+      "sources": ["gw-lespaul", "pg-life", "gc-moments", "gw-best-riffs", "hl-honky-tonk-women"]
     },
     {
       "title": "Brown Sugar",
       "tuning": {
-        "label": "Open G (5-string)",
-        "notes": ["G", "D", "G", "B", "D"]
+        "label": "GDGBD",
+        "notes": ["G2", "D3", "G3", "B3", "D4"]
       },
-      "asWritten": "Open G (5-string)"
+      "note": {
+        "en": "Guitar World writes that on this opening track of Sticky Fingers (1971) the tuning carries the whole rhythm part.",
+        "es": "Guitar World escribe que en este tema, el que abre Sticky Fingers (1971), toda la base rítmica sale de esta afinación.",
+        "de": "Laut Guitar World trägt die Stimmung bei diesem Eröffnungsstück von Sticky Fingers (1971) den ganzen Rhythmuspart.",
+        "fr": "Guitar World écrit que sur ce morceau, qui ouvre Sticky Fingers (1971), tout le jeu rythmique repose sur cet accordage."
+      },
+      "sources": ["gw-lespaul", "pg-life", "gw-best-riffs"]
     },
     {
-      "title": "Honky Tonk Women",
+      "title": "Can't You Hear Me Knocking",
       "tuning": {
-        "label": "Open G (5-string)",
-        "notes": ["G", "D", "G", "B", "D"]
+        "label": "GDGBD",
+        "notes": ["G2", "D3", "G3", "B3", "D4"]
       },
-      "asWritten": "Open G (5-string)"
+      "note": {
+        "en": "Guitar World thinks he probably played it on his black Les Paul Custom. He said that while cutting the track he discovered things about the tuning he had never been aware of.",
+        "es": "Según Guitar World, probablemente la tocó con su Les Paul Custom negra. Contó que, mientras grababa la pista, descubrió cosas de la afinación de las que nunca se había dado cuenta.",
+        "de": "Laut Guitar World spielte er den Song wahrscheinlich auf seiner schwarzen Les Paul Custom. Er sagte, beim Einspielen habe er an der Stimmung Dinge entdeckt, die ihm nie aufgefallen waren.",
+        "fr": "D'après Guitar World, il l'a probablement joué sur sa Les Paul Custom noire. Il a raconté qu'en enregistrant le morceau il avait découvert dans cet accordage des choses qu'il n'avait jamais remarquées."
+      },
+      "sources": ["gw-best-riffs", "gw-10-riffs", "gw-lespaul", "gc-moments"]
     },
     {
       "title": "Tumbling Dice",
       "tuning": {
-        "label": "Open G (5-string)",
-        "notes": ["G", "D", "G", "B", "D"]
+        "label": "GDGBD",
+        "notes": ["G2", "D3", "G3", "B3", "D4"]
       },
-      "asWritten": "Open G (5-string)"
+      "note": {
+        "en": "Capo 4, on Exile on Main St. (1972). Remembering that time, he said the five-string becomes very interesting with a capo, which gives a ring you cannot get any other way.",
+        "es": "Cejilla en el cuarto traste, en Exile on Main St. (1972). Al recordar aquella época, dijo que la guitarra de cinco cuerdas se vuelve muy interesante con cejilla, que le da una resonancia imposible de conseguir de otra manera.",
+        "de": "Kapodaster im 4. Bund, auf Exile on Main St. (1972). Rückblickend sagte er, die Fünfsaitige werde mit Kapodaster sehr interessant, weil sie dann einen Klang bekommt, den man anders nicht erreicht.",
+        "fr": "Capodastre en 4e case, sur Exile on Main St. (1972). En repensant à cette époque, il disait que la cinq-cordes devient très intéressante avec un capodastre, qui lui donne une résonance impossible à obtenir autrement."
+      },
+      "sources": ["gw-best-riffs", "gc-moments", "pg-life"]
     },
     {
-      "title": "Wild Horses",
+      "title": "Start Me Up",
       "tuning": {
-        "label": "Open G (5-string)",
-        "notes": ["G", "D", "G", "B", "D"]
+        "label": "GDGBD",
+        "notes": ["G2", "D3", "G3", "B3", "D4"]
       },
-      "asWritten": "Open G (5-string)"
+      "note": {
+        "en": "Guitar World writes that he played the intro of this Tattoo You (1981) track on a Telecaster in open G when the band met in New York to add the overdubs.",
+        "es": "Guitar World cuenta que tocó la introducción de este tema de Tattoo You (1981) con una Telecaster en Sol abierto cuando el grupo se reunió en Nueva York para grabar las partes añadidas.",
+        "de": "Laut Guitar World spielte er das Intro dieses Songs von Tattoo You (1981) auf einer Telecaster in Open G ein, als sich die Band in New York traf, um weitere Spuren aufzunehmen.",
+        "fr": "D'après Guitar World, il a joué l'intro de ce titre de Tattoo You (1981) sur une Telecaster en open G, quand le groupe s'est retrouvé à New York pour ajouter les dernières parties."
+      },
+      "sources": ["gw-best-riffs", "gc-moments", "gw-lespaul", "pg-life"]
     },
     {
       "title": "Jumpin' Jack Flash",
-      "tuning": {
-        "unresolved": "E Standard/Open E"
+      "tuning": "openD",
+      "note": {
+        "en": "The 1968 single, on his Gibson Hummingbird acoustic with a capo. In 2002 he said open D or open E, the same intervals with the strings slackened down for D, and Guitar World's editor added that the record sounds in E flat, which points to open D with a capo at the first fret. In 1992 he said open E, which is also what Guitar.com gives; Guitar.com wrote in 2020 that he now plays the song live in open G with a capo at the fourth fret.",
+        "es": "El sencillo de 1968, con su acústica Gibson Hummingbird y cejilla. En 2002 dijo Re abierto o Mi abierto, los mismos intervalos con las cuerdas más flojas para Re, y el editor de Guitar World añadió que el disco suena en Mi bemol, lo que apunta a Re abierto con cejilla en el primer traste. En 1992 dijo Mi abierto, que es también lo que da Guitar.com; Guitar.com escribió en 2020 que ahora la toca en directo en Sol abierto con cejilla en el cuarto traste.",
+        "de": "Die Single von 1968, auf seiner Akustikgitarre Gibson Hummingbird mit Kapodaster. 2002 sagte er Open D oder Open E, dieselben Intervalle, nur für D mit lockereren Saiten, und der Redakteur von Guitar World ergänzte, die Aufnahme klinge in Es, was auf Open D mit Kapodaster im 1. Bund hindeutet. 1992 sagte er Open E, so steht es auch bei Guitar.com; Guitar.com schrieb 2020, dass er den Song live inzwischen in Open G mit Kapodaster im 4. Bund spielt.",
+        "fr": "Le single de 1968, sur sa Gibson Hummingbird acoustique avec un capodastre. En 2002, il parlait d'open D ou d'open E, les mêmes intervalles avec les cordes détendues pour le Ré, et la rédaction de Guitar World ajoutait que le disque sonne en Mi bémol, ce qui indique un open D avec capodastre en 1re case. En 1992, il disait open E, comme l'indique aussi Guitar.com ; Guitar.com écrivait en 2020 qu'il le joue désormais sur scène en open G avec capodastre en 4e case."
       },
-      "asWritten": "E Standard/Open E"
-    },
-    {
-      "title": "Satisfaction",
-      "tuning": "standard",
-      "asWritten": "E Standard"
-    },
-    {
-      "title": "Gimme Shelter",
-      "tuning": "openE",
-      "asWritten": "Open E"
+      "sources": ["gw-lespaul", "gp-cassette", "gw-best-riffs", "gp-1992", "gc-moments"]
     },
     {
       "title": "Street Fighting Man",
       "tuning": "openD",
       "note": {
-        "en": "acoustic"
+        "en": "Recorded in April 1968. Guitar.com gives his Gibson Hummingbird in open D. He said the record has a six-string and a five-string acoustic, both in open tunings with a lot of capo work, and that he tried eight guitars and could not say which ones made the final version.",
+        "es": "Grabada en abril de 1968. Guitar.com da su Gibson Hummingbird en Re abierto. Él dijo que en la grabación hay una acústica de seis cuerdas y otra de cinco, las dos en afinaciones abiertas y con mucho trabajo de cejilla, y que probó ocho guitarras y no sabría decir cuáles quedaron en la versión final.",
+        "de": "Aufgenommen im April 1968. Guitar.com nennt für seine Gibson Hummingbird Open D. Er selbst sagte, auf der Aufnahme seien eine sechssaitige und eine fünfsaitige Akustikgitarre, beide in offenen Stimmungen und mit viel Kapodaster-Arbeit, und er habe acht Gitarren ausprobiert und könne nicht sagen, welche in der fertigen Fassung gelandet seien.",
+        "fr": "Enregistré en avril 1968. Guitar.com indique sa Gibson Hummingbird en open D. Lui-même a dit que l'enregistrement comporte une acoustique à six cordes et une à cinq cordes, toutes deux en accordage ouvert avec beaucoup de capodastre, et qu'il avait essayé huit guitares sans pouvoir dire lesquelles étaient restées dans la version finale."
       },
-      "asWritten": "Open D (acoustic)"
+      "sources": ["gc-moments", "gw-lespaul", "gp-cassette"]
     },
     {
-      "title": "Can't You Hear Me Knocking",
-      "tuning": "openG",
-      "asWritten": "Open G"
+      "title": "Gimme Shelter",
+      "tuning": "openE",
+      "note": {
+        "en": "Let It Bleed (1969), on his Maton hollowbody. Hal Leonard's transcription has guitar 1, the clean intro part, in open E, as do MusicRadar's lesson on his parts and Guitar.com. Guitar World's 2023 feature on the band's riffs says open G.",
+        "es": "Del disco Let It Bleed (1969), con su Maton de caja hueca. La transcripción de Hal Leonard pone en Mi abierto la guitarra 1, la parte limpia de la introducción, y lo mismo dicen la lección de MusicRadar sobre sus partes y Guitar.com. El artículo de Guitar World de 2023 sobre los riffs del grupo dice Sol abierto.",
+        "de": "Aus Let It Bleed (1969), auf seiner Hollowbody von Maton. Die Transkription von Hal Leonard setzt Gitarre 1, den cleanen Part im Intro, in Open E, ebenso die Lektion von MusicRadar zu seinen Parts und Guitar.com. Der Artikel von Guitar World über die Riffs der Band von 2023 nennt Open G.",
+        "fr": "Extrait de Let It Bleed (1969), joué sur sa Maton à caisse creuse. La transcription de Hal Leonard met en open E la guitare 1, la partie claire de l'intro, comme la leçon de MusicRadar sur ses parties et Guitar.com. L'article de Guitar World de 2023 sur les riffs du groupe parle d'open G."
+      },
+      "sources": ["hl-gimme-shelter", "mr-gimme-shelter-lesson", "gc-moments", "gw-best-riffs"]
+    },
+    {
+      "title": "Midnight Rambler",
+      "tuning": "standard",
+      "note": {
+        "en": "On Let It Bleed (1969) he played every guitar part, by Guitar.com's account: the main rhythm in standard tuning with a capo at the seventh fret and the slide part in open E. Guitar World writes of a capo at the fifth fret for the rhythm.",
+        "es": "En Let It Bleed (1969) tocó todas las guitarras, según Guitar.com: la rítmica principal en afinación estándar con cejilla en el séptimo traste y la parte de slide en Mi abierto. Guitar World habla de cejilla en el quinto traste para la rítmica.",
+        "de": "Auf Let It Bleed (1969) spielte er laut Guitar.com alle Gitarrenparts: die Hauptrhythmusgitarre in Standardstimmung mit Kapodaster im 7. Bund und den Slide-Part in Open E. Guitar World schreibt für die Rhythmusgitarre von einem Kapodaster im 5. Bund.",
+        "fr": "Sur Let It Bleed (1969), il a joué toutes les guitares, d'après Guitar.com : la rythmique principale en accordage standard avec capodastre en 7e case et la partie de slide en open E. Guitar World parle d'un capodastre en 5e case pour la rythmique."
+      },
+      "sources": ["gc-moments", "gw-best-riffs"]
     }
   ],
-  "strings": [],
-  "legacy": {
-    "bio": "Keith Richards (born 1943) is the rhythm guitar architect of the Rolling Stones. His interlocking guitar parts with Ronnie Wood (and previously Mick Taylor and Brian Jones) created the 'two guitars as one' approach that defined the Stones' sound. Richards learned Open G tuning from Ry Cooder in 1968 and made it his signature. His rhythm playing is deceptively complex - what sounds like simple riffs are actually sophisticated combinations of bass lines, chords, and lead fills played simultaneously. Beyond music, Richards' survival of legendary excess made him a rock icon.",
-    "gearNotes": "Keith's famous 5-string open G tuning (removing the low E string) was inspired by banjo and bottleneck blues players. The removed string simplifies fingering and prevents the droning low E from muddying the open G chord. He tunes D-G-D-G-B-D and often capos at various frets. His Telecasters (especially 'Micawber') are his primary instruments, modified with humbucker pickups. Richards uses medium gauge strings to balance the open tuning's tension requirements. His '5-string weaving' technique creates rhythm parts that function as both bass and melody.",
-    "stringBrand": "Ernie Ball",
-    "stringGauge": ".011-.048 (typical)"
+  "strings": [
+    {
+      "brand": "Ernie Ball",
+      "gauges": [0.011, 0.015, 0.018, 0.03, 0.042],
+      "note": {
+        "en": "A custom five-string set with a plain .018. Guitar World wrote in 2019 that Ernie Ball makes it for him and that he had used the brand's strings for several decades. Andy Babiuk, author of the book Rolling Stones Gear, gave the same gauges in 2016 for Micawber, the Telecaster Keith had reached for on almost any Stones song in open G for more than 40 years.",
+        "es": "Un juego de cinco cuerdas hecho a medida, con una .018 lisa. Guitar World escribió en 2019 que Ernie Ball se lo fabrica y que llevaba varias décadas usando cuerdas de esa marca. Andy Babiuk, autor del libro Rolling Stones Gear, dio los mismos calibres en 2016 para Micawber, la Telecaster a la que Keith recurría desde hacía más de 40 años para casi cualquier canción de los Stones en Sol abierto.",
+        "de": "Ein eigens gefertigter Fünfsaitensatz mit einer blanken .018. Guitar World schrieb 2019, dass Ernie Ball ihn für ihn herstellt und dass er seit Jahrzehnten Saiten der Marke spielt. Andy Babiuk, Autor des Buches Rolling Stones Gear, nannte 2016 dieselben Stärken für Micawber, die Telecaster, zu der Keith seit über 40 Jahren bei fast jedem Stones-Song in Open G griff.",
+        "fr": "Un jeu de cinq cordes fait sur mesure, avec un .018 lisse. Guitar World écrivait en 2019 qu'Ernie Ball le fabrique pour lui et qu'il jouait les cordes de la marque depuis plusieurs décennies. Andy Babiuk, auteur du livre Rolling Stones Gear, donnait en 2016 les mêmes tirants pour Micawber, la Telecaster que Keith prenait depuis plus de 40 ans pour presque tous les morceaux des Stones en open G."
+      },
+      "sources": ["gw-studio-rig", "reverb-micawber"]
+    }
+  ],
+  "text": {
+    "summary": {
+      "en": "Keith Richards recorded Honky Tonk Women, Brown Sugar, Tumbling Dice and Start Me Up in open G on five strings, G D G B D from low to high, with the low E string taken off. Jumpin' Jack Flash and Street Fighting Man were cut on acoustic guitars in open D, and Hal Leonard transcribes Gimme Shelter in open E. In 2019 Guitar World gave his strings as a custom Ernie Ball five-string set, .011 to .042.",
+      "es": "Keith Richards grabó Honky Tonk Women, Brown Sugar, Tumbling Dice y Start Me Up en Sol abierto a cinco cuerdas, Sol Re Sol Si Re de grave a agudo, sin la sexta cuerda. Jumpin' Jack Flash y Street Fighting Man se grabaron con guitarras acústicas en Re abierto, y Hal Leonard transcribe Gimme Shelter en Mi abierto. En 2019, Guitar World daba como sus cuerdas un juego Ernie Ball de cinco cuerdas hecho a medida, de .011 a .042.",
+      "de": "Keith Richards nahm Honky Tonk Women, Brown Sugar, Tumbling Dice und Start Me Up in Open G auf fünf Saiten auf, von tief nach hoch G D G H D, ohne die tiefe E-Saite. Jumpin' Jack Flash und Street Fighting Man entstanden auf Akustikgitarren in Open D, und Hal Leonard transkribiert Gimme Shelter in Open E. 2019 nannte Guitar World als seine Saiten einen eigens gefertigten Fünfsaitensatz von Ernie Ball, .011 bis .042.",
+      "fr": "Keith Richards a enregistré Honky Tonk Women, Brown Sugar, Tumbling Dice et Start Me Up en open G à cinq cordes, Sol Ré Sol Si Ré du grave à l'aigu, sans la corde de Mi grave. Jumpin' Jack Flash et Street Fighting Man ont été enregistrés sur des guitares acoustiques en open D, et Hal Leonard transcrit Gimme Shelter en open E. En 2019, Guitar World donnait comme cordes un jeu Ernie Ball de cinq cordes fait sur mesure, en .011-.042.",
+      "sources": ["gw-lespaul", "pg-life", "gw-best-riffs", "gc-moments", "gp-cassette", "hl-gimme-shelter", "gw-studio-rig"]
+    },
+    "setup": [
+      {
+        "en": "In 1983 he said the whole idea of taking off the sixth string was to have the root on the bottom. Most people used open tunings just for slide, he said in 2002, but he wanted one for rhythm guitar, and the Telecaster lent itself to a dry, five-string drone. In 2023 he called it a mystery how much space opens up for the other instruments once the bottom string is gone.",
+        "es": "En 1983 explicó que la idea de quitar la sexta cuerda era tener la tónica abajo del todo. En 2002 contó que casi todo el mundo usaba las afinaciones abiertas solo para slide, pero que él quería una para la guitarra rítmica, y que la Telecaster se prestaba a un bordón seco a cinco cuerdas. En 2023 decía que sigue siendo un misterio para él cuánto espacio queda para los demás instrumentos al quitar la cuerda grave.",
+        "de": "1983 sagte er, der ganze Sinn dahinter, die sechste Saite wegzulassen, sei der Grundton ganz unten gewesen. Die meisten nutzten offene Stimmungen nur für Slide, sagte er 2002, er aber wollte eine für die Rhythmusgitarre, und die Telecaster eigne sich für einen trockenen Bordun auf fünf Saiten. 2023 nannte er es ein Rätsel, wie viel Platz für die anderen Instrumente entsteht, wenn die tiefste Saite fehlt.",
+        "fr": "En 1983, il expliquait que tout l'intérêt d'enlever la sixième corde était d'avoir la fondamentale en bas. En 2002, il disait que la plupart des guitaristes n'utilisaient les accordages ouverts que pour le slide, alors que lui en voulait un pour la rythmique, et que la Telecaster se prêtait bien à un bourdon sec sur cinq cordes. En 2023, il trouvait toujours mystérieux qu'il se libère autant de place pour les autres instruments une fois la corde grave enlevée.",
+        "sources": ["gp-1983", "gw-lespaul", "mr-five-string"]
+      },
+      {
+        "en": "He recorded the acoustic guitars on Jumpin' Jack Flash and Street Fighting Man into early Philips cassette recorders, with the little plastic mic slammed into the guitar, overloading them to get the drive and dryness of an acoustic with distortion. On Street Fighting Man the only electric instrument is the bass, which he overdubbed afterwards.",
+        "es": "Grabó las acústicas de Jumpin' Jack Flash y Street Fighting Man en los primeros grabadores de casete Philips, con el pequeño micro de plástico metido en la guitarra, saturándolos para tener el empuje y la sequedad de una acústica pero con distorsión. En Street Fighting Man el único instrumento eléctrico es el bajo, que él mismo grabó después.",
+        "de": "Die Akustikgitarren von Jumpin' Jack Flash und Street Fighting Man nahm er über frühe Kassettenrekorder von Philips auf, das kleine Plastikmikro direkt in die Gitarre gesteckt, und übersteuerte sie, um den Druck und die Trockenheit einer Akustikgitarre mit Verzerrung zu bekommen. Auf Street Fighting Man ist der Bass, den er nachträglich einspielte, das einzige elektrische Instrument.",
+        "fr": "Il enregistrait les acoustiques de Jumpin' Jack Flash et de Street Fighting Man dans les premiers magnétophones à cassette Philips, le petit micro en plastique enfoncé dans la guitare, en les saturant pour obtenir le mordant et la sécheresse d'une acoustique, mais avec de la distorsion. Sur Street Fighting Man, le seul instrument électrique est la basse, qu'il a ajoutée ensuite lui-même.",
+        "sources": ["gw-10-riffs", "gp-cassette"]
+      },
+      {
+        "en": "He learned Nashville tuning, standard tuning with the four lower strings swapped for thinner ones an octave up, from someone in the band of the country singer George Jones in San Antonio in 1963. On Jumpin' Jack Flash he put a Nashville-tuned acoustic over the Hummingbird. On Wild Horses, Guitar.com writes, he played a 12-string in open G while Mick Taylor played a second acoustic in Nashville tuning.",
+        "es": "Aprendió la afinación Nashville, la estándar con las cuatro cuerdas graves cambiadas por otras más finas una octava más arriba, de alguien de la banda del cantante country George Jones, en San Antonio en 1963. En Jumpin' Jack Flash puso una acústica con afinación Nashville encima de la Hummingbird. En Wild Horses, según Guitar.com, tocó una de 12 cuerdas en Sol abierto mientras Mick Taylor tocaba una segunda acústica con afinación Nashville.",
+        "de": "Die Nashville-Stimmung, Standardstimmung mit den vier tiefen Saiten durch dünnere eine Oktave höher ersetzt, lernte er 1963 in San Antonio von jemandem aus der Band des Countrysängers George Jones. Auf Jumpin' Jack Flash legte er eine Akustikgitarre in Nashville-Stimmung über die Hummingbird. Auf Wild Horses spielte er laut Guitar.com eine Zwölfsaitige in Open G, während Mick Taylor eine zweite Akustikgitarre in Nashville-Stimmung spielte.",
+        "fr": "Il a appris l'accordage Nashville, l'accordage standard dont les quatre cordes graves sont remplacées par des cordes plus fines accordées une octave plus haut, auprès d'un musicien du groupe du chanteur country George Jones, à San Antonio en 1963. Sur Jumpin' Jack Flash, il a posé une acoustique en accordage Nashville par-dessus la Hummingbird. Sur Wild Horses, d'après Guitar.com, il jouait une 12 cordes en open G pendant que Mick Taylor jouait une deuxième acoustique en accordage Nashville.",
+        "sources": ["gw-lespaul", "gc-moments"]
+      },
+      {
+        "en": "His longtime guitar tech Pierre de Beauport picked the guitars for the Crosseyed Heart sessions, and the usual ones included the Telecasters Keith calls Micawber and Malcolm, both set up in five-string open G. De Beauport also respaced the nut of one of his Martin tiples to five double courses and tuned it to open G. Micawber's worn brass bridge has only five saddles, Babiuk wrote.",
+        "es": "Su técnico de guitarras de siempre, Pierre de Beauport, elegía las guitarras para las sesiones de Crosseyed Heart, y entre las habituales estaban las Telecaster que Keith llama Micawber y Malcolm, las dos montadas en Sol abierto a cinco cuerdas. De Beauport también cambió el espaciado de la cejuela de uno de sus tiples Martin para dejarlo en cinco órdenes dobles y lo afinó en Sol abierto. El puente de latón de Micawber, muy gastado, solo tiene cinco silletas, según Babiuk.",
+        "de": "Sein langjähriger Gitarrentechniker Pierre de Beauport stellte die Gitarren für die Aufnahmen zu Crosseyed Heart zusammen, und zu den üblichen gehörten die Telecasters, die Keith Micawber und Malcolm nennt, beide für Open G auf fünf Saiten eingerichtet. De Beauport änderte außerdem die Abstände am Sattel einer seiner Martin-Tiples auf fünf Doppelchöre und stimmte sie auf Open G. Die abgenutzte Messingbrücke von Micawber hat nur fünf Reiter, schrieb Babiuk.",
+        "fr": "Son technicien guitare de longue date, Pierre de Beauport, choisissait les guitares pour les séances de Crosseyed Heart, et parmi les habituelles figuraient les Telecaster que Keith appelle Micawber et Malcolm, toutes deux réglées en open G à cinq cordes. De Beauport a aussi modifié l'espacement du sillet d'un de ses tiples Martin pour en faire cinq chœurs doubles, accordés en open G. Le chevalet en laiton usé de Micawber n'a que cinq pontets, écrivait Babiuk.",
+        "sources": ["gw-studio-rig", "reverb-micawber"]
+      }
+    ]
   }
 }
