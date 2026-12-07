@@ -299,15 +299,15 @@
       },
       "band": "Sonic Youth",
       "note": {
-        "en": "On the Washing Machine tour of 1995 he played it in AF#EF#EB or another tuning built on F#.",
-        "es": "En la gira de Washing Machine, en 1995, la tocaba en AF#EF#EB o en otra afinación basada en Fa#.",
-        "de": "Auf der Washing-Machine-Tour 1995 spielte er den Song in A Fis E Fis E H oder einer anderen Stimmung, die auf Fis aufbaut.",
-        "fr": "Pendant la tournée Washing Machine, en 1995, il le jouait en AF#EF#EB ou dans un autre accordage construit sur Fa#."
+        "en": "In 1995, on the Washing Machine tour, he played it in AF#EF#EB or another tuning built on F#.",
+        "es": "En 1995, en la gira de Washing Machine, la tocaba en AF#EF#EB o en otra afinación basada en Fa#.",
+        "de": "1995, auf der Washing-Machine-Tour, spielte er den Song in A Fis E Fis E H oder einer anderen Stimmung, die auf Fis aufbaut.",
+        "fr": "En 1995, pendant la tournée Washing Machine, il le jouait en AF#EF#EB ou dans un autre accordage construit sur Fa#."
       },
       "sources": ["sy-tunings", "sy-notes", "sy-tuninglist"]
     },
     {
-      "title": "Bull in the Heather",
+      "title": "Bull In The Heather",
       "tuning": {
         "label": "GGCGCD",
         "notes": ["G2", "G2", "C3", "G3", "C4", "D4"]
