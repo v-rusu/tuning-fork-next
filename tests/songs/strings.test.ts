@@ -1,12 +1,12 @@
 /**
  * The four `songs.json` files. The build fails on a key or placeholder that a
- * page reads and does not find, but only for the cases today's data reaches:
- * no published song has parts in different tunings, so `lead.tunings`,
- * `description.someTuner` and `band.partArtists` are read by no page yet, and
- * no band page has one song or one tuning (`band.lead.one.*`,
- * `band.lead.other.one`), and every guitarist of a published band has both
- * strings and setup (so `band.guitarists.setup`, `.strings` and `.names` are
- * read by no page). These tests check every key in every language.
+ * page reads and does not find, but only for the cases the published data
+ * reaches: some keys are read only when a song or a band has such data (parts
+ * in different tunings, a band of one song or of one tuning, a guitarist
+ * without a strings entry or a setup paragraph). `agents.md` lists those cases
+ * under "Song and band pages", in the sentence that begins "Some keys are read
+ * only for data that the published songs and bands may not have". These tests
+ * check every key in every language, whichever cases the data reaches.
  */
 import { describe, expect, it } from 'vitest';
 import en from '../../src/i18n/locales/en/songs.json';
