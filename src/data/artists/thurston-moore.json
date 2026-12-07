@@ -2,7 +2,7 @@
   "name": "Thurston Moore",
   "bands": ["Sonic Youth"],
   "genre": "grunge_alt_rock",
-  "checked": "2026-12-03",
+  "checked": "2026-12-07",
   "status": "sourced",
   "sources": [
     {
@@ -10,28 +10,28 @@
       "url": "https://web.archive.org/web/20241214190231/http://www.sonicyouth.com/mustang/tab/tunings.html",
       "title": "Sonic Youth Tuning Tutorial: tunings by album",
       "publisher": "sonicyouth.com (Internet Archive copy)",
-      "read": "2026-12-03"
+      "read": "2026-12-07"
     },
     {
       "id": "sy-notes",
       "url": "https://web.archive.org/web/20260305115017/http://www.sonicyouth.com/mustang/tab/notes.html",
       "title": "Sonic Youth Tuning Tutorial: notes",
       "publisher": "sonicyouth.com (Internet Archive copy)",
-      "read": "2026-12-03"
+      "read": "2026-12-07"
     },
     {
       "id": "sy-tuninglist",
       "url": "https://web.archive.org/web/20250108182935/http://www.sonicyouth.com/mustang/tab/tuninglist.html",
       "title": "Sonic Youth Tuning Tutorial: list of tunings",
       "publisher": "sonicyouth.com (Internet Archive copy)",
-      "read": "2026-12-03"
+      "read": "2026-12-07"
     },
     {
       "id": "pg-moore",
       "url": "https://www.premierguitar.com/features/artist-features/thurston-moore-stays-radical",
       "title": "Noise-Rocker Thurston Moore Stays Radical on His New Solo Release",
       "publisher": "Premier Guitar",
-      "read": "2026-12-03"
+      "read": "2026-12-07"
     },
     {
       "id": "gw-moore-tunings",
@@ -82,6 +82,13 @@
         "notes": ["A2", "C3", "C3", "G3", "G#3", "C4"]
       },
       "sources": ["sy-notes", "sy-tuninglist", "gw-moore-tunings"]
+    },
+    {
+      "tuning": {
+        "label": "CCEBGD",
+        "notes": ["C3", "C3", "E3", "B3", "G3", "D4"]
+      },
+      "sources": ["sy-tunings", "sy-notes", "sy-tuninglist"]
     },
     {
       "tuning": {
@@ -153,7 +160,8 @@
         "label": "F#F#F#F#EB",
         "notes": ["F#2", "F#2", "F#3", "F#3", "E3", "B3"]
       },
-      "sources": ["sy-notes"]
+      "band": "Sonic Youth",
+      "sources": ["sy-tunings", "sy-notes"]
     },
     {
       "title": "100%",
@@ -161,21 +169,23 @@
         "label": "F#F#F#F#EB",
         "notes": ["F#2", "F#2", "F#3", "F#3", "E3", "B3"]
       },
+      "band": "Sonic Youth",
       "note": {
         "en": "He plays it with a slide and has said the tuning does not really matter for it.",
         "es": "La toca con slide y ha dicho que en esta canción la afinación no importa demasiado.",
         "de": "Er spielt den Song mit Slide und meint, die Stimmung sei dabei eigentlich egal.",
         "fr": "Il le joue au bottleneck et dit que l'accordage n'a pas vraiment d'importance sur ce morceau."
       },
-      "sources": ["sy-notes"]
+      "sources": ["sy-tunings", "sy-notes"]
     },
     {
-      "title": "Teenage Riot",
+      "title": "Teen Age Riot",
       "tuning": {
         "label": "GABDEG",
         "notes": ["G2", "A2", "B2", "D3", "E3", "G3"]
       },
-      "sources": ["sy-notes"]
+      "band": "Sonic Youth",
+      "sources": ["sy-tunings", "sy-notes"]
     },
     {
       "title": "Silver Rocket",
@@ -183,7 +193,95 @@
         "label": "ACCGG#C",
         "notes": ["A2", "C3", "C3", "G3", "G#3", "C4"]
       },
-      "sources": ["sy-notes", "gw-moore-tunings"]
+      "band": "Sonic Youth",
+      "sources": ["sy-tunings", "sy-notes", "gw-moore-tunings"]
+    },
+    {
+      "title": "The Sprawl",
+      "tuning": {
+        "label": "CCEBGD",
+        "notes": ["C3", "C3", "E3", "B3", "G3", "D4"]
+      },
+      "band": "Sonic Youth",
+      "sources": ["sy-tunings", "sy-notes"]
+    },
+    {
+      "title": "'Cross the Breeze",
+      "tuning": {
+        "label": "CCEBGD",
+        "notes": ["C3", "C3", "E3", "B3", "G3", "D4"]
+      },
+      "band": "Sonic Youth",
+      "sources": ["sy-tunings", "sy-notes"]
+    },
+    {
+      "title": "Total Trash",
+      "tuning": {
+        "label": "GGDDD#D#",
+        "notes": ["G2", "G2", "D3", "D3", "D#3", "D#3"]
+      },
+      "band": "Sonic Youth",
+      "sources": ["sy-tunings", "sy-notes"]
+    },
+    {
+      "title": "Hey Joni",
+      "tuning": {
+        "label": "GABDEG",
+        "notes": ["G2", "A2", "B2", "D3", "E3", "G3"]
+      },
+      "band": "Sonic Youth",
+      "sources": ["sy-tunings", "sy-notes"]
+    },
+    {
+      "title": "Candle",
+      "tuning": {
+        "label": "ACCGG#C",
+        "notes": ["A2", "C3", "C3", "G3", "G#3", "C4"]
+      },
+      "band": "Sonic Youth",
+      "sources": ["sy-tunings", "sy-notes"]
+    },
+    {
+      "title": "Kissability",
+      "tuning": {
+        "label": "ACCGG#C",
+        "notes": ["A2", "C3", "C3", "G3", "G#3", "C4"]
+      },
+      "band": "Sonic Youth",
+      "sources": ["sy-tunings", "sy-notes"]
+    },
+    {
+      "title": "The Wonder",
+      "tuning": {
+        "label": "GGDDD#D#",
+        "notes": ["G2", "G2", "D3", "D3", "D#3", "D#3"]
+      },
+      "band": "Sonic Youth",
+      "sources": ["sy-tunings", "sy-notes"]
+    },
+    {
+      "title": "Hyperstation",
+      "tuning": {
+        "label": "GGDDD#D#",
+        "notes": ["G2", "G2", "D3", "D3", "D#3", "D#3"]
+      },
+      "band": "Sonic Youth",
+      "sources": ["sy-tunings", "sy-notes"]
+    },
+    {
+      "title": "Eliminator Jr.",
+      "tuning": {
+        "label": "GGDDD#D#",
+        "notes": ["G2", "G2", "D3", "D3", "D#3", "D#3"]
+      },
+      "band": "Sonic Youth",
+      "note": {
+        "en": "The author of the tuning tutorial on sonicyouth.com says the band itself confirmed this tuning.",
+        "es": "El autor del tutorial de afinaciones de sonicyouth.com dice que esta afinación la confirmó el propio grupo.",
+        "de": "Der Autor des Stimmungs-Tutorials auf sonicyouth.com schreibt, die Band selbst habe diese Stimmung bestätigt.",
+        "fr": "L'auteur du tutoriel des accordages de sonicyouth.com dit que cet accordage a été confirmé par le groupe lui-même."
+      },
+      "sources": ["sy-tunings", "sy-notes"]
     },
     {
       "title": "Schizophrenia",
@@ -191,7 +289,8 @@
         "label": "F#F#GGAA",
         "notes": ["F#2", "F#2", "G3", "G3", "A3", "A3"]
       },
-      "sources": ["sy-notes"]
+      "band": "Sonic Youth",
+      "sources": ["sy-tunings", "sy-notes"]
     },
     {
       "title": "Bull in the Heather",
@@ -199,7 +298,8 @@
         "label": "GGDDD#D#",
         "notes": ["G2", "G2", "D3", "D3", "D#3", "D#3"]
       },
-      "sources": ["sy-notes"]
+      "band": "Sonic Youth",
+      "sources": ["sy-tunings", "sy-notes"]
     },
     {
       "title": "Sunday",
@@ -207,13 +307,14 @@
         "label": "CGDGBB",
         "notes": ["C2", "G2", "D3", "G3", "B3", "B3"]
       },
+      "band": "Sonic Youth",
       "note": {
         "en": "By 2006 he was playing it in CGDGCD, since he did not use the high strings on it anyway.",
         "es": "En 2006 ya la tocaba en CGDGCD, porque de todos modos no usaba las cuerdas agudas en ella.",
         "de": "2006 spielte er den Song schon in CGDGCD, weil er die hohen Saiten dabei ohnehin nicht brauchte.",
         "fr": "En 2006, il le jouait déjà en CGDGCD, puisqu'il n'utilisait de toute façon pas les cordes aiguës sur ce morceau."
       },
-      "sources": ["sy-notes"]
+      "sources": ["sy-tunings", "sy-notes"]
     },
     {
       "title": "Incinerate",
@@ -221,6 +322,7 @@
         "label": "DD#A#D#GG",
         "notes": ["D2", "D#2", "A#2", "D#3", "G3", "G3"]
       },
+      "band": "Sonic Youth",
       "note": {
         "en": "sonicyouth.com says the tunings of Rather Ripped were confirmed by guitar techs.",
         "es": "Según sonicyouth.com, las afinaciones de Rather Ripped las confirmaron los técnicos de guitarra.",

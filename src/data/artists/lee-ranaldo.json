@@ -1,0 +1,420 @@
+{
+  "name": "Lee Ranaldo",
+  "bands": ["Sonic Youth"],
+  "genre": "grunge_alt_rock",
+  "checked": "2026-12-07",
+  "status": "sourced",
+  "sources": [
+    {
+      "id": "sy-tunings",
+      "url": "https://web.archive.org/web/20241214190231/http://www.sonicyouth.com/mustang/tab/tunings.html",
+      "title": "Sonic Youth Tuning Tutorial: tunings by album",
+      "publisher": "sonicyouth.com (Internet Archive copy)",
+      "read": "2026-12-07"
+    },
+    {
+      "id": "sy-notes",
+      "url": "https://web.archive.org/web/20260305115017/http://www.sonicyouth.com/mustang/tab/notes.html",
+      "title": "Sonic Youth Tuning Tutorial: notes",
+      "publisher": "sonicyouth.com (Internet Archive copy)",
+      "read": "2026-12-07"
+    },
+    {
+      "id": "sy-tuninglist",
+      "url": "https://web.archive.org/web/20250108182935/http://www.sonicyouth.com/mustang/tab/tuninglist.html",
+      "title": "Sonic Youth Tuning Tutorial: list of tunings",
+      "publisher": "sonicyouth.com (Internet Archive copy)",
+      "read": "2026-12-07"
+    },
+    {
+      "id": "pg-ranaldo",
+      "url": "https://www.premierguitar.com/artists/fearlessly-forward-lee-ranaldo",
+      "title": "Fearlessly Forward: Lee Ranaldo",
+      "publisher": "Premier Guitar",
+      "read": "2026-12-07"
+    },
+    {
+      "id": "fender-zine",
+      "url": "https://web.archive.org/web/20230716152050/http://www.sonicyouth.com/mustang/eq/gearzine.html",
+      "title": "Fender gear zine (2009): interviews with Sonic Youth's guitar techs",
+      "publisher": "sonicyouth.com (Internet Archive copy)",
+      "read": "2026-12-07"
+    },
+    {
+      "id": "fender-jazzblaster",
+      "url": "https://www.fender.com/articles/behind-the-scenes/iconic-mods-how-sonic-youth-invented-the-jazzblaster",
+      "title": "Iconic Mods: How Sonic Youth Invented the 'Jazzblaster'",
+      "publisher": "Fender",
+      "read": "2026-12-07"
+    },
+    {
+      "id": "mr-ranaldo-jazzmaster",
+      "url": "https://www.musicradar.com/reviews/guitars/fender-lee-ranaldo-jazzmaster-288332",
+      "title": "Fender Lee Ranaldo Jazzmaster review",
+      "publisher": "MusicRadar",
+      "read": "2026-12-07"
+    },
+    {
+      "id": "gw-ranaldo",
+      "url": "https://www.guitarworld.com/features/interview-sonic-youths-lee-ranaldo-discusses-gear-and-his-new-album-between",
+      "title": "Interview: Sonic Youth's Lee Ranaldo Discusses Gear and His New Album, 'Between the Times and the Tides'",
+      "publisher": "Guitar World",
+      "read": "2026-12-07"
+    }
+  ],
+  "tunings": [
+    {
+      "tuning": {
+        "label": "GGDDGG",
+        "notes": ["G2", "G2", "D3", "D3", "G3", "G3"]
+      },
+      "sources": ["sy-tunings", "sy-notes", "sy-tuninglist"]
+    },
+    {
+      "tuning": {
+        "label": "EBEEAB",
+        "notes": ["E2", "B2", "E3", "E3", "A3", "B3"]
+      },
+      "sources": ["sy-tunings", "sy-notes", "sy-tuninglist"]
+    },
+    {
+      "tuning": {
+        "label": "AAEEAA",
+        "notes": ["A2", "A2", "E3", "E3", "A3", "A3"]
+      },
+      "sources": ["sy-tunings", "sy-notes", "sy-tuninglist"]
+    },
+    {
+      "tuning": {
+        "label": "GGC#DGG",
+        "notes": ["G2", "G2", "C#3", "D3", "G3", "G3"]
+      },
+      "note": {
+        "en": "GGDDGG with the fourth string a half step lower, on C#.",
+        "es": "Es GGDDGG con la cuarta cuerda medio tono más grave, en Do#.",
+        "de": "GGDDGG, nur mit der vierten Saite einen Halbton tiefer auf Cis.",
+        "fr": "C'est GGDDGG avec la quatrième corde un demi-ton plus bas, en Do#."
+      },
+      "sources": ["sy-tunings", "sy-notes", "sy-tuninglist"]
+    },
+    {
+      "tuning": {
+        "label": "F#F#F#F#EB",
+        "notes": ["F#2", "F#2", "F#3", "F#3", "E3", "B3"]
+      },
+      "note": {
+        "en": "Thurston Moore played Kool Thing and 100% in this tuning too.",
+        "es": "Thurston Moore también tocó Kool Thing y 100% con esta afinación.",
+        "de": "Thurston Moore spielte Kool Thing und 100% ebenfalls in dieser Stimmung.",
+        "fr": "Thurston Moore a lui aussi joué Kool Thing et 100% dans cet accordage."
+      },
+      "sources": ["sy-tunings", "sy-notes", "sy-tuninglist"]
+    },
+    {
+      "tuning": {
+        "label": "EEEEF#F#",
+        "notes": ["E2", "E2", "E3", "E3", "F#3", "F#3"]
+      },
+      "sources": ["sy-tunings", "sy-notes", "sy-tuninglist"]
+    },
+    {
+      "tuning": {
+        "label": "DDDDAA",
+        "notes": ["D2", "D2", "D3", "D3", "A3", "A3"]
+      },
+      "sources": ["sy-tunings", "sy-notes", "sy-tuninglist"]
+    },
+    {
+      "tuning": {
+        "label": "GGCGCD",
+        "notes": ["G2", "G2", "C3", "G3", "C4", "D4"]
+      },
+      "sources": ["sy-tunings", "sy-notes", "sy-tuninglist"]
+    },
+    {
+      "tuning": {
+        "label": "GGDAGA",
+        "notes": ["G2", "G2", "D3", "A3", "G3", "A3"]
+      },
+      "sources": ["sy-tunings", "sy-notes", "sy-tuninglist"]
+    },
+    {
+      "tuning": {
+        "label": "D#D#A#D#GG",
+        "notes": ["D#2", "D#2", "A#2", "D#3", "G3", "G3"]
+      },
+      "note": {
+        "en": "When the writing for Rather Ripped began he used the same D D# A# D# G G as Thurston Moore, then raised the sixth string to D# to have it in unison with the fifth.",
+        "es": "Cuando empezaron a componer Rather Ripped usaba la misma afinación que Thurston Moore, Re Re# La# Re# Sol Sol, y luego subió la sexta cuerda a Re# para tenerla al unísono con la quinta.",
+        "de": "Als die Arbeit an Rather Ripped begann, spielte er wie Thurston Moore in D Dis Ais Dis G G und stimmte dann die sechste Saite auf Dis hoch, im Unisono mit der fünften.",
+        "fr": "Au début de l'écriture de Rather Ripped, il utilisait le même accordage que Thurston Moore, Ré Ré# La# Ré# Sol Sol, puis il a remonté la sixième corde en Ré# pour la mettre à l'unisson avec la cinquième."
+      },
+      "sources": ["sy-tunings", "sy-notes", "sy-tuninglist"]
+    }
+  ],
+  "songs": [
+    {
+      "title": "Schizophrenia",
+      "tuning": {
+        "label": "DDDDAA",
+        "notes": ["D2", "D2", "D3", "D3", "A3", "A3"]
+      },
+      "band": "Sonic Youth",
+      "note": {
+        "en": "The author of the tuning tutorial on sonicyouth.com says the tuning was first worked out by ear and that he later confirmed it with his own eyes.",
+        "es": "El autor del tutorial de afinaciones de sonicyouth.com dice que la afinación se sacó primero de oído y que más tarde la confirmó con sus propios ojos.",
+        "de": "Der Autor des Stimmungs-Tutorials auf sonicyouth.com schreibt, die Stimmung sei zuerst nach Gehör ermittelt worden und er habe sich später mit eigenen Augen davon überzeugt.",
+        "fr": "L'auteur du tutoriel des accordages de sonicyouth.com dit que l'accordage a d'abord été relevé à l'oreille, et qu'il l'a ensuite vérifié de ses propres yeux."
+      },
+      "sources": ["sy-tunings", "sy-notes"]
+    },
+    {
+      "title": "Teen Age Riot",
+      "tuning": {
+        "label": "GGDDGG",
+        "notes": ["G2", "G2", "D3", "D3", "G3", "G3"]
+      },
+      "band": "Sonic Youth",
+      "sources": ["sy-tunings", "sy-notes"]
+    },
+    {
+      "title": "Silver Rocket",
+      "tuning": {
+        "label": "AAEEAA",
+        "notes": ["A2", "A2", "E3", "E3", "A3", "A3"]
+      },
+      "band": "Sonic Youth",
+      "sources": ["sy-tunings", "sy-notes"]
+    },
+    {
+      "title": "The Sprawl",
+      "tuning": {
+        "label": "GGDDGG",
+        "notes": ["G2", "G2", "D3", "D3", "G3", "G3"]
+      },
+      "band": "Sonic Youth",
+      "sources": ["sy-tunings", "sy-notes"]
+    },
+    {
+      "title": "'Cross the Breeze",
+      "tuning": {
+        "label": "EEEEF#F#",
+        "notes": ["E2", "E2", "E3", "E3", "F#3", "F#3"]
+      },
+      "band": "Sonic Youth",
+      "sources": ["sy-tunings", "sy-notes"]
+    },
+    {
+      "title": "Eric's Trip",
+      "tuning": {
+        "label": "EBEEAB",
+        "notes": ["E2", "B2", "E3", "E3", "A3", "B3"]
+      },
+      "band": "Sonic Youth",
+      "sources": ["sy-tunings", "sy-notes"]
+    },
+    {
+      "title": "Total Trash",
+      "tuning": {
+        "label": "GGDDGG",
+        "notes": ["G2", "G2", "D3", "D3", "G3", "G3"]
+      },
+      "band": "Sonic Youth",
+      "sources": ["sy-tunings", "sy-notes"]
+    },
+    {
+      "title": "Hey Joni",
+      "tuning": {
+        "label": "EBEEAB",
+        "notes": ["E2", "B2", "E3", "E3", "A3", "B3"]
+      },
+      "band": "Sonic Youth",
+      "sources": ["sy-tunings", "sy-notes"]
+    },
+    {
+      "title": "Candle",
+      "tuning": {
+        "label": "AAEEAA",
+        "notes": ["A2", "A2", "E3", "E3", "A3", "A3"]
+      },
+      "band": "Sonic Youth",
+      "sources": ["sy-tunings", "sy-notes"]
+    },
+    {
+      "title": "Kissability",
+      "tuning": {
+        "label": "EBEEAB",
+        "notes": ["E2", "B2", "E3", "E3", "A3", "B3"]
+      },
+      "band": "Sonic Youth",
+      "sources": ["sy-tunings", "sy-notes"]
+    },
+    {
+      "title": "The Wonder",
+      "tuning": {
+        "label": "GGC#DGG",
+        "notes": ["G2", "G2", "C#3", "D3", "G3", "G3"]
+      },
+      "band": "Sonic Youth",
+      "note": {
+        "en": "In 2007 he played it in GGDDGG.",
+        "es": "En 2007 la tocaba en GGDDGG.",
+        "de": "2007 spielte er den Song in GGDDGG.",
+        "fr": "En 2007, il le jouait en GGDDGG."
+      },
+      "sources": ["sy-tunings", "sy-notes"]
+    },
+    {
+      "title": "Hyperstation",
+      "tuning": {
+        "label": "GGC#DGG",
+        "notes": ["G2", "G2", "C#3", "D3", "G3", "G3"]
+      },
+      "band": "Sonic Youth",
+      "sources": ["sy-tunings", "sy-notes"]
+    },
+    {
+      "title": "Eliminator Jr.",
+      "tuning": {
+        "label": "GGDDGG",
+        "notes": ["G2", "G2", "D3", "D3", "G3", "G3"]
+      },
+      "band": "Sonic Youth",
+      "sources": ["sy-tunings", "sy-notes"]
+    },
+    {
+      "title": "Kool Thing",
+      "tuning": {
+        "label": "F#F#F#F#EB",
+        "notes": ["F#2", "F#2", "F#3", "F#3", "E3", "B3"]
+      },
+      "band": "Sonic Youth",
+      "sources": ["sy-tunings", "sy-notes"]
+    },
+    {
+      "title": "100%",
+      "tuning": {
+        "label": "F#F#F#F#EB",
+        "notes": ["F#2", "F#2", "F#3", "F#3", "E3", "B3"]
+      },
+      "band": "Sonic Youth",
+      "note": {
+        "en": "In 1995, on the Washing Machine tour, he played it in AF#EF#EB or another tuning built on F#.",
+        "es": "En 1995, en la gira de Washing Machine, la tocaba en AF#EF#EB o en otra afinación basada en Fa#.",
+        "de": "1995, auf der Washing-Machine-Tour, spielte er den Song in A Fis E Fis E H oder einer anderen Stimmung, die auf Fis aufbaut.",
+        "fr": "En 1995, pendant la tournée Washing Machine, il le jouait en AF#EF#EB ou dans un autre accordage construit sur Fa#."
+      },
+      "sources": ["sy-tunings", "sy-notes", "sy-tuninglist"]
+    },
+    {
+      "title": "Bull in the Heather",
+      "tuning": {
+        "label": "GGCGCD",
+        "notes": ["G2", "G2", "C3", "G3", "C4", "D4"]
+      },
+      "band": "Sonic Youth",
+      "sources": ["sy-tunings", "sy-notes"]
+    },
+    {
+      "title": "Sunday",
+      "tuning": {
+        "label": "GGDAGA",
+        "notes": ["G2", "G2", "D3", "A3", "G3", "A3"]
+      },
+      "band": "Sonic Youth",
+      "note": {
+        "en": "He played the last verse with a slide.",
+        "es": "La última estrofa la tocaba con slide.",
+        "de": "Die letzte Strophe spielte er mit Slide.",
+        "fr": "Il jouait le dernier couplet au bottleneck."
+      },
+      "sources": ["sy-tunings", "sy-notes"]
+    },
+    {
+      "title": "Incinerate",
+      "tuning": {
+        "label": "D#D#A#D#GG",
+        "notes": ["D#2", "D#2", "A#2", "D#3", "G3", "G3"]
+      },
+      "band": "Sonic Youth",
+      "sources": ["sy-tunings", "sy-notes"]
+    }
+  ],
+  "strings": [
+    {
+      "brand": "Ernie Ball",
+      "gauges": [0.013, 0.017, 0.028, 0.032, 0.044, 0.054],
+      "note": {
+        "en": "For D D A E A D, the tuning of Angles, Shouts and Stranded on his 2012 solo album Between the Times and the Tides.",
+        "es": "Para Re Re La Mi La Re, la afinación de Angles, Shouts y Stranded en su disco en solitario de 2012, Between the Times and the Tides.",
+        "de": "Für D D A E A D, die Stimmung von Angles, Shouts und Stranded auf seinem Soloalbum Between the Times and the Tides von 2012.",
+        "fr": "Pour Ré Ré La Mi La Ré, l'accordage d'Angles, Shouts et Stranded sur son album solo de 2012, Between the Times and the Tides."
+      },
+      "sources": ["pg-ranaldo"]
+    },
+    {
+      "brand": "Ernie Ball",
+      "gauges": [0.017, 0.02, 0.026, 0.032, 0.047, 0.054],
+      "note": {
+        "en": "For D A# D F C A#, the tuning of Xtina as I Knew Her and Off the Wall on the same album.",
+        "es": "Para Re La# Re Fa Do La#, la afinación de Xtina as I Knew Her y Off the Wall en el mismo disco.",
+        "de": "Für D Ais D F C Ais, die Stimmung von Xtina as I Knew Her und Off the Wall auf demselben Album.",
+        "fr": "Pour Ré La# Ré Fa Do La#, l'accordage de Xtina as I Knew Her et Off the Wall sur le même album."
+      },
+      "sources": ["pg-ranaldo"]
+    }
+  ],
+  "text": {
+    "summary": {
+      "en": "Lee Ranaldo played Teen Age Riot, The Sprawl, Total Trash and Eliminator Jr. in GGDDGG, which is G G D D G G from low to high, and Eric's Trip, Hey Joni and Kissability in EBEEAB. His bandmate Thurston Moore played all of these in other tunings, but on Kool Thing and 100% the two were both in F#F#F#F#EB. Premier Guitar's 2012 list of his gear gives Ernie Ball strings, in gauges that depend on the tuning.",
+      "es": "Lee Ranaldo tocó Teen Age Riot, The Sprawl, Total Trash y Eliminator Jr. en GGDDGG, es decir, Sol Sol Re Re Sol Sol de grave a agudo, y Eric's Trip, Hey Joni y Kissability en EBEEAB. Su compañero de banda Thurston Moore tocaba todas ellas con otras afinaciones, pero en Kool Thing y 100% los dos estaban en F#F#F#F#EB. La lista de su equipo que publicó Premier Guitar en 2012 indica cuerdas Ernie Ball, con calibres que cambian según la afinación.",
+      "de": "Lee Ranaldo spielte Teen Age Riot, The Sprawl, Total Trash und Eliminator Jr. in GGDDGG, also von tief nach hoch G G D D G G, und Eric's Trip, Hey Joni und Kissability in E H E E A H. Sein Bandkollege Thurston Moore spielte alle diese Songs in anderen Stimmungen, bei Kool Thing und 100% waren dagegen beide auf Fis Fis Fis Fis E H gestimmt. In der Übersicht seiner Ausrüstung, die Premier Guitar 2012 veröffentlicht hat, stehen Ernie-Ball-Saiten, deren Stärken sich nach der Stimmung richten.",
+      "fr": "Lee Ranaldo jouait Teen Age Riot, The Sprawl, Total Trash et Eliminator Jr. en GGDDGG, soit Sol Sol Ré Ré Sol Sol du grave à l'aigu, et Eric's Trip, Hey Joni et Kissability en EBEEAB. Thurston Moore, son partenaire au sein de Sonic Youth, jouait tous ces morceaux dans d'autres accordages, mais sur Kool Thing et 100% ils étaient tous les deux en F#F#F#F#EB. La liste de son matériel publiée par Premier Guitar en 2012 indique des cordes Ernie Ball, avec des tirants qui changent selon l'accordage.",
+      "sources": ["sy-tunings", "sy-notes", "sy-tuninglist", "pg-ranaldo"]
+    },
+    "setup": [
+      {
+        "en": "When Nic Close became Sonic Youth's guitar tech in 1990, the guitars were strung with sets of .010s tuned down. Ranaldo had many guitars with strings in unison pairs, where one string of a pair might be a .013 and the other a .010. Close says they eventually worked out gauges that gave the strings a more even tension, so the guitars could be set up better.",
+        "es": "Cuando Nic Close entró como técnico de guitarras de Sonic Youth en 1990, las guitarras llevaban juegos del .010 afinados más grave. Ranaldo tenía muchas guitarras con pares de cuerdas al unísono, y en un mismo par podía haber, por ejemplo, una del .013 y otra del .010. Según Close, con el tiempo dieron con calibres que igualaban más la tensión de las cuerdas y permitían ajustar mejor las guitarras.",
+        "de": "Als Nic Close 1990 Gitarrentechniker bei Sonic Youth wurde, waren die Gitarren mit heruntergestimmten .010er-Sätzen bespannt. Ranaldo hatte viele Gitarren mit Saitenpaaren im Unisono, bei denen etwa eine .013er neben einer .010er lag. Laut Close fanden sie mit der Zeit Saitenstärken mit gleichmäßigerer Spannung, sodass sich die Gitarren besser einstellen ließen.",
+        "fr": "Quand Nic Close est devenu technicien guitare de Sonic Youth en 1990, les guitares étaient montées en jeux de .010 accordés plus bas. Ranaldo avait beaucoup de guitares avec des paires de cordes à l'unisson, où une même paire pouvait réunir une .013 et une .010. D'après Close, ils ont fini par trouver des tirants qui donnaient une tension plus homogène et permettaient un meilleur réglage.",
+        "sources": ["fender-zine"]
+      },
+      {
+        "en": "In 2009 Nic Close wrote that he began each of Ranaldo's string sets from pairs of .048, .028 and .017 strings and made them heavier from there. The original set had been .046, .026 and .017, and Ranaldo always asked for heavier. Over a tour his hands usually got stronger and his strings heavier, towards .052 on the low end and sometimes .020 on the high. Eric Baecht, another of the band's techs, added that Ranaldo's strings ran heavy and thick, and that the thinnest string on any Sonic Youth guitar was a .014.",
+        "es": "En 2009, Nic Close escribió que montaba cada juego de Ranaldo a partir de pares de cuerdas del .048, el .028 y el .017, y que desde ahí lo hacía más grueso. El juego original había sido .046, .026 y .017, y Ranaldo siempre pedía cuerdas más gruesas. A lo largo de una gira sus manos solían ganar fuerza y las cuerdas pasaban a ser más gruesas, hacia el .052 en los graves y a veces el .020 en los agudos. Eric Baecht, otro técnico del grupo, añadió que las cuerdas de Ranaldo eran gruesas y que la más fina de cualquier guitarra de Sonic Youth era una .014.",
+        "de": "2009 schrieb Nic Close, er habe jeden Saitensatz für Ranaldo aus Paaren von .048er-, .028er- und .017er-Saiten aufgebaut und ihn von da aus schwerer gemacht. Der ursprüngliche Satz war .046, .026 und .017, und Ranaldo wollte immer dickere Saiten. Im Lauf einer Tour wurden seine Hände meist kräftiger und die Saiten dicker, bis zu .052 bei den tiefen und manchmal .020 bei den hohen. Eric Baecht, ein weiterer Techniker der Band, ergänzte, Ranaldo spiele schwere, dicke Saiten, und die dünnste Saite auf allen Sonic-Youth-Gitarren sei eine .014er.",
+        "fr": "En 2009, Nic Close a écrit qu'il partait de paires de cordes en .048, .028 et .017 pour chaque jeu de Ranaldo, puis qu'il l'alourdissait. Le jeu d'origine était en .046, .026 et .017, et Ranaldo demandait toujours des cordes plus grosses. Au fil d'une tournée, ses mains se renforçaient en général et ses cordes grossissaient, jusqu'à du .052 dans les graves et parfois du .020 dans les aigus. Eric Baecht, un autre technicien du groupe, a ajouté que Ranaldo jouait de gros tirants, et que la corde la plus fine sur toutes les guitares de Sonic Youth était une .014.",
+        "sources": ["fender-zine"]
+      },
+      {
+        "en": "Asked how he would set up a Lee Ranaldo model straight from Fender for Ranaldo to play, Matt Zivich, another of the band's guitar techs, said he would string it for the tuning Ranaldo wanted it in and maybe file the nut and the bridge to fit the strings. The vibrato arm would be fixed in place and the intonation set, and he would write the tuning on the back of the headstock.",
+        "es": "Cuando le preguntaron cómo prepararía para Ranaldo una Jazzmaster Lee Ranaldo recién llegada de Fender, Matt Zivich, otro de los técnicos de guitarra del grupo, dijo que le pondría cuerdas para la afinación en la que Ranaldo la quisiera y que quizá habría que limar la cejuela y el puente para que entraran. La palanca del vibrato quedaría fija, se ajustaría la octavación y él escribiría la afinación en la parte de atrás de la pala.",
+        "de": "Gefragt, wie er ein Lee-Ranaldo-Modell frisch von Fender für Ranaldo einrichten würde, sagte Matt Zivich, ein weiterer Gitarrentechniker der Band: Saiten für die Stimmung aufziehen, in der Ranaldo die Gitarre haben will, und wenn nötig Sattel und Brücke passend für die Saiten feilen. Dann den Vibratohebel fixieren, die Oktavreinheit einstellen und die Stimmung hinten auf die Kopfplatte schreiben.",
+        "fr": "Interrogé sur la façon dont il préparerait pour Ranaldo un modèle Lee Ranaldo sorti de chez Fender, Matt Zivich, un autre technicien guitare du groupe, a répondu qu'il le monterait avec des cordes pour l'accordage voulu par Ranaldo et qu'il faudrait peut-être retoucher le sillet et le chevalet pour qu'elles s'y logent. Le levier de vibrato serait bloqué, l'intonation réglée, et il écrirait l'accordage au dos de la tête.",
+        "sources": ["fender-zine"]
+      },
+      {
+        "en": "Jim Vincent, a guitar tech for the band from 1992, said the Fender bridges wobbled in their mounts. On Ranaldo's guitars they wrapped a few turns of electrical tape round the bridge posts to lock the bridge in place, and swapped the Jazzmaster saddles for Mustang ones, which have one slot per string. His Fender signature Jazzmaster of 2009 has a Mustang bridge.",
+        "es": "Jim Vincent, técnico de guitarras del grupo desde 1992, contó que los puentes Fender bailaban en sus anclajes. En las guitarras de Ranaldo enrollaban unas vueltas de cinta aislante en los postes del puente para dejarlo fijo y cambiaban las silletas de Jazzmaster por las de Mustang, que tienen una sola ranura por cuerda. Su Jazzmaster signature de Fender, de 2009, lleva puente Mustang.",
+        "de": "Jim Vincent, ab 1992 Gitarrentechniker der Band, erzählte, dass die Fender-Brücken in ihren Hülsen wackelten. Bei Ranaldos Gitarren wickelten sie ein paar Lagen Isolierband um die Stifte der Brücke, damit sie fest saß, und ersetzten die Jazzmaster-Saitenreiter durch die einer Mustang, die nur eine Kerbe pro Saite haben. Seine Fender-Signature-Jazzmaster von 2009 hat eine Mustang-Brücke.",
+        "fr": "Jim Vincent, technicien guitare du groupe à partir de 1992, raconte que les chevalets Fender bougeaient dans leurs douilles. Sur les guitares de Ranaldo, ils enroulaient quelques tours de chatterton autour des pieds du chevalet pour le bloquer, et remplaçaient les pontets de Jazzmaster par ceux d'une Mustang, qui n'ont qu'une encoche par corde. Sa Jazzmaster signature Fender de 2009 a un chevalet Mustang.",
+        "sources": ["fender-zine", "fender-jazzblaster", "mr-ranaldo-jazzmaster"]
+      },
+      {
+        "en": "Ranaldo liked the humbuckers of his Telecaster Deluxe for their thickness. His Jazzmasters fitted with Fender Wide Range humbuckers became Jazzblasters, a name that, Vincent says, came from how loud the pickups are. Fender based Ranaldo's 2009 signature model on them, with reissue Wide Range humbuckers voiced to his specifications.",
+        "es": "A Ranaldo le gustaban los humbuckers de su Telecaster Deluxe por lo gordo que sonaban. Sus Jazzmaster con humbuckers Fender Wide Range pasaron a llamarse Jazzblasters, un nombre que, según Vincent, salió de lo fuerte que suenan. Fender se basó en ellas para su modelo signature de 2009, con reediciones de las Wide Range ajustadas según sus indicaciones.",
+        "de": "Ranaldo mochte die Humbucker seiner Telecaster Deluxe wegen ihres fetten Klangs. Seine Jazzmaster mit Fender-Wide-Range-Humbuckern hießen bald Jazzblaster, laut Vincent, weil die Pickups so laut sind. Fender hat Ranaldos Signature-Modell von 2009 nach ihrem Vorbild gebaut, mit Nachbauten der Wide-Range-Humbucker, die nach seinen Vorgaben abgestimmt wurden.",
+        "fr": "Ranaldo aimait les humbuckers de sa Telecaster Deluxe pour leur son épais. Ses Jazzmaster équipées de humbuckers Fender Wide Range sont devenues des Jazzblasters, un nom qui vient, d'après Vincent, de ce que ces micros envoient fort. Fender s'en est inspiré pour son modèle signature de 2009, avec des rééditions des Wide Range retravaillées selon ses indications.",
+        "sources": ["pg-ranaldo", "fender-zine", "fender-jazzblaster", "mr-ranaldo-jazzmaster"]
+      },
+      {
+        "en": "In 2012 he said that with all the tunings of his new songs he was back where he had been with Sonic Youth, taking five or six guitars on tour to play ten songs.",
+        "es": "En 2012 dijo que, con tantas afinaciones en sus canciones nuevas, estaba otra vez como en Sonic Youth, cargando con cinco o seis guitarras de gira para tocar diez canciones.",
+        "de": "2012 sagte er, wegen der vielen Stimmungen seiner neuen Songs sei er wieder in derselben Lage wie mit Sonic Youth: fünf oder sechs Gitarren auf Tour für zehn Songs.",
+        "fr": "En 2012, il disait qu'avec tous les accordages de ses nouveaux morceaux, il se retrouvait comme au temps de Sonic Youth, à emporter cinq ou six guitares en tournée pour jouer dix morceaux.",
+        "sources": ["gw-ranaldo"]
+      }
+    ]
+  }
+}
