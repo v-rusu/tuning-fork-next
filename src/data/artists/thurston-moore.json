@@ -85,6 +85,13 @@
     },
     {
       "tuning": {
+        "label": "CCEBGD",
+        "notes": ["C3", "C3", "E3", "B3", "G3", "D4"]
+      },
+      "sources": ["sy-tunings", "sy-notes", "sy-tuninglist"]
+    },
+    {
+      "tuning": {
         "label": "F#F#GGAA",
         "notes": ["F#2", "F#2", "G3", "G3", "A3", "A3"]
       },
@@ -188,6 +195,93 @@
       },
       "band": "Sonic Youth",
       "sources": ["sy-tunings", "sy-notes", "gw-moore-tunings"]
+    },
+    {
+      "title": "The Sprawl",
+      "tuning": {
+        "label": "CCEBGD",
+        "notes": ["C3", "C3", "E3", "B3", "G3", "D4"]
+      },
+      "band": "Sonic Youth",
+      "sources": ["sy-tunings", "sy-notes"]
+    },
+    {
+      "title": "'Cross the Breeze",
+      "tuning": {
+        "label": "CCEBGD",
+        "notes": ["C3", "C3", "E3", "B3", "G3", "D4"]
+      },
+      "band": "Sonic Youth",
+      "sources": ["sy-tunings", "sy-notes"]
+    },
+    {
+      "title": "Total Trash",
+      "tuning": {
+        "label": "GGDDD#D#",
+        "notes": ["G2", "G2", "D3", "D3", "D#3", "D#3"]
+      },
+      "band": "Sonic Youth",
+      "sources": ["sy-tunings", "sy-notes"]
+    },
+    {
+      "title": "Hey Joni",
+      "tuning": {
+        "label": "GABDEG",
+        "notes": ["G2", "A2", "B2", "D3", "E3", "G3"]
+      },
+      "band": "Sonic Youth",
+      "sources": ["sy-tunings", "sy-notes"]
+    },
+    {
+      "title": "Candle",
+      "tuning": {
+        "label": "ACCGG#C",
+        "notes": ["A2", "C3", "C3", "G3", "G#3", "C4"]
+      },
+      "band": "Sonic Youth",
+      "sources": ["sy-tunings", "sy-notes"]
+    },
+    {
+      "title": "Kissability",
+      "tuning": {
+        "label": "ACCGG#C",
+        "notes": ["A2", "C3", "C3", "G3", "G#3", "C4"]
+      },
+      "band": "Sonic Youth",
+      "sources": ["sy-tunings", "sy-notes"]
+    },
+    {
+      "title": "The Wonder",
+      "tuning": {
+        "label": "GGDDD#D#",
+        "notes": ["G2", "G2", "D3", "D3", "D#3", "D#3"]
+      },
+      "band": "Sonic Youth",
+      "sources": ["sy-tunings", "sy-notes"]
+    },
+    {
+      "title": "Hyperstation",
+      "tuning": {
+        "label": "GGDDD#D#",
+        "notes": ["G2", "G2", "D3", "D3", "D#3", "D#3"]
+      },
+      "band": "Sonic Youth",
+      "sources": ["sy-tunings", "sy-notes"]
+    },
+    {
+      "title": "Eliminator Jr.",
+      "tuning": {
+        "label": "GGDDD#D#",
+        "notes": ["G2", "G2", "D3", "D3", "D#3", "D#3"]
+      },
+      "band": "Sonic Youth",
+      "note": {
+        "en": "The author of the tuning tutorial on sonicyouth.com says the band itself confirmed this tuning.",
+        "es": "El autor del tutorial de afinaciones de sonicyouth.com dice que esta afinación la confirmó el propio grupo.",
+        "de": "Der Autor des Stimmungs-Tutorials auf sonicyouth.com schreibt, die Band selbst habe diese Stimmung bestätigt.",
+        "fr": "L'auteur du tutoriel des accordages de sonicyouth.com dit que cet accordage a été confirmé par le groupe lui-même."
+      },
+      "sources": ["sy-tunings", "sy-notes"]
     },
     {
       "title": "Schizophrenia",
