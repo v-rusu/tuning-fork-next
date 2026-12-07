@@ -161,10 +161,10 @@
       },
       "band": "Sonic Youth",
       "note": {
-        "en": "This rests on the word of the author of the tuning tutorial on sonicyouth.com, who worked it out by ear and later saw Ranaldo play it.",
-        "es": "Esto se basa en lo que dice el autor del tutorial de afinaciones de sonicyouth.com, que la sacó de oído y más tarde se la vio tocar a Ranaldo.",
-        "de": "Die Angabe stammt vom Autor des Stimmungs-Tutorials auf sonicyouth.com, der die Stimmung zuerst nach Gehör herausgefunden und später selbst bei Ranaldo gesehen hat.",
-        "fr": "Cela repose sur la parole de l'auteur du tutoriel des accordages de sonicyouth.com, qui l'a d'abord relevé à l'oreille, puis l'a vu de ses yeux sur la guitare de Ranaldo."
+        "en": "The author of the tuning tutorial on sonicyouth.com says the tuning was first worked out by ear and that he later confirmed it with his own eyes.",
+        "es": "El autor del tutorial de afinaciones de sonicyouth.com dice que la afinación se sacó primero de oído y que más tarde la confirmó con sus propios ojos.",
+        "de": "Der Autor des Stimmungs-Tutorials auf sonicyouth.com schreibt, die Stimmung sei zuerst nach Gehör ermittelt worden und er habe sich später mit eigenen Augen davon überzeugt.",
+        "fr": "L'auteur du tutoriel des accordages de sonicyouth.com dit que l'accordage a d'abord été relevé à l'oreille, et qu'il l'a ensuite vérifié de ses propres yeux."
       },
       "sources": ["sy-tunings", "sy-notes"]
     },
@@ -375,7 +375,7 @@
       "en": "Lee Ranaldo played Teen Age Riot, The Sprawl, Total Trash and Eliminator Jr. in GGDDGG, which is G G D D G G from low to high, and Eric's Trip, Hey Joni and Kissability in EBEEAB. His bandmate Thurston Moore played all of these in other tunings, but on Kool Thing and 100% the two were both in F#F#F#F#EB. Premier Guitar's 2012 list of his gear gives Ernie Ball strings, in gauges that depend on the tuning.",
       "es": "Lee Ranaldo tocó Teen Age Riot, The Sprawl, Total Trash y Eliminator Jr. en GGDDGG, es decir, Sol Sol Re Re Sol Sol de grave a agudo, y Eric's Trip, Hey Joni y Kissability en EBEEAB. Su compañero de banda Thurston Moore tocaba todas ellas con otras afinaciones, pero en Kool Thing y 100% los dos estaban en F#F#F#F#EB. La lista de su equipo que publicó Premier Guitar en 2012 indica cuerdas Ernie Ball, con calibres que cambian según la afinación.",
       "de": "Lee Ranaldo spielte Teen Age Riot, The Sprawl, Total Trash und Eliminator Jr. in GGDDGG, also von tief nach hoch G G D D G G, und Eric's Trip, Hey Joni und Kissability in E H E E A H. Sein Bandkollege Thurston Moore spielte alle diese Songs in anderen Stimmungen, bei Kool Thing und 100% waren dagegen beide auf Fis Fis Fis Fis E H gestimmt. In der Übersicht seiner Ausrüstung, die Premier Guitar 2012 veröffentlicht hat, stehen Ernie-Ball-Saiten, deren Stärken sich nach der Stimmung richten.",
-      "fr": "Lee Ranaldo jouait Teen Age Riot, The Sprawl, Total Trash et Eliminator Jr. en GGDDGG, soit Sol Sol Ré Ré Sol Sol du grave à l'aigu, et Eric's Trip, Hey Joni et Kissability en EBEEAB. Thurston Moore, son compère dans Sonic Youth, jouait tous ces morceaux dans d'autres accordages, mais sur Kool Thing et 100% ils étaient tous les deux en F#F#F#F#EB. La liste de son matériel publiée par Premier Guitar en 2012 indique des cordes Ernie Ball, avec des tirants qui changent selon l'accordage.",
+      "fr": "Lee Ranaldo jouait Teen Age Riot, The Sprawl, Total Trash et Eliminator Jr. en GGDDGG, soit Sol Sol Ré Ré Sol Sol du grave à l'aigu, et Eric's Trip, Hey Joni et Kissability en EBEEAB. Thurston Moore, l'autre guitariste de Sonic Youth, jouait tous ces morceaux dans d'autres accordages, mais sur Kool Thing et 100% ils étaient tous les deux en F#F#F#F#EB. La liste de son matériel publiée par Premier Guitar en 2012 indique des cordes Ernie Ball, avec des tirants qui changent selon l'accordage.",
       "sources": ["sy-tunings", "sy-notes", "sy-tuninglist", "pg-ranaldo"]
     },
     "setup": [
@@ -401,10 +401,10 @@
         "sources": ["fender-zine", "fender-jazzblaster", "mr-ranaldo-jazzmaster"]
       },
       {
-        "en": "Ranaldo liked the humbuckers of his Telecaster Deluxe for their thickness. His Jazzmasters fitted with those Fender Wide Range pickups became Jazzblasters, a name that, Vincent says, came from how loud the pickups are. Fender based Ranaldo's 2009 signature model on them, with reissue Wide Range humbuckers voiced to his specifications.",
-        "es": "A Ranaldo le gustaban los humbuckers de su Telecaster Deluxe por lo gordo que sonaban. Sus Jazzmaster con esas pastillas Fender Wide Range pasaron a llamarse Jazzblasters, un nombre que, según Vincent, salió de lo fuerte que suenan. Fender se basó en ellas para su modelo signature de 2009, con reediciones de las Wide Range ajustadas según sus indicaciones.",
-        "de": "Ranaldo mochte die Humbucker seiner Telecaster Deluxe wegen ihres fetten Klangs. Seine Jazzmaster mit diesen Fender-Wide-Range-Tonabnehmern hießen bald Jazzblaster, laut Vincent, weil die Pickups so laut sind. Fender hat Ranaldos Signature-Modell von 2009 nach ihnen gebaut, mit Nachbauten der Wide-Range-Humbucker, die nach seinen Vorgaben abgestimmt wurden.",
-        "fr": "Ranaldo aimait les humbuckers de sa Telecaster Deluxe pour leur son épais. Ses Jazzmaster équipées de ces micros Fender Wide Range sont devenues des Jazzblasters, un nom qui vient, d'après Vincent, de ce que ces micros envoient fort. Fender s'en est inspiré pour son modèle signature de 2009, avec des rééditions des Wide Range retravaillées selon ses indications.",
+        "en": "Ranaldo liked the humbuckers of his Telecaster Deluxe for their thickness. His Jazzmasters fitted with Fender Wide Range humbuckers became Jazzblasters, a name that, Vincent says, came from how loud the pickups are. Fender based Ranaldo's 2009 signature model on them, with reissue Wide Range humbuckers voiced to his specifications.",
+        "es": "A Ranaldo le gustaban los humbuckers de su Telecaster Deluxe por lo gordo que sonaban. Sus Jazzmaster con humbuckers Fender Wide Range pasaron a llamarse Jazzblasters, un nombre que, según Vincent, salió de lo fuerte que suenan. Fender se basó en ellas para su modelo signature de 2009, con reediciones de las Wide Range ajustadas según sus indicaciones.",
+        "de": "Ranaldo mochte die Humbucker seiner Telecaster Deluxe wegen ihres fetten Klangs. Seine Jazzmaster mit Fender-Wide-Range-Humbuckern hießen bald Jazzblaster, laut Vincent, weil die Pickups so laut sind. Fender hat Ranaldos Signature-Modell von 2009 nach ihnen gebaut, mit Nachbauten der Wide-Range-Humbucker, die nach seinen Vorgaben abgestimmt wurden.",
+        "fr": "Ranaldo aimait les humbuckers de sa Telecaster Deluxe pour leur son épais. Ses Jazzmaster équipées de humbuckers Fender Wide Range sont devenues des Jazzblasters, un nom qui vient, d'après Vincent, de ce que ces micros envoient fort. Fender s'en est inspiré pour son modèle signature de 2009, avec des rééditions des Wide Range retravaillées selon ses indications.",
         "sources": ["pg-ranaldo", "fender-zine", "fender-jazzblaster", "mr-ranaldo-jazzmaster"]
       },
       {
