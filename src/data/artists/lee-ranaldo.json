@@ -196,7 +196,7 @@
       "sources": ["sy-tunings", "sy-notes"]
     },
     {
-      "title": "'Cross The Breeze",
+      "title": "'Cross the Breeze",
       "tuning": {
         "label": "EEEEF#F#",
         "notes": ["E2", "E2", "E3", "E3", "F#3", "F#3"]
@@ -307,7 +307,7 @@
       "sources": ["sy-tunings", "sy-notes", "sy-tuninglist"]
     },
     {
-      "title": "Bull In The Heather",
+      "title": "Bull in the Heather",
       "tuning": {
         "label": "GGCGCD",
         "notes": ["G2", "G2", "C3", "G3", "C4", "D4"]
@@ -337,12 +337,6 @@
         "notes": ["D#2", "D#2", "A#2", "D#3", "G3", "G3"]
       },
       "band": "Sonic Youth",
-      "note": {
-        "en": "The tuning tutorial on sonicyouth.com says guitar techs confirmed the tunings of Rather Ripped.",
-        "es": "El tutorial de afinaciones de sonicyouth.com dice que las afinaciones de Rather Ripped las confirmaron técnicos de guitarra.",
-        "de": "Laut dem Stimmungs-Tutorial auf sonicyouth.com haben Gitarrentechniker die Stimmungen von Rather Ripped bestätigt.",
-        "fr": "Selon le tutoriel des accordages de sonicyouth.com, les accordages de Rather Ripped ont été confirmés par des techniciens guitare."
-      },
       "sources": ["sy-tunings", "sy-notes"]
     }
   ],
@@ -403,15 +397,15 @@
       {
         "en": "Jim Vincent, a guitar tech for the band from 1992, said the Fender bridges wobbled in their mounts. On Ranaldo's guitars they wrapped a few turns of electrical tape round the bridge posts to lock the bridge in place, and swapped the Jazzmaster saddles for Mustang ones, which have one slot per string. His Fender signature Jazzmaster of 2009 has a Mustang bridge.",
         "es": "Jim Vincent, técnico de guitarras del grupo desde 1992, contó que los puentes Fender bailaban en sus anclajes. En las guitarras de Ranaldo enrollaban unas vueltas de cinta aislante en los postes del puente para dejarlo fijo y cambiaban las silletas de Jazzmaster por las de Mustang, que tienen una sola ranura por cuerda. Su Jazzmaster signature de Fender, de 2009, lleva puente Mustang.",
-        "de": "Jim Vincent, ab 1992 Gitarrentechniker der Band, erzählte, dass die Fender-Brücken in ihren Hülsen wackelten. Bei Ranaldos Gitarren wickelten sie ein paar Lagen Isolierband um die Stifte der Brücke, damit sie fest saß, und ersetzten die Jazzmaster-Saitenreiter durch die einer Mustang, die nur eine Kerbe pro Saite haben. Sein Fender-Signature-Jazzmaster von 2009 hat eine Mustang-Brücke.",
+        "de": "Jim Vincent, ab 1992 Gitarrentechniker der Band, erzählte, dass die Fender-Brücken in ihren Hülsen wackelten. Bei Ranaldos Gitarren wickelten sie ein paar Lagen Isolierband um die Stifte der Brücke, damit sie fest saß, und ersetzten die Jazzmaster-Saitenreiter durch die einer Mustang, die nur eine Kerbe pro Saite haben. Seine Fender-Signature-Jazzmaster von 2009 hat eine Mustang-Brücke.",
         "fr": "Jim Vincent, technicien guitare du groupe à partir de 1992, raconte que les chevalets Fender bougeaient dans leurs douilles. Sur les guitares de Ranaldo, ils enroulaient quelques tours de chatterton autour des pieds du chevalet pour le bloquer, et remplaçaient les pontets de Jazzmaster par ceux d'une Mustang, qui n'ont qu'une encoche par corde. Sa Jazzmaster signature Fender de 2009 a un chevalet Mustang.",
         "sources": ["fender-zine", "fender-jazzblaster", "mr-ranaldo-jazzmaster"]
       },
       {
         "en": "Ranaldo liked the humbuckers of his Telecaster Deluxe for their thickness. His Jazzmasters fitted with Fender Wide Range humbuckers became Jazzblasters, a name that, Vincent says, came from how loud the pickups are. Fender based Ranaldo's 2009 signature model on them, with reissue Wide Range humbuckers voiced to his specifications.",
         "es": "A Ranaldo le gustaban los humbuckers de su Telecaster Deluxe por lo gordo que sonaban. Sus Jazzmaster con humbuckers Fender Wide Range pasaron a llamarse Jazzblasters, un nombre que, según Vincent, salió de lo fuerte que suenan. Fender se basó en ellas para su modelo signature de 2009, con reediciones de las Wide Range ajustadas según sus indicaciones.",
-        "de": "Ranaldo mochte die Humbucker seiner Telecaster Deluxe wegen ihres fetten Klangs. Seine Jazzmaster mit Fender-Wide-Range-Humbuckern hießen bald Jazzblaster, laut Vincent, weil die Pickups so laut sind. Fender hat Ranaldos Signature-Modell von 2009 nach ihnen gebaut, mit Nachbauten der Wide-Range-Humbucker, die nach seinen Vorgaben abgestimmt wurden.",
-        "fr": "Ranaldo aimait les humbuckers de sa Telecaster Deluxe pour leur son épais. Ses Jazzmaster équipées d'humbuckers Fender Wide Range sont devenues des Jazzblasters, un nom qui vient, d'après Vincent, de ce que ces micros envoient fort. Fender s'en est inspiré pour son modèle signature de 2009, avec des rééditions des Wide Range retravaillées selon ses indications.",
+        "de": "Ranaldo mochte die Humbucker seiner Telecaster Deluxe wegen ihres fetten Klangs. Seine Jazzmaster mit Fender-Wide-Range-Humbuckern hießen bald Jazzblaster, laut Vincent, weil die Pickups so laut sind. Fender hat Ranaldos Signature-Modell von 2009 nach ihrem Vorbild gebaut, mit Nachbauten der Wide-Range-Humbucker, die nach seinen Vorgaben abgestimmt wurden.",
+        "fr": "Ranaldo aimait les humbuckers de sa Telecaster Deluxe pour leur son épais. Ses Jazzmaster équipées de humbuckers Fender Wide Range sont devenues des Jazzblasters, un nom qui vient, d'après Vincent, de ce que ces micros envoient fort. Fender s'en est inspiré pour son modèle signature de 2009, avec des rééditions des Wide Range retravaillées selon ses indications.",
         "sources": ["pg-ranaldo", "fender-zine", "fender-jazzblaster", "mr-ranaldo-jazzmaster"]
       },
       {
