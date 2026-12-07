@@ -118,18 +118,18 @@ Each page is headed with the album's name in capitals and then "TRACK LIST:"; a 
 | Song entry | Page that prints it | Words as printed | `thurston-moore.json` |
 | --- | --- | --- | --- |
 | Schizophrenia | Sister: https://web.archive.org/web/20021204034936/http://www.sonicyouth.com:80/mustang/lp/lp5.html | "SISTER", "TRACK LIST:", "1. Schizophrenia" | Same: "Schizophrenia" |
-| Teen Age Riot | Daydream Nation: https://web.archive.org/web/20021204035101/http://www.sonicyouth.com:80/mustang/lp/lp6.html | "DAYDREAM NATION", "TRACK LIST:", "1. Teen Age Riot" | Differs: "Teenage Riot". The same page's notes write "Teenage Riot" ("It kicks off with the anthemic "Teenage Riot""), its track list "Teen Age Riot". |
+| Teen Age Riot | Daydream Nation: https://web.archive.org/web/20021204035101/http://www.sonicyouth.com:80/mustang/lp/lp6.html | "DAYDREAM NATION", "TRACK LIST:", "1. Teen Age Riot" | Same: "Teen Age Riot", since 2026-12-07 (it had "Teenage Riot"). The same page's notes write "Teenage Riot" ("It kicks off with the anthemic "Teenage Riot""), its track list "Teen Age Riot". |
 | Silver Rocket | Daydream Nation: https://web.archive.org/web/20021204035101/http://www.sonicyouth.com:80/mustang/lp/lp6.html | "DAYDREAM NATION", "TRACK LIST:", "2. Silver Rocket" | Same: "Silver Rocket" |
-| The Sprawl | Daydream Nation: https://web.archive.org/web/20021204035101/http://www.sonicyouth.com:80/mustang/lp/lp6.html | "DAYDREAM NATION", "TRACK LIST:", "3. The Sprawl" | Not in that file |
-| 'Cross the Breeze | Daydream Nation: https://web.archive.org/web/20021204035101/http://www.sonicyouth.com:80/mustang/lp/lp6.html | "DAYDREAM NATION", "TRACK LIST:", "4. 'Cross The Breeze" | Not in that file |
-| Eric's Trip | Daydream Nation: https://web.archive.org/web/20021204035101/http://www.sonicyouth.com:80/mustang/lp/lp6.html | "DAYDREAM NATION", "TRACK LIST:", "5. Eric's Trip" | Not in that file |
-| Total Trash | Daydream Nation: https://web.archive.org/web/20021204035101/http://www.sonicyouth.com:80/mustang/lp/lp6.html | "DAYDREAM NATION", "TRACK LIST:", "6. Total Trash" | Not in that file |
-| Hey Joni | Daydream Nation: https://web.archive.org/web/20021204035101/http://www.sonicyouth.com:80/mustang/lp/lp6.html | "DAYDREAM NATION", "TRACK LIST:", "7. Hey Joni" | Not in that file |
-| Candle | Daydream Nation: https://web.archive.org/web/20021204035101/http://www.sonicyouth.com:80/mustang/lp/lp6.html | "DAYDREAM NATION", "TRACK LIST:", "9. Candle" | Not in that file |
-| Kissability | Daydream Nation: https://web.archive.org/web/20021204035101/http://www.sonicyouth.com:80/mustang/lp/lp6.html | "DAYDREAM NATION", "TRACK LIST:", "11. Kissability" | Not in that file |
-| The Wonder | Daydream Nation: https://web.archive.org/web/20021204035101/http://www.sonicyouth.com:80/mustang/lp/lp6.html | "DAYDREAM NATION", "TRACK LIST:", "12. Trilogy: a) The Wonder b) Hyperstation z) Eliminator Jr." | Not in that file |
-| Hyperstation | Daydream Nation: https://web.archive.org/web/20021204035101/http://www.sonicyouth.com:80/mustang/lp/lp6.html | "DAYDREAM NATION", "TRACK LIST:", "12. Trilogy: a) The Wonder b) Hyperstation z) Eliminator Jr." | Not in that file |
-| Eliminator Jr. | Daydream Nation: https://web.archive.org/web/20021204035101/http://www.sonicyouth.com:80/mustang/lp/lp6.html | "DAYDREAM NATION", "TRACK LIST:", "12. Trilogy: a) The Wonder b) Hyperstation z) Eliminator Jr." | Not in that file |
+| The Sprawl | Daydream Nation: https://web.archive.org/web/20021204035101/http://www.sonicyouth.com:80/mustang/lp/lp6.html | "DAYDREAM NATION", "TRACK LIST:", "3. The Sprawl" | Same: "The Sprawl" |
+| 'Cross the Breeze | Daydream Nation: https://web.archive.org/web/20021204035101/http://www.sonicyouth.com:80/mustang/lp/lp6.html | "DAYDREAM NATION", "TRACK LIST:", "4. 'Cross The Breeze" | Same: "'Cross the Breeze" |
+| Eric's Trip | Daydream Nation: https://web.archive.org/web/20021204035101/http://www.sonicyouth.com:80/mustang/lp/lp6.html | "DAYDREAM NATION", "TRACK LIST:", "5. Eric's Trip" | Not in that file: its research note leaves his part out (four strings, not six notes) |
+| Total Trash | Daydream Nation: https://web.archive.org/web/20021204035101/http://www.sonicyouth.com:80/mustang/lp/lp6.html | "DAYDREAM NATION", "TRACK LIST:", "6. Total Trash" | Same: "Total Trash" |
+| Hey Joni | Daydream Nation: https://web.archive.org/web/20021204035101/http://www.sonicyouth.com:80/mustang/lp/lp6.html | "DAYDREAM NATION", "TRACK LIST:", "7. Hey Joni" | Same: "Hey Joni" |
+| Candle | Daydream Nation: https://web.archive.org/web/20021204035101/http://www.sonicyouth.com:80/mustang/lp/lp6.html | "DAYDREAM NATION", "TRACK LIST:", "9. Candle" | Same: "Candle" |
+| Kissability | Daydream Nation: https://web.archive.org/web/20021204035101/http://www.sonicyouth.com:80/mustang/lp/lp6.html | "DAYDREAM NATION", "TRACK LIST:", "11. Kissability" | Same: "Kissability" |
+| The Wonder | Daydream Nation: https://web.archive.org/web/20021204035101/http://www.sonicyouth.com:80/mustang/lp/lp6.html | "DAYDREAM NATION", "TRACK LIST:", "12. Trilogy: a) The Wonder b) Hyperstation z) Eliminator Jr." | Same: "The Wonder" |
+| Hyperstation | Daydream Nation: https://web.archive.org/web/20021204035101/http://www.sonicyouth.com:80/mustang/lp/lp6.html | "DAYDREAM NATION", "TRACK LIST:", "12. Trilogy: a) The Wonder b) Hyperstation z) Eliminator Jr." | Same: "Hyperstation" |
+| Eliminator Jr. | Daydream Nation: https://web.archive.org/web/20021204035101/http://www.sonicyouth.com:80/mustang/lp/lp6.html | "DAYDREAM NATION", "TRACK LIST:", "12. Trilogy: a) The Wonder b) Hyperstation z) Eliminator Jr." | Same: "Eliminator Jr." |
 | Kool Thing | Goo: https://web.archive.org/web/20020824132335/http://www.sonicyouth.com:80/mustang/lp/lp8.html | "GOO", "TRACK LIST:", "4. Kool Thing" | Same: "Kool Thing" |
 | 100% | Dirty: https://web.archive.org/web/20020824132606/http://www.sonicyouth.com:80/mustang/lp/lp9.html | "DIRTY", "TRACK LIST:", "1. 100%" | Same: "100%" |
 | Bull in the Heather | Experimental Jet Set, Trash and No Star: https://web.archive.org/web/20021204041649/http://www.sonicyouth.com:80/mustang/lp/lp10.html | "EXPERIMENTAL JET SET, TRASH AND NO STAR", "TRACK LIST:", "2. Bull In The Heather" | Same: "Bull in the Heather". The track list capitalises every word; the same page's notes write "Bull in the Heather" (""Skink" "Bull in the Heather" and "Starfield Road""). |
@@ -138,7 +138,7 @@ Each page is headed with the album's name in capitals and then "TRACK LIST:"; a 
 
 Providence and Rain King, the two Daydream Nation songs without a part here, are track 8 ("8. Providence") and track 10 ("10. Rain King") of the same page.
 
-One title differs from `thurston-moore.json`: "Teen Age Riot" (his "Teenage Riot"). That file was not edited. A song is the entries with the same `band` and the same `title`, exact strings, so the band page will put the two guitarists' parts of this song together only once the two files write the title the same way.
+Every title of this file that `thurston-moore.json` also has is written there the same, to the letter: that file took "Teen Age Riot" from here on 2026-12-07 (it had "Teenage Riot"). Eric's Trip is the one title it does not have. A song is the entries with the same `band` and the same `title`, exact strings, so each of these songs has one page with both guitarists' parts.
 
 ## Band of each song
 
