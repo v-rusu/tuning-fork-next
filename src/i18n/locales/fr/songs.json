@@ -52,8 +52,8 @@
         ]
       },
       "tunings": [
-        "Les parties de guitare de {song} ({band}) présentées ici ont été jouées dans des accordages différents : {tunings}.",
-        "Les parties de guitare de {song} ({band}) présentées ici ont été jouées dans des accordages différents."
+        "Sur {song} ({band}), les parties de guitare présentées ici ont été jouées dans des accordages différents : {tunings}.",
+        "Sur {song} ({band}), les parties de guitare présentées ici ont été jouées dans des accordages différents."
       ]
     },
     "tuner": {
