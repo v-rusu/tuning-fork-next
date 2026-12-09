@@ -2,7 +2,7 @@
   "name": "John Petrucci",
   "bands": ["Dream Theater"],
   "genre": "metal",
-  "checked": "2026-12-04",
+  "checked": "2026-12-09",
   "status": "sourced",
   "sources": [
     {
@@ -173,6 +173,48 @@
       "title": "Regular Slinky Nickel Wound 7-String Electric Guitar Strings 10-56 Gauge",
       "publisher": "Ernie Ball",
       "read": "2026-12-04"
+    },
+    {
+      "id": "jp-effects",
+      "url": "https://johnpetrucci.com/gear/effects/",
+      "title": "Effects",
+      "publisher": "johnpetrucci.com",
+      "read": "2026-12-09"
+    },
+    {
+      "id": "dimarzio-dreamcatcher",
+      "url": "https://www.dimarzio.com/pickups/high-power/dreamcatcher-bridge",
+      "title": "Dreamcatcher Bridge",
+      "publisher": "DiMarzio",
+      "read": "2026-12-09"
+    },
+    {
+      "id": "dimarzio-crunch-lab",
+      "url": "https://www.dimarzio.com/pickups/high-power/crunch-lab",
+      "title": "Crunch Lab",
+      "publisher": "DiMarzio",
+      "read": "2026-12-09"
+    },
+    {
+      "id": "dunlop-jp95",
+      "url": "https://www.jimdunlop.com/john-petrucci-cry-baby-wah/",
+      "title": "John Petrucci Cry Baby Wah",
+      "publisher": "Dunlop",
+      "read": "2026-12-09"
+    },
+    {
+      "id": "dunlop-jp-trinity",
+      "url": "https://www.jimdunlop.com/john-petrucci-trinity-pick-1-4mm/",
+      "title": "John Petrucci Trinity Pick 1.4mm",
+      "publisher": "Dunlop",
+      "read": "2026-12-09"
+    },
+    {
+      "id": "pg-10-boards",
+      "url": "https://www.premierguitar.com/gear/10-pro-pedalboards-revealed",
+      "title": "10 Pro Pedalboards Revealed",
+      "publisher": "Premier Guitar",
+      "read": "2026-12-09"
     }
   ],
   "tunings": [
@@ -383,7 +425,152 @@
       "sources": ["pg-rr-old"]
     }
   ],
-  "gear": [],
+  "gear": [
+    {
+      "kind": "guitar",
+      "brand": "Ernie Ball Music Man",
+      "model": "Majesty",
+      "note": {
+        "en": "He said he recorded The Astonishing (2016) on six- and seven-string Majesties except for one song, and A View from the Top of the World (2021) and Parasomnia (2025) on Majesty models.",
+        "es": "Según contó, grabó The Astonishing (2016) con Majesty de seis y siete cuerdas salvo en una canción, y A View from the Top of the World (2021) y Parasomnia (2025) con modelos Majesty.",
+        "de": "Nach eigenen Angaben spielte er The Astonishing (2016) bis auf einen Song auf der Majesty mit sechs und sieben Saiten ein, A View from the Top of the World (2021) und Parasomnia (2025) auf Majesty-Modellen.",
+        "fr": "Selon lui, il a enregistré The Astonishing (2016) sur des Majesty six et sept cordes, sauf un morceau, et A View from the Top of the World (2021) et Parasomnia (2025) sur des modèles Majesty."
+      },
+      "sources": ["mr-live-rig", "gw-top-world", "gw-parasomnia", "pg-rr-2019"]
+    },
+    {
+      "kind": "guitar",
+      "brand": "Ernie Ball Music Man",
+      "model": "JP15",
+      "note": {
+        "en": "The guitar of The Path That Divides, the one song of The Astonishing he did not play on a Majesty (2016). MusicRadar showed a seven-string JP15 in 2017, a bolt-on model with his Illuminator pickups.",
+        "es": "La guitarra de The Path That Divides, la única canción de The Astonishing que no tocó con una Majesty (2016). En 2017 MusicRadar mostró una JP15 de siete cuerdas, un modelo de mástil atornillado con sus pastillas Illuminator.",
+        "de": "Die Gitarre von The Path That Divides, dem einzigen Song auf The Astonishing, den er nicht auf einer Majesty spielte (2016). 2017 zeigte MusicRadar eine siebensaitige JP15, ein Modell mit geschraubtem Hals und seinen Illuminator-Tonabnehmern.",
+        "fr": "La guitare de The Path That Divides, le seul morceau de The Astonishing qu'il n'a pas joué sur une Majesty (2016). En 2017, MusicRadar montrait une JP15 sept cordes, un modèle à manche vissé équipé de ses micros Illuminator."
+      },
+      "sources": ["mr-live-rig", "mr-rig-tour", "gw-parasomnia"]
+    },
+    {
+      "kind": "pickup",
+      "brand": "DiMarzio",
+      "model": "Dreamcatcher",
+      "note": {
+        "en": "DiMarzio says it designed this bridge pickup for his neck-through Majesty. Premier Guitar's 2019 Rig Rundown and the magazine's 2025 gear list pair it with a Rainmaker at the neck.",
+        "es": "DiMarzio dice que diseñó esta pastilla de puente para su Majesty de mástil pasante. El Rig Rundown de Premier Guitar de 2019 y la lista de equipo de la revista de 2025 la combinan con una Rainmaker en el mástil.",
+        "de": "Laut DiMarzio wurde dieser Steg-Tonabnehmer für seine Majesty mit durchgehendem Hals entwickelt. Im Rig Rundown von Premier Guitar von 2019 und in der Ausrüstungsliste des Magazins von 2025 sitzt am Hals ein Rainmaker dazu.",
+        "fr": "DiMarzio dit avoir conçu ce micro chevalet pour sa Majesty à manche traversant. Le Rig Rundown de Premier Guitar de 2019 et la liste de matériel du magazine en 2025 l'associent à un Rainmaker côté manche."
+      },
+      "sources": ["dimarzio-dreamcatcher", "pg-rr-2019", "pg-2025"]
+    },
+    {
+      "kind": "pickup",
+      "brand": "DiMarzio",
+      "model": "Crunch Lab",
+      "note": {
+        "en": "DiMarzio says he used it throughout Black Clouds & Silver Linings (2009). Premier Guitar's 2011 Rig Rundown found it, with a LiquiFire at the neck, in the guitar it calls his main one.",
+        "es": "DiMarzio dice que la usó en todo Black Clouds & Silver Linings (2009). En el Rig Rundown de Premier Guitar de 2011 estaba, con una LiquiFire en el mástil, en la guitarra que la revista llama su principal.",
+        "de": "Laut DiMarzio spielte er ihn auf dem ganzen Album Black Clouds & Silver Linings (2009). Im Rig Rundown von Premier Guitar von 2011 steckte er, mit einem LiquiFire am Hals, in der Gitarre, die das Magazin seine Hauptgitarre nennt.",
+        "fr": "Selon DiMarzio, il l'a utilisé sur tout Black Clouds & Silver Linings (2009). Dans le Rig Rundown de Premier Guitar de 2011, il équipait, avec un LiquiFire côté manche, la guitare que le magazine présente comme sa principale."
+      },
+      "sources": ["dimarzio-crunch-lab", "pg-rr-old"]
+    },
+    {
+      "kind": "amp",
+      "brand": "Mesa/Boogie",
+      "model": "JP-2C",
+      "note": {
+        "en": "His signature amp, which he described in 2016 as a reissue of the Mark IIC+ modernised at his request. In 2021 he said he had used JP-2Cs since they were made, and on Parasomnia (2025) he used it for everything but the solos.",
+        "es": "El amplificador con su nombre; en 2016 lo describió como una reedición del Mark IIC+ modernizada a petición suya. En 2021 dijo que usaba los JP-2C desde que existen, y en Parasomnia (2025) lo usó para todo salvo los solos.",
+        "de": "Sein Signature-Verstärker, den er 2016 als auf seinen Wunsch modernisierte Neuauflage des Mark IIC+ beschrieb. 2021 sagte er, er spiele JP-2Cs, seit es sie gibt, und auf Parasomnia (2025) setzte er ihn für alles außer den Soli ein.",
+        "fr": "Son ampli signature, qu'il décrivait en 2016 comme une réédition du Mark IIC+ modernisée à sa demande. En 2021, il disait jouer des JP-2C depuis leur sortie, et sur Parasomnia (2025), il s'en est servi pour tout sauf les solos."
+      },
+      "sources": ["mr-live-rig", "gw-top-world", "pg-2025", "mr-rig-tour"]
+    },
+    {
+      "kind": "amp",
+      "brand": "Mesa/Boogie",
+      "model": "Mark IIC+",
+      "note": {
+        "en": "In 2007 he said Scenes from a Memory was mostly played through one, and in 2009 that all but one of the solos on Black Clouds & Silver Linings were. Premier Guitar wrote in 2025 that he chose the IIC+ of the old Dream Theater records for the solos of Parasomnia.",
+        "es": "En 2007 dijo que Scenes from a Memory se grabó sobre todo con uno, y en 2009 que con él se grabaron todos los solos de Black Clouds & Silver Linings menos uno. Premier Guitar escribió en 2025 que para los solos de Parasomnia eligió el IIC+ de los discos antiguos de Dream Theater.",
+        "de": "2007 sagte er, Scenes from a Memory sei größtenteils über einen eingespielt, und 2009, dass bis auf eines alle Soli von Black Clouds & Silver Linings darüber entstanden. Laut Premier Guitar (2025) wählte er für die Soli von Parasomnia den IIC+ der alten Dream-Theater-Platten.",
+        "fr": "En 2007, il disait avoir enregistré Scenes from a Memory en grande partie avec un Mark IIC+, et en 2009, tous les solos de Black Clouds & Silver Linings sauf un. Premier Guitar écrivait en 2025 qu'il avait choisi pour les solos de Parasomnia le IIC+ des anciens disques de Dream Theater."
+      },
+      "sources": ["mp-too-many", "gw-prog-whisperer", "pg-2025"]
+    },
+    {
+      "kind": "amp",
+      "brand": "Mesa/Boogie",
+      "model": "Mark V",
+      "note": {
+        "en": "The amp of his tour rig in Premier Guitar's 2011 Rig Rundown. In 2013 he said that, recording the album Dream Theater, they found its Mark IV mode mostly sounded best with the seven-string.",
+        "es": "Era el amplificador de su equipo de gira en el Rig Rundown de Premier Guitar de 2011. En 2013 contó que, al grabar el disco Dream Theater, vieron que con la siete cuerdas lo que mejor sonaba casi siempre era su modo Mark IV.",
+        "de": "Der Verstärker seines Tour-Rigs im Rig Rundown von Premier Guitar von 2011. 2013 erzählte er, bei den Aufnahmen zum Album Dream Theater habe mit der Siebensaiter meist sein Mark-IV-Modus am besten geklungen.",
+        "fr": "L'ampli de son matériel de tournée dans le Rig Rundown de Premier Guitar de 2011. En 2013, il racontait qu'en enregistrant l'album Dream Theater, ils avaient trouvé qu'avec la sept-cordes, c'était le plus souvent son mode Mark IV qui sonnait le mieux."
+      },
+      "sources": ["pg-rr-old", "mr-tg-2013", "gw-prog-whisperer"]
+    },
+    {
+      "kind": "effect",
+      "brand": "Dunlop",
+      "model": "JP95 Cry Baby Wah",
+      "note": {
+        "en": "Dunlop based it on the settings of his Cry Baby rack wah, the wah sound he liked best of all those he tried (2017). On the 2016 tour, his tech said, the pedal on his board controlled the same circuit in a rack unit.",
+        "es": "Dunlop lo basó en los ajustes de su wah de rack Cry Baby, el sonido de wah que más le gustó de todos los que probó (2017). En la gira de 2016, según su técnico, el pedal de su pedalera controlaba ese mismo circuito montado en un rack.",
+        "de": "Dunlop hat es nach den Einstellungen seines Cry-Baby-Rack-Wahs gebaut, des Wah-Sounds, der ihm von allen, die er ausprobierte, am besten gefiel (2017). Auf der Tour 2016 steuerte das Pedal auf seinem Board laut seinem Techniker dieselbe Schaltung in einem Rack-Gehäuse.",
+        "fr": "Dunlop l'a conçue d'après les réglages de sa wah Cry Baby en rack, le son de wah qu'il préférait parmi tous ceux qu'il avait essayés (2017). Sur la tournée de 2016, selon son technicien, la pédale de son pedalboard pilotait ce même circuit monté en rack."
+      },
+      "sources": ["dunlop-jp95", "mr-rig-tour", "mr-live-rig", "gw-top-world", "pg-rr-2019"]
+    },
+    {
+      "kind": "effect",
+      "brand": "TC Electronic",
+      "model": "Dreamscape",
+      "note": {
+        "en": "The modulation pedal TC Electronic makes under his name; in 2017 he said it does chorus, flanger and vibrato. On the 2016 tour two were chained, one set for a Van Halen jet flanger and one for a subtler flanger, his tech said.",
+        "es": "El pedal de modulación que TC Electronic fabrica con su nombre; en 2017 dijo que hace chorus, flanger y vibrato. En la gira de 2016 había dos encadenados, uno ajustado para un flanger tipo jet a lo Van Halen y otro para un flanger más sutil, según su técnico.",
+        "de": "Das Modulationspedal, das TC Electronic unter seinem Namen baut; 2017 sagte er, es liefere Chorus, Flanger und Vibrato. Auf der Tour 2016 hingen laut seinem Techniker zwei hintereinander, eins für einen Jet-Flanger à la Van Halen, eins für einen dezenteren Flanger.",
+        "fr": "La pédale de modulation que TC Electronic fabrique à son nom ; en 2017, il disait qu'elle fait chorus, flanger et vibrato. Sur la tournée de 2016, selon son technicien, deux étaient chaînées, l'une réglée sur un flanger jet à la Van Halen, l'autre sur un flanger plus discret."
+      },
+      "sources": ["mr-rig-tour", "mr-live-rig", "gw-top-world", "mr-tg-2013", "pg-2025"]
+    },
+    {
+      "kind": "effect",
+      "brand": "TC Electronic",
+      "model": "HyperGravity Compressor",
+      "note": {
+        "en": "In 2017 he said he used this compressor only for his clean sounds, as on Take the Time. It sat in the pedal drawer of his tour rack in 2016 and 2019.",
+        "es": "En 2017 dijo que usaba este compresor solo para sus sonidos limpios, como en Take the Time. Estaba en el cajón de pedales de su rack de gira en 2016 y en 2019.",
+        "de": "2017 sagte er, er nutze diesen Kompressor nur für seine cleanen Sounds, etwa auf Take the Time. 2016 und 2019 lag er in der Pedalschublade seines Tour-Racks.",
+        "fr": "En 2017, il disait n'utiliser ce compresseur que pour ses sons clairs, comme sur Take the Time. Il se trouvait dans le tiroir à pédales de son rack de tournée en 2016 et en 2019."
+      },
+      "sources": ["mr-rig-tour", "mr-live-rig", "pg-rr-2019", "jp-effects"]
+    },
+    {
+      "kind": "tuner",
+      "brand": "Boss",
+      "model": "TU-2 Chromatic Tuner",
+      "note": {
+        "en": "On the 2011 tour, Premier Guitar found it on his floor next to the wah and volume pedals. His own site lists a TC Electronic Polytune 2 Blacklight among his pedals.",
+        "es": "En la gira de 2011, Premier Guitar lo encontró en el suelo del escenario, junto a sus pedales de wah y de volumen. Su propia web incluye un TC Electronic Polytune 2 Blacklight entre sus pedales.",
+        "de": "Auf der Tour 2011 fand Premier Guitar es auf seinem Bühnenboden neben dem Wah- und dem Lautstärkepedal. Seine eigene Website führt ein TC Electronic Polytune 2 Blacklight unter seinen Pedalen.",
+        "fr": "Sur la tournée de 2011, Premier Guitar l'a trouvé à ses pieds, à côté des pédales de wah et de volume. Son propre site cite un TC Electronic Polytune 2 Blacklight parmi ses pédales."
+      },
+      "sources": ["pg-rr-old", "pg-10-boards", "jp-effects"]
+    },
+    {
+      "kind": "pick",
+      "brand": "Dunlop",
+      "model": "John Petrucci Trinity 1.4mm",
+      "note": {
+        "en": "Dunlop quotes him saying this pick helped him reach new levels of speed and accuracy. His own site lists it with four other signature Dunlop picks.",
+        "es": "Dunlop recoge unas palabras suyas según las cuales esta púa le ayudó a alcanzar nuevos niveles de velocidad y precisión. Su propia web la incluye junto a otras cuatro púas Dunlop con su nombre.",
+        "de": "Dunlop zitiert ihn mit den Worten, dieses Plektrum habe ihm zu neuer Geschwindigkeit und Genauigkeit verholfen. Seine eigene Website führt es mit vier weiteren Signature-Plektren von Dunlop.",
+        "fr": "Selon une citation publiée par Dunlop, ce médiator l'a aidé à atteindre de nouveaux niveaux de vitesse et de précision. Son propre site le range avec quatre autres médiators signature Dunlop."
+      },
+      "sources": ["dunlop-jp-trinity", "jp-strings"]
+    }
+  ],
   "text": {
     "summary": {
       "en": "On Dream Theater's Parasomnia (2025), John Petrucci played Night Terror and Bend the Clock in standard tuning, A Broken Man a whole step down, Midnight Messiah in C standard and Dead Asleep in drop B♭. Hal Leonard transcribes As I Am and In the Name of God in C standard, Stream of Consciousness a half step down, and The Glass Prison and This Dying Soul on seven-string guitars in standard tuning. About 2020 his guitar tech, Maddi Schieferstein, used Ernie Ball Regular Slinky RPS strings, .010-.046, for standard tuning and 7-String Regular Slinky, .010-.056, on the seven-string.",
