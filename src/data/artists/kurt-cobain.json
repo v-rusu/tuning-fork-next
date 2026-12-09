@@ -242,6 +242,13 @@
       "title": "A Kurt Cobain MTV Unplugged guitar pick is being raffled off",
       "publisher": "Guitar World",
       "read": "2026-12-09"
+    },
+    {
+      "id": "gw-tortex-pick",
+      "url": "https://www.guitarworld.com/news/you-can-now-buy-a-kurt-cobain-used-tortex-pick-for-dollar400",
+      "title": "You can now buy a Kurt Cobain-used Tortex pick - for $400",
+      "publisher": "Guitar World",
+      "read": "2026-12-09"
     }
   ],
   "tunings": [
@@ -551,14 +558,14 @@
     {
       "kind": "pick",
       "brand": "Dunlop",
-      "model": ".60 mm",
+      "model": "Tortex .60mm",
       "note": {
-        "en": "He used an orange one at Nirvana's MTV Unplugged show, as Guitar World reported.",
-        "es": "Usó una de color naranja en el MTV Unplugged de Nirvana, según contó Guitar World.",
-        "de": "Beim MTV Unplugged von Nirvana benutzte er ein orangefarbenes, wie Guitar World berichtete.",
-        "fr": "Il en a utilisé un orange au MTV Unplugged de Nirvana, comme l'a rapporté Guitar World."
+        "en": "Guitar World reported on one he had used on stage. It also reported on an orange Dunlop pick of the same thickness that he used at Nirvana's MTV Unplugged show, without naming its model.",
+        "es": "Guitar World habló de una que había usado en directo. También informó de una púa Dunlop naranja del mismo grosor que usó en el MTV Unplugged de Nirvana, aunque sin decir el modelo.",
+        "de": "Guitar World berichtete über eines, das er live benutzt hatte. Außerdem berichtete das Magazin über ein orangefarbenes Dunlop-Plektrum derselben Stärke, das er beim MTV Unplugged von Nirvana benutzte, nannte aber nicht das Modell.",
+        "fr": "Guitar World a parlé d'un médiator qu'il avait utilisé sur scène. Le magazine a aussi évoqué un médiator Dunlop orange de la même épaisseur, utilisé au MTV Unplugged de Nirvana, sans en préciser le modèle."
       },
-      "sources": ["gw-unplugged-pick"]
+      "sources": ["gw-tortex-pick", "gw-unplugged-pick"]
     }
   ],
   "text": {
