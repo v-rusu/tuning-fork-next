@@ -8,10 +8,10 @@ import fr from '../../src/i18n/locales/fr.json';
 
 /**
  * Every tuning has its name, description and heading in the four locale files.
- * The build fails on a missing description or heading (the tuner page reads
- * them with `required`), but not on a missing name: `tuningName` in `meta.ts`
- * and the islands fall back to the English `name` in `instruments.ts`. This
- * test is what catches that.
+ * The build fails without any of them: each tuning's tuner page reads the
+ * description and the heading with `required`, and its title and description
+ * call `tuningName` in `meta.ts`, which throws on a missing or empty name. This
+ * test finds a missing one without a build.
  */
 const files = { en, es, de, fr } as Record<string, Record<string, any>>;
 const locales = ['en', 'es', 'de', 'fr'] as const;
