@@ -2,7 +2,7 @@
   "name": "Chris Cornell",
   "bands": ["Soundgarden"],
   "genre": "grunge_alt_rock",
-  "checked": "2026-12-04",
+  "checked": "2026-12-09",
   "status": "sourced",
   "sources": [
     {
@@ -130,6 +130,20 @@
       "title": "Rig Rundown: Soundgarden's Kim Thayil, Chris Cornell, and Ben Shepherd",
       "publisher": "Premier Guitar",
       "read": "2026-12-04"
+    },
+    {
+      "id": "gw-alive",
+      "url": "https://www.guitarworld.com/features/chris-cornell-alive-super-unknown",
+      "title": "Chris Cornell: Alive in the Super Unknown",
+      "publisher": "Guitar World",
+      "read": "2026-12-09"
+    },
+    {
+      "id": "mr-higher-ground",
+      "url": "https://www.musicradar.com/news/acoustic/chris-cornell-moving-to-higher-ground-643128",
+      "title": "Chris Cornell: Moving to Higher Ground",
+      "publisher": "MusicRadar",
+      "read": "2026-12-09"
     }
   ],
   "tunings": [
@@ -354,7 +368,152 @@
       "sources": ["gw-bhs-tone"]
     }
   ],
-  "gear": [],
+  "gear": [
+    {
+      "kind": "guitar",
+      "brand": "Gretsch",
+      "model": "Duo Jet",
+      "note": {
+        "en": "Guitar World's list of the gear on Black Hole Sun gives a 1989 G6128T with Filter'tron humbuckers. On the King Animal tour in 2013 he played 1990s Duo Jets in black and in gold sparkle.",
+        "es": "La lista de equipo que da Guitar World para Black Hole Sun indica una G6128T de 1989 con humbuckers Filter'tron. En la gira de King Animal, en 2013, tocaba Duo Jet de los noventa en negro y con acabado Gold Sparkle.",
+        "de": "Die Equipmentliste von Guitar World zu Black Hole Sun nennt eine G6128T von 1989 mit Filter'tron-Humbuckern. Auf der King-Animal-Tour 2013 spielte er Duo Jets aus den Neunzigern in Schwarz und in Gold Sparkle.",
+        "fr": "La liste du matériel de Black Hole Sun dressée par Guitar World donne une G6128T de 1989 à humbuckers Filter'tron. Lors de la tournée King Animal, en 2013, il jouait des Duo Jet des années 1990, en noir et en finition Gold Sparkle."
+      },
+      "sources": ["gw-bhs-tone", "pg-rig-rundown"]
+    },
+    {
+      "kind": "guitar",
+      "brand": "Gibson",
+      "model": "ES-335",
+      "note": {
+        "en": "He used a 335 on a couple of King Animal tracks, and on the tour in 2013 he played his new signature ES-335, in army green with a Bigsby and in black without one.",
+        "es": "Usó una 335 en un par de temas de King Animal, y en la gira de 2013 tocaba su nueva ES-335 signature, en verde militar con Bigsby y en negro sin él.",
+        "de": "Auf King Animal setzte er bei ein paar Songs eine 335 ein, und auf der Tour 2013 spielte er seine neue Signature-ES-335, in Armeegrün mit Bigsby und in Schwarz ohne.",
+        "fr": "Il a pris une 335 pour quelques morceaux de King Animal et, lors de la tournée de 2013, il jouait sa nouvelle ES-335 signature, en vert armée avec Bigsby et en noir sans."
+      },
+      "sources": ["tg-2012", "pg-rig-rundown"]
+    },
+    {
+      "kind": "guitar",
+      "brand": "Fender",
+      "model": "Telecaster",
+      "note": {
+        "en": "He told Guitar World in 2009 that the Jazzmaster had led him to Telecasters in Soundgarden, and that he found them consistent and reliable whatever the song or tuning.",
+        "es": "En 2009 le contó a Guitar World que en Soundgarden llegó a la Telecaster a través de la Jazzmaster, y que le resultaba constante y fiable fuera cual fuera la canción o la afinación.",
+        "de": "2009 erzählte er Guitar World, dass ihn in Soundgarden die Jazzmaster zur Telecaster brachte und dass Teles bei jedem Song und in jeder Stimmung zuverlässig waren.",
+        "fr": "En 2009, il a raconté à Guitar World que chez Soundgarden la Jazzmaster l'avait mené à la Telecaster, qu'il trouvait régulière et fiable quels que soient le morceau et l'accordage."
+      },
+      "sources": ["gw-alive"]
+    },
+    {
+      "kind": "guitar",
+      "brand": "Fender",
+      "model": "Jazzmaster",
+      "note": {
+        "en": "Producer Michael Beinhorn names it among the three guitars he played on Superunknown. He used one again on a couple of King Animal tracks.",
+        "es": "El productor Michael Beinhorn la cita entre las tres guitarras que tocó en Superunknown. Volvió a usar una en un par de temas de King Animal.",
+        "de": "Produzent Michael Beinhorn zählt sie zu den drei Gitarren, die er auf Superunknown spielte. Auf King Animal kam wieder eine Jazzmaster bei ein paar Songs zum Einsatz.",
+        "fr": "Le producteur Michael Beinhorn la compte parmi les trois guitares dont il a joué sur Superunknown. Il en a repris une pour quelques morceaux de King Animal."
+      },
+      "sources": ["gw-bhs-tone", "tg-2012"]
+    },
+    {
+      "kind": "guitar",
+      "brand": "Gibson",
+      "model": "Les Paul Custom",
+      "note": {
+        "en": "He started out on Les Paul Customs in Soundgarden, and said in 2009 that they sounded big, aggressive and sustaining, but not in a heavy metal way.",
+        "es": "En Soundgarden empezó con Les Paul Custom, y en 2009 dijo que sonaban grandes, agresivas y con mucho sustain, pero no a lo heavy metal.",
+        "de": "In Soundgarden fing er mit Les Paul Customs an. 2009 sagte er, sie hätten groß, aggressiv und mit viel Sustain geklungen, aber nicht nach Heavy Metal.",
+        "fr": "Chez Soundgarden, il a commencé sur des Les Paul Custom ; en 2009, il disait qu'elles sonnaient gros, agressif, avec beaucoup de sustain, mais pas façon heavy metal."
+      },
+      "sources": ["gw-alive"]
+    },
+    {
+      "kind": "guitar",
+      "brand": "Gretsch",
+      "model": "Roc Jet",
+      "note": {
+        "en": "A late-1980s reissue that Gary Lee Conner of the Screaming Trees gave him. He named it among his guitars on King Animal, for a texture he always liked.",
+        "es": "Una reedición de finales de los ochenta que le regaló Gary Lee Conner, de los Screaming Trees. La citó entre sus guitarras de King Animal, por una textura que siempre le gustó.",
+        "de": "Eine Reissue aus den späten Achtzigern, die ihm Gary Lee Conner von den Screaming Trees geschenkt hatte. Er nannte sie unter seinen Gitarren für King Animal, wegen eines bestimmten Klangs, den er immer mochte.",
+        "fr": "Une réédition de la fin des années 1980, cadeau de Gary Lee Conner, des Screaming Trees. Il la citait parmi ses guitares de King Animal, pour une texture qu'il a toujours aimée."
+      },
+      "sources": ["tg-2012"]
+    },
+    {
+      "kind": "guitar",
+      "brand": "Martin",
+      "model": "D-28",
+      "note": {
+        "en": "He took up Martins in 2010 or 2011, when the company gave him a Clarence White D-28 and a standard one, and used the D-28 on all his acoustic touring and on Higher Truth. Premier Guitar's 2013 rig rundown lists a D-28 Marquis with a slightly wider neck for fingerpicking.",
+        "es": "Empezó con Martin en 2010 o 2011, cuando la marca le regaló una D-28 Clarence White y una D-28 normal, y usó la D-28 en todas sus giras acústicas y en Higher Truth. El reportaje de Premier Guitar sobre su equipo de 2013 recoge una D-28 Marquis con el mástil algo más ancho para tocar con los dedos.",
+        "de": "Zu Martin kam er 2010 oder 2011, als die Firma ihm eine Clarence-White-D-28 und eine normale D-28 schenkte; die D-28 spielte er auf allen Akustiktourneen und auf Higher Truth. Im Bericht von Premier Guitar über seine Ausrüstung von 2013 steht eine D-28 Marquis mit etwas breiterem Hals für Fingerpicking.",
+        "fr": "Il est passé aux Martin en 2010 ou 2011, quand la marque lui a offert une D-28 Clarence White et une D-28 classique, et il s'est servi de la D-28 sur toutes ses tournées acoustiques et sur Higher Truth. Le reportage de Premier Guitar sur son matériel en 2013 mentionne une D-28 Marquis au manche un peu plus large, pour le jeu aux doigts."
+      },
+      "sources": ["mr-higher-ground", "tg-2012", "pg-rig-rundown"]
+    },
+    {
+      "kind": "amp",
+      "brand": "Marshall",
+      "model": "JMP 50",
+      "note": {
+        "en": "A late-1970s Model 1987 head. Guitar World writes that most of his Superunknown tracks were recorded with it and a Mesa/Boogie blended together; on Black Hole Sun it gave the brighter tone.",
+        "es": "Un cabezal Model 1987 de finales de los setenta. Según Guitar World, la mayoría de sus guitarras de Superunknown se grabaron con él y un Mesa/Boogie mezclados; en Black Hole Sun aportaba el tono más brillante.",
+        "de": "Ein Model-1987-Topteil aus den späten Siebzigern. Laut Guitar World entstanden die meisten seiner Gitarrenspuren auf Superunknown mit ihm und einem Mesa/Boogie zusammen; bei Black Hole Sun lieferte er den helleren Ton.",
+        "fr": "Une tête Model 1987 de la fin des années 1970. D'après Guitar World, la plupart de ses prises de guitare de Superunknown ont été enregistrées avec elle et un Mesa/Boogie mélangés ; sur Black Hole Sun, elle donnait le son le plus brillant."
+      },
+      "sources": ["gw-bhs-tone"]
+    },
+    {
+      "kind": "amp",
+      "brand": "Mesa/Boogie",
+      "model": "Dual Rectifier Solo",
+      "note": {
+        "en": "A 1993 head, the other half of the Superunknown blend. On Black Hole Sun it gave the darker tone and the low end.",
+        "es": "Un cabezal de 1993, la otra mitad de la mezcla de Superunknown. En Black Hole Sun ponía el tono más oscuro y los graves.",
+        "de": "Ein Topteil von 1993, die andere Hälfte der Mischung auf Superunknown. Bei Black Hole Sun kam von ihm der dunklere Ton mit dem Tiefgang.",
+        "fr": "Une tête de 1993, l'autre moitié du mélange de Superunknown. Sur Black Hole Sun, elle apportait le son plus sombre et les graves."
+      },
+      "sources": ["gw-bhs-tone"]
+    },
+    {
+      "kind": "amp",
+      "brand": "Leslie",
+      "model": "Model 16",
+      "note": {
+        "en": "The rotating speaker cabinet, driven by the Marshall, that gave the verse part of Black Hole Sun its warble. Kim Thayil recalls that with the Leslie on it the part could not be punched in, so he handed it back to Cornell, who had written it.",
+        "es": "La caja de altavoz giratorio, movida por el Marshall, que dio su ondulación a la parte de las estrofas de Black Hole Sun. Kim Thayil recuerda que con el Leslie no se podía hacer un pinchazo en esa parte, así que se la devolvió a Cornell, que la había compuesto.",
+        "de": "Die Rotary-Box, vom Marshall angetrieben, die der Strophenstimme von Black Hole Sun ihr Wabern gab. Kim Thayil erinnert sich, dass sich die Stimme mit dem Leslie nicht per Punch-in ausbessern ließ, also überließ er sie Cornell, der sie geschrieben hatte.",
+        "fr": "La cabine à haut-parleur rotatif, attaquée par la Marshall, qui a donné son ondulation à la partie des couplets de Black Hole Sun. Kim Thayil se souvient qu'avec la Leslie on ne pouvait pas reprendre cette partie en punch-in, alors il l'a laissée à Cornell, qui l'avait écrite."
+      },
+      "sources": ["gw-bhs-tone", "gw-thayil-tunings"]
+    },
+    {
+      "kind": "amp",
+      "brand": "Divided by 13",
+      "model": "FTR 37",
+      "note": {
+        "en": "On the 2013 tour he ran one at 15 watts alongside two Savage Roar combos. Asked about the amps on King Animal, he named a couple of Divided by 13s he had been using lately.",
+        "es": "En la gira de 2013 lo usaba a 15 vatios junto a dos combos Savage Roar. Cuando le preguntaron por los amplis de King Animal, mencionó un par de Divided by 13 que venía usando.",
+        "de": "Auf der Tour 2013 betrieb er ihn mit 15 Watt, zusammen mit zwei Savage-Roar-Combos. Nach den Amps für King Animal gefragt, nannte er ein paar Divided by 13, die er in letzter Zeit benutzt hatte.",
+        "fr": "Lors de la tournée de 2013, il le faisait tourner à 15 watts avec deux combos Savage Roar. Interrogé sur les amplis de King Animal, il citait quelques Divided by 13 dont il se servait depuis peu."
+      },
+      "sources": ["pg-rig-rundown", "tg-2012"]
+    },
+    {
+      "kind": "pick",
+      "brand": "Dunlop",
+      "model": "Tortex 1.00mm",
+      "note": {
+        "en": "Guitar World lists this pick for the Superunknown recording of Black Hole Sun.",
+        "es": "Guitar World incluye esta púa en el equipo de la grabación de Black Hole Sun en Superunknown.",
+        "de": "Guitar World führt dieses Plektrum für die Aufnahme von Black Hole Sun auf Superunknown auf.",
+        "fr": "Guitar World cite ce médiator pour l'enregistrement de Black Hole Sun sur Superunknown."
+      },
+      "sources": ["gw-bhs-tone"]
+    }
+  ],
   "text": {
     "summary": {
       "en": "Chris Cornell's Soundgarden songs Black Hole Sun, Outshined and Spoonman are in drop D, Rusty Cage has only the low string tuned down to B, and Mind Riot has every string tuned to E. My Wave and The Day I Tried to Live are in E E B B B B from low to high, and Burden in My Hand and Pretty Noose in C G C G G E. Guitar World lists Ernie Ball Regular Slinky strings, .010 to .046, for the Black Hole Sun recording, and on tour in 2013 his guitars were generally strung .012 to .052.",

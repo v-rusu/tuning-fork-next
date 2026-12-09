@@ -2,7 +2,7 @@
   "name": "Kim Thayil",
   "bands": ["Soundgarden"],
   "genre": "grunge_alt_rock",
-  "checked": "2026-12-04",
+  "checked": "2026-12-09",
   "status": "sourced",
   "sources": [
     {
@@ -137,6 +137,20 @@
       "title": "Rig Rundown: Soundgarden's Kim Thayil, Chris Cornell, and Ben Shepherd",
       "publisher": "Premier Guitar",
       "read": "2026-12-04"
+    },
+    {
+      "id": "tg-2012",
+      "url": "https://www.musicradar.com/news/classic-interview-soundgardens-chris-cornell-and-kim-thayil-talk-guitar",
+      "title": "Classic interview: Soundgarden's Chris Cornell and Kim Thayil talk guitar",
+      "publisher": "Total Guitar (MusicRadar)",
+      "read": "2026-12-09"
+    },
+    {
+      "id": "guild-polara",
+      "url": "https://guildguitars.com/polara/kim-thayil/",
+      "title": "Polara Kim Thayil Signature Artist Series Electric Guitar",
+      "publisher": "Guild Guitars",
+      "read": "2026-12-09"
     }
   ],
   "tunings": [
@@ -393,7 +407,152 @@
       "sources": ["pg-rig-rundown"]
     }
   ],
-  "gear": [],
+  "gear": [
+    {
+      "kind": "guitar",
+      "brand": "Guild",
+      "model": "S-100",
+      "note": {
+        "en": "He said in 2013 that his sound was largely a result of the S-100, whose microphonic pickups let him blow on the strings for the feedback at the start of Flower. Guild's Polara Kim Thayil copies the features he likes best on his 1978 S-100.",
+        "es": "En 2013 dijo que su sonido se debía en gran parte a la S-100, con unas pastillas tan microfónicas que soplando sobre las cuerdas sacaba el acople del comienzo de Flower. La Polara Kim Thayil de Guild reproduce los detalles que más le gustan de su S-100 de 1978.",
+        "de": "2013 sagte er, sein Sound komme zum großen Teil von der S-100; ihre mikrofonischen Tonabnehmer ließen ihn auf die Saiten blasen, bis sie rückkoppelten, wie am Anfang von Flower. Die Polara Kim Thayil von Guild übernimmt die Details, die er an seiner S-100 von 1978 am meisten schätzt.",
+        "fr": "En 2013, il disait que sa sonorité venait en grande partie de la S-100, aux micros si sensibles qu'il pouvait souffler sur les cordes pour la faire larsener, comme au début de Flower. La Polara Kim Thayil de Guild reprend les caractéristiques qu'il préfère sur sa S-100 de 1978."
+      },
+      "sources": ["gw-king-animal", "gw-screaming-life", "guild-polara"]
+    },
+    {
+      "kind": "guitar",
+      "brand": "Guild",
+      "model": "S-300",
+      "note": {
+        "en": "In 2012 he had a couple of S-300s, which Guild made only briefly around 1980, stock with DiMarzio pickups; he called them growly and loud. Premier Guitar's 2013 rig rundown has a 1979 S-300 for heavier songs and for songs where he is the only guitarist.",
+        "es": "En 2012 tenía un par de S-300, un modelo que Guild fabricó poco tiempo hacia 1980, con sus pastillas DiMarzio de serie; decía que rugían y sonaban fuerte. En el reportaje de Premier Guitar sobre su equipo de 2013, una S-300 de 1979 sirve para las canciones más pesadas y para aquellas en las que es el único guitarrista.",
+        "de": "2012 besaß er ein paar S-300, die Guild nur kurz um 1980 baute, mit den serienmäßigen DiMarzio-Tonabnehmern; er nannte sie knurrig und laut. Im Bericht von Premier Guitar über seine Ausrüstung von 2013 ist eine S-300 von 1979 für die härteren Songs da und für Songs, in denen er der einzige Gitarrist ist.",
+        "fr": "En 2012, il avait quelques S-300, un modèle que Guild n'a fabriqué que peu de temps vers 1980, avec leurs micros DiMarzio d'origine ; il les trouvait rugueuses et puissantes. Dans le reportage de Premier Guitar sur son matériel en 2013, une S-300 de 1979 sert pour les morceaux plus lourds et ceux où il est le seul guitariste."
+      },
+      "sources": ["tg-2012", "pg-rig-rundown"]
+    },
+    {
+      "kind": "guitar",
+      "brand": "Gibson",
+      "model": "Firebird",
+      "note": {
+        "en": "On the 2013 tour he also carried the red Firebird he had played in the 1990s, as a backup.",
+        "es": "En la gira de 2013 llevaba además, como guitarra de reserva, la Firebird roja que había tocado en los noventa.",
+        "de": "Auf der Tour 2013 hatte er außerdem die rote Firebird dabei, die er in den Neunzigern gespielt hatte, als Ersatzgitarre.",
+        "fr": "Lors de la tournée de 2013, il emportait aussi, en secours, la Firebird rouge dont il jouait dans les années 1990."
+      },
+      "sources": ["pg-rig-rundown"]
+    },
+    {
+      "kind": "amp",
+      "brand": "Peavey",
+      "model": "VTM",
+      "note": {
+        "en": "He played Peavey VTMs around Badmotorfinger, he says, mostly because the band endorsed Peavey and got a lot of gear for the road from them.",
+        "es": "Según cuenta, tocaba con Peavey VTM en la época de Badmotorfinger, sobre todo porque el grupo tenía un acuerdo con Peavey y recibía de ellos mucho equipo para las giras.",
+        "de": "Um die Zeit von Badmotorfinger spielte er nach eigener Aussage Peavey-VTMs, vor allem weil die Band einen Endorsement-Deal mit Peavey hatte und dadurch viel Equipment für die Tour bekam.",
+        "fr": "Il jouait sur des Peavey VTM à l'époque de Badmotorfinger, surtout, dit-il, parce que le groupe était sous contrat avec Peavey, qui lui fournissait beaucoup de matériel pour la route."
+      },
+      "sources": ["gw-thayil-tunings"]
+    },
+    {
+      "kind": "amp",
+      "brand": "Mesa/Boogie",
+      "model": "Rectifier",
+      "note": {
+        "en": "A few years after Peavey the band took a deal with Mesa/Boogie, and by Down on the Upside, in 1996, they were using Boogies. He set the Rectifier to its “standard” or “classic” settings to make it warmer, more like an old Fender Tweed.",
+        "es": "Unos años después de Peavey, el grupo firmó con Mesa/Boogie, y en Down on the Upside, de 1996, ya usaban Boogie. Ponía el Rectifier en los modos «standard» o «classic» para que sonara más cálido, más parecido a un viejo Fender Tweed.",
+        "de": "Ein paar Jahre nach Peavey schloss die Band einen Deal mit Mesa/Boogie, und bei Down on the Upside 1996 spielten sie Boogies. Den Rectifier stellte er auf „Standard“ oder „Classic“, damit er wärmer klang, eher wie ein alter Fender Tweed.",
+        "fr": "Quelques années après Peavey, le groupe a signé avec Mesa/Boogie, et à l'époque de Down on the Upside, en 1996, il utilisait des Boogie. Il réglait le Rectifier sur « standard » ou « classic » pour le rendre plus chaud, plus proche d'un vieux Fender Tweed."
+      },
+      "sources": ["gw-screaming-life", "gw-thayil-tunings"]
+    },
+    {
+      "kind": "amp",
+      "brand": "Mesa/Boogie",
+      "model": "Electra Dyne",
+      "note": {
+        "en": "He said in 2013 that it was the amp he used most on King Animal. On the tour that year it ran with a lot of gain, more low end and more sparkle on top than the Trem-O-Verb beside it.",
+        "es": "En 2013 contó que fue el ampli que más usó en King Animal. En la gira de ese año sonaba con mucha ganancia y con más graves y más brillo arriba que el Trem-O-Verb que tenía al lado.",
+        "de": "2013 sagte er, er habe auf King Animal meistens den Electra Dyne gespielt. Auf der Tour im selben Jahr lief er mit viel Gain und mit mehr Bässen und mehr Glanz in den Höhen als der Trem-O-Verb daneben.",
+        "fr": "En 2013, il disait s'en être servi pour l'essentiel de King Animal. Lors de la tournée de cette année-là, il était réglé avec beaucoup de gain, plus de graves et plus de brillance dans les aigus que le Trem-O-Verb à côté de lui."
+      },
+      "sources": ["gw-king-animal", "pg-rig-rundown"]
+    },
+    {
+      "kind": "amp",
+      "brand": "Mesa/Boogie",
+      "model": "Trem-O-Verb",
+      "note": {
+        "en": "On King Animal he also used a Mesa combo that belonged to drummer Matt Cameron, a Trem-O-Verb as he remembers it. On the 2013 tour he blended one with the Electra Dyne, set quiet, with a lot of gain and compression for the midrange and drive.",
+        "es": "En King Animal usó también un combo Mesa del batería Matt Cameron, un Trem-O-Verb según recuerda. En la gira de 2013 lo mezclaba con el Electra Dyne, a poco volumen y con mucha ganancia y compresión para los medios y la saturación.",
+        "de": "Auf King Animal spielte er außerdem einen Mesa-Combo von Schlagzeuger Matt Cameron, nach seiner Erinnerung einen Trem-O-Verb. Auf der Tour 2013 mischte er einen mit dem Electra Dyne, leise eingestellt, mit viel Gain und Kompression für Mitten und Drive.",
+        "fr": "Sur King Animal, il a aussi joué sur un combo Mesa du batteur Matt Cameron, un Trem-O-Verb d'après ses souvenirs. Lors de la tournée de 2013, il en mélangeait un avec l'Electra Dyne, réglé bas, avec beaucoup de gain et de compression pour les médiums et la saturation."
+      },
+      "sources": ["gw-king-animal", "pg-rig-rundown"]
+    },
+    {
+      "kind": "effect",
+      "brand": "Dunlop",
+      "model": "Cry Baby",
+      "note": {
+        "en": "He started using the Cry Baby on solos on Louder Than Love. He took up the wah, he says, to cut through once Cornell moved from a Les Paul to brighter single-coil Fenders.",
+        "es": "Empezó a usar el Cry Baby en los solos de Louder Than Love. Según cuenta, recurrió al wah para hacerse oír cuando Cornell pasó de una Les Paul a unas Fender de pastillas simples, más brillantes.",
+        "de": "Auf Louder Than Love fing er an, das Cry Baby bei Soli einzusetzen. Zum Wah griff er nach eigener Aussage, um sich durchzusetzen, als Cornell von einer Les Paul auf hellere Fender mit Single-Coils umstieg.",
+        "fr": "Il a commencé à se servir de la Cry Baby sur les solos de Louder Than Love. Il dit s'être mis à la wah pour percer dans le mix quand Cornell a quitté une Les Paul pour des Fender à simples bobinages, plus brillantes."
+      },
+      "sources": ["gw-badmotorfinger-30", "gw-screaming-life", "tg-2012"]
+    },
+    {
+      "kind": "effect",
+      "brand": "Ibanez",
+      "model": "Tube Screamer",
+      "note": {
+        "en": "In the early days Cornell told him the band needed to cut through more and handed him a chorus and a Tube Screamer. Before long he was using them all the time, he said in 2012.",
+        "es": "En los primeros tiempos, Cornell le dijo que tenían que hacerse oír más y le pasó un chorus y un Tube Screamer. En 2012 contaba que al poco tiempo ya los usaba siempre.",
+        "de": "In der Anfangszeit sagte Cornell, sie müssten sich besser durchsetzen, und drückte ihm einen Chorus und einen Tube Screamer in die Hand. Bald benutzte er die beiden ständig, erzählte er 2012.",
+        "fr": "Au début, Cornell lui a dit qu'il fallait mieux percer et lui a passé un chorus et une Tube Screamer. Très vite, il s'en servait tout le temps, racontait-il en 2012."
+      },
+      "sources": ["tg-2012"]
+    },
+    {
+      "kind": "effect",
+      "brand": "Ibanez",
+      "model": "Chorus",
+      "note": {
+        "en": "On his 2013 board, by Premier Guitar's account, it gave darker chorus sounds for arpeggios and harmonics in Nothing to Say, Beyond the Wheel and other early songs in drop tunings.",
+        "es": "En su pedalera de 2013, según Premier Guitar, daba los chorus más oscuros de arpegios y armónicos en Nothing to Say, Beyond the Wheel y otras canciones antiguas en afinaciones drop.",
+        "de": "Auf seinem Board von 2013 sorgte das Pedal laut Premier Guitar für dunklere Chorus-Sounds bei Arpeggios und Flageoletts in Nothing to Say, Beyond the Wheel und anderen frühen Songs in Drop-Stimmungen.",
+        "fr": "Sur son pedalboard de 2013, d'après Premier Guitar, elle donnait les chorus plus sombres des arpèges et des harmoniques sur Nothing to Say, Beyond the Wheel et d'autres morceaux anciens en accordages drop."
+      },
+      "sources": ["pg-rig-rundown"]
+    },
+    {
+      "kind": "effect",
+      "brand": "T-Rex",
+      "model": "Reptile",
+      "note": {
+        "en": "A delay that Cornell gave him. He used it on King Animal, on Worse Dreams and the intro of By Crooked Steps, and in 2012 he was bringing it into solos of older songs such as Black Hole Sun.",
+        "es": "Un delay que le regaló Cornell. Lo usó en King Animal, en Worse Dreams y en la intro de By Crooked Steps, y en 2012 lo estaba llevando a solos de canciones antiguas como Black Hole Sun.",
+        "de": "Ein Delay, das Cornell ihm geschenkt hatte. Er setzte es auf King Animal ein, bei Worse Dreams und im Intro von By Crooked Steps, und 2012 nahm er es auch in Soli älterer Songs wie Black Hole Sun mit.",
+        "fr": "Un delay que Cornell lui avait donné. Il s'en est servi sur King Animal, sur Worse Dreams et l'intro de By Crooked Steps, et en 2012 il l'utilisait aussi dans des solos de morceaux plus anciens comme Black Hole Sun."
+      },
+      "sources": ["tg-2012", "gw-king-animal"]
+    },
+    {
+      "kind": "effect",
+      "brand": "Hughes & Kettner",
+      "model": "Rotosphere",
+      "note": {
+        "en": "On the 2013 tour it gave him the Leslie sounds of Black Hole Sun, run through the Electra Dyne's effects loop so that one amp was wet and the other dry.",
+        "es": "En la gira de 2013 le daba los sonidos de Leslie de Black Hole Sun, conectado al bucle de efectos del Electra Dyne, de modo que un ampli sonaba con el efecto y el otro sin él.",
+        "de": "Auf der Tour 2013 lieferte er ihm die Leslie-Sounds von Black Hole Sun, eingeschleift in den Effektweg des Electra Dyne, sodass ein Amp nass und der andere trocken klang.",
+        "fr": "Lors de la tournée de 2013, il lui donnait les sons de Leslie de Black Hole Sun, branché dans la boucle d'effets de l'Electra Dyne, si bien qu'un ampli sonnait avec l'effet et l'autre sans."
+      },
+      "sources": ["pg-rig-rundown"]
+    }
+  ],
   "text": {
     "summary": {
       "en": "Kim Thayil wrote Nothing to Say and Flower in drop D, and Soundgarden's Black Hole Sun, Outshined and Spoonman are in drop D too; Rusty Cage has only the low string tuned down to B, and Head Down, Burden in My Hand and Pretty Noose are in C G C G G E. The Superunknown title track is in D G D G B E, Mailman in C G D G B E as he remembers it, and My Wave in E E B B B B. On the 2013 tour he strung his Guild S-100 with GHS .009 to .046, with heavier strings on a second S-100 for the lower tunings.",
