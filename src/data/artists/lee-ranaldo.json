@@ -70,7 +70,7 @@
     },
     {
       "id": "sy-gear",
-      "url": "https://web.archive.org/web/20020819172900/http://www.sonicyouth.com:80/mustang/eq/lee.html",
+      "url": "https://web.archive.org/web/20251206115627/http://www.sonicyouth.com/mustang/eq/lee.html",
       "title": "Sonic Gear: Lee Ranaldo",
       "publisher": "sonicyouth.com (Internet Archive copy)",
       "read": "2026-12-09"
@@ -470,10 +470,10 @@
       "brand": "Fender",
       "model": "Super Reverb",
       "note": {
-        "en": "sonicyouth.com has a blackface Super Reverb in his rig in 1989, and in 1991 one souped up by Harry Kolbe. In 2012 he called it his amp, and he tracked Between the Times and the Tides mainly through it and a Fender Pro Sonic.",
-        "es": "sonicyouth.com recoge un Super Reverb blackface en su equipo en 1989 y, en 1991, uno trucado por Harry Kolbe. En 2012 dijo que ese era su amplificador, y grabó Between the Times and the Tides sobre todo con él y con un Fender Pro Sonic.",
-        "de": "sonicyouth.com führt 1989 einen Blackface-Super-Reverb in seinem Setup und 1991 einen, den Harry Kolbe aufgemotzt hatte. 2012 nannte er ihn seinen Verstärker; Between the Times and the Tides nahm er vor allem damit und mit einem Fender Pro Sonic auf.",
-        "fr": "sonicyouth.com fait figurer un Super Reverb blackface dans son matériel en 1989 et, en 1991, un exemplaire gonflé par Harry Kolbe. En 2012, il disait que c'était son ampli, et il a enregistré Between the Times and the Tides surtout avec lui et un Fender Pro Sonic."
+        "en": "sonicyouth.com has a blackface Super Reverb in his rig in 1989, one souped up by Harry Kolbe in 1991, and a Super Reverb again from 2005 to 2009. In 2012 he called it his amp, and he tracked Between the Times and the Tides mainly through it and a Fender Pro Sonic.",
+        "es": "sonicyouth.com recoge un Super Reverb blackface en su equipo en 1989, uno trucado por Harry Kolbe en 1991 y de nuevo un Super Reverb de 2005 a 2009. En 2012 dijo que ese era su amplificador, y grabó Between the Times and the Tides sobre todo con él y con un Fender Pro Sonic.",
+        "de": "sonicyouth.com führt 1989 einen Blackface-Super-Reverb in seinem Setup, 1991 einen, den Harry Kolbe aufgemotzt hatte, und von 2005 bis 2009 wieder einen Super Reverb. 2012 nannte er ihn seinen Verstärker; Between the Times and the Tides nahm er vor allem damit und mit einem Fender Pro Sonic auf.",
+        "fr": "sonicyouth.com fait figurer un Super Reverb blackface dans son matériel en 1989, un exemplaire gonflé par Harry Kolbe en 1991, puis de nouveau un Super Reverb de 2005 à 2009. En 2012, il disait que c'était son ampli, et il a enregistré Between the Times and the Tides surtout avec lui et un Fender Pro Sonic."
       },
       "sources": ["sy-gear", "gw-ranaldo"]
     },
@@ -494,10 +494,10 @@
       "brand": "Ibanez",
       "model": "AD80 Analog Delay",
       "note": {
-        "en": "In his rig on sonicyouth.com from 1994 to 2002. In 2012 he called it his main pedal, though he was not sure whether his was the AD9 or the AD80, and said he could not live without it.",
-        "es": "Figura en su equipo en sonicyouth.com de 1994 a 2002. En 2012 lo llamó su pedal principal, aunque no tenía claro si el suyo era el AD9 o el AD80, y dijo que no podría vivir sin él.",
-        "de": "Laut sonicyouth.com von 1994 bis 2002 in seinem Setup. 2012 nannte er es sein Hauptpedal, ohne sicher zu sein, ob es das AD9 oder das AD80 sei, und sagte, darauf könne er nicht verzichten.",
-        "fr": "Dans son matériel sur sonicyouth.com de 1994 à 2002. En 2012, il en parlait comme de sa pédale principale, sans être sûr qu'il s'agisse de l'AD9 ou de l'AD80, et disait ne pas pouvoir s'en passer."
+        "en": "In his rig on sonicyouth.com in most years from 1994 to 2011. In 2012 he called it his main pedal, though he was not sure whether his was the AD9 or the AD80, and said he could not live without it.",
+        "es": "Figura en su equipo en sonicyouth.com la mayoría de los años entre 1994 y 2011. En 2012 lo llamó su pedal principal, aunque no tenía claro si el suyo era el AD9 o el AD80, y dijo que no podría vivir sin él.",
+        "de": "Laut sonicyouth.com in den meisten Jahren von 1994 bis 2011 in seinem Setup. 2012 nannte er es sein Hauptpedal, ohne sicher zu sein, ob es das AD9 oder das AD80 sei, und sagte, darauf könne er nicht verzichten.",
+        "fr": "Dans son matériel sur sonicyouth.com la plupart des années entre 1994 et 2011. En 2012, il en parlait comme de sa pédale principale, sans être sûr qu'il s'agisse de l'AD9 ou de l'AD80, et disait ne pas pouvoir s'en passer."
       },
       "sources": ["sy-gear", "gw-ranaldo"]
     },
@@ -526,14 +526,14 @@
       "sources": ["pg-ranaldo", "gw-ranaldo"]
     },
     {
-      "kind": "effect",
-      "brand": "Maestro",
-      "model": "Ring Modulator",
+      "kind": "tuner",
+      "brand": "Korg",
+      "model": "DTR-1",
       "note": {
-        "en": "sonicyouth.com lists it in his rig from 1994 to 1999. From 1999 the list also has a Moogerfooger ring modulator, the only one left in 2000 and 2002.",
-        "es": "sonicyouth.com lo recoge en su equipo de 1994 a 1999. Desde 1999 la lista incluye también un modulador en anillo Moogerfooger, el único que queda en 2000 y 2002.",
-        "de": "sonicyouth.com führt ihn von 1994 bis 1999 in seinem Setup. Ab 1999 steht dort auch ein Moogerfooger-Ringmodulator, 2000 und 2002 dann nur noch dieser.",
-        "fr": "sonicyouth.com le fait figurer dans son matériel de 1994 à 1999. À partir de 1999, la liste comprend aussi un modulateur en anneau Moogerfooger, le seul qui reste en 2000 et 2002."
+        "en": "sonicyouth.com lists it with his amp in 2001, 2002, 2006 and 2009, set on top of the head in 2001 and 2002.",
+        "es": "sonicyouth.com lo recoge junto a su amplificador en 2001, 2002, 2006 y 2009, colocado encima del cabezal en 2001 y 2002.",
+        "de": "sonicyouth.com führt es 2001, 2002, 2006 und 2009 bei seinem Amp, 2001 und 2002 oben auf dem Topteil.",
+        "fr": "sonicyouth.com le fait figurer avec son ampli en 2001, 2002, 2006 et 2009, posé sur la tête en 2001 et 2002."
       },
       "sources": ["sy-gear"]
     }
