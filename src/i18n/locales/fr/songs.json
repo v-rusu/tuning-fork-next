@@ -1,5 +1,9 @@
 {
   "section": "Morceaux",
+  "ofBand": {
+    "vowel": "d'{band}",
+    "other": "de {band}"
+  },
   "heading": {
     "one": "{song} ({band}) : accordage de guitare",
     "other": "{song} ({band}) : accordages de guitare"
@@ -16,8 +20,8 @@
   "parts": "Parties de guitare",
   "notesFromLow": "Du grave à l'aigu : {notes}",
   "sameTuning": {
-    "one": "Autres morceaux de {band} dans le même accordage",
-    "other": "Autres morceaux de {band} dans chacun de ces accordages"
+    "one": "Autres morceaux {ofBand} dans le même accordage",
+    "other": "Autres morceaux {ofBand} dans chacun de ces accordages"
   },
   "sources": "Sources",
   "sourceLanguage": "(en {language})",
@@ -38,16 +42,16 @@
   "description": {
     "lead": {
       "onePart": [
-        "{artist} a joué {song}, de {band}, dans cet accordage : {tuning}.",
+        "{artist} a joué {song}, {ofBand}, dans cet accordage : {tuning}.",
         "{artist} a joué {song} dans cet accordage : {tuning}."
       ],
       "oneTuning": {
         "one": [
-          "{artists} a joué {song}, de {band}, dans cet accordage : {tuning}.",
+          "{artists} a joué {song}, {ofBand}, dans cet accordage : {tuning}.",
           "{artists} a joué {song} dans cet accordage : {tuning}."
         ],
         "other": [
-          "{artists} ont joué {song}, de {band}, dans cet accordage : {tuning}.",
+          "{artists} ont joué {song}, {ofBand}, dans cet accordage : {tuning}.",
           "{artists} ont joué {song} dans cet accordage : {tuning}."
         ]
       },
@@ -109,7 +113,7 @@
       ]
     }
   },
-  "bandLink": "Tous les morceaux de {band} sur ce site, classés par accordage",
+  "bandLink": "Tous les morceaux {ofBand} sur ce site, classés par accordage",
   "count": {
     "songs": {
       "one": "{count} morceau",
@@ -124,12 +128,12 @@
     "heading": "{band} : accordages de guitare par morceau",
     "lead": {
       "one": {
-        "one": "{songs} morceau de {band} dont l'accordage est attesté par une source.",
-        "other": "{songs} morceau de {band} dont les parties de guitare ont été jouées dans {tunings} accordages différents, chacun attesté par une source."
+        "one": "{songs} morceau {ofBand} dont l'accordage est attesté par une source.",
+        "other": "{songs} morceau {ofBand} dont les parties de guitare ont été jouées dans {tunings} accordages différents, chacun attesté par une source."
       },
       "other": {
-        "one": "{songs} morceaux de {band} dont l'accordage est attesté par une source, tous dans le même accordage.",
-        "other": "{songs} morceaux de {band} dont l'accordage est attesté par une source, répartis entre {tunings} accordages."
+        "one": "{songs} morceaux {ofBand} dont l'accordage est attesté par une source, tous dans le même accordage.",
+        "other": "{songs} morceaux {ofBand} dont l'accordage est attesté par une source, répartis entre {tunings} accordages."
       }
     },
     "guitarists": {
@@ -174,8 +178,8 @@
     ],
     "description": {
       "lead": {
-        "one": "Accordage de guitare des morceaux de {band} : {tunings}.",
-        "other": "Accordages de guitare des morceaux de {band} : {tunings}."
+        "one": "Accordage de guitare des morceaux {ofBand} : {tunings}.",
+        "other": "Accordages de guitare des morceaux {ofBand} : {tunings}."
       },
       "more": {
         "one": "un autre",
