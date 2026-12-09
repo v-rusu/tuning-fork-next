@@ -2,7 +2,7 @@
   "name": "Jimmy Page",
   "bands": ["Led Zeppelin"],
   "genre": "classic_rock",
-  "checked": "2026-12-04",
+  "checked": "2026-12-09",
   "status": "sourced",
   "sources": [
     {
@@ -144,6 +144,27 @@
       "title": "Jimmy Page in the Eighties: The Firm Guitarist Talks Teles, ARMS Concerts, Live Aid and Eddie Van Halen in 1986 Interview",
       "publisher": "Guitar World",
       "read": "2026-12-04"
+    },
+    {
+      "id": "gp-super-bass",
+      "url": "https://www.guitarplayer.com/news/jimmy-page-names-his-favorite-amp",
+      "title": "“It did all those Led Zeppelin tours and all the recordings. It did flippin’ everything, y’know?” Jimmy Page reveals “the best amp that I’d ever had in my collection”",
+      "publisher": "Guitar Player",
+      "read": "2026-12-09"
+    },
+    {
+      "id": "gc-graffiti",
+      "url": "https://guitar.com/features/artist-rigs/the-gear-used-by-jimmy-page-on-led-zeppelin-physical-graffiti/",
+      "title": "The Gear Used by Jimmy Page on Led Zeppelin’s Physical Graffiti",
+      "publisher": "Guitar.com",
+      "read": "2026-12-09"
+    },
+    {
+      "id": "mr-met-demo",
+      "url": "https://www.musicradar.com/news/jimmy-page-the-met-play-it-loud-gear-demo-video",
+      "title": "Watch Jimmy Page demo some of the most iconic guitars and amps in Led Zeppelin history",
+      "publisher": "MusicRadar",
+      "read": "2026-12-09"
     }
   ],
   "tunings": [
@@ -483,6 +504,152 @@
         "fr": "Sur sa Telecaster de 1959 pour le premier album de Led Zeppelin, d'après la liste du matériel de Communication Breakdown dressée par Guitar World, qui donne .009 à .042. Les tirants intermédiaires sont ceux du jeu tel qu'Ernie Ball le vend. Ernie Ball le cite avec les Super Slinky parmi ses guitaristes, sans date."
       },
       "sources": ["gw-commbreak", "eb-super-slinky", "eb-slinky"]
+    }
+  ],
+  "gear": [
+    {
+      "kind": "guitar",
+      "brand": "Gibson",
+      "model": "Les Paul Standard",
+      "note": {
+        "en": "Two sunburst Standards, Number One and Number Two. Guitar World writes that he recorded Heartbreaker on Number One, a 1959 he had just bought from Joe Walsh, and in 2024 he said Presence was played mostly on it.",
+        "es": "Dos Standard sunburst, la Number One y la Number Two. Según Guitar World, grabó Heartbreaker con la Number One, una de 1959 que acababa de comprarle a Joe Walsh, y en 2024 contó que en Presence usó sobre todo esa guitarra.",
+        "de": "Zwei Standards in Sunburst, Number One und Number Two. Laut Guitar World spielte er Heartbreaker auf der Number One ein, einer 1959er, die er kurz zuvor Joe Walsh abgekauft hatte, und 2024 sagte er, Presence habe er größtenteils auf ihr eingespielt.",
+        "fr": "Deux Standard sunburst, Number One et Number Two. D'après Guitar World, il a enregistré Heartbreaker sur la Number One, une 1959 qu'il venait d'acheter à Joe Walsh, et en 2024 il a dit avoir joué l'essentiel de Presence avec elle."
+      },
+      "sources": ["gw-anthology", "gw-50-songs", "gp-super-bass"]
+    },
+    {
+      "kind": "guitar",
+      "brand": "Fender",
+      "model": "Telecaster",
+      "note": {
+        "en": "Jeff Beck gave it to him, and he painted the dragon on it himself, he said in 2020. Guitar World writes that he played the Stairway to Heaven solo on it.",
+        "es": "Se la regaló Jeff Beck, y el dragón lo pintó él mismo, según contó en 2020. Guitar World escribe que con ella tocó el solo de Stairway to Heaven.",
+        "de": "Jeff Beck schenkte sie ihm, und den Drachen malte er selbst darauf, wie er 2020 erzählte. Laut Guitar World spielte er auf ihr das Solo von Stairway to Heaven.",
+        "fr": "C'est Jeff Beck qui la lui a offerte, et il a peint lui-même le dragon dessus, racontait-il en 2020. D'après Guitar World, c'est avec elle qu'il a joué le solo de Stairway to Heaven."
+      },
+      "sources": ["gw-anthology", "gw-50-songs", "gw-20-moments"]
+    },
+    {
+      "kind": "guitar",
+      "brand": "Gibson",
+      "model": "EDS-1275",
+      "note": {
+        "en": "The doubleneck he played Stairway to Heaven on in concert. In 2020 he said he wrote The Song Remains the Same and The Rain Song because he thought he could play them on it.",
+        "es": "La guitarra de doble mástil con la que tocaba Stairway to Heaven en directo. En 2020 contó que compuso The Song Remains the Same y The Rain Song porque pensaba que podría tocarlas con ella.",
+        "de": "Die Doppelhalsgitarre, auf der er Stairway to Heaven live spielte. 2020 sagte er, er habe The Song Remains the Same und The Rain Song geschrieben, weil er davon ausging, sie darauf spielen zu können.",
+        "fr": "La double manche avec laquelle il jouait Stairway to Heaven sur scène. En 2020, il a dit avoir écrit The Song Remains the Same et The Rain Song en pensant pouvoir les jouer dessus."
+      },
+      "sources": ["gw-anthology"]
+    },
+    {
+      "kind": "guitar",
+      "brand": "Danelectro",
+      "model": "3021",
+      "note": {
+        "en": "He had already played it in the Yardbirds, in altered tunings, he said in 2020.",
+        "es": "Ya la tocaba en los Yardbirds, en afinaciones alternativas, según contó en 2020.",
+        "de": "Schon bei den Yardbirds spielte er sie in alternativen Stimmungen, wie er 2020 erzählte.",
+        "fr": "Il la jouait déjà dans les Yardbirds, en accordages alternatifs, racontait-il en 2020."
+      },
+      "sources": ["gw-20-moments", "gw-anthology"]
+    },
+    {
+      "kind": "guitar",
+      "brand": "Fender",
+      "model": "Electric XII",
+      "note": {
+        "en": "On Stairway to Heaven he recorded it with his Vox Phantom XII, one panned left and one right, he said in 2020. Guitar World writes that he also played the main rhythm parts of Living Loving Maid (She's Just a Woman) on it.",
+        "es": "En Stairway to Heaven la grabó junto a su Vox Phantom XII, una a cada lado de la mezcla, según contó en 2020. Según Guitar World, también grabó con ella las rítmicas principales de Living Loving Maid (She's Just a Woman).",
+        "de": "Auf Stairway to Heaven nahm er sie zusammen mit seiner Vox Phantom XII auf, die eine links, die andere rechts im Panorama, wie er 2020 erzählte. Laut Guitar World spielte er darauf auch die wichtigsten Rhythmusspuren von Living Loving Maid (She's Just a Woman) ein.",
+        "fr": "Sur Stairway to Heaven, il l'a enregistrée avec sa Vox Phantom XII, l'une à gauche et l'autre à droite, racontait-il en 2020. D'après Guitar World, c'est aussi elle qui joue les rythmiques principales de Living Loving Maid (She's Just a Woman)."
+      },
+      "sources": ["gw-anthology", "gw-50-songs"]
+    },
+    {
+      "kind": "guitar",
+      "brand": "Harmony",
+      "model": "Sovereign H1260",
+      "note": {
+        "en": "In 2014 he said he wrote the acoustic songs of the first three albums on it, recorded every acoustic track of Led Zeppelin III with it and played it on Stairway to Heaven.",
+        "es": "En 2014 contó que con ella compuso las canciones acústicas de los tres primeros discos, que grabó con ella todas las acústicas de Led Zeppelin III y que es la que tocó en Stairway to Heaven.",
+        "de": "2014 sagte er, er habe auf ihr die akustischen Songs der ersten drei Alben geschrieben, alle Akustikspuren von Led Zeppelin III mit ihr aufgenommen und sie auf Stairway to Heaven gespielt.",
+        "fr": "En 2014, il a dit avoir composé sur elle les morceaux acoustiques des trois premiers albums, enregistré avec elle toutes les parties acoustiques de Led Zeppelin III et l'avoir jouée sur Stairway to Heaven."
+      },
+      "sources": ["gw-led-vault", "gw-20-moments"]
+    },
+    {
+      "kind": "amp",
+      "brand": "Marshall",
+      "model": "Super Bass",
+      "note": {
+        "en": "A 1969 head, modified by the amp tech Tony Frank. In 2024 Page told Guitar Player that it went on all the Led Zeppelin tours and that Presence is all Super Bass.",
+        "es": "Un cabezal de 1969 modificado por el técnico de amplificadores Tony Frank. En 2024 Page le dijo a Guitar Player que estuvo en todas las giras de Led Zeppelin y que Presence está grabado entero con el Super Bass.",
+        "de": "Ein Topteil von 1969, umgebaut vom Verstärkertechniker Tony Frank. 2024 sagte Page gegenüber Guitar Player, es sei auf allen Tourneen von Led Zeppelin dabei gewesen, und Presence sei komplett über den Super Bass eingespielt.",
+        "fr": "Une tête de 1969 modifiée par le technicien Tony Frank. En 2024, Page a dit à Guitar Player qu'elle avait fait toutes les tournées de Led Zeppelin et que sur Presence, tout passe par la Super Bass."
+      },
+      "sources": ["gp-super-bass"]
+    },
+    {
+      "kind": "amp",
+      "brand": "Supro",
+      "model": "Coronado 1690T",
+      "note": {
+        "en": "In 2020 he said it was the one amp on the first album. Guitar World describes a 1959 model, modified after it fell out of the back of a van while he was touring with Neil Christian and the Crusaders.",
+        "es": "En 2020 dijo que fue el único amplificador del primer disco. Guitar World habla de un modelo de 1959, modificado después de caerse de la parte trasera de una furgoneta durante una gira con Neil Christian and the Crusaders.",
+        "de": "2020 sagte er, es sei der einzige Verstärker auf dem ersten Album gewesen. Guitar World beschreibt ein Modell von 1959, das umgebaut wurde, nachdem es auf einer Tour mit Neil Christian and the Crusaders hinten aus einem Transporter gefallen war.",
+        "fr": "En 2020, il a dit que c'était le seul ampli du premier album. Guitar World parle d'un modèle de 1959, modifié après être tombé de l'arrière d'une camionnette pendant une tournée avec Neil Christian and the Crusaders."
+      },
+      "sources": ["gw-anthology", "gw-commbreak"]
+    },
+    {
+      "kind": "amp",
+      "brand": "Vox",
+      "model": "Super Beatle",
+      "note": {
+        "en": "Paul Samwell-Smith left these heads behind when he left the Yardbirds. Page said in 2020 that he played them through Rickenbacker Transonic cabinets on Led Zeppelin II, and that this is the sound of Whole Lotta Love.",
+        "es": "Paul Samwell-Smith dejó estos cabezales al marcharse de los Yardbirds. En 2020 Page contó que los usó con pantallas Rickenbacker Transonic en Led Zeppelin II y que eso es lo que suena en Whole Lotta Love.",
+        "de": "Paul Samwell-Smith ließ diese Topteile zurück, als er die Yardbirds verließ. 2020 sagte Page, er habe sie auf Led Zeppelin II mit Rickenbacker-Transonic-Boxen gespielt, und genau das höre man auf Whole Lotta Love.",
+        "fr": "Paul Samwell-Smith a laissé ces têtes derrière lui en quittant les Yardbirds. En 2020, Page a dit les avoir utilisées avec des baffles Rickenbacker Transonic sur Led Zeppelin II, et que c'est ce qu'on entend sur Whole Lotta Love."
+      },
+      "sources": ["gw-anthology"]
+    },
+    {
+      "kind": "effect",
+      "brand": "Sola Sound",
+      "model": "Tone Bender Mk II",
+      "note": {
+        "en": "By his own account it gave the overdrive on the first album. Guitar.com lists it for fuzz on Physical Graffiti too.",
+        "es": "Según él mismo, de este pedal salía la saturación del primer disco. Guitar.com también lo incluye como fuzz en Physical Graffiti.",
+        "de": "Nach eigener Aussage kam die Verzerrung auf dem ersten Album von diesem Pedal. Guitar.com nennt es auch als Fuzz auf Physical Graffiti.",
+        "fr": "D'après lui, c'est cette pédale qui donnait la saturation du premier album. Guitar.com la cite aussi pour le fuzz de Physical Graffiti."
+      },
+      "sources": ["gw-anthology", "mr-met-demo", "gc-graffiti"]
+    },
+    {
+      "kind": "effect",
+      "brand": "Maestro",
+      "model": "Echoplex EP-3",
+      "note": {
+        "en": "Guitar.com writes that he used it on Physical Graffiti for tape echo and, more subtly, as a preamp boost. In 2020 he said he liked to play around with it on stage.",
+        "es": "Según Guitar.com, en Physical Graffiti lo usó como eco de cinta y, de forma más discreta, como booster de previo. En 2020 dijo que en directo le gustaba jugar con él sobre la marcha.",
+        "de": "Laut Guitar.com setzte er es auf Physical Graffiti als Bandecho ein und, dezenter, als Preamp-Booster. 2020 sagte er, auf der Bühne habe er gern damit herumgespielt.",
+        "fr": "D'après Guitar.com, il s'en servait sur Physical Graffiti comme écho à bande et, plus discrètement, comme booster de préampli. En 2020, il disait aimer jouer avec sur scène."
+      },
+      "sources": ["gc-graffiti", "gw-anthology"]
+    },
+    {
+      "kind": "pick",
+      "brand": "Herco",
+      "model": "Heavy",
+      "note": {
+        "en": "Grey nylon, in Guitar World's list of the gear on Communication Breakdown.",
+        "es": "De nailon gris, según la lista de Guitar World para Communication Breakdown.",
+        "de": "Aus grauem Nylon, laut der Equipmentliste von Guitar World zu Communication Breakdown.",
+        "fr": "En nylon gris, d'après la liste du matériel de Communication Breakdown dressée par Guitar World."
+      },
+      "sources": ["gw-commbreak"]
     }
   ],
   "text": {

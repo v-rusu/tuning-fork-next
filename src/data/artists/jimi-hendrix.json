@@ -2,7 +2,7 @@
   "name": "Jimi Hendrix",
   "bands": [],
   "genre": "classic_rock",
-  "checked": "2026-12-04",
+  "checked": "2026-12-09",
   "status": "sourced",
   "sources": [
     {
@@ -81,6 +81,48 @@
       "title": "Jimi Hendrix Voodoo Child Electric Guitar Strings",
       "publisher": "Fender",
       "read": "2026-12-04"
+    },
+    {
+      "id": "mr-mayer-woodstock",
+      "url": "https://www.musicradar.com/news/fx-guru-roger-mayer-on-hendrix-anybody-can-buy-a-wah-and-just-make-it-go-wah-wah-wah-but-making-it-talk-is-something-else",
+      "title": "FX guru Roger Mayer on Hendrix: “Anybody can buy a wah and just make it go ‘wah-wah-wah’, but making it talk is something else”",
+      "publisher": "MusicRadar",
+      "read": "2026-12-09"
+    },
+    {
+      "id": "mr-star-spangled",
+      "url": "https://www.musicradar.com/news/the-star-spangled-banner-the-story-of-a-british-song-american-patriotism-and-a-white-stratocaster-that-shocked-america",
+      "title": "The Star-Spangled Banner: the story of a British song, American patriotism and a white Stratocaster that shocked America",
+      "publisher": "MusicRadar",
+      "read": "2026-12-09"
+    },
+    {
+      "id": "gw-gibson-hendrix",
+      "url": "https://www.guitarworld.com/news/gibson-unveils-jimi-hendrix-1969-flying-v-and-1967-sg-custom",
+      "title": "Gibson unveils Jimi Hendrix 1969 Flying V and 1967 SG Custom",
+      "publisher": "Guitar World",
+      "read": "2026-12-09"
+    },
+    {
+      "id": "marshall-super-100",
+      "url": "https://www.marshall.com/us/en/backstage/articles/the-story-behind-the-super-100jh",
+      "title": "The story behind the Super 100JH",
+      "publisher": "Marshall",
+      "read": "2026-12-09"
+    },
+    {
+      "id": "mr-fuzz-face",
+      "url": "https://www.musicradar.com/news/the-history-of-the-fuzz-face",
+      "title": "The history of the Fuzz Face",
+      "publisher": "MusicRadar",
+      "read": "2026-12-09"
+    },
+    {
+      "id": "gp-uni-vibe",
+      "url": "https://www.guitarplayer.com/gear/the-univox-uni-vibe-was-the-final-stompbox-to-land-in-jimi-hendrixs-effects-chain",
+      "title": "The Univox Uni-Vibe was the Final Stompbox to Land in Jimi Hendrix’s Effects Chain",
+      "publisher": "Guitar Player",
+      "read": "2026-12-09"
     }
   ],
   "tunings": [
@@ -160,6 +202,104 @@
         "fr": "Guitar Player écrivait en 1968 qu'il utilisait des cordes Fender en tirant léger. Les tirants sont ceux que Roger Mayer a donnés à Guitar World. Le jeu Jimi Hendrix Voodoo Child de Fender a les mêmes tirants."
       },
       "sources": ["gp-1968", "gw-mayer", "fender-voodoo-child"]
+    }
+  ],
+  "gear": [
+    {
+      "kind": "guitar",
+      "brand": "Fender",
+      "model": "Stratocaster",
+      "note": {
+        "en": "At Woodstock in August 1969 he played a white one. Roger Mayer, who bought quite a few of them at Manny's in New York, said Hendrix wanted new Strats and that most of his were black or white.",
+        "es": "En Woodstock, en agosto de 1969, tocó una blanca. Roger Mayer, que compró bastantes en Manny's, en Nueva York, contaba que Hendrix las quería nuevas y que la mayoría eran negras o blancas.",
+        "de": "In Woodstock spielte er im August 1969 eine weiße. Roger Mayer, der etliche davon bei Manny's in New York kaufte, erzählte, dass Hendrix neue Strats wollte und die meisten schwarz oder weiß waren.",
+        "fr": "À Woodstock, en août 1969, il jouait une Strat blanche. Roger Mayer, qui en a acheté un bon nombre chez Manny's à New York, racontait que Hendrix les voulait neuves et que la plupart étaient noires ou blanches."
+      },
+      "sources": ["gp-1968", "mr-star-spangled", "mr-mayer-woodstock"]
+    },
+    {
+      "kind": "guitar",
+      "brand": "Gibson",
+      "model": "Flying V",
+      "note": {
+        "en": "He ordered a left-handed one directly from Gibson in 1969 and played it in the Band of Gypsys period, including at the Isle of Wight Festival in 1970.",
+        "es": "En 1969 encargó una para zurdo directamente a Gibson y la tocó en la época de Band of Gypsys, también en el festival de la Isla de Wight de 1970.",
+        "de": "1969 bestellte er direkt bei Gibson eine Linkshänder-Flying-V und spielte sie in der Zeit der Band of Gypsys, unter anderem 1970 beim Isle of Wight Festival.",
+        "fr": "En 1969, il en a commandé une pour gaucher directement chez Gibson, et il l'a jouée à l'époque de Band of Gypsys, notamment au festival de l'île de Wight en 1970."
+      },
+      "sources": ["gw-gibson-hendrix"]
+    },
+    {
+      "kind": "guitar",
+      "brand": "Gibson",
+      "model": "SG Custom",
+      "note": {
+        "en": "On The Dick Cavett Show he played one with three humbuckers, strung for a left-hander, in a medley of Izabella and Machine Gun.",
+        "es": "En The Dick Cavett Show tocó una con tres humbuckers, encordada para zurdo, en un popurrí de Izabella y Machine Gun.",
+        "de": "In der Dick Cavett Show spielte er eine mit drei Humbuckern, für Linkshänder besaitet, in einem Medley aus Izabella und Machine Gun.",
+        "fr": "Au Dick Cavett Show, il en a joué une à trois humbuckers, montée pour gaucher, dans un medley d'Izabella et de Machine Gun."
+      },
+      "sources": ["gw-gibson-hendrix"]
+    },
+    {
+      "kind": "amp",
+      "brand": "Marshall",
+      "model": "Super 100",
+      "note": {
+        "en": "In the autumn of 1966, soon after he arrived in London, the roadie Neville Chester brought him a Super 100 head to try. Marshall says the amp became a defining part of his live sound.",
+        "es": "En otoño de 1966, cuando acababa de llegar a Londres, el roadie Neville Chester le llevó un cabezal Super 100 para que lo probara. Según Marshall, ese amplificador pasó a ser una parte fundamental de su sonido en directo.",
+        "de": "Im Herbst 1966, kurz nach seiner Ankunft in London, brachte ihm der Roadie Neville Chester ein Super-100-Topteil zum Ausprobieren. Laut Marshall wurde der Verstärker zu einem prägenden Teil seines Livesounds.",
+        "fr": "À l'automne 1966, Hendrix venait d'arriver à Londres quand le roadie Neville Chester lui a apporté une tête Super 100 à essayer. Selon Marshall, cet ampli est devenu un élément déterminant de son son sur scène."
+      },
+      "sources": ["marshall-super-100"]
+    },
+    {
+      "kind": "effect",
+      "brand": "Arbiter",
+      "model": "Fuzz Face",
+      "note": {
+        "en": "Roger Mayer said they took shop-bought Fuzz Faces on the road, 15 or 20 of them, and lost three or four a week. The one at Woodstock had silicon transistors.",
+        "es": "Según Roger Mayer, de gira llevaban Fuzz Face comprados en tienda, entre 15 y 20, y perdían tres o cuatro por semana. El de Woodstock era de transistores de silicio.",
+        "de": "Laut Roger Mayer nahmen sie auf Tour gekaufte Fuzz Faces mit, 15 oder 20 Stück, und verloren drei oder vier pro Woche. Das Exemplar in Woodstock hatte Siliziumtransistoren.",
+        "fr": "D'après Roger Mayer, ils emmenaient en tournée des Fuzz Face du commerce, 15 ou 20, et en perdaient trois ou quatre par semaine. Celle de Woodstock était à transistors au silicium."
+      },
+      "sources": ["mr-fuzz-face", "mr-mayer-woodstock"]
+    },
+    {
+      "kind": "effect",
+      "brand": "Vox",
+      "model": "Wah-Wah",
+      "note": {
+        "en": "At Woodstock it came first in his chain, before the Fuzz Face and the Uni-Vibe, Roger Mayer said. Hendrix also used wahs made by Jen in Italy, but in America he played Vox ones, because the Italian ones were not sold there.",
+        "es": "En Woodstock iba el primero de la cadena, antes del Fuzz Face y el Uni-Vibe, según Roger Mayer. Hendrix también usaba wahs italianos de Jen, pero en Estados Unidos tocaba con los Vox porque allí no se vendían los italianos.",
+        "de": "In Woodstock saß es laut Roger Mayer am Anfang der Kette, vor dem Fuzz Face und dem Uni-Vibe. Hendrix spielte auch Wahs der italienischen Firma Jen, in Amerika aber die von Vox, weil es die italienischen dort nicht zu kaufen gab.",
+        "fr": "À Woodstock, d'après Roger Mayer, elle venait en premier dans la chaîne, avant la Fuzz Face et l'Uni-Vibe. Hendrix utilisait aussi des wahs italiennes de Jen, mais aux États-Unis il jouait sur des Vox, les italiennes n'y étant pas vendues."
+      },
+      "sources": ["mr-mayer-woodstock", "gp-uni-vibe"]
+    },
+    {
+      "kind": "effect",
+      "brand": "Roger Mayer",
+      "model": "Octavia",
+      "note": {
+        "en": "Roger Mayer showed it to him after they met at a gig in London, and Hendrix used it on the solo of Purple Haze. Mayer said he did not use it at Woodstock.",
+        "es": "Roger Mayer se lo enseñó después de conocerse en un concierto en Londres, y Hendrix lo usó en el solo de Purple Haze. Mayer contó que en Woodstock no lo llevaba.",
+        "de": "Roger Mayer zeigte es ihm, nachdem sie sich bei einem Konzert in London kennengelernt hatten, und Hendrix spielte damit das Solo von Purple Haze. In Woodstock benutzte er es laut Mayer nicht.",
+        "fr": "Roger Mayer la lui a fait découvrir après leur rencontre à un concert à Londres, et Hendrix s'en est servi sur le solo de Purple Haze. Selon Mayer, il ne l'a pas utilisée à Woodstock."
+      },
+      "sources": ["gw-mayer", "mr-mayer-woodstock"]
+    },
+    {
+      "kind": "effect",
+      "brand": "Shin-ei",
+      "model": "Uni-Vibe",
+      "note": {
+        "en": "He got one in 1969, so it is heard only on what he recorded and played live from then on: Machine Gun on Band of Gypsys, versions of Izabella, and The Star-Spangled Banner at Woodstock.",
+        "es": "Lo consiguió en 1969, así que solo se oye en lo que grabó y tocó en directo a partir de entonces: Machine Gun en Band of Gypsys, versiones de Izabella y The Star-Spangled Banner en Woodstock.",
+        "de": "Er bekam es 1969, deshalb ist es nur auf Aufnahmen und Konzerten ab dieser Zeit zu hören: Machine Gun auf Band of Gypsys, Fassungen von Izabella und The Star-Spangled Banner in Woodstock.",
+        "fr": "Il l'a eu en 1969, on ne l'entend donc que sur ce qu'il a enregistré et joué en concert à partir de là : Machine Gun sur Band of Gypsys, des versions d'Izabella et The Star-Spangled Banner à Woodstock."
+      },
+      "sources": ["gp-uni-vibe"]
     }
   ],
   "text": {

@@ -3,7 +3,8 @@
  * page reads and does not find, but only for the cases the published data
  * reaches: some keys are read only when a song or a band has such data (parts
  * in different tunings, a band of one song or of one tuning, a guitarist
- * without a strings entry or a setup paragraph). `agents.md` lists those cases
+ * without a strings entry or a setup paragraph, one or two guitarists with
+ * gear). `agents.md` lists those cases
  * under "Song and band pages", in the sentence that begins "Some keys are read
  * only for data that the published songs and bands may not have". These tests
  * check every key in every language, whichever cases the data reaches.
@@ -13,8 +14,26 @@ import en from '../../src/i18n/locales/en/songs.json';
 import es from '../../src/i18n/locales/es/songs.json';
 import de from '../../src/i18n/locales/de/songs.json';
 import fr from '../../src/i18n/locales/fr/songs.json';
+import mainEn from '../../src/i18n/locales/en.json';
+import mainEs from '../../src/i18n/locales/es.json';
+import mainDe from '../../src/i18n/locales/de.json';
+import mainFr from '../../src/i18n/locales/fr.json';
 
 const files: Record<string, unknown> = { en, es, de, fr };
+/** The main locale files, for the artist page's words that the band page reuses. */
+const mainFiles: Record<string, { artists: { gear: string; stringSetup: string; gearNotes: string } }> = {
+  en: mainEn,
+  es: mainEs,
+  de: mainDe,
+  fr: mainFr,
+};
+
+/**
+ * The word for the setup (how the guitar is set up and adjusted) in each
+ * language, as the artist page's headings write it (`artists.stringSetup`,
+ * `artists.gearNotes`). The gear has another word (`artists.gear`).
+ */
+const SETUP_WORD: Record<string, RegExp> = { en: /setup/i, es: /ajuste/i, de: /setup/i, fr: /réglage/i };
 
 /** Every leaf of a strings file: its dot path and its templates (a string is a list of one). */
 function leaves(value: unknown, path = ''): [string, string[]][] {
@@ -42,6 +61,8 @@ const PLURAL = [
   'band.guitarists.strings',
   'band.guitarists.names',
   'band.partArtists',
+  'band.gear.heading',
+  'band.gear.intro',
   'band.description.lead',
   'band.description.more',
   'bands.description',
@@ -118,7 +139,6 @@ describe('the songs strings', () => {
 
   it("the guitarists sentence names only what its case allows: no strings word in setup or names, no setup word in strings or names", () => {
     const stringsWord: Record<string, RegExp> = { en: /string/i, es: /cuerda/i, de: /saite/i, fr: /corde/i };
-    const setupWord: Record<string, RegExp> = { en: /setup/i, es: /equipo/i, de: /setup/i, fr: /matériel/i };
     for (const [locale, file] of Object.entries(files)) {
       for (const [path, templates] of leaves(file)) {
         const match = /^band\.guitarists\.(\w+)\.\w+$/.exec(path);
@@ -127,9 +147,45 @@ describe('the songs strings', () => {
         expect(names, `${locale} ${path}`).toBeDefined();
         for (const template of templates) {
           expect(stringsWord[locale].test(template), `${locale} ${path}: strings`).toBe(names![0]);
-          expect(setupWord[locale].test(template), `${locale} ${path}: setup`).toBe(names![1]);
+          expect(SETUP_WORD[locale].test(template), `${locale} ${path}: setup`).toBe(names![1]);
         }
       }
+    }
+  });
+
+  it("the setup and the gear are two words: no guitarists sentence and no setup heading of the artist page uses the gear word, and the headings use the setup word", () => {
+    for (const [locale, file] of Object.entries(files)) {
+      const { gear, stringSetup, gearNotes } = mainFiles[locale].artists;
+      for (const [path, templates] of leaves(file)) {
+        if (!path.startsWith('band.guitarists.')) continue;
+        for (const template of templates) expect(template.toLowerCase(), `${locale} ${path}`).not.toContain(gear.toLowerCase());
+      }
+      for (const [key, label] of Object.entries({ stringSetup, gearNotes })) {
+        expect(label, `${locale} artists.${key}`).toMatch(SETUP_WORD[locale]);
+        expect(label.toLowerCase(), `${locale} artists.${key}`).not.toContain(gear.toLowerCase());
+      }
+    }
+  });
+
+  it("the gear section's heading uses the artist page's word for gear and names no band; its sentence names the band once", () => {
+    for (const [locale, file] of Object.entries(files)) {
+      const word = mainFiles[locale].artists.gear.toLowerCase();
+      for (const [path, templates] of leaves(file)) {
+        for (const template of templates) {
+          if (path.startsWith('band.gear.heading.')) {
+            expect(template.toLowerCase(), `${locale} ${path}`).toContain(word);
+            expect(template, `${locale} ${path}`).not.toContain('{band}');
+          }
+          if (path.startsWith('band.gear.intro.')) expect(template.split('{band}').length, `${locale} ${path}`).toBe(2);
+        }
+      }
+    }
+  });
+
+  it('no French gear string puts the band after "de", which would need an elision before a vowel', () => {
+    for (const [path, templates] of leaves(fr)) {
+      if (!path.startsWith('band.gear.')) continue;
+      for (const template of templates) expect(template, `fr ${path}`).not.toMatch(/\b(?:de|du|des|d')\s*\{band\}/i);
     }
   });
 

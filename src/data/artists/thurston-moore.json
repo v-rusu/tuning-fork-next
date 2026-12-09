@@ -2,7 +2,7 @@
   "name": "Thurston Moore",
   "bands": ["Sonic Youth"],
   "genre": "grunge_alt_rock",
-  "checked": "2026-12-07",
+  "checked": "2026-12-09",
   "status": "sourced",
   "sources": [
     {
@@ -46,6 +46,34 @@
       "title": "Fender Thurston Moore Jazzmaster review",
       "publisher": "MusicRadar",
       "read": "2026-12-03"
+    },
+    {
+      "id": "pg-free-noise",
+      "url": "https://www.premierguitar.com/artists/thurston-moore-free-noise",
+      "title": "Thurston Moore: Free Noise",
+      "publisher": "Premier Guitar",
+      "read": "2026-12-09"
+    },
+    {
+      "id": "mr-best-day",
+      "url": "https://www.musicradar.com/news/guitars/thurston-moore-talks-sonic-youth-and-solo-albums-612845",
+      "title": "Thurston Moore talks Sonic Youth and solo albums",
+      "publisher": "MusicRadar",
+      "read": "2026-12-09"
+    },
+    {
+      "id": "gw-screen-time",
+      "url": "https://www.guitarworld.com/features/thurston-moore-screen-time",
+      "title": "Thurston Moore: “I’ve always liked that purity of guitar/amp action. The more I can get to that, the better I feel”",
+      "publisher": "Guitar World",
+      "read": "2026-12-09"
+    },
+    {
+      "id": "sy-gear",
+      "url": "https://web.archive.org/web/20250622154619/http://www.sonicyouth.com/mustang/eq/thurston.html",
+      "title": "Sonic Gear: Thurston Moore",
+      "publisher": "sonicyouth.com (Internet Archive copy)",
+      "read": "2026-12-09"
     }
   ],
   "tunings": [
@@ -345,6 +373,152 @@
         "fr": "D'après la liste de son matériel publiée par Premier Guitar en 2024."
       },
       "sources": ["pg-moore"]
+    }
+  ],
+  "gear": [
+    {
+      "kind": "guitar",
+      "brand": "Fender",
+      "model": "Jazzmaster",
+      "note": {
+        "en": "Premier Guitar wrote in 2017 that he stuck to a 1964 Jazzmaster he had got on tour in 2003. In 2024 he said he had recorded Flow Critical Lucidity on a pre-CBS one, a 1962 he thought.",
+        "es": "Según Premier Guitar, en 2017 no se separaba de una Jazzmaster de 1964 que había conseguido de gira en 2003. En 2024 contó que había grabado Flow Critical Lucidity con una pre-CBS, de 1962 según creía.",
+        "de": "Premier Guitar schrieb 2017, er bleibe seiner Jazzmaster von 1964 treu, die er 2003 auf Tour bekommen hatte. 2024 sagte er, er habe Flow Critical Lucidity auf einer Pre-CBS-Jazzmaster eingespielt, seiner Erinnerung nach von 1962.",
+        "fr": "Premier Guitar écrivait en 2017 qu'il ne lâchait plus une Jazzmaster de 1964 trouvée en tournée en 2003. En 2024, il disait avoir enregistré Flow Critical Lucidity sur une pré-CBS, de 1962 d'après ses souvenirs."
+      },
+      "sources": ["pg-free-noise", "pg-moore"]
+    },
+    {
+      "kind": "guitar",
+      "brand": "Fender",
+      "model": "Thurston Moore Jazzmaster",
+      "note": {
+        "en": "MusicRadar's 2009 review says the model takes after a guitar his tech built from parts, which he had played live since 2007. Premier Guitar listed one among his guitars in 2017.",
+        "es": "La reseña de MusicRadar de 2009 dice que el modelo se inspira en una guitarra que su técnico montó con piezas sueltas y que él tocaba en directo desde 2007. Premier Guitar la incluyó entre sus guitarras en 2017.",
+        "de": "Laut dem Test von MusicRadar aus dem Jahr 2009 geht das Modell auf eine Gitarre zurück, die sein Techniker aus Einzelteilen zusammengebaut hatte und die er seit 2007 live spielte. Premier Guitar führte 2017 eine davon unter seinen Gitarren.",
+        "fr": "D'après le test de MusicRadar de 2009, le modèle s'inspire d'une guitare que son technicien avait montée avec des pièces détachées et qu'il jouait sur scène depuis 2007. Premier Guitar en comptait une parmi ses guitares en 2017."
+      },
+      "sources": ["mr-moore-jazzmaster", "pg-free-noise"]
+    },
+    {
+      "kind": "guitar",
+      "brand": "Fender",
+      "model": "Electric XII",
+      "note": {
+        "en": "His wife Eva gave it to him for his 60th birthday. In 2022 he named it among the four guitars he recorded Screen Time with at home.",
+        "es": "Se la regaló su mujer, Eva, por su 60 cumpleaños. En 2022 la nombró entre las cuatro guitarras con las que grabó Screen Time en casa.",
+        "de": "Seine Frau Eva schenkte sie ihm zum 60. Geburtstag. 2022 zählte er sie zu den vier Gitarren, mit denen er Screen Time zu Hause aufnahm.",
+        "fr": "Sa femme, Eva, la lui a offerte pour ses 60 ans. En 2022, il la citait parmi les quatre guitares avec lesquelles il a enregistré Screen Time chez lui."
+      },
+      "sources": ["gw-screen-time"]
+    },
+    {
+      "kind": "pickup",
+      "brand": "Seymour Duncan",
+      "model": "Antiquity II Jazzmaster",
+      "note": {
+        "en": "Premier Guitar wrote in 2017 that he had put Antiquity II pickups in his 1964 Jazzmaster. The Fender signature model came with them, as MusicRadar found in 2009.",
+        "es": "Según Premier Guitar en 2017, había montado pastillas Antiquity II en su Jazzmaster de 1964. El modelo signature de Fender ya las traía de serie, como comprobó MusicRadar en 2009.",
+        "de": "Premier Guitar schrieb 2017, er habe Antiquity-II-Tonabnehmer in seine Jazzmaster von 1964 eingebaut. Das Fender-Signature-Modell hatte sie ab Werk, wie MusicRadar 2009 feststellte.",
+        "fr": "Premier Guitar écrivait en 2017 qu'il avait monté des micros Antiquity II sur sa Jazzmaster de 1964. Le modèle signature de Fender en était équipé d'origine, comme l'a constaté MusicRadar en 2009."
+      },
+      "sources": ["pg-free-noise", "mr-moore-jazzmaster"]
+    },
+    {
+      "kind": "amp",
+      "brand": "Peavey",
+      "model": "Roadmaster",
+      "note": {
+        "en": "sonicyouth.com lists the head in his rig in 1989 and again from 1992 to 2009, by then over Marshall 4x12s. In 2015 he said it was what he usually played through, as he had for the last ten-plus years of Sonic Youth.",
+        "es": "sonicyouth.com recoge este cabezal en su equipo en 1989 y de nuevo de 1992 a 2009, ya sobre pantallas Marshall 4x12. En 2015 dijo que era el que usaba normalmente, como en los últimos diez años largos de Sonic Youth.",
+        "de": "sonicyouth.com führt das Topteil 1989 und wieder von 1992 bis 2009 in seinem Setup, dann über Marshall-4x12-Boxen. 2015 sagte er, darüber spiele er normalerweise, so wie in den letzten gut zehn Jahren von Sonic Youth.",
+        "fr": "sonicyouth.com fait figurer cette tête dans son matériel en 1989, puis de 1992 à 2009, alors sur des baffles Marshall 4x12. En 2015, il disait que c'était son ampli habituel, comme pendant plus de dix ans, jusqu'à la fin de Sonic Youth."
+      },
+      "sources": ["sy-gear", "mr-best-day"]
+    },
+    {
+      "kind": "amp",
+      "brand": "Fender",
+      "model": "Hot Rod DeVille",
+      "note": {
+        "en": "Premier Guitar wrote in 2024 that it was the only amp he used to record Flow Critical Lucidity. Its list of his gear names the 410 III.",
+        "es": "Según Premier Guitar en 2024, fue el único amplificador que usó para grabar Flow Critical Lucidity. Su lista de equipo precisa que es el 410 III.",
+        "de": "Premier Guitar schrieb 2024, er sei der einzige Verstärker bei den Aufnahmen zu Flow Critical Lucidity gewesen. In der Equipmentliste des Magazins steht der 410 III.",
+        "fr": "Selon Premier Guitar en 2024, c'est le seul ampli qu'il a utilisé pour enregistrer Flow Critical Lucidity. La liste de son matériel publiée par le magazine précise qu'il s'agit du 410 III."
+      },
+      "sources": ["pg-moore"]
+    },
+    {
+      "kind": "effect",
+      "brand": "ProCo",
+      "model": "Turbo RAT",
+      "note": {
+        "en": "The gear pages of sonicyouth.com have it on his board in most years from 1991 to 2006. In 2017 he said he had always used RATs and then moved up to Turbo RATs, which are rugged and dependable.",
+        "es": "Las páginas de equipo de sonicyouth.com lo sitúan en su pedalera la mayoría de los años entre 1991 y 2006. En 2017 contó que siempre había usado RAT y que luego pasó a los Turbo RAT, resistentes y fiables.",
+        "de": "Die Equipment-Seiten von sonicyouth.com zeigen ihn in den meisten Jahren von 1991 bis 2006 auf seinem Board. 2017 sagte er, er habe immer RATs gespielt und sei dann auf Turbo RATs umgestiegen, die robust und zuverlässig seien.",
+        "fr": "Les pages matériel de sonicyouth.com la placent sur son pedalboard la plupart des années entre 1991 et 2006. En 2017, il disait avoir toujours joué des RAT, puis être passé aux Turbo RAT, solides et fiables."
+      },
+      "sources": ["sy-gear", "pg-free-noise"]
+    },
+    {
+      "kind": "effect",
+      "brand": "Dunlop",
+      "model": "Jimi Hendrix Octave Fuzz",
+      "note": {
+        "en": "sonicyouth.com has it in his rig from 1997 to 2009. In 2022 he called it essential for free improvisation with feedback, and said it came first in his chain and always ran with the Turbo RAT.",
+        "es": "sonicyouth.com lo incluye en su equipo de 1997 a 2009. En 2022 dijo que era imprescindible para improvisar libremente con el acople, que iba el primero de la cadena y que siempre lo usaba junto al Turbo RAT.",
+        "de": "sonicyouth.com führt es von 1997 bis 2009 in seinem Setup. 2022 nannte er es unverzichtbar für freie Improvisation mit Feedback; es sitze am Anfang seiner Signalkette und laufe immer zusammen mit dem Turbo RAT.",
+        "fr": "sonicyouth.com la fait figurer dans son matériel de 1997 à 2009. En 2022, il la disait indispensable pour improviser librement avec le larsen, placée en tête de chaîne et toujours couplée à la Turbo RAT."
+      },
+      "sources": ["sy-gear", "gw-screen-time"]
+    },
+    {
+      "kind": "effect",
+      "brand": "Sovtek",
+      "model": "Big Muff",
+      "note": {
+        "en": "Part of his rig in most years from 1993 to 2009, according to sonicyouth.com. One was among his pedals on a 2012 tour of Spain, going by a photo caption Premier Guitar published in 2017.",
+        "es": "Formó parte de su equipo la mayoría de los años entre 1993 y 2009, según sonicyouth.com. En una gira por España en 2012 llevaba uno entre sus pedales, según el pie de una foto que publicó Premier Guitar en 2017.",
+        "de": "Laut sonicyouth.com in den meisten Jahren von 1993 bis 2009 Teil seines Setups. Auf einer Spanien-Tour 2012 war einer unter seinen Pedalen, so die Bildunterschrift zu einem Foto, das Premier Guitar 2017 veröffentlichte.",
+        "fr": "Elle faisait partie de son matériel la plupart des années entre 1993 et 2009, selon sonicyouth.com. Lors d'une tournée en Espagne en 2012, il en avait une parmi ses pédales, d'après la légende d'une photo publiée par Premier Guitar en 2017."
+      },
+      "sources": ["sy-gear", "pg-free-noise"]
+    },
+    {
+      "kind": "effect",
+      "brand": "Electro-Harmonix",
+      "model": "Metal Muff",
+      "note": {
+        "en": "Premier Guitar wrote in 2017 that he had used one on Rock n Roll Consciousness. He said that year, and again in 2022, that he used it sparingly.",
+        "es": "Según Premier Guitar en 2017, lo había usado en Rock n Roll Consciousness. Ese año, y otra vez en 2022, dijo que lo usaba con moderación.",
+        "de": "Premier Guitar schrieb 2017, er habe ihn auf Rock n Roll Consciousness eingesetzt. Damals und noch einmal 2022 sagte er, er nutze ihn nur sparsam.",
+        "fr": "Premier Guitar écrivait en 2017 qu'il s'en était servi sur Rock n Roll Consciousness. Cette année-là, puis en 2022, il disait ne l'utiliser qu'avec parcimonie."
+      },
+      "sources": ["pg-free-noise", "gw-screen-time"]
+    },
+    {
+      "kind": "effect",
+      "brand": "MXR",
+      "model": "Phase 90",
+      "note": {
+        "en": "Listed in his rig on sonicyouth.com from 1997 to 2009. In 2015 he said he no longer used a phase shifter, though Premier Guitar still listed the Phase 90 among his effects in 2017.",
+        "es": "Figura en su equipo en sonicyouth.com de 1997 a 2009. En 2015 dijo que ya no usaba phaser, aunque Premier Guitar todavía incluía el Phase 90 entre sus efectos en 2017.",
+        "de": "Auf sonicyouth.com von 1997 bis 2009 in seinem Setup gelistet. 2015 sagte er, er spiele keinen Phaser mehr; Premier Guitar führte den Phase 90 2017 trotzdem noch unter seinen Effekten.",
+        "fr": "Présente dans son matériel sur sonicyouth.com de 1997 à 2009. En 2015, il disait ne plus se servir de phaser, mais Premier Guitar comptait encore la Phase 90 parmi ses effets en 2017."
+      },
+      "sources": ["sy-gear", "mr-best-day", "pg-free-noise"]
+    },
+    {
+      "kind": "tuner",
+      "brand": "Korg",
+      "model": "DTR-1",
+      "note": {
+        "en": "sonicyouth.com lists it in his amp rig in 2001, 2005, 2006 and 2009, set between the Roadmaster head and the cabinet. Premier Guitar's 2017 list of his gear names a Boss TU-3W.",
+        "es": "sonicyouth.com lo recoge en su equipo de amplificación en 2001, 2005, 2006 y 2009, colocado entre el cabezal Roadmaster y la pantalla. La lista de su equipo que publicó Premier Guitar en 2017 incluye un Boss TU-3W.",
+        "de": "sonicyouth.com führt es 2001, 2005, 2006 und 2009 in seinem Amp-Setup, zwischen Roadmaster-Topteil und Box. Die Equipmentliste, die Premier Guitar 2017 veröffentlichte, nennt ein Boss TU-3W.",
+        "fr": "sonicyouth.com le fait figurer avec son ampli en 2001, 2005, 2006 et 2009, placé entre la tête Roadmaster et le baffle. La liste de son matériel publiée par Premier Guitar en 2017 mentionne un Boss TU-3W."
+      },
+      "sources": ["sy-gear", "pg-free-noise"]
     }
   ],
   "text": {

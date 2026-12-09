@@ -6,9 +6,12 @@
  * `locale` and find the artist.
  *
  * The main column (`SourcedArtistMain.astro`): the summary, the tunings each
- * with its songs, the strings and the setup notes, every statement citing its
- * numbers in the Sources list. Texts in the page's language. No tuning is
- * called the main one: no source has to say which one an artist used most.
+ * with its songs, the strings and the setup notes, the gear grouped by kind
+ * (none when the file's `gear` is empty), the Sources list and "Last
+ * checked", every statement citing its numbers in the Sources list. Texts in
+ * the page's language. The page labels no tuning and no piece of gear the
+ * main one: no source has to say which one an artist used most. Where a
+ * source does say it, a note says so as that source's statement.
  *
  * The bands under the `<h1>` are the file's `bands`, in its order: a band
  * with a band file (`getBandByName`) links to its band page, any other is

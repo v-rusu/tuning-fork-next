@@ -2,7 +2,7 @@
   "name": "Jeff Beck",
   "bands": [],
   "genre": "classic_rock",
-  "checked": "2026-12-04",
+  "checked": "2026-12-09",
   "status": "sourced",
   "sources": [
     {
@@ -53,6 +53,13 @@
       "title": "String Myths, Part 1",
       "publisher": "Premier Guitar",
       "read": "2026-12-04"
+    },
+    {
+      "id": "gp-1974",
+      "url": "https://www.guitarplayer.com/guitarists/jeff-beck-shows-his-guitar-rig-in-1974",
+      "title": "“I saw Stevie Wonder with one about four years ago. Another guitar player gave me this. No one else has got one.” Jeff Beck demonstrates his ‘Blow by Blow’-era rig in 1974",
+      "publisher": "Guitar Player",
+      "read": "2026-12-09"
     }
   ],
   "tunings": [
@@ -95,6 +102,152 @@
     }
   ],
   "strings": [],
+  "gear": [
+    {
+      "kind": "guitar",
+      "brand": "Fender",
+      "model": "Stratocaster",
+      "note": {
+        "en": "In 2011 Stevie Prior said the main one was a white Custom Shop signature model built by J.W. Black, with a 1995 basswood body and John Suhr pickups. Beck said in 2010 that he had tried about five other guitars for Emotion & Commotion and picked the Strat back up because they did not sound like him.",
+        "es": "En 2011 Stevie Prior contaba que la principal era un modelo signature blanco del Custom Shop hecho por J.W. Black, con cuerpo de tilo de 1995 y pastillas de John Suhr. Beck dijo en 2010 que para Emotion & Commotion probó unas cinco guitarras más y volvió a la Strat porque las otras no sonaban a él.",
+        "de": "2011 sagte Stevie Prior, seine Hauptgitarre sei ein weißes Signature-Modell aus dem Custom Shop, gebaut von J.W. Black, mit Linde-Korpus von 1995 und Pickups von John Suhr. Beck sagte 2010, er habe für Emotion & Commotion etwa fünf andere Gitarren ausprobiert und wieder zur Strat gegriffen, weil sie nicht nach ihm klangen.",
+        "fr": "En 2011, Stevie Prior disait que la principale était un modèle signature blanc du Custom Shop construit par J.W. Black, avec un corps en tilleul de 1995 et des micros John Suhr. Beck racontait en 2010 qu'il avait essayé environ cinq autres guitares pour Emotion & Commotion et qu'il était revenu à la Strat parce qu'elles ne sonnaient pas comme lui."
+      },
+      "sources": ["vg-2011", "gp-2010"]
+    },
+    {
+      "kind": "guitar",
+      "brand": "Gibson",
+      "model": "Les Paul",
+      "note": {
+        "en": "The Oxblood, a 1954 he bought in Memphis, is the one on the cover of Blow by Blow. Vintage Guitar wrote in 2011 that before it came to him its gold finish had been stripped for chocolate brown and its P-90s swapped for humbuckers.",
+        "es": "La Oxblood, una de 1954 que compró en Memphis, es la de la portada de Blow by Blow. Vintage Guitar escribió en 2011 que, antes de llegar a sus manos, le habían cambiado el acabado dorado por un marrón chocolate y las P-90 por humbuckers.",
+        "de": "Die Oxblood, eine von 1954, die er in Memphis kaufte, ist die auf dem Cover von Blow by Blow. Vintage Guitar schrieb 2011, schon bevor sie in seine Hände kam, sei die goldene Lackierung durch Schokoladenbraun ersetzt und die P-90 gegen Humbucker getauscht worden.",
+        "fr": "L'Oxblood, une 1954 achetée à Memphis, est celle de la pochette de Blow by Blow. Vintage Guitar écrivait en 2011 qu'avant de lui appartenir, elle avait perdu sa finition dorée au profit d'un brun chocolat et ses P-90 au profit de humbuckers."
+      },
+      "sources": ["vg-2011", "gp-1999", "gw-freeway", "gp-1974"]
+    },
+    {
+      "kind": "guitar",
+      "brand": "Fender",
+      "model": "Esquire",
+      "note": {
+        "en": "His Yardbirds guitar, a maple-neck Esquire he got from John Walker of the Walker Brothers in 1965, heard on Shapes of Things and Over Under Sideways Down. He later swapped it with Seymour Duncan for a Tele with two humbuckers, which he played on 'Cause We've Ended as Lovers.",
+        "es": "Su guitarra en los Yardbirds, una Esquire con mástil de arce que consiguió de manos de John Walker, de los Walker Brothers, en 1965, y que se oye en Shapes of Things y Over Under Sideways Down. Más tarde se la cambió a Seymour Duncan por una Tele con dos humbuckers, que tocó en 'Cause We've Ended as Lovers.",
+        "de": "Seine Gitarre bei den Yardbirds, eine Esquire mit Ahornhals, die er 1965 von John Walker aus den Walker Brothers bekam, zu hören auf Shapes of Things und Over Under Sideways Down. Später tauschte er sie bei Seymour Duncan gegen eine Tele mit zwei Humbuckern, die er auf 'Cause We've Ended as Lovers spielte.",
+        "fr": "Sa guitare des Yardbirds, une Esquire à manche en érable obtenue de John Walker, des Walker Brothers, en 1965, qu'on entend sur Shapes of Things et Over Under Sideways Down. Il l'a ensuite échangée avec Seymour Duncan contre une Tele à deux humbuckers, qu'il a jouée sur 'Cause We've Ended as Lovers."
+      },
+      "sources": ["vg-2011"]
+    },
+    {
+      "kind": "guitar",
+      "brand": "Gretsch",
+      "model": "Duo Jet",
+      "note": {
+        "en": "Prior said in 2011 that it had a fixed-arm Bigsby. A Guitar World writer once heard him play Savoy on it unplugged and found it still sounded uncannily like the Guitar Shop recording.",
+        "es": "Prior contaba en 2011 que llevaba un Bigsby de brazo fijo. Un redactor de Guitar World lo vio una vez tocar Savoy con ella sin enchufar y le pareció que seguía sonando asombrosamente parecido a la grabación de Guitar Shop.",
+        "de": "Prior sagte 2011, sie habe ein Bigsby mit festem Hebel. Ein Autor von Guitar World sah ihn einmal Savoy unverstärkt auf ihr spielen und fand, es klang trotzdem verblüffend nach der Aufnahme auf Guitar Shop.",
+        "fr": "Prior disait en 2011 qu'elle avait un Bigsby à levier fixe. Un journaliste de Guitar World l'a vu un jour jouer Savoy dessus sans ampli, et trouvait que cela ressemblait étonnamment à l'enregistrement de Guitar Shop."
+      },
+      "sources": ["vg-2011", "gw-freeway"]
+    },
+    {
+      "kind": "amp",
+      "brand": "Marshall",
+      "model": "JCM2000 DSL50",
+      "note": {
+        "en": "On the tour with B.B. King after his album Jeff he used a single DSL50 head, and said that turning it down cost him the fatness of his sound. By 2010 he had moved to Marshall plexi reissues; he said he wanted a purer tone that would not jar with the orchestra.",
+        "es": "En la gira con B.B. King posterior a su disco Jeff usaba un solo cabezal DSL50, y decía que al bajarle el volumen perdía el cuerpo del sonido. En 2010 ya se había pasado a reediciones de Marshall plexi; según dijo, buscaba un tono más puro que no chocara con la orquesta.",
+        "de": "Auf der Tour mit B.B. King nach seinem Album Jeff spielte er ein einzelnes DSL50-Topteil und sagte, leiser gedreht verliere sein Sound die Fülle. 2010 war er auf Plexi-Reissues von Marshall umgestiegen; er wollte, wie er sagte, einen reineren Ton, der sich nicht mit dem Orchester beißt.",
+        "fr": "Pendant la tournée avec B.B. King qui a suivi son album Jeff, il jouait sur une seule tête DSL50, et disait qu'en baissant le volume il perdait toute l'épaisseur du son. En 2010, il était passé à des rééditions de Marshall plexi, pour un son plus pur qui ne jure pas avec l'orchestre, disait-il."
+      },
+      "sources": ["gcom-hotrod", "gp-2010"]
+    },
+    {
+      "kind": "amp",
+      "brand": "Ampeg",
+      "model": "VT-40",
+      "note": {
+        "en": "In a BBC performance with Upp in August 1974, two months before the Blow by Blow sessions, he played through an early-1970s VT-40. Guitar World's writer believes it was his main amp there.",
+        "es": "En una actuación con Upp para la BBC en agosto de 1974, dos meses antes de grabar Blow by Blow, tocó con un VT-40 de principios de los setenta. El autor del artículo de Guitar World cree que ahí era su amplificador principal.",
+        "de": "Bei einem Auftritt mit Upp für die BBC im August 1974, zwei Monate vor den Aufnahmen zu Blow by Blow, spielte er über einen VT-40 aus den frühen Siebzigern. Der Autor von Guitar World hält ihn für seinen Hauptverstärker bei diesem Auftritt.",
+        "fr": "Lors d'une prestation avec Upp pour la BBC en août 1974, deux mois avant les séances de Blow by Blow, il jouait sur un VT-40 du début des années 1970. L'auteur de l'article de Guitar World pense que c'était son ampli principal ce jour-là."
+      },
+      "sources": ["gw-freeway", "gp-1974"]
+    },
+    {
+      "kind": "amp",
+      "brand": "Fender",
+      "model": "Twin",
+      "note": {
+        "en": "In 2010 he said he had done a whole tour with one Twin while Stevie Ray Vaughan played through a rig that looked like an amp shop, and that Vaughan asked him whether his amps were under the stage.",
+        "es": "En 2010 contó que había hecho una gira entera con un Twin mientras Stevie Ray Vaughan tocaba con un equipo que parecía una tienda de amplificadores, y que Vaughan le preguntó si tenía los amplis debajo del escenario.",
+        "de": "2010 erzählte er, er habe eine ganze Tour mit einem Twin gespielt, während Stevie Ray Vaughan eine Anlage hatte, die wie ein Verstärkerladen aussah, und Vaughan habe ihn gefragt, ob seine Amps unter der Bühne stünden.",
+        "fr": "En 2010, il racontait avoir fait toute une tournée avec un Twin pendant que Stevie Ray Vaughan jouait sur un matériel qui ressemblait à un magasin d'amplis, et que Vaughan lui avait demandé si ses amplis étaient sous la scène."
+      },
+      "sources": ["gp-2010"]
+    },
+    {
+      "kind": "amp",
+      "brand": "Fender",
+      "model": "Champ",
+      "note": {
+        "en": "He said in 2010 that after once joking about making a whole album with a Champ, he just about did it on Emotion & Commotion, ending up with his 1950s tweed one for the overdubs.",
+        "es": "En 2010 contó que una vez había bromeado con hacer un disco entero con un Champ y que en Emotion & Commotion casi lo cumplió: para las grabaciones añadidas acabó usando el suyo, un tweed de los años cincuenta.",
+        "de": "2010 erzählte er, er habe einmal gewitzelt, ein ganzes Album mit einem Champ aufzunehmen, und bei Emotion & Commotion habe er das fast getan: Für die Overdubs landete er bei seinem Tweed-Champ aus den Fünfzigern.",
+        "fr": "En 2010, il racontait avoir plaisanté un jour sur l'idée de faire tout un album avec un Champ, et l'avoir presque fait sur Emotion & Commotion : pour les overdubs, il avait fini par prendre le sien, un tweed des années 1950."
+      },
+      "sources": ["gp-2010", "gw-freeway"]
+    },
+    {
+      "kind": "amp",
+      "brand": "Fender",
+      "model": "Pro Junior",
+      "note": {
+        "en": "He had been quoted as saying he played his Les Paul tribute at the Iridium through two Super Champs. Fender's Shane Nicholas told Vintage Guitar in 2011 that they were Pro Juniors, and Prior said the same of the DVD.",
+        "es": "Se le había citado diciendo que tocó el homenaje a Les Paul en el Iridium con dos Super Champ. Shane Nicholas, de Fender, aclaró a Vintage Guitar en 2011 que eran Pro Junior, y Prior dijo lo mismo del DVD.",
+        "de": "Er war mit der Aussage zitiert worden, er habe die Hommage an Les Paul im Iridium über zwei Super Champs gespielt. Shane Nicholas von Fender stellte 2011 gegenüber Vintage Guitar klar, es seien Pro Juniors gewesen, und Prior sagte dasselbe über die DVD.",
+        "fr": "On l'avait cité disant qu'il avait joué l'hommage à Les Paul à l'Iridium sur deux Super Champ. Shane Nicholas, de Fender, a précisé à Vintage Guitar en 2011 qu'il s'agissait de Pro Junior, et Prior disait la même chose pour le DVD."
+      },
+      "sources": ["vg-2011", "gw-freeway"]
+    },
+    {
+      "kind": "effect",
+      "brand": "Colorsound",
+      "model": "Overdriver",
+      "note": {
+        "en": "Showing it on the BBC in 1974, he said that if you hit it at the right point in a solo you could sustain a note. Guitar World's writer credits it with the overdrive on Freeway Jam.",
+        "es": "Al enseñarlo en la BBC en 1974, explicó que, si lo activas en el momento justo del solo, puedes sostener una nota. El autor de Guitar World le atribuye la saturación de Freeway Jam.",
+        "de": "Als er ihn 1974 bei der BBC vorführte, sagte er, wenn man ihn im Solo im richtigen Moment einsetzt, könne man einen Ton halten. Der Autor von Guitar World schreibt ihm die Verzerrung auf Freeway Jam zu.",
+        "fr": "En le montrant à la BBC en 1974, il expliquait que si on l'enclenche au bon moment pendant un solo, on peut faire tenir une note. L'auteur de Guitar World lui attribue la saturation de Freeway Jam."
+      },
+      "sources": ["gp-1974", "gw-freeway"]
+    },
+    {
+      "kind": "effect",
+      "brand": "Snarling Dogs",
+      "model": "Super Bawl",
+      "note": {
+        "en": "On the tour with B.B. King he called it a radical pedal with an active circuit. In 2010 he said its sweep was subtler than a Crybaby, and that he used it to take most of the top off the guitar so that a voice appeared.",
+        "es": "En la gira con B.B. King lo llamó un pedal radical, con circuito activo. En 2010 dijo que su barrido era más sutil que el de un Crybaby y que lo usaba para quitarle a la guitarra casi todos los agudos, de modo que apareciera una voz.",
+        "de": "Auf der Tour mit B.B. King nannte er es ein radikales Pedal mit aktiver Schaltung. 2010 sagte er, sein Sweep sei feiner als der eines Crybaby, und er nehme damit der Gitarre die meisten Höhen, sodass eine Stimme entstehe.",
+        "fr": "Pendant la tournée avec B.B. King, il la qualifiait de pédale radicale, à circuit actif. En 2010, il disait que son balayage était plus subtil que celui d'une Crybaby et qu'il s'en servait pour enlever presque tous les aigus de la guitare, de façon à faire apparaître une voix."
+      },
+      "sources": ["gcom-hotrod", "gp-2010", "vg-2011"]
+    },
+    {
+      "kind": "effect",
+      "brand": "Kustom",
+      "model": "The Bag",
+      "note": {
+        "en": "Demonstrating this talk box on the BBC in 1974, he said he had seen Stevie Wonder with one and that another guitarist gave him his. Guitar World's writer believes the Champ on stage that day was there only to drive it.",
+        "es": "Al mostrar este talk box en la BBC en 1974, contó que había visto a Stevie Wonder con uno y que otro guitarrista le regaló el suyo. El autor de Guitar World cree que el Champ que había en el escenario ese día solo servía para alimentarlo.",
+        "de": "Als er diese Talkbox 1974 bei der BBC vorführte, erzählte er, er habe Stevie Wonder mit so einer gesehen, und ein anderer Gitarrist habe ihm seine geschenkt. Der Autor von Guitar World glaubt, der Champ auf der Bühne habe an dem Tag nur dazu gedient, sie anzutreiben.",
+        "fr": "En présentant cette talk box à la BBC en 1974, il racontait avoir vu Stevie Wonder avec une et qu'un autre guitariste lui avait donné la sienne. L'auteur de Guitar World pense que le Champ présent sur scène ce jour-là servait seulement à l'alimenter."
+      },
+      "sources": ["gp-1974", "gw-freeway"]
+    }
+  ],
   "text": {
     "summary": {
       "en": "Jeff Beck played Freeway Jam, on Blow by Blow (1975), in standard tuning, and on a tour with B.B. King after his 2003 album Jeff he tuned the E string down to D or to C on a guitar other than his Strat. Premier Guitar quoted him in 2010 with strings of .011, .013, .017, .028, .038 and .049, no brand named, and that year he told Guitar Player that by the middle of a tour he went up to .012 on the top string and .052 on the bottom.",

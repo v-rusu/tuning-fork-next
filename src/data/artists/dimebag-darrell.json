@@ -2,7 +2,7 @@
   "name": "Dimebag Darrell",
   "bands": ["Pantera"],
   "genre": "metal",
-  "checked": "2026-12-04",
+  "checked": "2026-12-09",
   "status": "sourced",
   "sources": [
     {
@@ -123,6 +123,20 @@
       "title": "Talking Tone With Dimebag Darrell's Tech Grady Champion",
       "publisher": "Seymour Duncan",
       "read": "2026-12-04"
+    },
+    {
+      "id": "gw-squeal",
+      "url": "https://www.guitarworld.com/features/dimebag-darrell-reinventing-squeal",
+      "title": "Dimebag Darrell: Reinventing the Squeal",
+      "publisher": "Guitar World",
+      "read": "2026-12-09"
+    },
+    {
+      "id": "mr-grady",
+      "url": "https://www.musicradar.com/news/dimebag-day-dimes-longtime-tech-grady-champion-talks-guitar-amps-and-tone",
+      "title": "Dimebag day: Dime's longtime tech Grady Champion talks guitars, amps and tone",
+      "publisher": "MusicRadar",
+      "read": "2026-12-09"
     }
   ],
   "tunings": [
@@ -355,6 +369,152 @@
         "fr": "Pour les guitares accordées un ton plus bas. Plus tard, il disait utiliser son jeu plus épais, en .009-.050, pour les accordages plus graves."
       },
       "sources": ["gw-qa", "sd-dime"]
+    }
+  ],
+  "gear": [
+    {
+      "kind": "guitar",
+      "brand": "Dean",
+      "model": "ML",
+      "note": {
+        "en": "Guitar World wrote in 2010 that the ML was his main guitar from 1980 to 1994. In his column of November 1994 he listed modified Dean MLs in his rig.",
+        "es": "Según escribió Guitar World en 2010, la ML fue su guitarra principal de 1980 a 1994. En su columna de noviembre de 1994 incluyó unas Dean ML modificadas en la lista de su equipo.",
+        "de": "Laut Guitar World (2010) war die ML von 1980 bis 1994 seine Hauptgitarre. In seiner Kolumne vom November 1994 führte er modifizierte Dean MLs in seinem Rig auf.",
+        "fr": "D'après Guitar World en 2010, la ML a été sa guitare principale de 1980 à 1994. Dans sa chronique de novembre 1994, il citait des Dean ML modifiées dans la liste de son matériel."
+      },
+      "sources": ["gw-squeal", "gw-qa"]
+    },
+    {
+      "kind": "guitar",
+      "brand": "Washburn",
+      "model": "Stealth",
+      "note": {
+        "en": "He finished its design in 1999, while Pantera recorded Reinventing the Steel. In 2000 he said his had Bill Lawrence pickups and was set up for high squeals, low-end chunk and the whammy bar.",
+        "es": "Terminó el diseño en 1999, mientras Pantera grababa Reinventing the Steel. En 2000 contó que la suya llevaba pastillas Bill Lawrence y estaba ajustada para sacar armónicos chillones, tener pegada en los graves y usar la palanca.",
+        "de": "Das Design stellte er 1999 fertig, während der Aufnahmen zu Reinventing the Steel. 2000 sagte er, seine habe Bill-Lawrence-Tonabnehmer und sei auf schrille Squeals, Druck in den Bässen und den Vibratohebel eingestellt.",
+        "fr": "Il en a terminé le dessin en 1999, pendant l'enregistrement de Reinventing the Steel. En 2000, il disait que la sienne avait des micros Bill Lawrence et était réglée pour faire hurler les harmoniques, cogner dans les graves et jouer de la barre de vibrato."
+      },
+      "sources": ["gw-squeal"]
+    },
+    {
+      "kind": "pickup",
+      "brand": "Bill Lawrence",
+      "model": "L-500",
+      "note": {
+        "en": "Grady Champion said it was in the bridge for most of the years, and that at first they found them by buying pawn-shop guitars that had one.",
+        "es": "Según Grady Champion, fue la pastilla del puente durante la mayor parte de esos años. Al principio las conseguían comprando en casas de empeño guitarras que llevaban una.",
+        "de": "Laut Grady Champion saß er die meisten Jahre am Steg. Anfangs kamen sie an diese Tonabnehmer, indem sie in der Pfandleihe Gitarren kauften, in denen einer steckte.",
+        "fr": "D'après Grady Champion, c'était le micro chevalet la plupart du temps. Au début, ils se les procuraient en achetant chez des prêteurs sur gages des guitares qui en avaient un."
+      },
+      "sources": ["gw-strength", "sd-grady", "mr-grady"]
+    },
+    {
+      "kind": "pickup",
+      "brand": "Seymour Duncan",
+      "model": "SH-13 Dimebucker",
+      "note": {
+        "en": "He gave Seymour Duncan one of his old pickups, which he called an L500XXL, as the starting point. He tried the prototypes on tour, a different one each night in the same guitar, and then picked the one he liked best.",
+        "es": "Le dio a Seymour Duncan una de sus pastillas viejas, a la que llamaba L500XXL, como punto de partida. Probó los prototipos de gira, uno distinto cada noche en la misma guitarra, y luego eligió el que más le gustaba.",
+        "de": "Als Ausgangspunkt gab er Seymour Duncan einen seiner alten Tonabnehmer, den er L500XXL nannte. Die Prototypen probierte er auf Tour aus, jeden Abend einen anderen in derselben Gitarre, und nahm dann den, der ihm am besten gefiel.",
+        "fr": "Il a donné à Seymour Duncan un de ses vieux micros, qu'il appelait L500XXL, comme point de départ. Il a essayé les prototypes en tournée, un différent chaque soir sur la même guitare, puis a gardé celui qu'il préférait."
+      },
+      "sources": ["gw-squeal", "sd-dime", "sd-grady"]
+    },
+    {
+      "kind": "amp",
+      "brand": "Randall",
+      "model": "RG100H",
+      "note": {
+        "en": "MusicRadar says he recorded the song Cowboys from Hell through one, with the gain, bass and treble high and the mids low. Grady Champion believed he had won his first RG100 in a contest.",
+        "es": "Según MusicRadar, grabó la canción Cowboys from Hell con uno, con la ganancia, los graves y los agudos altos y los medios bajos. Grady Champion creía que el primer RG100 lo había ganado en un concurso.",
+        "de": "Laut MusicRadar nahm er den Song Cowboys from Hell über ein solches Topteil auf, mit Gain, Bässen und Höhen weit oben und wenig Mitten. Grady Champion glaubte, dass er sein erstes RG100 bei einem Wettbewerb gewonnen hatte.",
+        "fr": "D'après MusicRadar, il a enregistré le morceau Cowboys from Hell avec cette tête, gain, graves et aigus hauts et médiums bas. Grady Champion pensait qu'il avait gagné son premier RG100 dans un concours."
+      },
+      "sources": ["mr-cfh", "mr-grady"]
+    },
+    {
+      "kind": "effect",
+      "brand": "DigiTech",
+      "model": "Whammy",
+      "note": {
+        "en": "On Far Beyond Driven he used it on Becoming, for the rhythm part and the solo, and on the solo of Strength Beyond Strength. Live in 1994 he had a second one backstage, which Grady Champion worked for him.",
+        "es": "En Far Beyond Driven lo usó en Becoming, en la rítmica y en el solo, y en el solo de Strength Beyond Strength. En directo, en 1994, tenía otro entre bastidores que le manejaba Grady Champion.",
+        "de": "Auf Far Beyond Driven setzte er es bei Becoming ein, im Rhythmuspart und im Solo, und im Solo von Strength Beyond Strength. Live hatte er 1994 ein zweites hinter der Bühne, das Grady Champion für ihn bediente.",
+        "fr": "Sur Far Beyond Driven, il s'en est servi sur Becoming, pour la rythmique et le solo, et sur le solo de Strength Beyond Strength. Sur scène, en 1994, il en avait une deuxième en coulisses, que Grady Champion actionnait pour lui."
+      },
+      "sources": ["gw-fbd", "gw-qa"]
+    },
+    {
+      "kind": "effect",
+      "brand": "MXR",
+      "model": "6-Band EQ",
+      "note": {
+        "en": "A blue one he found in a pawn shop. He wrote in 1994 that he used it for gain rather than a distortion pedal, pushing up the bands he wanted to add crunch to.",
+        "es": "Uno azul que encontró en una casa de empeños. En 1994 escribió que lo usaba como fuente de ganancia en lugar de un pedal de distorsión, subiendo las bandas a las que quería dar más crunch.",
+        "de": "Ein blauer, den er in einer Pfandleihe gefunden hatte. 1994 schrieb er, er nutze ihn statt eines Verzerrers für Gain und ziehe die Bänder hoch, die mehr Crunch bekommen sollten.",
+        "fr": "Un bleu, déniché chez un prêteur sur gages. En 1994, il écrivait qu'il s'en servait pour le gain plutôt qu'une pédale de distorsion, en poussant les bandes qu'il voulait faire cracher."
+      },
+      "sources": ["gw-qa"]
+    },
+    {
+      "kind": "effect",
+      "brand": "Furman",
+      "model": "PQ-4",
+      "note": {
+        "en": "In 1994 he counted it, with his pickup and the MXR EQ, among three kinds of gain before the amp. Grady Champion said they switched between it and a PQ-3, with the PQ-4 doing most of the work.",
+        "es": "En 1994 lo contaba, junto con la pastilla y el ecualizador MXR, entre las tres fuentes de ganancia que tenía antes del amplificador. Grady Champion contó que alternaban entre este y un PQ-3, aunque el PQ-4 era el que más trabajaba.",
+        "de": "1994 zählte er ihn neben dem Tonabnehmer und dem MXR-EQ zu den drei Gain-Stufen vor dem Verstärker. Laut Grady Champion wechselten sie zwischen ihm und einem PQ-3, wobei der PQ-4 die meiste Arbeit machte.",
+        "fr": "En 1994, il le comptait, avec le micro et l'égaliseur MXR, parmi les trois sources de gain placées avant l'ampli. Grady Champion racontait qu'ils alternaient avec un PQ-3, le PQ-4 faisant l'essentiel du travail."
+      },
+      "sources": ["gw-qa", "mr-grady"]
+    },
+    {
+      "kind": "effect",
+      "brand": "MXR",
+      "model": "Flanger/Doubler",
+      "note": {
+        "en": "A rack unit. Guitar World writes that he used its doubler to thicken his rhythm sound, and Grady Champion said it sat in the loop of the main wet head all the time.",
+        "es": "Una unidad de rack. Según Guitar World, usaba el doblador para engordar el sonido de la rítmica, y Grady Champion contó que estaba siempre en el loop del cabezal principal de la señal con efectos.",
+        "de": "Ein Rackgerät. Laut Guitar World nutzte er den Doubler, um seinen Rhythmussound anzudicken, und Grady Champion sagte, es habe immer im Effektweg des Haupt-Topteils für das Wet-Signal gesteckt.",
+        "fr": "Un effet en rack. D'après Guitar World, il se servait du doubleur pour épaissir sa rythmique, et Grady Champion disait qu'il restait en permanence dans la boucle de la tête principale du son wet."
+      },
+      "sources": ["gw-qa", "gw-squeal", "mr-grady"]
+    },
+    {
+      "kind": "effect",
+      "brand": "Rocktron",
+      "model": "Guitar Silencer",
+      "note": {
+        "en": "In 1994 he wrote that it mattered a lot to him because of all the gain he ran before the amp. Grady Champion said the gate did more than the EQ to keep his sound tight, and this was their favorite.",
+        "es": "En 1994 escribió que para él era muy importante por toda la ganancia que metía antes del amplificador. Según Grady Champion, lo que mantenía tan seco su sonido era más la puerta de ruido que la ecualización, y esta era su favorita.",
+        "de": "1994 schrieb er, es sei ihm wegen all des Gains vor dem Verstärker sehr wichtig. Laut Grady Champion machte eher das Noise Gate als der EQ seinen Sound so tight, und dieses war dafür ihr Favorit.",
+        "fr": "En 1994, il écrivait qu'il y tenait beaucoup, vu tout le gain qu'il envoyait avant l'ampli. D'après Grady Champion, c'est le noise gate plus que l'égalisation qui rendait son son si serré, et celui-ci était leur préféré."
+      },
+      "sources": ["gw-qa", "mr-grady"]
+    },
+    {
+      "kind": "tuner",
+      "brand": "Korg",
+      "model": "DT-7",
+      "note": {
+        "en": "He named it when he described his live rig for Seymour Duncan.",
+        "es": "Lo nombró al describir su equipo de directo para Seymour Duncan.",
+        "de": "Er nannte es, als er für Seymour Duncan sein Live-Rig beschrieb.",
+        "fr": "Il l'a cité en décrivant son matériel de scène pour Seymour Duncan."
+      },
+      "sources": ["sd-dime"]
+    },
+    {
+      "kind": "pick",
+      "brand": "Dunlop",
+      "model": "Tortex .88mm",
+      "note": {
+        "en": "The green ones, as he described them. Grady Champion scratched them with a dart for grip.",
+        "es": "Las verdes, como él mismo las describía. Grady Champion las rayaba con un dardo para que agarraran mejor.",
+        "de": "Die grünen, wie er sie selbst beschrieb. Grady Champion ritzte sie mit einem Dartpfeil an, damit sie besser griffen.",
+        "fr": "Les verts, comme il les décrivait. Grady Champion les rayait avec une fléchette pour qu'ils accrochent mieux."
+      },
+      "sources": ["sd-dime", "sd-grady"]
     }
   ],
   "text": {

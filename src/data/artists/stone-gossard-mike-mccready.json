@@ -2,7 +2,7 @@
   "name": "Stone Gossard & Mike McCready",
   "bands": ["Pearl Jam"],
   "genre": "grunge_alt_rock",
-  "checked": "2026-12-04",
+  "checked": "2026-12-09",
   "status": "sourced",
   "sources": [
     {
@@ -32,6 +32,48 @@
       "title": "Pearl Jam break out digital amps and rare Gibson guitars on US tour",
       "publisher": "Guitar World",
       "read": "2026-12-04"
+    },
+    {
+      "id": "musician-1995",
+      "url": "https://www.worldradiohistory.com/Archive-All-Music/Musician/1990/1995/Musician-1995-05.pdf",
+      "title": "Mother of Pearl: The Stone Gossard Interview, by Vic Garbarini (Musician, May 1995, pages 52 to 60)",
+      "publisher": "Musician (World Radio History scan)",
+      "read": "2026-12-09"
+    },
+    {
+      "id": "tg-gossard-2012",
+      "url": "https://www.musicradar.com/news/classic-interview-pearl-jams-stone-gossard-on-brad-bigsbys-chris-cornell-and-being-the-luckiest-man-in-rock",
+      "title": "Classic interview: Pearl Jam's Stone Gossard on Brad, Bigsbys, Chris Cornell and being \"the luckiest man in rock\"",
+      "publisher": "Total Guitar (MusicRadar)",
+      "read": "2026-12-09"
+    },
+    {
+      "id": "pg-duotone",
+      "url": "https://www.premierguitar.com/the-tale-of-the-hamer-duotone-an-innovative-model-that-satisfied-zero-demand",
+      "title": "The Tale of the Hamer DuoTone—an Innovative Model That Satisfied Zero Demand",
+      "publisher": "Premier Guitar",
+      "read": "2026-12-09"
+    },
+    {
+      "id": "fender-mccready-1960",
+      "url": "https://www.fender.com/newsroom/271280-fender-custom-shop-taps-pearl-jam-s-mike-mccready-for-limited-edition-model-of-his-famous-1960-stratocaster-guitar/",
+      "title": "Fender Custom Shop taps Pearl Jam's Mike McCready for Limited Edition model of his famous 1960 Stratocaster guitar",
+      "publisher": "Fender",
+      "read": "2026-12-09"
+    },
+    {
+      "id": "fender-mccready-strat",
+      "url": "https://www.fender.com/newsroom/271628-fender-partners-with-pearl-jam-s-lead-guitarist-on-second-signature-guitar-the-mike-mccready-stratocaster/",
+      "title": "Fender partners with Pearl Jam's lead guitarist on second signature guitar, the Mike McCready Stratocaster",
+      "publisher": "Fender",
+      "read": "2026-12-09"
+    },
+    {
+      "id": "gw-mccready-modelers",
+      "url": "https://www.guitarworld.com/artists/guitarists/mike-mccready-on-switching-to-amp-modelers",
+      "title": "Why switching to digital made Mike McCready a better player",
+      "publisher": "Guitar World",
+      "read": "2026-12-09"
     }
   ],
   "tunings": [
@@ -139,6 +181,152 @@
     }
   ],
   "strings": [],
+  "gear": [
+    {
+      "kind": "guitar",
+      "brand": "Fender",
+      "model": "Stratocaster",
+      "note": {
+        "en": "In 2021 McCready told Fender that this 1960 Strat was the first significant guitar he bought; until the Custom Shop took it apart to copy it, he believed it was a 1959. Fender's Mike McCready Stratocaster of 2023 is modelled on it.",
+        "es": "En 2021 McCready contó a Fender que esta Strat de 1960 fue la primera guitarra de verdad que se compró; hasta que el Custom Shop la desmontó para copiarla, creía que era de 1959. La Mike McCready Stratocaster que Fender sacó en 2023 está basada en ella.",
+        "de": "2021 sagte McCready gegenüber Fender, diese Strat von 1960 sei die erste richtige Gitarre gewesen, die er sich gekauft habe; bis der Custom Shop sie für einen Nachbau zerlegte, hielt er sie für eine von 1959. Die Mike McCready Stratocaster, die Fender 2023 herausbrachte, ist ihr nachempfunden.",
+        "fr": "En 2021, McCready racontait à Fender que cette Strat de 1960 était la première vraie guitare qu'il s'était achetée ; jusqu'à ce que le Custom Shop la démonte pour la copier, il la croyait de 1959. La Mike McCready Stratocaster sortie par Fender en 2023 s'en inspire."
+      },
+      "sources": ["fender-mccready-1960", "fender-mccready-strat"]
+    },
+    {
+      "kind": "guitar",
+      "brand": "Gibson",
+      "model": "Les Paul",
+      "note": {
+        "en": "One of the two guitars Gossard chose between in 1995, by Musician's account, was a 1954 gold top with PAF humbuckers. By 2012 his Les Pauls had Bigsby vibratos, which he said let a dying chord still speak with a little wiggle.",
+        "es": "Según Musician, en 1995 Gossard alternaba entre dos guitarras, y una era una gold top de 1954 con humbuckers PAF. En 2012 sus Les Paul llevaban Bigsby, que según él permite que un acorde que se apaga aún diga algo con un leve vaivén.",
+        "de": "Laut Musician wechselte Gossard 1995 zwischen zwei Gitarren, eine davon eine Goldtop von 1954 mit PAF-Humbuckern. 2012 hatten seine Les Pauls Bigsby-Vibratos; damit, sagte er, könne ein verklingender Akkord mit einem kleinen Wackeln noch etwas sagen.",
+        "fr": "D'après Musician, Gossard alternait en 1995 entre deux guitares, dont une gold top de 1954 à humbuckers PAF. En 2012, ses Les Paul avaient un Bigsby qui, disait-il, permet de faire encore parler, d'un léger mouvement, un accord qui s'éteint."
+      },
+      "sources": ["musician-1995", "tg-gossard-2012"]
+    },
+    {
+      "kind": "guitar",
+      "brand": "Fender",
+      "model": "'62 Stratocaster reissue",
+      "note": {
+        "en": "McCready played his part of Hunger Strike on it, he told Guitar World in 1995: the softer fourth position, between the bridge and middle pickups, for the start, then the neck pickup for the heavier part.",
+        "es": "Con ella tocó McCready su parte de Hunger Strike, según contó a Guitar World en 1995: la cuarta posición del selector, más suave, entre las pastillas del puente y del medio, para el comienzo, y luego la pastilla del mástil para la parte más dura.",
+        "de": "Darauf spielte McCready seine Stimme in Hunger Strike, wie er 1995 Guitar World erzählte: zu Beginn die weichere vierte Schalterstellung zwischen Steg- und Mitteltonabnehmer, dann für den härteren Teil den Halstonabnehmer.",
+        "fr": "C'est sur elle que McCready a joué sa partie de Hunger Strike, racontait-il à Guitar World en 1995 : la quatrième position du sélecteur, plus douce, entre les micros chevalet et milieu, pour le début, puis le micro manche pour la partie plus lourde."
+      },
+      "sources": ["gw-prime-cuts", "musician-1992"]
+    },
+    {
+      "kind": "guitar",
+      "brand": "Gibson",
+      "model": "Les Paul Custom",
+      "note": {
+        "en": "In 1992 Musician listed Duncan Alnico II pickups in the Les Paul Customs Gossard played, and a Gretsch Roundup and Gibson Chet Atkins semi-acoustics beside them.",
+        "es": "En 1992 Musician indicaba que las Les Paul Custom de Gossard llevaban pastillas Duncan Alnico II, y citaba además una Gretsch Roundup y semiacústicas Gibson Chet Atkins.",
+        "de": "1992 gab Musician für die Les Paul Customs, die Gossard spielte, Tonabnehmer vom Typ Duncan Alnico II an und nannte daneben eine Gretsch Roundup und halbakustische Gibson Chet Atkins.",
+        "fr": "En 1992, Musician indiquait des micros Duncan Alnico II sur les Les Paul Custom que jouait Gossard, et citait aussi une Gretsch Roundup et des semi-acoustiques Gibson Chet Atkins."
+      },
+      "sources": ["musician-1992"]
+    },
+    {
+      "kind": "guitar",
+      "brand": "Gibson",
+      "model": "Les Paul Signature",
+      "note": {
+        "en": "A rare semi-hollow from the early 1970s with low-impedance pickups, the last of four guitars Les Paul designed after rejoining Gibson in the late 1960s. Guitar World counted it among the main guitars Gossard played on the 2022 tour.",
+        "es": "Una semihueca poco común de principios de los setenta, con pastillas de baja impedancia, la última de las cuatro guitarras que Les Paul diseñó al volver con Gibson a finales de los sesenta. Guitar World la contaba entre las guitarras principales de Gossard en la gira de 2022.",
+        "de": "Eine seltene Halbresonanzgitarre aus den frühen Siebzigern mit niederohmigen Tonabnehmern, die letzte von vier Gitarren, die Les Paul nach seiner Rückkehr zu Gibson Ende der Sechziger entwarf. Guitar World zählte sie zu den Hauptgitarren, die Gossard auf der Tour 2022 spielte.",
+        "fr": "Une semi-creuse rare du début des années 1970, à micros basse impédance, la dernière des quatre guitares que Les Paul a conçues après son retour chez Gibson à la fin des années 1960. Guitar World la comptait parmi les guitares principales de Gossard sur la tournée de 2022."
+      },
+      "sources": ["gw-dark-matter-tour"]
+    },
+    {
+      "kind": "guitar",
+      "brand": "Gretsch",
+      "model": "Country Gentleman",
+      "note": {
+        "en": "The riff of Glorified G came out of McCready jamming in D on his Country Gentleman, as he recalled for Guitar World in 1995.",
+        "es": "McCready sacó el riff de Glorified G improvisando en Re con su Country Gentleman, según recordó en Guitar World en 1995.",
+        "de": "Das Riff von Glorified G entstand, als McCready auf seiner Country Gentleman in D jammte, erinnerte er sich 1995 im Gespräch mit Guitar World.",
+        "fr": "McCready a trouvé le riff de Glorified G en improvisant en ré sur sa Country Gentleman, comme il le racontait à Guitar World en 1995."
+      },
+      "sources": ["gw-prime-cuts"]
+    },
+    {
+      "kind": "guitar",
+      "brand": "Hamer",
+      "model": "DuoTone",
+      "note": {
+        "en": "Gossard said in 1995 that Hamer had made one for him, with a piezo pickup in the bridge for an acoustic sound in the monitors and two humbuckers he brought in with a volume pedal.",
+        "es": "Gossard contó en 1995 que Hamer le había hecho una, con una pastilla piezoeléctrica en el puente para el sonido acústico en los monitores y dos humbuckers que sumaba con un pedal de volumen.",
+        "de": "Gossard erzählte 1995, Hamer habe ihm eine gebaut, mit einem Piezo-Tonabnehmer im Steg für den akustischen Klang in den Monitoren und zwei Humbuckern, die er mit einem Volumenpedal dazunahm.",
+        "fr": "Gossard racontait en 1995 que Hamer lui en avait fabriqué une, avec un micro piézo dans le chevalet pour le son acoustique dans les retours et deux humbuckers qu'il ajoutait avec une pédale de volume."
+      },
+      "sources": ["musician-1995", "pg-duotone"]
+    },
+    {
+      "kind": "amp",
+      "brand": "Marshall",
+      "model": "JCM800",
+      "note": {
+        "en": "Both had one in 1992. Gossard blended his with a blackface Fender Twin through an Ernie Ball switcher and pan pedal, and McCready paired his with two Fender Bassman reissues, Musician reported.",
+        "es": "Los dos tenían uno en 1992. Gossard lo mezclaba con un Fender Twin blackface mediante un pedal conmutador y de panorama de Ernie Ball, y McCready lo combinaba con dos reediciones del Fender Bassman, según Musician.",
+        "de": "1992 hatten beide einen. Gossard mischte seinen über ein Umschalt- und Panoramapedal von Ernie Ball mit einem Blackface-Fender-Twin, McCready kombinierte seinen mit zwei Neuauflagen des Fender Bassman, wie Musician berichtete.",
+        "fr": "Tous deux en avaient un en 1992. Gossard le mélangeait à un Fender Twin blackface grâce à une pédale de commutation et de panoramique Ernie Ball, et McCready l'associait à deux rééditions du Fender Bassman, d'après Musician."
+      },
+      "sources": ["musician-1992"]
+    },
+    {
+      "kind": "amp",
+      "brand": "Fender",
+      "model": "Tone Master Deluxe Reverb",
+      "note": {
+        "en": "McCready took one on the 2022 tour, Guitar World reported, beside a blonde Tone Master Twin Reverb and a Rola Lead Custom head running into a Marshall 4x12.",
+        "es": "McCready llevó uno en la gira de 2022, según Guitar World, junto a un Tone Master Twin Reverb en acabado blonde y un cabezal Rola Lead Custom conectado a una pantalla Marshall 4x12.",
+        "de": "McCready hatte laut Guitar World auf der Tour 2022 einen dabei, neben einem Tone Master Twin Reverb in Blonde und einem Topteil Rola Lead Custom an einer Marshall-4x12-Box.",
+        "fr": "McCready en avait un sur la tournée de 2022, d'après Guitar World, à côté d'un Tone Master Twin Reverb en finition blonde et d'une tête Rola Lead Custom reliée à un baffle Marshall 4x12."
+      },
+      "sources": ["gw-dark-matter-tour", "gw-mccready-modelers"]
+    },
+    {
+      "kind": "amp",
+      "brand": "Fractal Audio Systems",
+      "model": "Axe-Fx III",
+      "note": {
+        "en": "On the Dark Matter tour, from 2024, McCready played through one with Fender FRFR cabinets, Guitar World reported in 2026. He said the steady sound night after night made him play better than ever.",
+        "es": "En la gira de Dark Matter, desde 2024, McCready tocaba a través de uno conectado a pantallas FRFR de Fender, según Guitar World en 2026. Dijo que la regularidad del sonido noche tras noche le hizo tocar mejor que nunca.",
+        "de": "Auf der Dark-Matter-Tour ab 2024 spielte McCready über einen Axe-Fx III und FRFR-Boxen von Fender, wie Guitar World 2026 berichtete. Der gleichbleibende Klang Abend für Abend habe ihn besser spielen lassen als je zuvor, sagte er.",
+        "fr": "Sur la tournée Dark Matter, à partir de 2024, McCready jouait sur un Axe-Fx III avec des enceintes FRFR de Fender, d'après Guitar World en 2026. Il disait que la constance du son soir après soir l'avait fait jouer mieux que jamais."
+      },
+      "sources": ["gw-mccready-modelers"]
+    },
+    {
+      "kind": "effect",
+      "brand": "Dunlop",
+      "model": "Cry Baby",
+      "note": {
+        "en": "McCready had a Cry Baby wah in 1992, along with a Dunlop Rotovibe, a TC Electronic multi-effects unit and a SansAmp for distortion, according to Musician.",
+        "es": "McCready tenía un wah Cry Baby en 1992, junto a un Dunlop Rotovibe, un multiefectos de TC Electronic y un SansAmp para la distorsión, según Musician.",
+        "de": "McCready hatte 1992 laut Musician ein Cry-Baby-Wah, dazu ein Dunlop Rotovibe, ein Multieffektgerät von TC Electronic und einen SansAmp als Verzerrer.",
+        "fr": "McCready avait une wah Cry Baby en 1992, avec un Dunlop Rotovibe, un multi-effet TC Electronic et un SansAmp pour la distorsion, d'après Musician."
+      },
+      "sources": ["musician-1992"]
+    },
+    {
+      "kind": "effect",
+      "brand": "DOD",
+      "model": "EQ pedal",
+      "note": {
+        "en": "Musician wrote in 1995 that Gossard used it for distortion, along with a delay and reverb pedal and a distortion box. His amps then were Fender Deluxes and Matchless heads.",
+        "es": "Musician escribió en 1995 que Gossard lo usaba para la distorsión, junto a un pedal de delay y reverb y una caja de distorsión. Sus amplis eran entonces Fender Deluxe y cabezales Matchless.",
+        "de": "Musician schrieb 1995, Gossard nutze es für die Verzerrung, neben einem Delay-Reverb-Pedal und einem Verzerrer. Seine Verstärker waren damals Fender Deluxe und Topteile von Matchless.",
+        "fr": "Musician écrivait en 1995 que Gossard s'en servait pour la distorsion, avec une pédale de delay et reverb et une boîte de distorsion. Ses amplis étaient alors des Fender Deluxe et des têtes Matchless."
+      },
+      "sources": ["musician-1995"]
+    }
+  ],
   "text": {
     "summary": {
       "en": "Pearl Jam guitarist Stone Gossard says Even Flow and Oceans are in open D (D A D F# A D) and Deep in E A C# E A E, and his part on Garden is in drop D. Lead guitarist Mike McCready, in Musician's words of 1992, stuck to conventional tunings; Gossard played Alive in standard tuning on Ten, and on the 2022 tour Black and Alive were among his standard-tuned songs. No source opened gives either guitarist's full set of strings; in 1992 Gossard used Ernie Ball .011s and McCready GHS .011s.",

@@ -2,7 +2,7 @@
   "name": "Jerry Cantrell",
   "bands": ["Alice in Chains"],
   "genre": "grunge_alt_rock",
-  "checked": "2026-12-04",
+  "checked": "2026-12-09",
   "status": "sourced",
   "sources": [
     {
@@ -109,6 +109,48 @@
       "title": "Jerry Cantrell, String Theory",
       "publisher": "Ernie Ball",
       "read": "2026-12-04"
+    },
+    {
+      "id": "pg-rr-2024",
+      "url": "https://www.premierguitar.com/videos/rig-rundown/jerry-cantrell-2024",
+      "title": "Jerry Cantrell's Epic Rig Rundown [2024]",
+      "publisher": "Premier Guitar",
+      "read": "2026-12-09"
+    },
+    {
+      "id": "pg-rr-2009",
+      "url": "https://www.premierguitar.com/rig-rundown-alice-in-chains-jerry-cantrell",
+      "title": "Rig Rundown - Alice in Chains' Jerry Cantrell",
+      "publisher": "Premier Guitar",
+      "read": "2026-12-09"
+    },
+    {
+      "id": "gw-rig-2019",
+      "url": "https://www.guitarworld.com/artists/get-an-up-close-and-personal-look-at-jerry-cantrell-guitar-rig",
+      "title": "Get an Up Close and Personal Look at Jerry Cantrell's Guitar Rig",
+      "publisher": "Guitar World",
+      "read": "2026-12-09"
+    },
+    {
+      "id": "sd-jb-rock",
+      "url": "https://www.seymourduncan.com/blog/latest-updates/the-jb-the-sound-of-rock",
+      "title": "The JB: The Sound of ROCK",
+      "publisher": "Seymour Duncan",
+      "read": "2026-12-09"
+    },
+    {
+      "id": "sd-jb-solos",
+      "url": "https://www.seymourduncan.com/blog/latest-updates/classic-solos-played-with-the-jb-humbucker",
+      "title": "Classic Solos Played With The JB Humbucker",
+      "publisher": "Seymour Duncan",
+      "read": "2026-12-09"
+    },
+    {
+      "id": "gc-rig-2010",
+      "url": "https://guitar.com/rig-diagrams/rig-diagram-jerry-cantrell-alice-in-chains-2010/",
+      "title": "Rig Diagram: Jerry Cantrell, Alice In Chains (2010)",
+      "publisher": "Guitar.com",
+      "read": "2026-12-09"
     }
   ],
   "tunings": [
@@ -276,6 +318,152 @@
         "fr": "D'après la liste de son matériel publiée par Premier Guitar en 2024. La page String Theory qu'Ernie Ball lui consacre met en avant les Regular Slinky 10-46."
       },
       "sources": ["pg-2024", "eb-string-theory"]
+    }
+  ],
+  "gear": [
+    {
+      "kind": "guitar",
+      "brand": "G&L",
+      "model": "Rampage",
+      "note": {
+        "en": "His 1985 Rampage, known as Blue Dress, is all maple, with one pickup and one volume knob. In 2021 he said it was semi-retired to a museum in Seattle, and that he had it sent back to record Brighten.",
+        "es": "Su Rampage de 1985, la Blue Dress, es toda de arce y lleva una sola pastilla y un solo control de volumen. En 2021 contó que la tenía medio jubilada en un museo de Seattle y que pidió que se la devolvieran para grabar Brighten.",
+        "de": "Seine Rampage von 1985, die Blue Dress, ist ganz aus Ahorn, mit nur einem Tonabnehmer und einem Volume-Regler. 2021 erzählte er, sie stehe halb im Ruhestand in einem Museum in Seattle und er habe sie für die Aufnahmen zu Brighten zurückgeholt.",
+        "fr": "Sa Rampage de 1985, la Blue Dress, est tout en érable, avec un seul micro et un seul bouton de volume. En 2021, il racontait qu'elle était à moitié à la retraite dans un musée de Seattle et qu'il l'avait fait revenir pour enregistrer Brighten."
+      },
+      "sources": ["gw-facelift", "gw-brighten"]
+    },
+    {
+      "kind": "guitar",
+      "brand": "Gibson",
+      "model": "Les Paul Custom",
+      "note": {
+        "en": "The white one whose top he burned a design into with a torch. In 2009 he said that on just about all the Alice in Chains records his guitar sound was this Les Paul together with the G&L.",
+        "es": "La blanca, en cuya tapa quemó un dibujo con un soplete. En 2009 dijo que en casi todos los discos de Alice in Chains su sonido de guitarra era esta Les Paul junto con la G&L.",
+        "de": "Die weiße, in deren Decke er mit einer Lötlampe ein Muster gebrannt hat. 2009 sagte er, auf fast allen Platten von Alice in Chains sei sein Gitarrensound diese Les Paul zusammen mit der G&L gewesen.",
+        "fr": "La blanche, dont il a brûlé la table au chalumeau pour y dessiner un motif. En 2009, il disait que sur presque tous les disques d'Alice in Chains, le son de sa guitare, c'était cette Les Paul associée à la G&L."
+      },
+      "sources": ["gw-facelift", "pg-2024"]
+    },
+    {
+      "kind": "guitar",
+      "brand": "Gibson",
+      "model": "Songwriter",
+      "note": {
+        "en": "In 2021 he said the acoustics he had written on over the last six or seven years were mainly Gibson Songwriters.",
+        "es": "En 2021 contó que en los últimos seis o siete años había compuesto sobre todo con acústicas Gibson Songwriter.",
+        "de": "2021 erzählte er, dass er in den sechs, sieben Jahren davor zum Schreiben vor allem Gibson Songwriters benutzt habe.",
+        "fr": "En 2021, il disait que depuis six ou sept ans, il composait surtout sur des Gibson Songwriter."
+      },
+      "sources": ["gw-brighten"]
+    },
+    {
+      "kind": "guitar",
+      "brand": "Gibson",
+      "model": "Les Paul Junior",
+      "note": {
+        "en": "Premier Guitar names a butterscotch one among the guitars of I Want Blood (2024).",
+        "es": "Premier Guitar cita una de color butterscotch entre las guitarras de I Want Blood (2024).",
+        "de": "Premier Guitar nennt eine in Butterscotch unter den Gitarren von I Want Blood (2024).",
+        "fr": "Premier Guitar en cite une couleur butterscotch parmi les guitares d'I Want Blood (2024)."
+      },
+      "sources": ["pg-2024"]
+    },
+    {
+      "kind": "guitar",
+      "brand": "Gibson",
+      "model": "Flying V",
+      "note": {
+        "en": "Premier Guitar found one in champagne sparkle among his stage guitars in 2024.",
+        "es": "Premier Guitar vio una con acabado champagne sparkle entre sus guitarras de directo en 2024.",
+        "de": "Premier Guitar sah 2024 eine in Champagne Sparkle unter seinen Bühnengitarren.",
+        "fr": "Premier Guitar en a vu une, finition champagne sparkle, parmi ses guitares de scène en 2024."
+      },
+      "sources": ["pg-rr-2024"]
+    },
+    {
+      "kind": "pickup",
+      "brand": "Seymour Duncan",
+      "model": "JB",
+      "note": {
+        "en": "Seymour Duncan writes that a JB was in the Rampage he played on Man in the Box, and that it was his pickup on the early-'90s Alice in Chains records. In 2009 Guitar World wrote that he had put a Seymour Duncan in place of the original Schaller.",
+        "es": "Según Seymour Duncan, la Rampage con la que tocó Man in the Box llevaba una JB, y esa fue su pastilla en los discos de Alice in Chains de principios de los 90. En 2009 Guitar World contó que había cambiado la Schaller original por una Seymour Duncan.",
+        "de": "Laut Seymour Duncan steckte ein JB in der Rampage, auf der er Man in the Box spielte, und das war sein Tonabnehmer auf den Alben von Alice in Chains Anfang der 90er. Guitar World schrieb 2009, er habe den originalen Schaller gegen einen Seymour Duncan getauscht.",
+        "fr": "D'après Seymour Duncan, la Rampage sur laquelle il a joué Man in the Box avait un JB, et c'était son micro sur les disques d'Alice in Chains du début des années 90. Guitar World écrivait en 2009 qu'il avait remplacé le Schaller d'origine par un Seymour Duncan."
+      },
+      "sources": ["sd-jb-solos", "sd-jb-rock", "gw-facelift"]
+    },
+    {
+      "kind": "amp",
+      "brand": "Marshall",
+      "model": "JCM800",
+      "note": {
+        "en": "Premier Guitar's 2024 list of his gear calls it the Snorkeler, a JCM800 modified by Reinhold Bogner. In 2009 he said a Marshall modified by Bogner was the only amp he used on Facelift and Dirt.",
+        "es": "La lista de su equipo que publicó Premier Guitar en 2024 lo llama el Snorkeler, un JCM800 modificado por Reinhold Bogner. En 2009 dijo que un Marshall modificado por Bogner fue el único amplificador que usó en Facelift y Dirt.",
+        "de": "In der Liste seiner Ausrüstung, die Premier Guitar 2024 veröffentlichte, steht der Snorkeler, ein von Reinhold Bogner modifizierter JCM800. 2009 sagte er, auf Facelift und Dirt habe er ausschließlich einen von Bogner modifizierten Marshall gespielt.",
+        "fr": "La liste de son matériel publiée par Premier Guitar en 2024 l'appelle le Snorkeler, un JCM800 modifié par Reinhold Bogner. En 2009, il disait n'avoir utilisé qu'un Marshall modifié par Bogner sur Facelift et Dirt."
+      },
+      "sources": ["pg-2024", "gw-facelift"]
+    },
+    {
+      "kind": "amp",
+      "brand": "Bogner",
+      "model": "Fish preamp",
+      "note": {
+        "en": "In 2024 it sat in his touring rack with two Fryette power amps. Premier Guitar's feature on I Want Blood says he used it on that album, as he had with Alice in Chains.",
+        "es": "En 2024 iba en su rack de gira con dos etapas de potencia Fryette. El artículo de Premier Guitar sobre I Want Blood cuenta que lo usó en ese disco, como antes con Alice in Chains.",
+        "de": "2024 steckte er mit zwei Fryette-Endstufen in seinem Tour-Rack. Laut dem Artikel von Premier Guitar über I Want Blood spielte er ihn auf diesem Album, wie früher schon bei Alice in Chains.",
+        "fr": "En 2024, il était dans son rack de tournée avec deux amplis de puissance Fryette. L'article de Premier Guitar sur I Want Blood dit qu'il s'en est servi sur cet album, comme avec Alice in Chains."
+      },
+      "sources": ["pg-rr-2024", "pg-2024"]
+    },
+    {
+      "kind": "amp",
+      "brand": "Friedman",
+      "model": "JJ-100",
+      "note": {
+        "en": "His signature head, which Premier Guitar names among the amps of I Want Blood (2024). For Rainier Fog he told Guitar World he used a lot of his Friedman Double J amp.",
+        "es": "Su cabezal signature, que Premier Guitar cita entre los amplificadores de I Want Blood (2024). Para Rainier Fog, contó a Guitar World que había usado mucho su Friedman Double J.",
+        "de": "Sein Signature-Topteil, das Premier Guitar unter den Verstärkern von I Want Blood (2024) nennt. Für Rainier Fog, erzählte er Guitar World, habe er viel mit seinem Friedman Double J gearbeitet.",
+        "fr": "Sa tête signature, que Premier Guitar cite parmi les amplis d'I Want Blood (2024). Pour Rainier Fog, il a raconté à Guitar World s'être beaucoup servi de son ampli Friedman Double J."
+      },
+      "sources": ["pg-2024", "gw-rig-2019"]
+    },
+    {
+      "kind": "effect",
+      "brand": "Dunlop",
+      "model": "Cry Baby",
+      "note": {
+        "en": "On the 2009 tour he still had his original Cry Baby, the one used on Man in the Box, Premier Guitar reported. His signature Firefly Cry Baby is in the magazine's 2024 rig rundown.",
+        "es": "En la gira de 2009 aún llevaba su Cry Baby original, el que se usó en Man in the Box, según Premier Guitar. Su Cry Baby signature Firefly aparece en el repaso de la revista a su equipo de 2024.",
+        "de": "Auf der Tour 2009 hatte er laut Premier Guitar noch sein originales Cry Baby dabei, das bei Man in the Box zum Einsatz kam. Im Rig Rundown des Magazins von 2024 ist sein Signature-Wah zu sehen, das Firefly Cry Baby.",
+        "fr": "Sur la tournée de 2009, il avait encore sa Cry Baby d'origine, celle de Man in the Box, d'après Premier Guitar. Le Rig Rundown du magazine de 2024 montre sa Cry Baby signature Firefly."
+      },
+      "sources": ["pg-rr-2009", "pg-rr-2024"]
+    },
+    {
+      "kind": "effect",
+      "brand": "MXR",
+      "model": "Jerry Cantrell Firefly Talk Box",
+      "note": {
+        "en": "On the 2024 tour it stayed at his feet, while most of his effects sat in a rack, Premier Guitar reported.",
+        "es": "En la gira de 2024 lo llevaba a los pies, mientras que casi todos sus efectos iban en un rack, según Premier Guitar.",
+        "de": "Auf der Tour 2024 stand sie laut Premier Guitar zu seinen Füßen, während die meisten seiner Effekte in einem Rack steckten.",
+        "fr": "Sur la tournée de 2024, elle restait à ses pieds, alors que la plupart de ses effets étaient dans un rack, d'après Premier Guitar."
+      },
+      "sources": ["pg-rr-2024", "pg-2024"]
+    },
+    {
+      "kind": "tuner",
+      "brand": "Peterson",
+      "model": "VS-F StroboFlip",
+      "note": {
+        "en": "In Guitar.com's diagram of his 2010 rig, it is the tuner for his tech, Dave Lapham.",
+        "es": "En el diagrama de su equipo de 2010 que publicó Guitar.com, es el afinador para su técnico, Dave Lapham.",
+        "de": "Im Diagramm seines Rigs von 2010 bei Guitar.com ist es das Stimmgerät für seinen Techniker Dave Lapham.",
+        "fr": "Sur le schéma de son matériel de 2010 publié par Guitar.com, c'est l'accordeur destiné à son technicien, Dave Lapham."
+      },
+      "sources": ["gc-rig-2010"]
     }
   ],
   "text": {

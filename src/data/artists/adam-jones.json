@@ -2,7 +2,7 @@
   "name": "Adam Jones",
   "bands": ["Tool"],
   "genre": "metal",
-  "checked": "2026-12-04",
+  "checked": "2026-12-09",
   "status": "sourced",
   "sources": [
     {
@@ -95,6 +95,34 @@
       "title": "Prison Sex, guitar tab transcription, page 1",
       "publisher": "Hal Leonard (Sheet Music Direct)",
       "read": "2026-12-04"
+    },
+    {
+      "id": "gw-barresi",
+      "url": "https://www.guitarworld.com/gear/the-secrets-behind-adam-jones-tone-on-tools-fear-innoculum-producer-joe-barresi-reveals-all",
+      "title": "The secrets behind Adam Jones' tone on Tool's Fear Innoculum: producer Joe Barresi reveals all",
+      "publisher": "Guitar World",
+      "read": "2026-12-09"
+    },
+    {
+      "id": "gw-10000-days",
+      "url": "https://www.guitarworld.com/artists/guitarists/adam-jones-tool-10000-days",
+      "title": "“My friend talked to Joe Walsh and gave him my number. Awhile later, I got a message: ‘Adam Jones, this is the Talk Box fairy. Give me a call’”: Tool's Adam Jones on taking cues from Meshuggah, unorthodox pedals, and the trick he learned from Robert Fripp",
+      "publisher": "Guitar World",
+      "read": "2026-12-09"
+    },
+    {
+      "id": "gw-1979-custom",
+      "url": "https://www.guitarworld.com/features/adam-jones-i-told-gibson-you-know-the-wood-was-different-back-then-and-they-went-were-going-to-match-it-the-guitar-is-heavy-man",
+      "title": "Adam Jones: “I told Gibson, ‘You know, the wood was different back then...,’ and they went, ‘We’re going to match it.’ This guitar is heavy, man!“",
+      "publisher": "Guitar World",
+      "read": "2026-12-09"
+    },
+    {
+      "id": "epi-1979-custom",
+      "url": "https://www.gibson.com/products/epiphone-adam-jones-1979-les-paul-custom-antique-silverburst",
+      "title": "Epiphone Adam Jones 1979 Les Paul Custom, Antique Silverburst",
+      "publisher": "Epiphone",
+      "read": "2026-12-09"
     }
   ],
   "tunings": [
@@ -206,6 +234,140 @@
         "fr": "Sur l'enregistrement de Jambi, d'après la liste du matériel de Guitar World. En 2014, il disait jouer l'équivalent des GHS Boomers et pensait qu'il s'agissait de ce jeu."
       },
       "sources": ["gw-jambi", "gw-2014", "eb-sthb"]
+    }
+  ],
+  "gear": [
+    {
+      "kind": "guitar",
+      "brand": "Gibson",
+      "model": "Les Paul Custom",
+      "note": {
+        "en": "In 2001 he said he kept one of his Silverbursts for the tuned-down songs. In 2021 Guitar World called his 1979 Silverburst his number one electric guitar, and Epiphone's Adam Jones 1979 Les Paul Custom is modeled on it.",
+        "es": "En 2001 contó que reservaba una de sus Silverburst para los temas con la afinación bajada. En 2021 Guitar World llamó a su Silverburst de 1979 su guitarra eléctrica número uno, y la Adam Jones 1979 Les Paul Custom de Epiphone es una réplica de ella.",
+        "de": "2001 erzählte er, eine seiner Silverbursts sei für die tiefer gestimmten Songs reserviert. Guitar World nannte 2021 seine Silverburst von 1979 seine E-Gitarre Nummer eins, und die Adam Jones 1979 Les Paul Custom von Epiphone ist ihr nachgebaut.",
+        "fr": "En 2001, il disait réserver l'une de ses Silverburst aux morceaux accordés plus bas. En 2021, Guitar World présentait sa Silverburst de 1979 comme sa guitare électrique numéro un, et l'Adam Jones 1979 Les Paul Custom d'Epiphone est calquée sur elle."
+      },
+      "sources": ["gp-2001", "gw-1979-custom", "epi-1979-custom"]
+    },
+    {
+      "kind": "guitar",
+      "brand": "Gibson",
+      "model": "SG",
+      "note": {
+        "en": "In 2001 he said he played one in the studio when he wanted something softer.",
+        "es": "En 2001 contó que la usaba en el estudio cuando quería tocar algo más suave.",
+        "de": "2001 sagte er, im Studio greife er zu ihr, wenn er etwas Sanfteres spielen wolle.",
+        "fr": "En 2001, il disait s'en servir en studio quand il voulait jouer quelque chose de plus doux."
+      },
+      "sources": ["gp-2001"]
+    },
+    {
+      "kind": "amp",
+      "brand": "Diezel",
+      "model": "VH4",
+      "note": {
+        "en": "In 2001 he called the Diezel his favorite amp. On Fear Inoculum (2019), producer Joe Barresi used a VH4 with a modified preamp, which he called the best-sounding of the Diezels Jones had.",
+        "es": "En 2001 dijo que el Diezel era su amplificador favorito. En Fear Inoculum (2019), el productor Joe Barresi usó un VH4 con el previo modificado, el que según él mejor sonaba de todos los Diezel de Jones.",
+        "de": "2001 nannte er den Diezel seinen Lieblingsverstärker. Auf Fear Inoculum (2019) setzte Produzent Joe Barresi einen VH4 mit modifizierter Vorstufe ein, für ihn der am besten klingende unter den Diezels von Jones.",
+        "fr": "En 2001, il disait que le Diezel était son ampli préféré. Sur Fear Inoculum (2019), le producteur Joe Barresi a utilisé un VH4 au préampli modifié, à ses yeux le meilleur de tous les Diezel de Jones."
+      },
+      "sources": ["gp-2001", "gw-barresi"]
+    },
+    {
+      "kind": "amp",
+      "brand": "Marshall",
+      "model": "Super Bass",
+      "note": {
+        "en": "A 1976 head, in Guitar World's gear list for Jambi. In 2019 he said its hand-wound transformer and old-style wire give it something of its own.",
+        "es": "Un cabezal de 1976, según la lista de equipo de Jambi que da Guitar World. En 2019 contó que su transformador, bobinado a mano a la antigua y con hilo de los de antes, le da un carácter propio.",
+        "de": "Ein Topteil von 1976, laut der Equipmentliste von Guitar World zu Jambi. 2019 sagte er, der von Hand gewickelte Trafo mit Draht alter Machart gebe ihm etwas Eigenes.",
+        "fr": "Une tête de 1976, d'après la liste du matériel de Jambi dressée par Guitar World. En 2019, il expliquait que son transformateur bobiné à la main à l'ancienne, avec un fil d'autrefois, lui donne un caractère à part."
+      },
+      "sources": ["gw-jambi", "gw-2019"]
+    },
+    {
+      "kind": "amp",
+      "brand": "Sunn",
+      "model": "Beta Lead",
+      "note": {
+        "en": "On Lateralus it took the place of the Mesa/Boogie Dual Rectifier among the three amps he played at once.",
+        "es": "En Lateralus ocupó el lugar del Mesa/Boogie Dual Rectifier entre los tres amplificadores que usaba a la vez.",
+        "de": "Auf Lateralus ersetzte er den Mesa/Boogie Dual Rectifier unter den drei Verstärkern, die er gleichzeitig spielte.",
+        "fr": "Sur Lateralus, il a remplacé le Mesa/Boogie Dual Rectifier parmi les trois amplis qu'il branchait en même temps."
+      },
+      "sources": ["gp-2001"]
+    },
+    {
+      "kind": "effect",
+      "brand": "Dunlop",
+      "model": "Cry Baby 535Q Multi-Wah",
+      "note": {
+        "en": "In 2001 he said there was wah on nearly every song of Lateralus, used for transitions and small changes of tone rather than in the obvious way.",
+        "es": "En 2001 contó que había wah en casi todos los temas de Lateralus, para las transiciones y para pequeños cambios de sonido, no de la forma evidente.",
+        "de": "2001 sagte er, auf fast jedem Song von Lateralus sei Wah zu hören, für Übergänge und feine Klangänderungen statt auf die offensichtliche Art.",
+        "fr": "En 2001, il disait qu'il y avait de la wah sur presque tous les morceaux de Lateralus, pour les transitions et de légers changements de son plutôt que de façon voyante."
+      },
+      "sources": ["gp-2001"]
+    },
+    {
+      "kind": "effect",
+      "brand": "Heil",
+      "model": "Talk Box",
+      "note": {
+        "en": "On Jambi it is the only effect, in the instrumental part past the halfway point. For 10,000 Days its inventor, Bob Heil, gave him gear and advice.",
+        "es": "En Jambi es el único efecto, en la parte instrumental pasada la mitad del tema. Para 10,000 Days, su inventor, Bob Heil, le regaló equipo y le dio consejos.",
+        "de": "Auf Jambi ist sie der einzige Effekt, im Instrumentalteil nach der Mitte des Songs. Für 10,000 Days bekam er von ihrem Erfinder Bob Heil Equipment und Tipps.",
+        "fr": "Sur Jambi, c'est le seul effet, dans le passage instrumental après la moitié du morceau. Pour 10,000 Days, son inventeur, Bob Heil, lui a donné du matériel et des conseils."
+      },
+      "sources": ["gw-jambi", "gw-10000-days"]
+    },
+    {
+      "kind": "effect",
+      "brand": "Boss",
+      "model": "DD-3 Digital Delay",
+      "note": {
+        "en": "Joe Barresi called it his main delay on Fear Inoculum. Two or three were sometimes chained and switched on and off for different sections.",
+        "es": "Según Joe Barresi, fue su delay principal en Fear Inoculum. A veces encadenaban dos o tres y los activaban o apagaban según la sección.",
+        "de": "Joe Barresi nannte es sein Haupt-Delay auf Fear Inoculum. Manchmal liefen zwei oder drei hintereinander und wurden für einzelne Teile ein- und ausgeschaltet.",
+        "fr": "D'après Joe Barresi, c'était son delay principal sur Fear Inoculum. Il arrivait qu'on en chaîne deux ou trois, allumés ou coupés selon les parties."
+      },
+      "sources": ["gw-barresi"]
+    },
+    {
+      "kind": "effect",
+      "brand": "Gig-FX",
+      "model": "Chopper",
+      "note": {
+        "en": "A tremolo, modified for 10,000 Days so that he could go from a clean sound into the tremolo and slow it down or speed it up.",
+        "es": "Un trémolo, modificado para 10,000 Days de forma que pudiera pasar del sonido limpio al trémolo y frenarlo o acelerarlo.",
+        "de": "Ein Tremolo, für 10,000 Days so umgebaut, dass er vom cleanen Sound ins Tremolo wechseln und es langsamer oder schneller machen konnte.",
+        "fr": "Un trémolo, modifié pour 10,000 Days afin qu'il puisse passer du son clair au trémolo, puis le ralentir ou l'accélérer."
+      },
+      "sources": ["gw-10000-days"]
+    },
+    {
+      "kind": "effect",
+      "brand": "Foxx",
+      "model": "Tone Machine",
+      "note": {
+        "en": "Talking about 10,000 Days, he said that it and a blue Coloursound fuzz were great for sustaining notes.",
+        "es": "Hablando de 10,000 Days, dijo que este pedal y un fuzz azul de Coloursound eran estupendos para sostener las notas.",
+        "de": "Im Gespräch über 10,000 Days sagte er, dieses Pedal und ein blaues Fuzz von Coloursound seien bestens geeignet, um Töne lange klingen zu lassen.",
+        "fr": "En parlant de 10,000 Days, il disait que cette pédale et une fuzz Coloursound bleue étaient idéales pour faire tenir les notes."
+      },
+      "sources": ["gw-10000-days"]
+    },
+    {
+      "kind": "pick",
+      "brand": "Dunlop",
+      "model": "Nylon .88mm",
+      "note": {
+        "en": "In Guitar World's gear list for Jambi. In a reader Q&A that Guitar World published in 2014, he named gray nylon picks of .88 and .72 and said their little bit of give helps a percussive attack.",
+        "es": "Aparece en la lista de equipo de Jambi de Guitar World. En una ronda de preguntas de lectores que Guitar World publicó en 2014 citó púas de nailon grises de .88 y .72, y dijo que ceden un poco, lo que ayuda a atacar de forma percusiva.",
+        "de": "In der Equipmentliste von Guitar World zu Jambi. In einer Leserfragerunde, die Guitar World 2014 veröffentlichte, nannte er graue Nylon-Plektren in .88 und .72; sie geben etwas nach, was einem perkussiven Anschlag hilft.",
+        "fr": "Dans la liste du matériel de Jambi dressée par Guitar World. Dans des questions de lecteurs publiées par Guitar World en 2014, il citait des médiators en nylon gris de .88 et .72, dont la légère souplesse aide une attaque percussive."
+      },
+      "sources": ["gw-jambi", "gw-2014"]
     }
   ],
   "text": {

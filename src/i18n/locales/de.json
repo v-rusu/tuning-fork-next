@@ -461,6 +461,33 @@
     "stringSetup": "Saiten und Setup",
     "brandAndGauge": "Marke und Saitenstärke",
     "gearNotes": "Anmerkungen zum Setup",
+    "gear": "Equipment",
+    "gearKinds": {
+      "guitar": {
+        "one": "Gitarre",
+        "other": "Gitarren"
+      },
+      "pickup": {
+        "one": "Tonabnehmer",
+        "other": "Tonabnehmer"
+      },
+      "amp": {
+        "one": "Verstärker",
+        "other": "Verstärker"
+      },
+      "effect": {
+        "one": "Effektgerät",
+        "other": "Effektgeräte"
+      },
+      "tuner": {
+        "one": "Stimmgerät",
+        "other": "Stimmgeräte"
+      },
+      "pick": {
+        "one": "Plektrum",
+        "other": "Plektren"
+      }
+    },
     "sources": "Quellen",
     "corrections": "Falls auf dieser Seite etwas nicht stimmt, schreiben Sie uns an {email}.",
     "openTuner": "Stimmgerät öffnen",

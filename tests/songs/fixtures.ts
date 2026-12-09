@@ -15,6 +15,18 @@
  *   songs[1] Song One    Drop D    Test Band   mag, int
  * Sources: First Player's `mag` and Second Player's `int` are one URL; the two
  * files' `mag` are two URLs.
+ *
+ * Neither file has gear; `giveFirstGear` and `giveSecondGear` give it:
+ * First Player:
+ *   gear[0] effect  Boss DS-1 Distortion        rig
+ *   gear[1] guitar  Fender Jaguar               mag, tab
+ *   gear[2] guitar  Gibson SG                   rig, mag
+ *   gear[3] amp     Vox AC30                    tab
+ * Second Player:
+ *   gear[0] effect  Electro-Harmonix Big Muff   pedal, int, int2
+ *   gear[1] guitar  Fender Jazzmaster           mag
+ * `rig` (RIG) and `pedal` (PEDAL) are URLs that no song entry cites; Second
+ * Player's `int2` is INTERVIEW, as its `int` is.
  */
 import { loadArtistFiles } from '../../src/lib/data/artistValidation';
 import type { Artist } from '../../src/lib/data/artistModel';
@@ -28,6 +40,8 @@ export const BAND_FILE = 'src/data/bands/test-band.json';
 export const INTERVIEW = 'https://example.com/interview';
 export const TAB = 'https://example.com/tab';
 export const OTHER_MAG = 'https://example.org/mag';
+export const RIG = 'https://example.com/rig';
+export const PEDAL = 'https://example.net/pedal';
 
 const four = (text: string) => ({ en: text, es: `${text} (es)`, de: `${text} (de)`, fr: `${text} (fr)` });
 export const CGDGCD = () => ({ label: 'CGDGCD', notes: ['C2', 'G2', 'D3', 'G3', 'C4', 'D4'] });
@@ -49,6 +63,7 @@ function playerFile(name: string, bands: string[], sources: [string, string][], 
     ],
     songs,
     strings: [],
+    gear: [],
     text: { summary: { ...four('The summary.'), sources: ids }, setup: [] },
   };
 }
@@ -75,6 +90,30 @@ export function fixture(): Fixture {
     ]),
     bands: { [BAND_FILE]: { name: 'Test Band' } },
   };
+}
+
+const source = (file: any, id: string, url: string) =>
+  file.sources.push({ id, url, title: `${file.name}: ${id}`, publisher: 'A magazine', read: '2026-12-03' });
+
+/** First Player's gear (see the table above), with its source `rig`. */
+export function giveFirstGear(files: Fixture): void {
+  source(files.first, 'rig', RIG);
+  files.first.gear = [
+    { kind: 'effect', brand: 'Boss', model: 'DS-1 Distortion', sources: ['rig'] },
+    { kind: 'guitar', brand: 'Fender', model: 'Jaguar', note: four('Live'), sources: ['mag', 'tab'] },
+    { kind: 'guitar', brand: 'Gibson', model: 'SG', sources: ['rig', 'mag'] },
+    { kind: 'amp', brand: 'Vox', model: 'AC30', sources: ['tab'] },
+  ];
+}
+
+/** Second Player's gear (see the table above), with its sources `pedal` and `int2`. */
+export function giveSecondGear(files: Fixture): void {
+  source(files.second, 'pedal', PEDAL);
+  source(files.second, 'int2', INTERVIEW);
+  files.second.gear = [
+    { kind: 'effect', brand: 'Electro-Harmonix', model: 'Big Muff', sources: ['pedal', 'int', 'int2'] },
+    { kind: 'guitar', brand: 'Fender', model: 'Jazzmaster', sources: ['mag'] },
+  ];
 }
 
 /** The fixture's artists, First Player then Second Player, as `loadArtistFiles` gives them. */

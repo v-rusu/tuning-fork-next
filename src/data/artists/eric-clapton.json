@@ -2,7 +2,7 @@
   "name": "Eric Clapton",
   "bands": [],
   "genre": "classic_rock",
-  "checked": "2026-12-04",
+  "checked": "2026-12-09",
   "status": "sourced",
   "sources": [
     {
@@ -53,6 +53,34 @@
       "title": "Martin Guitar Celebrates 20 Years of Clapton’s Choice Strings",
       "publisher": "Martin Guitar",
       "read": "2026-12-04"
+    },
+    {
+      "id": "mr-blackie",
+      "url": "https://www.musicradar.com/news/under-the-microscope-eric-claptons-blackie-strat",
+      "title": "Under the microscope: Eric Clapton's 'Blackie' Strat",
+      "publisher": "MusicRadar",
+      "read": "2026-12-09"
+    },
+    {
+      "id": "gw-beano",
+      "url": "https://www.guitarworld.com/artists/guitarists/how-eric-clapton-got-his-tone-on-john-mayall-and-the-bluesbreakers-beano-album",
+      "title": "How Eric Clapton got his tone on John Mayall and the Bluesbreakers’ ‘Beano’ album",
+      "publisher": "Guitar World",
+      "read": "2026-12-09"
+    },
+    {
+      "id": "gw-clapton-335",
+      "url": "https://www.guitarworld.com/gear/electric-guitars/epiphone-confirms-eric-clapton-signature-es-335",
+      "title": "Epiphone confirms Eric Clapton signature ES-335 – and guitarists can play it at the Crossroads Guitar Festival",
+      "publisher": "Guitar World",
+      "read": "2026-12-09"
+    },
+    {
+      "id": "martin-unplugged",
+      "url": "https://www.martinguitar.com/blog-categories/from-the-factory/blog-040225-eric-clapton-martin-celebrating-30-years-of-unplugged-inspiration.html",
+      "title": "Eric Clapton & Martin: Celebrating 30 Years of Unplugged Inspiration",
+      "publisher": "Martin Guitar",
+      "read": "2026-12-09"
     }
   ],
   "tunings": [
@@ -143,6 +171,152 @@
         "fr": "Sur Sunshine of Your Love (1967), d'après la liste du matériel de cet enregistrement dressée par Guitar World."
       },
       "sources": ["gw-sunshine"]
+    }
+  ],
+  "gear": [
+    {
+      "kind": "guitar",
+      "brand": "Fender",
+      "model": "Stratocaster",
+      "note": {
+        "en": "In 1976 he called the Stratocaster his basic stage guitar. Blackie, which he put together from the best parts of several cheap Strats bought at Sho-Bud in Nashville, was used for practically every gig and album for 12 years or more, until he wore it out.",
+        "es": "En 1976 dijo que la Stratocaster era su guitarra básica para el directo. Blackie, montada con las mejores piezas de varias Strat baratas que compró en Sho-Bud, en Nashville, sonó en prácticamente todos sus conciertos y discos durante 12 años o más, hasta que la desgastó.",
+        "de": "1976 nannte er die Stratocaster seine Standardgitarre für die Bühne. Blackie, zusammengebaut aus den besten Teilen mehrerer billiger Strats aus dem Laden Sho-Bud in Nashville, war zwölf Jahre und länger bei praktisch jedem Konzert und jedem Album dabei, bis er sie verschlissen hatte.",
+        "fr": "En 1976, il disait que la Stratocaster était sa guitare de base sur scène. Blackie, assemblée avec les meilleures pièces de plusieurs Strat bon marché achetées chez Sho-Bud à Nashville, a servi sur pratiquement tous ses concerts et tous ses albums pendant 12 ans ou plus, jusqu'à ce qu'il l'use complètement."
+      },
+      "sources": ["gp-1976", "mr-blackie"]
+    },
+    {
+      "kind": "guitar",
+      "brand": "Fender",
+      "model": "Eric Clapton Stratocaster",
+      "note": {
+        "en": "His tech Lee Dickson said in 2004 that Brownie had been sold at auction in 1999 and Blackie retired, and that Clapton was now playing his signature Strats. Premier Guitar wrote in 2021 that Todd Krause at the Fender Custom Shop built his touring ones, which differed from those sold in shops only by an old-style 3-way switch.",
+        "es": "Su técnico Lee Dickson contó en 2004 que Brownie se había vendido en la subasta de 1999 y Blackie estaba retirada, y que Clapton tocaba ya sus Strat signature. Según Premier Guitar en 2021, las de gira las construyó Todd Krause en el Fender Custom Shop, y solo se distinguían de las de tienda por un selector de 3 posiciones a la antigua.",
+        "de": "Sein Techniker Lee Dickson sagte 2004, Brownie sei 1999 versteigert worden und Blackie im Ruhestand, Clapton spiele jetzt seine Signature-Strats. Laut Premier Guitar von 2021 baute Todd Krause im Fender Custom Shop seine Tourgitarren, die sich von denen im Laden nur durch einen altmodischen 3-Wege-Schalter unterschieden.",
+        "fr": "Son technicien Lee Dickson racontait en 2004 que Brownie avait été vendue aux enchères en 1999 et Blackie mise à la retraite, et que Clapton jouait désormais ses Strat signature. D'après Premier Guitar en 2021, ses guitares de tournée étaient construites par Todd Krause au Fender Custom Shop et ne différaient de celles du commerce que par un sélecteur 3 positions à l'ancienne."
+      },
+      "sources": ["sc-dickson", "pg-rig-rundown"]
+    },
+    {
+      "kind": "guitar",
+      "brand": "Gibson",
+      "model": "Les Paul",
+      "note": {
+        "en": "He played it on the Beano album with John Mayall and the Bluesbreakers, Hideaway included. Guitar World wrote in 2024 that it is broadly agreed to have been a 1960, and that where it is now is unknown.",
+        "es": "La tocó en el disco Beano con John Mayall and the Bluesbreakers, Hideaway incluida. Guitar World escribía en 2024 que se acepta en general que era de 1960, y que no se sabe dónde está.",
+        "de": "Er spielte sie auf dem Beano-Album mit John Mayall and the Bluesbreakers, Hideaway eingeschlossen. Guitar World schrieb 2024, man sei sich weitgehend einig, dass sie von 1960 stammte, und wo sie heute sei, wisse niemand.",
+        "fr": "Il l'a jouée sur l'album Beano avec John Mayall and the Bluesbreakers, Hideaway compris. Guitar World écrivait en 2024 qu'on s'accorde en général à dire qu'elle datait de 1960, et qu'on ne sait pas où elle se trouve."
+      },
+      "sources": ["gw-beano"]
+    },
+    {
+      "kind": "guitar",
+      "brand": "Gibson",
+      "model": "SG Standard",
+      "note": {
+        "en": "A 1964 SG he had refinished with psychedelic graphics, known as the Fool SG. He played it on stage and in the studio for Disraeli Gears in 1967, and Guitar World writes that he took the Sunshine of Your Love solo on its neck pickup, volume at 10 and tone rolled down to 1.",
+        "es": "Una SG de 1964 que hizo repintar con gráficos psicodélicos, conocida como la Fool SG. La tocó en directo y en el estudio para Disraeli Gears en 1967, y según Guitar World hizo el solo de Sunshine of Your Love con la pastilla del mástil, el volumen a 10 y el tono bajado a 1.",
+        "de": "Eine SG von 1964, die er mit psychedelischer Bemalung neu lackieren ließ, bekannt als Fool SG. Er spielte sie 1967 auf der Bühne und im Studio für Disraeli Gears, und laut Guitar World kam das Solo von Sunshine of Your Love vom Halstonabnehmer, Lautstärke auf 10, Tonregler auf 1 zurückgedreht.",
+        "fr": "Une SG de 1964 qu'il a fait repeindre avec des graphismes psychédéliques, connue comme la Fool SG. Il la jouait sur scène et en studio pour Disraeli Gears en 1967, et d'après Guitar World, il a joué le solo de Sunshine of Your Love sur le micro manche, volume à 10 et tonalité baissée à 1."
+      },
+      "sources": ["gw-sunshine"]
+    },
+    {
+      "kind": "guitar",
+      "brand": "Gibson",
+      "model": "ES-335",
+      "note": {
+        "en": "Guitar World writes that he played a 1964 one at Cream's farewell concert at the Royal Albert Hall in November 1968 and kept it over 35 years before selling it at auction. Lee Dickson said in 2004, before the sale, that it was the guitar he would miss most, because of Cream.",
+        "es": "Según Guitar World, tocó una de 1964 en el concierto de despedida de Cream en el Royal Albert Hall, en noviembre de 1968, y la conservó más de 35 años antes de venderla en subasta. Lee Dickson dijo en 2004, antes de la subasta, que era la guitarra que más iba a echar de menos, por Cream.",
+        "de": "Laut Guitar World spielte er eine von 1964 beim Abschiedskonzert von Cream in der Royal Albert Hall im November 1968 und behielt sie über 35 Jahre, bis er sie versteigern ließ. Lee Dickson sagte 2004 vor der Versteigerung, sie werde ihm von allen am meisten fehlen, wegen der Verbindung zu Cream.",
+        "fr": "D'après Guitar World, il a joué une ES-335 de 1964 au concert d'adieu de Cream au Royal Albert Hall, en novembre 1968, et l'a gardée plus de 35 ans avant de la vendre aux enchères. Lee Dickson disait en 2004, avant la vente, que c'était la guitare qui lui manquerait le plus, à cause de Cream."
+      },
+      "sources": ["gw-clapton-335", "sc-dickson"]
+    },
+    {
+      "kind": "guitar",
+      "brand": "Martin",
+      "model": "000-42",
+      "note": {
+        "en": "Martin says he played a stock 1939 one at his MTV Unplugged show in 1992, along with a 1960s 000-28 modified with 45-style inlay and binding on the neck. The calls Martin got about them afterwards led to his first Martin signature model, in 1995.",
+        "es": "Martin cuenta que tocó una de 1939, de serie, en su MTV Unplugged de 1992, junto a una 000-28 de los años 60 modificada con incrustaciones y ribetes de estilo 45 en el mástil. Las llamadas que recibió Martin preguntando por ellas dieron lugar a su primer modelo signature de Martin, en 1995.",
+        "de": "Laut Martin spielte er bei seinem MTV Unplugged 1992 eine unveränderte von 1939, dazu eine 000-28 aus den 60ern, deren Hals Einlagen und Binding im Stil der 45er bekommen hatte. Die vielen Anrufe, die Martin danach dazu bekam, führten 1995 zu seinem ersten Signature-Modell bei Martin.",
+        "fr": "Selon Martin, il a joué une 000-42 de 1939 d'origine lors de son MTV Unplugged de 1992, avec une 000-28 des années 60 modifiée avec des incrustations et un filet de style 45 sur le manche. Les appels reçus ensuite par Martin à leur sujet ont mené à son premier modèle signature chez Martin, en 1995."
+      },
+      "sources": ["martin-unplugged"]
+    },
+    {
+      "kind": "guitar",
+      "brand": "Martin",
+      "model": "D-28",
+      "note": {
+        "en": "In 1976 he named a D-28 as his main acoustic guitar, with a Barcus-Berry Hot Dot pickup built into the bridge. He said the sound people he had worked with found miking an acoustic on stage a hassle.",
+        "es": "En 1976 dijo que su acústica principal era una D-28, con una pastilla Barcus-Berry Hot Dot montada en el puente. Contó que a los técnicos de sonido con los que había trabajado les parecía un engorro microfonear una acústica en directo.",
+        "de": "1976 nannte er eine D-28 seine wichtigste Akustikgitarre, mit einem Tonabnehmer vom Typ Hot Dot von Barcus-Berry im Steg. Die Tontechniker, mit denen er gearbeitet hatte, fanden es nach seinen Worten lästig, eine Akustikgitarre live mit Mikrofon abzunehmen.",
+        "fr": "En 1976, il citait une D-28 comme sa principale guitare acoustique, avec un micro Barcus-Berry Hot Dot intégré au chevalet. Il disait que les ingénieurs du son avec qui il avait travaillé trouvaient pénible de repiquer une acoustique au micro sur scène."
+      },
+      "sources": ["gp-1976"]
+    },
+    {
+      "kind": "amp",
+      "brand": "Marshall",
+      "model": "Model 1962",
+      "note": {
+        "en": "The amp on the Beano album: a combo with two 12-inch speakers, in effect a JTM45 in combo form, Guitar World wrote in 2024. Adrian Emsley of Orange Amps told the magazine that the session's mic preamps and compressors were as much a part of that sound.",
+        "es": "El amplificador del disco Beano: un combo con dos altavoces de 12 pulgadas que, según escribía Guitar World en 2024, era en la práctica un JTM45 en formato combo. Adrian Emsley, de Orange Amps, recuerda en la revista que los previos de micro y los compresores de la sesión contaban tanto como el resto en ese sonido.",
+        "de": "Der Verstärker des Beano-Albums: ein Combo mit zwei 12-Zoll-Lautsprechern, laut Guitar World 2024 im Grunde ein JTM45 als Combo. Adrian Emsley von Orange Amps erinnert dort daran, dass die Mikrofonvorverstärker und Kompressoren der Session genauso zu diesem Sound gehörten.",
+        "fr": "L'ampli de l'album Beano : un combo à deux haut-parleurs de 12 pouces, en fait un JTM45 en version combo, écrivait Guitar World en 2024. Adrian Emsley, d'Orange Amps, y rappelle que les préamplis micro et les compresseurs de la séance comptaient tout autant dans ce son."
+      },
+      "sources": ["gw-beano"]
+    },
+    {
+      "kind": "amp",
+      "brand": "Marshall",
+      "model": "Super 100",
+      "note": {
+        "en": "His 1966 head, also called the JTM45/100. Guitar World writes that for Disraeli Gears he ran it into a single 1960B 4x12 cabinet instead of the two he used on stage.",
+        "es": "Su cabezal de 1966, también llamado JTM45/100. Según Guitar World, para Disraeli Gears lo conectó a una sola pantalla 1960B de 4x12 en lugar de las dos que usaba en directo.",
+        "de": "Sein Topteil von 1966, auch JTM45/100 genannt. Laut Guitar World spielte er es für Disraeli Gears über nur eine 1960B-4x12-Box statt der zwei, die er auf der Bühne nutzte.",
+        "fr": "Sa tête de 1966, aussi appelée JTM45/100. D'après Guitar World, pour Disraeli Gears il la branchait sur un seul baffle 1960B 4x12 au lieu des deux qu'il utilisait sur scène."
+      },
+      "sources": ["gw-sunshine"]
+    },
+    {
+      "kind": "amp",
+      "brand": "Music Man",
+      "model": "HD 130 Reverb",
+      "note": {
+        "en": "In 1976 he called Music Man his favorite amps, for the two volume controls that let him get distortion at low volume in the studio. His road manager told Guitar Player that Music Man had beefed them up, with the bias all the way up.",
+        "es": "En 1976 dijo que los Music Man eran sus amplificadores favoritos, por los dos controles de volumen, que le daban distorsión a poco volumen en el estudio. Su road manager contó a Guitar Player que en Music Man se los habían trucado, con el bias al máximo.",
+        "de": "1976 nannte er Music Man seine liebsten Verstärker, wegen der zwei Lautstärkeregler, mit denen er im Studio auch leise Verzerrung bekam. Sein Roadmanager erzählte Guitar Player, Music Man habe sie aufgemotzt, den Bias ganz aufgedreht.",
+        "fr": "En 1976, il disait que les Music Man étaient ses amplis préférés, grâce à leurs deux volumes qui lui donnaient de la saturation à faible volume en studio. Son road manager a raconté à Guitar Player que Music Man les avait gonflés, avec le bias réglé au maximum."
+      },
+      "sources": ["gp-1976"]
+    },
+    {
+      "kind": "effect",
+      "brand": "Dunlop",
+      "model": "Cry Baby GCB95F",
+      "note": {
+        "en": "In Premier Guitar's 2021 rig rundown, a switch pedal made by Mike Hill split his signal between this wah and the amp. With the wah on, the signal also went to a Hammond Leslie 122XB.",
+        "es": "En el repaso a su equipo que publicó Premier Guitar en 2021, un pedal conmutador hecho por Mike Hill repartía la señal entre este wah y el amplificador. Con el wah activado, la señal iba también a un Leslie 122XB de Hammond.",
+        "de": "Im Rig Rundown von Premier Guitar 2021 teilte ein Umschaltpedal von Mike Hill sein Signal zwischen diesem Wah und dem Verstärker auf. War das Wah an, ging das Signal zusätzlich in ein Hammond Leslie 122XB.",
+        "fr": "Dans le Rig Rundown de Premier Guitar en 2021, une pédale de commutation fabriquée par Mike Hill partageait son signal entre cette wah et l'ampli. Wah enclenchée, le signal partait aussi vers une Leslie 122XB de Hammond."
+      },
+      "sources": ["pg-rig-rundown"]
+    },
+    {
+      "kind": "pick",
+      "brand": "Ernie Ball",
+      "model": "Heavy",
+      "note": {
+        "en": "Asked in 1976 whether he always played with a pick, he said yes, a heavy one made by Ernie Ball, which he took to be the same thickness as a Fender heavy.",
+        "es": "En 1976, a la pregunta de si tocaba siempre con púa, dijo que sí, una púa gruesa de Ernie Ball, que según él tenía el mismo grosor que una Fender heavy.",
+        "de": "1976 gefragt, ob er immer mit Plektrum spiele, sagte er ja: ein hartes von Ernie Ball, seiner Meinung nach genauso dick wie ein Fender Heavy.",
+        "fr": "En 1976, à la question de savoir s'il jouait toujours au médiator, il répondait que oui, un médiator heavy d'Ernie Ball, de la même épaisseur selon lui qu'un Fender heavy."
+      },
+      "sources": ["gp-1976"]
     }
   ],
   "text": {

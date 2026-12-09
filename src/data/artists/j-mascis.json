@@ -2,7 +2,7 @@
   "name": "J Mascis",
   "bands": ["Dinosaur Jr"],
   "genre": "grunge_alt_rock",
-  "checked": "2026-12-04",
+  "checked": "2026-12-09",
   "status": "sourced",
   "sources": [
     {
@@ -88,6 +88,13 @@
       "title": "Rig Rundown: Dinosaur Jr.'s J Mascis",
       "publisher": "Premier Guitar",
       "read": "2026-12-04"
+    },
+    {
+      "id": "fender-jm-telecaster",
+      "url": "https://www.fender.com/newsroom/272102-fender-collaborates-with-alt-rock-guitarist-songwriter-to-introduce-the-j-mascis-telecaster-guitar/",
+      "title": "Fender collaborates with alt-rock guitarist, songwriter to introduce the J Mascis Telecaster® guitar",
+      "publisher": "Fender",
+      "read": "2026-12-09"
     }
   ],
   "tunings": [
@@ -172,6 +179,152 @@
         "fr": "Dans la liste du matériel de Premier Guitar de 2016 : cordes filées Cobalt avec des cordes lisses RPS, dont la boule est renforcée."
       },
       "sources": ["pg-keeps-loud"]
+    }
+  ],
+  "gear": [
+    {
+      "kind": "guitar",
+      "brand": "Fender",
+      "model": "Jazzmaster",
+      "note": {
+        "en": "In 2017 he told MusicRadar his whole style is almost built around the Jazzmaster, and that he bought one made around 1963 after all his guitars were stolen on tour. Premier Guitar's 2012 rundown calls a sunburst 1963 his main guitar and a sunburst 1965 his main backup.",
+        "es": "En 2017 contó a MusicRadar que su estilo gira casi por completo en torno a la Jazzmaster, y que compró una de hacia 1963 después de que le robaran todas sus guitarras en una gira. El Rig Rundown de Premier Guitar de 2012 llama a una sunburst de 1963 su guitarra principal y a una sunburst de 1965 su principal guitarra de reserva.",
+        "de": "2017 sagte er MusicRadar, sein ganzer Stil sei fast ganz auf die Jazzmaster zugeschnitten, und er habe eine von etwa 1963 gekauft, nachdem ihm auf Tour alle Gitarren gestohlen worden waren. Im Rig Rundown von Premier Guitar aus dem Jahr 2012 ist eine Sunburst von 1963 seine Hauptgitarre und eine Sunburst von 1965 sein wichtigstes Ersatzinstrument.",
+        "fr": "En 2017, il expliquait à MusicRadar que son style s'est construit presque entièrement autour de la Jazzmaster, et qu'il en avait acheté une d'environ 1963 après le vol de toutes ses guitares en tournée. Le Rig Rundown de Premier Guitar de 2012 présente une sunburst de 1963 comme sa guitare principale et une sunburst de 1965 comme sa principale guitare de secours."
+      },
+      "sources": ["mr-rig-tour", "pg-rr-2012"]
+    },
+    {
+      "kind": "guitar",
+      "brand": "Fender",
+      "model": "Telecaster",
+      "note": {
+        "en": "Premier Guitar wrote in 2022 that his 1958 top-loader, bought from Joe Harvard of Fort Apache Studios, had been on almost every solo he had recorded. Fender recreated it in 2021 as the J Mascis Telecaster.",
+        "es": "Premier Guitar escribió en 2022 que su top-loader de 1958, comprada a Joe Harvard, de los Fort Apache Studios, aparecía en casi todos los solos que había grabado. Fender la recreó en 2021 como J Mascis Telecaster.",
+        "de": "Premier Guitar schrieb 2022, seine Top-Loader von 1958, die er Joe Harvard von den Fort Apache Studios abgekauft hatte, sei auf fast jedem Solo zu hören, das er aufgenommen habe. Fender baute sie 2021 als J Mascis Telecaster nach.",
+        "fr": "Premier Guitar écrivait en 2022 que sa top-loader de 1958, achetée à Joe Harvard, patron des Fort Apache Studios, s'entendait sur presque tous les solos qu'il avait enregistrés. Fender l'a reproduite en 2021 sous le nom de J Mascis Telecaster."
+      },
+      "sources": ["pg-rr-2022", "fender-jm-telecaster"]
+    },
+    {
+      "kind": "guitar",
+      "brand": "Squier",
+      "model": "J Mascis Jazzmaster",
+      "note": {
+        "en": "Fender writes that it is a nod to his first Jazzmaster, a 1958 bought in a trailer park in Vermont, with its gold hardware and vintage white finish. Premier Guitar found the second prototype in his rig in 2012, fitted with Seymour Duncan Antiquities.",
+        "es": "Fender explica que es un guiño a su primera Jazzmaster, una de 1958 comprada en un parque de caravanas de Vermont, con sus herrajes dorados y su acabado vintage white. Premier Guitar encontró el segundo prototipo en su equipo en 2012, con pastillas Seymour Duncan Antiquity.",
+        "de": "Laut Fender ist sie eine Verbeugung vor seiner ersten Jazzmaster, einer 1958er aus einem Trailerpark in Vermont, mit goldener Hardware und Vintage-White-Finish. Premier Guitar fand 2012 den zweiten Prototyp in seinem Rig, bestückt mit Seymour-Duncan-Antiquity-Tonabnehmern.",
+        "fr": "Selon Fender, c'est un clin d'œil à sa première Jazzmaster, une 1958 achetée dans un parc de mobile homes du Vermont, avec son accastillage doré et sa finition vintage white. Premier Guitar a trouvé le deuxième prototype dans son matériel en 2012, équipé de micros Seymour Duncan Antiquity."
+      },
+      "sources": ["fender-performances", "pg-rr-2012"]
+    },
+    {
+      "kind": "amp",
+      "brand": "Marshall",
+      "model": "Super Bass",
+      "note": {
+        "en": "Premier Guitar wrote in 2016 that on stage he ran two late-'60s Super Bass heads at the same time as his Hiwatt and his Twin, without switching between them. Its rundowns of 2012 and 2022 show the two Marshalls as full stacks.",
+        "es": "Premier Guitar escribió en 2016 que en directo hacía sonar dos cabezales Super Bass de finales de los sesenta a la vez que su Hiwatt y su Twin, sin alternar entre ellos. Sus Rig Rundowns de 2012 y 2022 muestran los dos Marshall como stacks completos.",
+        "de": "Premier Guitar schrieb 2016, auf der Bühne spiele er zwei Super-Bass-Topteile aus den späten Sechzigern gleichzeitig mit seinem Hiwatt und seinem Twin, ohne zwischen ihnen umzuschalten. Die Rig Rundowns von 2012 und 2022 zeigen die beiden Marshalls als Fullstacks.",
+        "fr": "Premier Guitar écrivait en 2016 que sur scène il faisait tourner deux têtes Super Bass de la fin des années 60 en même temps que sa Hiwatt et son Twin, sans passer de l'un à l'autre. Ses Rig Rundowns de 2012 et 2022 montrent les deux Marshall en stacks complets."
+      },
+      "sources": ["pg-keeps-loud", "pg-rr-2012", "pg-rr-2022"]
+    },
+    {
+      "kind": "amp",
+      "brand": "Hiwatt",
+      "model": "DR103",
+      "note": {
+        "en": "In 2017 he said he had got it about six years earlier, his first Hiwatt, and that with the Marshalls it made for a cleaner, more treble-y sound. Premier Guitar's rundowns of 2012 and 2022 show it driving two Marshall 4x12s.",
+        "es": "En 2017 contó que lo tenía desde hacía unos seis años, su primer Hiwatt, y que junto a los Marshall daba un sonido más limpio y con más agudos. Los Rig Rundowns de Premier Guitar de 2012 y 2022 lo muestran moviendo dos pantallas Marshall 4x12.",
+        "de": "2017 sagte er, er habe dieses Topteil etwa sechs Jahre zuvor bekommen, sein erstes von Hiwatt, und zusammen mit den Marshalls ergebe es einen saubereren, höhenreicheren Sound. Die Rig Rundowns von Premier Guitar aus den Jahren 2012 und 2022 zeigen es an zwei Marshall-4x12-Boxen.",
+        "fr": "En 2017, il disait l'avoir depuis environ six ans, sa première Hiwatt, et qu'avec les Marshall elle donnait un son plus clair et plus aigu. Les Rig Rundowns de Premier Guitar de 2012 et 2022 la montrent sur deux baffles Marshall 4x12."
+      },
+      "sources": ["mr-rig-tour", "pg-rr-2012", "pg-rr-2022"]
+    },
+    {
+      "kind": "amp",
+      "brand": "Fender",
+      "model": "Twin Reverb",
+      "note": {
+        "en": "Premier Guitar wrote in 2022 that he had used the same vintage Twin Reverb in 2017 and again in late 2021. In 2017 he told MusicRadar he played a 1966 Twin at home and a reissue on that tour, for a little more top end in his solos.",
+        "es": "Premier Guitar escribió en 2022 que había usado el mismo Twin Reverb vintage en 2017 y de nuevo a finales de 2021. En 2017 contó a MusicRadar que en casa tocaba un Twin de 1966 y en aquella gira una reedición, que daba algo más de agudos a sus solos.",
+        "de": "Premier Guitar schrieb 2022, er habe 2017 und wieder Ende 2021 denselben Vintage-Twin-Reverb gespielt. 2017 sagte er MusicRadar, zu Hause spiele er einen Twin von 1966 und auf jener Tour eine Neuauflage, die seinen Soli etwas mehr Höhen gebe.",
+        "fr": "Premier Guitar écrivait en 2022 qu'il avait joué le même Twin Reverb vintage en 2017, puis de nouveau fin 2021. En 2017, il disait à MusicRadar jouer un Twin de 1966 chez lui et une réédition sur cette tournée-là, pour un peu plus d'aigus dans ses solos."
+      },
+      "sources": ["pg-rr-2022", "mr-rig-tour"]
+    },
+    {
+      "kind": "amp",
+      "brand": "Vox",
+      "model": "AC15",
+      "note": {
+        "en": "Talking about the studio in 2016, he said he usually used a 1959 AC15 or a tweed Deluxe, the Vox with his Fenders for leads.",
+        "es": "Hablando del estudio en 2016, dijo que solía usar un AC15 de 1959 o un Deluxe tweed, el Vox con sus Fender para los solos.",
+        "de": "Über seine Studioarbeit sagte er 2016, er nehme meist einen AC15 von 1959 oder einen Tweed Deluxe, den Vox mit seinen Fenders für die Leads.",
+        "fr": "À propos du studio, il disait en 2016 utiliser le plus souvent un AC15 de 1959 ou un Deluxe tweed, le Vox avec ses Fender pour les solos."
+      },
+      "sources": ["pg-keeps-loud"]
+    },
+    {
+      "kind": "effect",
+      "brand": "Electro-Harmonix",
+      "model": "Big Muff",
+      "note": {
+        "en": "He told MusicRadar in 2017 that he found his in an Arizona pawn shop on the band's first American tour, in 1987, and called it probably the most important pedal on his board. Premier Guitar lists a Ram's Head Big Muff among the pedals of its 2012 and 2017 rundowns.",
+        "es": "En 2017 contó a MusicRadar que encontró el suyo en una casa de empeños de Arizona durante la primera gira de la banda por Estados Unidos, en 1987, y que probablemente es el pedal más importante de su pedalera. Premier Guitar incluye un Big Muff Ram's Head entre los pedales de sus Rig Rundowns de 2012 y 2017.",
+        "de": "2017 erzählte er MusicRadar, er habe seinen 1987 auf der ersten US-Tour der Band in einem Pfandhaus in Arizona gefunden, und nannte ihn das wahrscheinlich wichtigste Pedal auf seinem Board. Premier Guitar zählt einen Ram's-Head-Big-Muff zu den Pedalen seiner Rig Rundowns von 2012 und 2017.",
+        "fr": "En 2017, il racontait à MusicRadar avoir trouvé la sienne chez un prêteur sur gages en Arizona, lors de la première tournée américaine du groupe en 1987, et la tenait pour la pédale sans doute la plus importante de son pedalboard. Premier Guitar compte une Big Muff Ram's Head parmi les pédales de ses Rig Rundowns de 2012 et 2017."
+      },
+      "sources": ["mr-rig-tour", "pg-rr-2022"]
+    },
+    {
+      "kind": "effect",
+      "brand": "Tube Works",
+      "model": "Real Tube Overdrive",
+      "note": {
+        "en": "In 2017 he said it gave him his main clean sound, with only a little drive dialled in. Premier Guitar lists it among the pedals of its 2012 and 2017 rundowns.",
+        "es": "En 2017 dijo que le daba su sonido limpio principal, con solo un poco de saturación. Premier Guitar lo incluye entre los pedales de sus Rig Rundowns de 2012 y 2017.",
+        "de": "2017 sagte er, es liefere seinen wichtigsten Cleansound, mit nur wenig Zerre. Premier Guitar zählt es zu den Pedalen seiner Rig Rundowns von 2012 und 2017.",
+        "fr": "En 2017, il disait lui devoir l'essentiel de ses sons clairs, avec juste un peu de saturation. Premier Guitar la compte parmi les pédales de ses Rig Rundowns de 2012 et 2017."
+      },
+      "sources": ["mr-rig-tour", "pg-rr-2022"]
+    },
+    {
+      "kind": "effect",
+      "brand": "Electro-Harmonix",
+      "model": "Electric Mistress",
+      "note": {
+        "en": "The first flanger he ever bought, he said in 2017, when the band used it on Freak Scene, Forget the Swan and Does It Float. Premier Guitar lists a vintage one among the pedals of its 2012 and 2017 rundowns.",
+        "es": "El primer flanger que compró, según dijo en 2017, cuando la banda lo usaba en Freak Scene, Forget the Swan y Does It Float. Premier Guitar incluye uno vintage entre los pedales de sus Rig Rundowns de 2012 y 2017.",
+        "de": "Laut seiner Aussage von 2017 der erste Flanger, den er je gekauft hat; damals setzte die Band ihn bei Freak Scene, Forget the Swan und Does It Float ein. Premier Guitar zählt einen Vintage-Electric-Mistress zu den Pedalen seiner Rig Rundowns von 2012 und 2017.",
+        "fr": "Le premier flanger qu'il ait acheté, disait-il en 2017, et le groupe s'en servait alors sur Freak Scene, Forget the Swan et Does It Float. Premier Guitar en compte un vintage parmi les pédales de ses Rig Rundowns de 2012 et 2017."
+      },
+      "sources": ["mr-rig-tour", "pg-rr-2022"]
+    },
+    {
+      "kind": "tuner",
+      "brand": "Boss",
+      "model": "TU-3S",
+      "note": {
+        "en": "In 2017 he said he liked that it is always on and never needs switching. With no room left on his board, it sat on top of the Electric Mistress.",
+        "es": "En 2017 dijo que le gustaba porque siempre está encendido y no hay que activarlo. Como no quedaba sitio en la pedalera, iba encima del Electric Mistress.",
+        "de": "2017 sagte er, ihm gefalle, dass es immer an ist und nie geschaltet werden muss. Weil auf dem Board kein Platz mehr war, saß es oben auf dem Electric Mistress.",
+        "fr": "En 2017, il disait aimer qu'il soit toujours allumé, sans rien à enclencher. Faute de place sur le pedalboard, il était posé sur l'Electric Mistress."
+      },
+      "sources": ["mr-rig-tour", "pg-rr-2022"]
+    },
+    {
+      "kind": "pick",
+      "brand": "Dunlop",
+      "model": "Tortex 1.14 mm",
+      "note": {
+        "en": "Premier Guitar listed purple ones in 2016, and in 2022 found him still playing them.",
+        "es": "En su lista de 2016, Premier Guitar las da de color morado; en 2022 seguía tocando con ellas.",
+        "de": "Premier Guitar führte 2016 violette auf, und 2022 spielte er sie noch immer.",
+        "fr": "La liste de Premier Guitar de 2016 les donne en violet, et en 2022 il en jouait toujours."
+      },
+      "sources": ["pg-keeps-loud", "pg-rr-2022"]
     }
   ],
   "text": {

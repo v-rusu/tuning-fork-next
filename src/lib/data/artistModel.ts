@@ -3,9 +3,12 @@
  * holds (the `File*` types, as written in JSON) and what the loader gives the
  * pages after checking it (`Artist`). The field names are documented in
  * agents.md ("Data: artists"); `artistValidation.ts` checks every rule and
- * `artists.ts` loads the files.
+ * `artists.ts` loads the files. Also the small helpers on the model that
+ * every page writes the same way: `tuningKey`, the gauges (`formatGauge`,
+ * `gaugeSpan`), and the gear (`GEAR_KINDS`, `gearByKind`, `gearName`).
  *
- * Pure code, no Astro and no `@/` imports, so the tests import it directly.
+ * Pure code, no Astro and no `@/` imports, so the tests import it directly,
+ * and so does code under `src/lib/songs/`, with a relative path.
  */
 import type { Tuning } from './instruments';
 import type { Genre } from './genres';
@@ -23,6 +26,17 @@ export type LocalizedText = Partial<Record<ArtistLocale, string>>;
 
 /** The status of every artist file: its facts come from the sources it lists. */
 export type ArtistStatus = 'sourced';
+
+/**
+ * The kinds of a gear entry, in the order every page lists them. `amp` covers
+ * heads, combos, preamps, power amps, speaker cabinets and amp modellers;
+ * `effect` covers pedals and rack effects.
+ */
+export const GEAR_KINDS = ['guitar', 'pickup', 'amp', 'effect', 'tuner', 'pick'] as const;
+export type GearKind = (typeof GEAR_KINDS)[number];
+
+/** At most this many gear entries per artist file. */
+export const MAX_GEAR = 12;
 
 // ---------------------------------------------------------------- the file
 
@@ -83,6 +97,22 @@ export interface FileStrings {
   sources: string[];
 }
 
+/**
+ * A thing a source says the guitarist used (played, recorded with, toured
+ * with). Two instruments of one model are one entry, whose note tells them
+ * apart.
+ */
+export interface FileGear {
+  kind: GearKind;
+  /** Who made it, as the company writes its name ("Fender", "Mesa/Boogie"), or the builder of a hand-built instrument. */
+  brand: string;
+  /** The product as the maker or the source names it, without the brand ("Jaguar", "DS-1 Distortion"). */
+  model: string;
+  /** When or on what the guitarist used it; year, finish and modifications go here, not in `model`. */
+  note?: LocalizedText;
+  sources: string[];
+}
+
 /** A statement in the four languages and the ids of the sources that support it. */
 export type FileCitedText = LocalizedText & { sources: string[] };
 
@@ -97,6 +127,8 @@ export interface FileArtist {
   tunings: FileTuning[];
   songs: FileSong[];
   strings: FileStrings[];
+  /** At most `MAX_GEAR` entries, an empty list if none. */
+  gear: FileGear[];
   /** The summary that answers the search, and the setup notes. */
   text: { summary: FileCitedText; setup: FileCitedText[] };
 }
@@ -145,6 +177,14 @@ export interface ArtistStrings {
   sources: string[];
 }
 
+export interface ArtistGear {
+  kind: GearKind;
+  brand: string;
+  model: string;
+  note?: LocalizedText;
+  sources: string[];
+}
+
 export interface CitedText {
   text: LocalizedText;
   sources: string[];
@@ -176,6 +216,8 @@ export interface Artist {
   siteTunings: Tuning[];
   songs: ArtistSong[];
   strings: ArtistStrings[];
+  /** In the file's order; `gearByKind` groups it as a page shows it. No entry is labelled the main one. */
+  gear: ArtistGear[];
   text: { summary: CitedText; setup: CitedText[] };
 }
 
@@ -194,3 +236,24 @@ export function formatGauge(gauge: number): string {
 /** ".010-.052": the thinnest and the thickest gauge of a strings entry. */
 export const gaugeSpan = (strings: { gauges: number[] }) =>
   `${formatGauge(strings.gauges[0])}-${formatGauge(strings.gauges[strings.gauges.length - 1])}`;
+
+/** The entries of one kind, in the order they were given. */
+export interface GearGroup<Entry extends { kind: GearKind } = ArtistGear> {
+  kind: GearKind;
+  entries: Entry[];
+}
+
+/**
+ * Gear entries grouped by kind, in the order of `GEAR_KINDS`, each group in
+ * the order the entries were given; a kind without entries is left out, so an
+ * empty list gives no group. Generic, so a page can group entries that carry
+ * more than the model's fields (the guitarist of each, on a band page).
+ */
+export function gearByKind<Entry extends { kind: GearKind }>(gear: readonly Entry[]): GearGroup<Entry>[] {
+  return GEAR_KINDS.map((kind) => ({ kind, entries: gear.filter((entry) => entry.kind === kind) })).filter(
+    (group) => group.entries.length > 0,
+  );
+}
+
+/** A gear entry's name as a page writes it: "Fender Jaguar". */
+export const gearName = (entry: { brand: string; model: string }) => `${entry.brand} ${entry.model}`;

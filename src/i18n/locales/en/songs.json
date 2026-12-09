@@ -157,6 +157,16 @@
       "one": "{artists} played it in this tuning.",
       "other": "{artists} played it in this tuning."
     },
+    "gear": {
+      "heading": {
+        "one": "The guitarist's gear",
+        "other": "The guitarists' gear"
+      },
+      "intro": {
+        "one": "This is the gear the sources say the guitarist used, whether with {band} or not; any notes on it are on the guitarist's page.",
+        "other": "This is the gear the sources say each guitarist used, whether with {band} or not; any notes on it are on each guitarist's page."
+      }
+    },
     "title": [
       "{band}: Guitar Tunings by Song",
       "{band}: Guitar Tunings",

@@ -2,7 +2,7 @@
   "name": "Randy Rhoads",
   "bands": [],
   "genre": "metal",
-  "checked": "2026-12-04",
+  "checked": "2026-12-09",
   "status": "sourced",
   "sources": [
     {
@@ -53,6 +53,27 @@
       "title": "Randy Rhoads on joining Ozzy Osbourne & classical influences",
       "publisher": "Guitar World",
       "read": "2026-12-04"
+    },
+    {
+      "id": "gc-blizzard",
+      "url": "https://guitar.com/features/artist-rigs/gear-used-by-randy-rhoads-blizzard-of-ozz-ozzy-osbourne/",
+      "title": "The Gear Used By Randy Rhoads on Blizzard of Ozz",
+      "publisher": "Guitar.com",
+      "read": "2026-12-09"
+    },
+    {
+      "id": "louder-jackson",
+      "url": "https://www.loudersound.com/features/the-guitars-that-built-rock-the-jackson-randy-rhoads",
+      "title": "The Guitars That Built Rock: The Jackson Randy Rhoads",
+      "publisher": "Louder (Classic Rock)",
+      "read": "2026-12-09"
+    },
+    {
+      "id": "gw-pedalboard",
+      "url": "https://www.guitarworld.com/features/randy-rhoads-pedalboard-secrets",
+      "title": "What was actually on Randy Rhoads’ “chip pan” pedalboard?",
+      "publisher": "Guitar World",
+      "read": "2026-12-09"
     }
   ],
   "tunings": [
@@ -124,6 +145,128 @@
         "fr": "Sur Crazy Train, d'après la liste de Guitar World du matériel utilisé pour l'enregistrement. Un autre article de Guitar World donne un jeu .009-.042 pour Blizzard of Ozz et .010-.046 pour Diary of a Madman, sans marque."
       },
       "sources": ["gw-crazy-train", "gw-in-deep"]
+    }
+  ],
+  "gear": [
+    {
+      "kind": "guitar",
+      "brand": "Gibson",
+      "model": "Les Paul Custom",
+      "note": {
+        "en": "Guitar World lists it on Crazy Train. Guitar.com writes that the members of Quiet Riot, his earlier band, bought it together for him.",
+        "es": "Guitar World la incluye en Crazy Train. Según Guitar.com, los miembros de Quiet Riot se la compraron entre todos cuando él tocaba en el grupo.",
+        "de": "Guitar World führt sie bei Crazy Train auf. Laut Guitar.com legten die Mitglieder von Quiet Riot, seiner früheren Band, zusammen, um sie ihm zu kaufen.",
+        "fr": "Guitar World la cite sur Crazy Train. D'après Guitar.com, les membres de Quiet Riot, son groupe d'avant, s'étaient cotisés pour la lui acheter."
+      },
+      "sources": ["gw-crazy-train", "gc-blizzard", "gw-in-deep"]
+    },
+    {
+      "kind": "guitar",
+      "brand": "Karl Sandoval",
+      "model": "Polka Dot V",
+      "note": {
+        "en": "Karl Sandoval built it, with a Danelectro neck, a Fender-style vibrato and DiMarzio pickups. Guitar.com writes that he played it and the Les Paul Custom in his first sessions with Ozzy Osbourne.",
+        "es": "La construyó Karl Sandoval, con mástil Danelectro, un vibrato tipo Fender y pastillas DiMarzio. Según Guitar.com, la tocó junto con la Les Paul Custom en sus primeras sesiones con Ozzy Osbourne.",
+        "de": "Karl Sandoval baute sie, mit Danelectro-Hals, einem Vibrato im Fender-Stil und DiMarzio-Tonabnehmern. Laut Guitar.com spielte er sie und die Les Paul Custom bei seinen ersten Aufnahmen mit Ozzy Osbourne.",
+        "fr": "Karl Sandoval l'avait construite, avec un manche Danelectro, un vibrato de type Fender et des micros DiMarzio. D'après Guitar.com, il en a joué avec la Les Paul Custom lors de ses premières sessions avec Ozzy Osbourne."
+      },
+      "sources": ["gc-blizzard", "gw-1982", "gw-in-deep"]
+    },
+    {
+      "kind": "guitar",
+      "brand": "Jackson",
+      "model": "Concorde",
+      "note": {
+        "en": "Grover Jackson, who owned Charvel, built them for him from his drawings. Louder writes that the first, which he named the Concorde, reached him in early 1981, and a slimmer second one on December 27, 1981.",
+        "es": "Grover Jackson, dueño de Charvel, se las construyó a partir de sus dibujos. Según Louder, la primera, a la que él llamó Concorde, le llegó a principios de 1981, y una segunda más estilizada, el 27 de diciembre de 1981.",
+        "de": "Grover Jackson, dem Charvel gehörte, baute sie ihm nach seinen Skizzen. Laut Louder bekam er die erste, die er Concorde nannte, Anfang 1981 und eine zweite, schlankere am 27. Dezember 1981.",
+        "fr": "Grover Jackson, propriétaire de Charvel, les lui a construites d'après ses croquis. Selon Louder, il a reçu la première, qu'il a baptisée Concorde, début 1981, et une deuxième, plus effilée, le 27 décembre 1981."
+      },
+      "sources": ["gw-clinic", "louder-jackson", "gw-in-deep"]
+    },
+    {
+      "kind": "pickup",
+      "brand": "Seymour Duncan",
+      "model": "Distortion",
+      "note": {
+        "en": "In 1982 Guitar World wrote that he had chosen them for a new Charvel he helped design. Louder puts a Distortion at the bridge of his first Jackson.",
+        "es": "En 1982, Guitar World escribió que las había elegido para una Charvel nueva que había ayudado a diseñar. Louder sitúa una Distortion en el puente de su primera Jackson.",
+        "de": "1982 schrieb Guitar World, er habe sie für eine neue Charvel ausgesucht, an deren Design er mitgearbeitet hatte. Laut Louder saß ein Distortion am Steg seiner ersten Jackson.",
+        "fr": "En 1982, Guitar World écrivait qu'il les avait choisis pour une nouvelle Charvel qu'il avait aidé à dessiner. D'après Louder, un Distortion équipait la position chevalet de sa première Jackson."
+      },
+      "sources": ["gw-1982", "louder-jackson"]
+    },
+    {
+      "kind": "amp",
+      "brand": "Marshall",
+      "model": "1959 Super Lead",
+      "note": {
+        "en": "On Crazy Train, Guitar World writes, he played a stock mid-1970s head rented for the Blizzard of Ozz sessions. In 1982 he said he used Altec speakers rather than Celestions because they were brighter and cleaner.",
+        "es": "En Crazy Train, según Guitar World, tocó con un cabezal de serie de mediados de los setenta, alquilado para las sesiones de Blizzard of Ozz. En 1982 contó que usaba altavoces Altec en lugar de Celestion porque eran más brillantes y limpios.",
+        "de": "Auf Crazy Train spielte er laut Guitar World ein unverändertes Topteil aus der Mitte der 1970er, das für die Aufnahmen zu Blizzard of Ozz gemietet war. 1982 sagte er, er nehme Altec-Lautsprecher statt Celestions, weil sie heller und sauberer klängen.",
+        "fr": "Sur Crazy Train, d'après Guitar World, il jouait sur une tête de série du milieu des années 1970, louée pour les sessions de Blizzard of Ozz. En 1982, il disait préférer les haut-parleurs Altec aux Celestion, plus brillants et plus clairs."
+      },
+      "sources": ["gw-crazy-train", "gw-clinic", "gw-in-deep"]
+    },
+    {
+      "kind": "effect",
+      "brand": "MXR",
+      "model": "Distortion +",
+      "note": {
+        "en": "In 1982 he said he kept it on all the time and that it was the only effect he used a lot. Guitar World writes that on Crazy Train most of his distortion came from the pedals, with the Marshall only slightly overdriven.",
+        "es": "En 1982 dijo que lo llevaba siempre encendido y que era el único efecto que usaba mucho. Guitar World escribe que en Crazy Train casi toda la distorsión salía de los pedales, con el Marshall apenas saturado.",
+        "de": "1982 sagte er, es sei immer an und der einzige Effekt, den er viel benutze. Laut Guitar World kam auf Crazy Train der Großteil der Verzerrung aus den Pedalen, der Marshall war nur leicht angezerrt.",
+        "fr": "En 1982, il disait la laisser toujours allumée, et que c'était le seul effet dont il se servait beaucoup. D'après Guitar World, sur Crazy Train, l'essentiel de la saturation venait des pédales, le Marshall étant à peine poussé."
+      },
+      "sources": ["gw-clinic", "gw-1982", "gw-crazy-train"]
+    },
+    {
+      "kind": "effect",
+      "brand": "MXR",
+      "model": "10-Band Graphic Equalizer",
+      "note": {
+        "en": "On Crazy Train, Guitar World writes, it gave a strong boost in level and in the midrange, centered on 500 Hz.",
+        "es": "En Crazy Train, según Guitar World, daba un fuerte realce de señal y de medios, centrado en 500 Hz.",
+        "de": "Auf Crazy Train sorgte er laut Guitar World für einen kräftigen Pegel- und Mittenboost um 500 Hz.",
+        "fr": "Sur Crazy Train, d'après Guitar World, il apportait un net surcroît de niveau et de médiums, centré sur 500 Hz."
+      },
+      "sources": ["gw-crazy-train", "gw-clinic", "gw-in-deep"]
+    },
+    {
+      "kind": "effect",
+      "brand": "MXR",
+      "model": "Stereo Chorus",
+      "note": {
+        "en": "In 1982 he said he used it and his other effects less than before, sometimes on quiet rhythm parts to fill out the sound.",
+        "es": "En 1982 contó que usaba este y sus otros efectos menos que antes, a veces en partes rítmicas suaves para rellenar el sonido.",
+        "de": "1982 sagte er, er nutze ihn und seine anderen Effekte seltener als früher, manchmal bei leisen Rhythmusparts, um den Sound anzureichern.",
+        "fr": "En 1982, il disait se servir de ce chorus et de ses autres effets moins qu'avant, parfois sur des parties rythmiques calmes pour étoffer le son."
+      },
+      "sources": ["gw-clinic", "gw-in-deep"]
+    },
+    {
+      "kind": "effect",
+      "brand": "MXR",
+      "model": "Flanger",
+      "note": {
+        "en": "It sat inside his pedalboard with the chorus, the EQ and the Distortion +. Ozzy Osbourne called the board the chip pan because it was so noisy.",
+        "es": "Iba dentro de su pedalera, junto al chorus, el ecualizador y el Distortion +. Ozzy Osbourne la llamaba la chip pan, la freidora, porque metía mucho ruido.",
+        "de": "Er steckte mit dem Chorus, dem EQ und dem Distortion + in seinem Pedalboard. Ozzy Osbourne nannte das Board chip pan, Fritteuse, weil es so stark rauschte.",
+        "fr": "Il était logé dans son pedalboard avec le chorus, l'égaliseur et la Distortion +. Ozzy Osbourne surnommait ce pedalboard la chip pan, la friteuse, tant il était bruyant."
+      },
+      "sources": ["gw-pedalboard", "gw-clinic"]
+    },
+    {
+      "kind": "effect",
+      "brand": "Korg",
+      "model": "SE-500 Stage Echo",
+      "note": {
+        "en": "Guitar World writes that his delay, at the end of the chain just before the Marshalls, was always this or a Roland RE-201 Space Echo. In 1982 the magazine listed a Korg echo unit among his effects.",
+        "es": "Guitar World escribe que su delay, al final de la cadena y justo antes de los Marshall, era siempre este o un Roland RE-201 Space Echo. En 1982 la revista incluía una unidad de eco Korg entre sus efectos.",
+        "de": "Laut Guitar World war sein Delay am Ende der Signalkette, direkt vor den Marshalls, immer dieses oder ein Roland RE-201 Space Echo. 1982 nannte das Magazin ein Korg-Echo unter seinen Effekten.",
+        "fr": "D'après Guitar World, son delay, en bout de chaîne juste avant les Marshall, était toujours celui-ci ou un Roland RE-201 Space Echo. En 1982, le magazine citait un écho Korg parmi ses effets."
+      },
+      "sources": ["gw-pedalboard", "gw-1982"]
     }
   ],
   "text": {

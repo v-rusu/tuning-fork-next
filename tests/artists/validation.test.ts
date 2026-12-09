@@ -43,7 +43,7 @@ describe('artist validation: one broken fixture per rule', () => {
 describe('artist validation: one status, and every rule for every file', () => {
   it('a file in the form of the first converted files ("status": "legacy") fails on every point, with no exemption', () => {
     // Bare source links, English-only notes, no citations, old labels, an
-    // unresolved tuning and the old texts instead of `text`.
+    // unresolved tuning, no `gear` and the old texts instead of `text`.
     const file = {
       name: 'Test Player',
       bands: ['Test Band'],
@@ -59,11 +59,11 @@ describe('artist validation: one status, and every rule for every file', () => {
       strings: [],
       legacy: { bio: 'Bio.', gearNotes: 'Gear notes.', stringBrand: 'Brand', stringGauge: '.010-.046' },
     };
-    const NEEDS_SOURCE = 'on a sourced artist every tuning, song, strings entry, summary and paragraph cites a source';
+    const NEEDS_SOURCE = 'on a sourced artist every tuning, song, strings entry, gear entry, summary and paragraph cites a source';
     const NEEDS_LANGUAGES = 'missing: every text and note needs en, es, de and fr';
     expect(problemsOf({ [FILE]: file })).toEqual(
       [
-        'legacy: unknown field (allowed: name, bands, genre, checked, status, sources, tunings, songs, strings, text)',
+        'legacy: unknown field (allowed: name, bands, genre, checked, status, sources, tunings, songs, strings, gear, text)',
         'status: must be "sourced", the only status an artist file has (write "status": "sourced")',
         'sources[0].title: missing',
         'sources[0].publisher: missing',
@@ -78,6 +78,7 @@ describe('artist validation: one status, and every rule for every file', () => {
         `songs[0].note.de: ${NEEDS_LANGUAGES}`,
         `songs[0].note.fr: ${NEEDS_LANGUAGES}`,
         `songs[0].sources: missing: ${NEEDS_SOURCE}`,
+        'gear: must be a list (an empty list if none)',
         'text: missing: a sourced artist needs { summary, setup }',
         'sources[0].id: "s1" is cited nowhere: on a sourced artist every source supports a statement of the file',
       ].map((line) => `${FILE}: ${line}`),
@@ -117,5 +118,52 @@ describe('artist loader on a valid file', () => {
       sources: ['mag', 'heft'],
     });
     expect(artist.text.setup).toHaveLength(1);
+    // Gear in the file's order, a note only where the file has one.
+    expect(artist.gear).toEqual([
+      { kind: 'amp', brand: 'Amp Maker', model: 'Head 100', sources: ['heft'] },
+      {
+        kind: 'guitar',
+        brand: 'Fender',
+        model: 'Jaguar',
+        note: { en: 'Studio, from 1991', es: 'Studio, from 1991 (es)', de: 'Studio, from 1991 (de)', fr: 'Studio, from 1991 (fr)' },
+        sources: ['mag'],
+      },
+      { kind: 'guitar', brand: 'A Builder', model: 'Custom', sources: ['mag', 'heft'] },
+    ]);
+    expect('note' in artist.gear[0]).toBe(false);
+  });
+
+  it('loads a file whose gear is an empty list', () => {
+    const file = validSourced();
+    file.gear = [];
+    const [artist] = loadArtistFiles({ [FILE]: file }, context);
+    expect(artist.gear).toEqual([]);
+  });
+
+  it('loads twelve gear entries, and two entries of one model that differ in kind or brand', () => {
+    const file = validSourced();
+    file.gear.push({ kind: 'pickup', brand: 'Fender', model: 'Jaguar', sources: ['mag'] });
+    file.gear.push({ kind: 'guitar', brand: 'Squier', model: 'Jaguar', sources: ['mag'] });
+    for (let n = 1; file.gear.length < 12; n += 1) file.gear.push({ kind: 'effect', brand: 'Pedal Maker', model: `Pedal ${n}`, sources: ['mag'] });
+    const [artist] = loadArtistFiles({ [FILE]: file }, context);
+    expect(artist.gear).toHaveLength(12);
+  });
+
+  it('refuses a model only when the brand and a space start it: "Fenderbender" under "Fender" loads', () => {
+    const file = validSourced();
+    file.gear[1].model = 'Fenderbender';
+    const [artist] = loadArtistFiles({ [FILE]: file }, context);
+    expect(artist.gear[1].model).toBe('Fenderbender');
+  });
+
+  it('a source cited only by a gear entry is a cited source', () => {
+    const file = validSourced();
+    file.sources.push({ id: 'maker', url: 'https://example.com/artist', title: 'Artist page', publisher: 'A maker', read: '2026-12-09' });
+    file.gear[0].sources = ['maker'];
+    expect(problemsOf({ [FILE]: file })).toEqual([]);
+    file.gear.shift();
+    expect(problemsOf({ [FILE]: file })).toEqual([
+      `${FILE}: sources[2].id: "maker" is cited nowhere: on a sourced artist every source supports a statement of the file`,
+    ]);
   });
 });

@@ -3,10 +3,18 @@
  * The main column of a `sourced` artist page (`ArtistPage.astro`): the
  * summary; "Tunings and songs", each of the artist's tunings in the file's
  * order with the songs in it, headed "Tunings" instead when the artist has no
- * songs; the strings; the setup notes; the numbered Sources list. Every
- * statement cites the numbers of its sources
- * (`Cite.astro`); the loader refuses a sourced file with a statement without
- * one. Texts are the artist file's, in the page's language.
+ * songs; the strings; the setup notes; the gear; the numbered Sources list.
+ * Every statement cites the numbers of its sources (`Cite.astro`); the loader
+ * refuses a sourced file with a statement without one. Texts are the artist
+ * file's, in the page's language.
+ *
+ * The gear section is there only when the file lists gear: one group per kind
+ * in the order of `GEAR_KINDS` (`gearByKind`), headed by the kind in the
+ * singular over one entry and the plural over several (`gearKindHeading`),
+ * each entry in the file's order with its name (`gearName`), its citations
+ * and its note. No entry is labelled the main one. A page without gear has no
+ * trace of the section, not even an HTML comment: nothing of it is written
+ * outside the condition.
  *
  * A site tuning is named in the page's language, shows its notes and links to
  * its tuner page; a described tuning shows its label and notes and no link.
@@ -22,7 +30,19 @@ import { tuningsWithSongs, type Artist } from '@/lib/data/artists';
 import { getSongOfEntry } from '@/lib/data/bands';
 import { tuningName } from '@/lib/i18n/names';
 import { songPath } from '@/lib/seo/songs';
-import { dateText, formatGauge, languageName, localized, noteText, notesText, refName, stringsName } from './artistText';
+import { gearByKind } from '@/lib/data/artistModel';
+import {
+  dateText,
+  formatGauge,
+  gearKindHeading,
+  gearName,
+  languageName,
+  localized,
+  noteText,
+  notesText,
+  refName,
+  stringsName,
+} from './artistText';
 import { CORRECTIONS_EMAIL, pageCopy } from './copy';
 import Cite from './Cite.astro';
 
@@ -73,6 +93,16 @@ const strings = artist.strings.map((entry, index) => ({
     : t('gauges', { gauges: entry.gauges.map(formatGauge).join(' ') }),
   note: noteText(artist, entry.note, locale, `strings[${index}].note`),
   sources: entry.sources,
+}));
+
+/** The gear by kind, in the order of the kinds, each kind's entries in the file's order; none when the file lists none. */
+const gear = gearByKind(artist.gear).map((group) => ({
+  heading: gearKindHeading(locale, group.kind, group.entries.length),
+  entries: group.entries.map((entry) => ({
+    name: gearName(entry),
+    note: noteText(artist, entry.note, locale, `gear[${artist.gear.indexOf(entry)}].note`),
+    sources: entry.sources,
+  })),
 }));
 
 const setup = text.setup.map((paragraph, index) => ({
@@ -165,6 +195,25 @@ const corrections = around('corrections', 'email');
           </div>
         </div>
       )}
+    </div>
+  </section>
+)}{gear.length > 0 && (
+  <section>
+    <h2 class="text-xl font-semibold text-white mb-4">{t('gear')}</h2>
+    <div class="bg-tuner-card rounded-lg p-5 space-y-4">
+      {gear.map((group) => (
+        <div>
+          <h3 class="text-sm font-medium text-text-secondary uppercase tracking-wide mb-2">{group.heading}</h3>
+          <ul class="space-y-3">
+            {group.entries.map((entry) => (
+              <li>
+                <p class="text-white font-medium">{entry.name}<Cite locale={locale} artist={artist} sources={entry.sources} /></p>
+                {entry.note && <p class="text-text-secondary text-sm">{entry.note}</p>}
+              </li>
+            ))}
+          </ul>
+        </div>
+      ))}
     </div>
   </section>
 )}
