@@ -255,6 +255,18 @@
       "sources": ["pg-rr-2022", "mr-rig-tour"]
     },
     {
+      "kind": "amp",
+      "brand": "Vox",
+      "model": "AC15",
+      "note": {
+        "en": "Talking about the studio in 2016, he said he usually used a 1959 AC15 or a tweed Deluxe, the Vox with his Fenders for leads.",
+        "es": "Hablando del estudio en 2016, dijo que solía usar un AC15 de 1959 o un Deluxe tweed, el Vox con sus Fender para los solos.",
+        "de": "Über seine Studioarbeit sagte er 2016, er nehme meist einen AC15 von 1959 oder einen Tweed Deluxe, den Vox mit seinen Fenders für die Leads.",
+        "fr": "À propos du studio, il disait en 2016 utiliser le plus souvent un AC15 de 1959 ou un Deluxe tweed, le Vox avec ses Fender pour les solos."
+      },
+      "sources": ["pg-keeps-loud"]
+    },
+    {
       "kind": "effect",
       "brand": "Electro-Harmonix",
       "model": "Big Muff",
@@ -301,18 +313,6 @@
         "fr": "En 2017, il disait aimer qu'il soit toujours allumé, sans rien à enclencher. Faute de place sur le pedalboard, il était posé sur l'Electric Mistress."
       },
       "sources": ["mr-rig-tour", "pg-rr-2022"]
-    },
-    {
-      "kind": "tuner",
-      "brand": "Boss",
-      "model": "TU-2",
-      "note": {
-        "en": "In the list of his gear that Premier Guitar published in 2016.",
-        "es": "Figura en la lista de su equipo que publicó Premier Guitar en 2016.",
-        "de": "Steht in der Equipmentliste, die Premier Guitar 2016 veröffentlichte.",
-        "fr": "Il figure dans la liste de son matériel publiée par Premier Guitar en 2016."
-      },
-      "sources": ["pg-keeps-loud"]
     },
     {
       "kind": "pick",
