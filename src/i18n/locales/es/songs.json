@@ -157,6 +157,16 @@
       "one": "{artists} la tocó con esta afinación.",
       "other": "{artists} la tocaron con esta afinación."
     },
+    "gear": {
+      "heading": {
+        "one": "Equipo del guitarrista",
+        "other": "Equipo de los guitarristas"
+      },
+      "intro": {
+        "one": "Este es el equipo que, según las fuentes, usó el guitarrista, fuera o no con {band}; los detalles, si los hay, están en su página.",
+        "other": "Este es el equipo que, según las fuentes, usó cada guitarrista, fuera o no con {band}; los detalles, si los hay, están en la página de cada uno."
+      }
+    },
     "title": [
       "{band}: afinaciones de guitarra por canción",
       "{band}: afinaciones de guitarra",

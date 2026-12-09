@@ -157,6 +157,16 @@
       "one": "{artists} l'a joué dans cet accordage.",
       "other": "{artists} l'ont joué dans cet accordage."
     },
+    "gear": {
+      "heading": {
+        "one": "Matériel du guitariste",
+        "other": "Matériel des guitaristes"
+      },
+      "intro": {
+        "one": "Voici, d'après les sources, le matériel utilisé par le guitariste, avec {band} ou non ; les éventuelles précisions figurent sur sa page.",
+        "other": "Voici, d'après les sources, le matériel utilisé par chaque guitariste, avec {band} ou non ; les éventuelles précisions figurent sur sa page."
+      }
+    },
     "title": [
       "{band} : accordages de guitare par morceau",
       "{band} : accordages de guitare",

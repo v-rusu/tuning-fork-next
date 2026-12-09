@@ -5,15 +5,26 @@
  *   Song Two    First Player Standard
  *   Song Three  Second Player CGDGCD
  * so its tunings, most songs first, are Standard (Song One, Song Two), Drop D
- * (Song One) and CGDGCD (Song Three).
+ * (Song One) and CGDGCD (Song Three). The gear of the two players is in the
+ * table of `./fixtures.ts`.
  */
 import { describe, expect, it } from 'vitest';
-import type { TuningRef } from '../../src/lib/data/artistModel';
+import { gearName, type TuningRef } from '../../src/lib/data/artistModel';
 import type { SongPart } from '../../src/lib/songs/catalogue';
-import { bandCounts, bandIndex, bandPageParts, bandPageSongs, guitaristsCase, pairKey, rowArtists } from '../../src/lib/songs/band';
+import {
+  bandCounts,
+  bandGear,
+  bandGearEntries,
+  bandIndex,
+  bandPageParts,
+  bandPageSongs,
+  guitaristsCase,
+  pairKey,
+  rowArtists,
+} from '../../src/lib/songs/band';
 import { pageSources } from '../../src/lib/songs/sources';
 import { bandTunings } from '../../src/lib/songs/tunings';
-import { catalogueOf } from './fixtures';
+import { catalogueOf, giveFirstGear, giveSecondGear, type Fixture } from './fixtures';
 
 const name = (ref: TuningRef) => (ref.kind === 'site' ? ref.tuning.id : ref.label);
 const where = (part: SongPart) => `${part.artist.slug} ${part.artist.songs.indexOf(part.song)}`;
@@ -83,6 +94,63 @@ describe('the band page', () => {
     expect(songs.map((song) => song.title)).toEqual(['Song One', 'Song Two', 'Song Three']);
   });
 
+});
+
+describe('the gear section of the band page', () => {
+  const both = (files: Fixture) => {
+    giveFirstGear(files);
+    giveSecondGear(files);
+  };
+  const guitaristsOf = (change: (files: Fixture) => void) =>
+    bandGear(catalogueOf(change).catalogue.bandBySlug('test-band')!.artists).map((guitarist) => guitarist.artist.name);
+
+  it('lists a guitarist with gear and leaves out one without', () => {
+    const { catalogue } = catalogueOf(giveFirstGear);
+    expect(catalogue.bandBySlug('test-band')!.artists.map((artist) => artist.name)).toEqual(['First Player', 'Second Player']);
+    expect(guitaristsOf(giveFirstGear)).toEqual(['First Player']);
+    expect(guitaristsOf(giveSecondGear)).toEqual(['Second Player']);
+  });
+
+  it('no guitarist with gear: no section, and no gear entry for the Sources list', () => {
+    const { catalogue } = catalogueOf();
+    const gear = bandGear(catalogue.bandBySlug('test-band')!.artists);
+    expect(gear).toEqual([]);
+    expect(bandGearEntries(gear)).toEqual([]);
+  });
+
+  it('guitarists in the order of band.artists, kinds in the order of the kinds, entries in the file order within a kind', () => {
+    const { catalogue } = catalogueOf(both);
+    const section = bandGear(catalogue.bandBySlug('test-band')!.artists).map((guitarist) => [
+      guitarist.artist.name,
+      guitarist.groups.map((group) => [group.kind, group.entries.map((entry) => gearName(entry.gear))]),
+    ]);
+    expect(section).toEqual([
+      ['First Player', [['guitar', ['Fender Jaguar', 'Gibson SG']], ['amp', ['Vox AC30']], ['effect', ['Boss DS-1 Distortion']]]],
+      ['Second Player', [['guitar', ['Fender Jazzmaster']], ['effect', ['Electro-Harmonix Big Muff']]]],
+    ]);
+    // Given the artists the other way round, the band lists Second Player first, and so does the section.
+    const { catalogue: reversed } = catalogueOf(both, (artists) => [...artists].reverse());
+    expect(reversed.bandBySlug('test-band')!.artists.map((artist) => artist.name)).toEqual(['Second Player', 'First Player']);
+    expect(bandGear(reversed.bandBySlug('test-band')!.artists).map((guitarist) => guitarist.artist.name)).toEqual([
+      'Second Player',
+      'First Player',
+    ]);
+  });
+
+  it('the entries in the order the page shows them, each the entry of its own file with its guitarist', () => {
+    const { catalogue, first, second } = catalogueOf(both);
+    const entries = bandGearEntries(bandGear(catalogue.bandBySlug('test-band')!.artists));
+    expect(entries.map((entry) => `${entry.artist.slug} ${entry.artist.gear.indexOf(entry.gear)}`)).toEqual([
+      'first-player 1',
+      'first-player 2',
+      'first-player 3',
+      'first-player 0',
+      'second-player 1',
+      'second-player 0',
+    ]);
+    expect(entries[0].gear).toBe(first.gear[1]);
+    expect(entries[5].gear).toBe(second.gear[0]);
+  });
 });
 
 describe('what the guitarists sentence may say is on their pages', () => {
