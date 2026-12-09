@@ -222,10 +222,10 @@
       "brand": "Gibson",
       "model": "Flying V EXP",
       "note": {
-        "en": "He became a Gibson ambassador in 2021. Premier Guitar wrote in 2022 that he went straight to this signature model, and to his signature Songwriter acoustic, for the sessions of The Sick, the Dying… and the Dead!",
-        "es": "Se hizo embajador de Gibson en 2021. Premier Guitar escribió en 2022 que para las sesiones de The Sick, the Dying… and the Dead! fue directo a este modelo signature y a su acústica signature Songwriter.",
-        "de": "2021 wurde er Markenbotschafter von Gibson. Premier Guitar schrieb 2022, für die Aufnahmen zu The Sick, the Dying… and the Dead! habe er gleich zu diesem Signature-Modell gegriffen, dazu zu seiner Signature-Akustikgitarre Songwriter.",
-        "fr": "Il est devenu ambassadeur de Gibson en 2021. Premier Guitar écrivait en 2022 que pour les sessions de The Sick, the Dying… and the Dead!, il était allé droit à ce modèle signature et à sa guitare acoustique signature Songwriter."
+        "en": "He became a Gibson ambassador in 2021. Premier Guitar wrote in 2022 that he went straight to this signature model, and to his Songwriter acoustic, for the sessions of The Sick, the Dying… and the Dead!",
+        "es": "Se hizo embajador de Gibson en 2021. Premier Guitar escribió en 2022 que para las sesiones de The Sick, the Dying… and the Dead! fue directo a este modelo signature y a su acústica Songwriter.",
+        "de": "2021 wurde er Markenbotschafter von Gibson. Premier Guitar schrieb 2022, für die Aufnahmen zu The Sick, the Dying… and the Dead! habe er gleich zu diesem Signature-Modell und zu seiner Songwriter-Akustikgitarre gegriffen.",
+        "fr": "Il est devenu ambassadeur de Gibson en 2021. Premier Guitar écrivait en 2022 que pour les sessions de The Sick, the Dying… and the Dead!, il était allé droit à ce modèle signature et à sa guitare acoustique Songwriter."
       },
       "sources": ["pg-rr-2022", "pg-megalife"]
     },
@@ -258,10 +258,10 @@
       "brand": "B.C. Rich",
       "model": "Bich",
       "note": {
-        "en": "Guitar World writes that this guitar and a second Bich were his main guitars until he moved to Jackson Vs in 1986. David Ellefson, cofounder and bassist of Megadeth, said the two of them wrote the band's first two records with Mustaine on a Bich.",
-        "es": "Guitar World escribe que esta y una segunda Bich fueron sus guitarras principales hasta que pasó a las V de Jackson en 1986. David Ellefson, cofundador y bajista de Megadeth, contó que los dos compusieron los dos primeros discos del grupo con Mustaine tocando una Bich.",
-        "de": "Laut Guitar World waren diese und eine zweite Bich seine Hauptgitarren, bis er 1986 zu Jackson-Vs wechselte. David Ellefson, Mitgründer und Bassist von Megadeth, erzählte, die beiden hätten die ersten zwei Platten der Band geschrieben, Mustaine auf einer Bich.",
-        "fr": "Selon Guitar World, celle-ci et une deuxième Bich ont été ses guitares principales jusqu'à son passage aux V de Jackson en 1986. David Ellefson, cofondateur et bassiste de Megadeth, racontait que tous deux avaient composé les deux premiers disques du groupe, Mustaine sur une Bich."
+        "en": "Guitar World writes that this guitar and a second Bich were his main guitars until he moved to Jackson Vs in 1986. David Ellefson, cofounder and bassist of Megadeth, said they wrote the band's first two records with Mustaine playing a Bich.",
+        "es": "Guitar World escribe que esta y una segunda Bich fueron sus guitarras principales hasta que pasó a las V de Jackson en 1986. David Ellefson, cofundador y bajista de Megadeth, contó que compusieron los dos primeros discos del grupo con Mustaine tocando una Bich.",
+        "de": "Laut Guitar World waren diese und eine zweite Bich seine Hauptgitarren, bis er 1986 zu Jackson-Vs wechselte. David Ellefson, Mitgründer und Bassist von Megadeth, erzählte, sie hätten die ersten beiden Platten der Band geschrieben, Mustaine auf einer Bich.",
+        "fr": "Selon Guitar World, celle-ci et une deuxième Bich ont été ses guitares principales jusqu'à son passage aux V de Jackson en 1986. David Ellefson, cofondateur et bassiste de Megadeth, racontait qu'ils avaient composé les deux premiers disques du groupe avec Mustaine sur une Bich."
       },
       "sources": ["gw-mustaine-life", "pg-dystopia"]
     },
@@ -306,10 +306,10 @@
       "brand": "Neural DSP",
       "model": "Quad Cortex",
       "note": {
-        "en": "Live in 2022, set to Marshall sounds. Premier Guitar writes that he dropped his Axe-Fx for it after seeing the one lead guitarist Kiko Loureiro used at rehearsals.",
-        "es": "En directo en 2022, con sonidos de Marshall. Premier Guitar cuenta que dejó su Axe-Fx por él después de ver el del guitarrista solista Kiko Loureiro en los ensayos.",
-        "de": "Live 2022, mit Marshall-Sounds. Laut Premier Guitar gab er sein Axe-Fx dafür auf, nachdem er bei den Proben das Gerät von Leadgitarrist Kiko Loureiro gesehen hatte.",
-        "fr": "En concert en 2022, réglé sur des sons Marshall. Selon Premier Guitar, il a lâché son Axe-Fx pour lui après avoir vu celui du guitariste soliste Kiko Loureiro en répétition."
+        "en": "Live in 2022, set to Marshall sounds. Premier Guitar writes that he dropped his Axe-Fx for it after he saw the one Kiko Loureiro, then the band's lead guitarist, was using at rehearsals.",
+        "es": "En directo en 2022, con sonidos de Marshall. Premier Guitar cuenta que dejó su Axe-Fx por él después de ver el que usaba en los ensayos Kiko Loureiro, entonces guitarrista solista del grupo.",
+        "de": "Live 2022, mit Marshall-Sounds. Laut Premier Guitar gab er sein Axe-Fx dafür auf, nachdem er bei den Proben das Gerät von Kiko Loureiro gesehen hatte, dem damaligen Leadgitarristen der Band.",
+        "fr": "En concert en 2022, réglé sur des sons Marshall. Selon Premier Guitar, il a lâché son Axe-Fx pour lui après avoir vu en répétition celui de Kiko Loureiro, alors guitariste soliste du groupe."
       },
       "sources": ["pg-rr-2022", "pg-megalife"]
     },
