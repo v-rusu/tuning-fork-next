@@ -144,6 +144,13 @@
       "title": "Classic Solos Played With The JB Humbucker",
       "publisher": "Seymour Duncan",
       "read": "2026-12-09"
+    },
+    {
+      "id": "gc-rig-2010",
+      "url": "https://guitar.com/rig-diagrams/rig-diagram-jerry-cantrell-alice-in-chains-2010/",
+      "title": "Rig Diagram: Jerry Cantrell, Alice In Chains (2010)",
+      "publisher": "Guitar.com",
+      "read": "2026-12-09"
     }
   ],
   "tunings": [
@@ -447,16 +454,16 @@
       "sources": ["pg-rr-2024", "pg-2024"]
     },
     {
-      "kind": "pick",
-      "brand": "Dunlop",
-      "model": "1.0 mm",
+      "kind": "tuner",
+      "brand": "Peterson",
+      "model": "VS-F StroboFlip",
       "note": {
-        "en": "With custom art, in Premier Guitar's 2024 list of his gear.",
-        "es": "Con ilustraciones personalizadas, según la lista de su equipo que publicó Premier Guitar en 2024.",
-        "de": "Mit eigenem Motiv, laut der Liste seiner Ausrüstung von Premier Guitar aus dem Jahr 2024.",
-        "fr": "Avec un graphisme personnalisé, d'après la liste de son matériel publiée par Premier Guitar en 2024."
+        "en": "In Guitar.com's diagram of his 2010 rig, it is the tuner for his tech, Dave Lapham.",
+        "es": "En el diagrama de su equipo de 2010 que publicó Guitar.com, es el afinador para su técnico, Dave Lapham.",
+        "de": "Im Diagramm seines Rigs von 2010 bei Guitar.com ist es das Stimmgerät für seinen Techniker Dave Lapham.",
+        "fr": "Sur le schéma de son matériel de 2010 publié par Guitar.com, c'est l'accordeur destiné à son technicien, Dave Lapham."
       },
-      "sources": ["pg-2024"]
+      "sources": ["gc-rig-2010"]
     }
   ],
   "text": {
