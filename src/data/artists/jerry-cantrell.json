@@ -367,10 +367,10 @@
       "brand": "Gibson",
       "model": "Flying V",
       "note": {
-        "en": "One in champagne sparkle was among his stage guitars in Premier Guitar's 2024 rig rundown.",
-        "es": "Una con acabado champagne sparkle figuraba entre sus guitarras de directo en el repaso a su equipo que publicó Premier Guitar en 2024.",
-        "de": "Eine in Champagne Sparkle gehörte laut dem Rig Rundown von Premier Guitar 2024 zu seinen Bühnengitarren.",
-        "fr": "Une, en finition champagne sparkle, faisait partie de ses guitares de scène dans le Rig Rundown de Premier Guitar en 2024."
+        "en": "Premier Guitar found one in champagne sparkle among his stage guitars in 2024.",
+        "es": "Premier Guitar vio una con acabado champagne sparkle entre sus guitarras de directo en 2024.",
+        "de": "Premier Guitar sah 2024 eine in Champagne Sparkle unter seinen Bühnengitarren.",
+        "fr": "Premier Guitar en a vu une, finition champagne sparkle, parmi ses guitares de scène en 2024."
       },
       "sources": ["pg-rr-2024"]
     },
@@ -379,10 +379,10 @@
       "brand": "Seymour Duncan",
       "model": "JB",
       "note": {
-        "en": "Seymour Duncan writes that he played Man in the Box on a Rampage fitted with a JB, and that the JB was the pickup he used on the early-'90s Alice in Chains records. Guitar World wrote in 2009 that he had swapped the original Schaller pickup of the Rampage for a Seymour Duncan.",
-        "es": "Según Seymour Duncan, tocó Man in the Box con una Rampage equipada con una JB, y la JB fue su pastilla en los discos de Alice in Chains de principios de los 90. Guitar World contó en 2009 que había cambiado la pastilla Schaller original de la Rampage por una Seymour Duncan.",
-        "de": "Laut Seymour Duncan spielte er Man in the Box auf einer Rampage mit JB, und der JB war sein Tonabnehmer auf den Alben von Alice in Chains Anfang der 90er. Guitar World schrieb 2009, er habe den originalen Schaller-Tonabnehmer der Rampage gegen einen Seymour Duncan getauscht.",
-        "fr": "D'après Seymour Duncan, il a joué Man in the Box sur une Rampage équipée d'un JB, et le JB était son micro sur les disques d'Alice in Chains du début des années 90. Guitar World écrivait en 2009 qu'il avait remplacé le micro Schaller d'origine de la Rampage par un Seymour Duncan."
+        "en": "Seymour Duncan writes that a JB was in the Rampage he played on Man in the Box, and that it was his pickup on the early-'90s Alice in Chains records. In 2009 Guitar World wrote that he had put a Seymour Duncan in place of the original Schaller.",
+        "es": "Según Seymour Duncan, la Rampage con la que tocó Man in the Box llevaba una JB, y esa fue su pastilla en los discos de Alice in Chains de principios de los 90. En 2009 Guitar World contó que había cambiado la Schaller original por una Seymour Duncan.",
+        "de": "Laut Seymour Duncan steckte ein JB in der Rampage, auf der er Man in the Box spielte, und das war sein Tonabnehmer auf den Alben von Alice in Chains Anfang der 90er. Guitar World schrieb 2009, er habe den originalen Schaller gegen einen Seymour Duncan getauscht.",
+        "fr": "D'après Seymour Duncan, la Rampage sur laquelle il a joué Man in the Box avait un JB, et c'était son micro sur les disques d'Alice in Chains du début des années 90. Guitar World écrivait en 2009 qu'il avait remplacé le Schaller d'origine par un Seymour Duncan."
       },
       "sources": ["sd-jb-solos", "sd-jb-rock", "gw-facelift"]
     },
@@ -403,10 +403,10 @@
       "brand": "Bogner",
       "model": "Fish preamp",
       "note": {
-        "en": "In Premier Guitar's 2024 rig rundown it was in his touring rack with two Fryette power amps. The magazine's feature on I Want Blood says he used it on that album, as he had with Alice in Chains.",
-        "es": "En el repaso a su equipo que publicó Premier Guitar en 2024, iba en su rack de gira con dos etapas de potencia Fryette. El artículo de la revista sobre I Want Blood cuenta que lo usó en ese disco, como antes con Alice in Chains.",
-        "de": "Im Rig Rundown von Premier Guitar 2024 steckte er mit zwei Fryette-Endstufen in seinem Tour-Rack. Laut dem Artikel des Magazins über I Want Blood spielte er ihn auf diesem Album, wie früher schon bei Alice in Chains.",
-        "fr": "Dans le Rig Rundown de Premier Guitar de 2024, il était dans son rack de tournée avec deux amplis de puissance Fryette. L'article du magazine sur I Want Blood dit qu'il s'en est servi sur cet album, comme avec Alice in Chains."
+        "en": "In 2024 it sat in his touring rack with two Fryette power amps. Premier Guitar's feature on I Want Blood says he used it on that album, as he had with Alice in Chains.",
+        "es": "En 2024 iba en su rack de gira con dos etapas de potencia Fryette. El artículo de Premier Guitar sobre I Want Blood cuenta que lo usó en ese disco, como antes con Alice in Chains.",
+        "de": "2024 steckte er mit zwei Fryette-Endstufen in seinem Tour-Rack. Laut dem Artikel von Premier Guitar über I Want Blood spielte er ihn auf diesem Album, wie früher schon bei Alice in Chains.",
+        "fr": "En 2024, il était dans son rack de tournée avec deux amplis de puissance Fryette. L'article de Premier Guitar sur I Want Blood dit qu'il s'en est servi sur cet album, comme avec Alice in Chains."
       },
       "sources": ["pg-rr-2024", "pg-2024"]
     },
@@ -439,10 +439,10 @@
       "brand": "MXR",
       "model": "Jerry Cantrell Firefly Talk Box",
       "note": {
-        "en": "In Premier Guitar's 2024 rig rundown it is on the floor, while most of his effects sit in a rack.",
-        "es": "En el repaso de Premier Guitar a su equipo de 2024 va en el suelo, mientras que casi todos sus efectos van en un rack.",
-        "de": "Im Rig Rundown von Premier Guitar 2024 steht sie am Boden, während die meisten seiner Effekte in einem Rack stecken.",
-        "fr": "Dans le Rig Rundown de Premier Guitar de 2024, elle est au sol, alors que la plupart de ses effets sont dans un rack."
+        "en": "On the 2024 tour it stayed at his feet, while most of his effects sat in a rack, Premier Guitar reported.",
+        "es": "En la gira de 2024 lo llevaba a los pies, mientras que casi todos sus efectos iban en un rack, según Premier Guitar.",
+        "de": "Auf der Tour 2024 stand sie laut Premier Guitar zu seinen Füßen, während die meisten seiner Effekte in einem Rack steckten.",
+        "fr": "Sur la tournée de 2024, elle restait à ses pieds, alors que la plupart de ses effets étaient dans un rack, d'après Premier Guitar."
       },
       "sources": ["pg-rr-2024", "pg-2024"]
     },

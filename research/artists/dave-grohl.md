@@ -83,8 +83,9 @@ The sources of this section were opened on 2026-12-09. Each page was fetched wit
 
 How the entries were read:
 
-- Guitar.com's "primarily relied on" for the DG-335 on stage is given in the note as Guitar.com's, in its words "relied mostly". Its "main guitar" and "main stage guitars" for the Explorers are its own words too; the note says "stage guitars" and calls none the main one.
-- Earnie Bailey worked for Grohl in the early Foo Fighters years (gc-debut) and is "Dave Grohl’s guitar tech" in gc-colour; the Les Paul note calls him "then his guitar tech".
+- Guitar.com's "primarily relied on" for the DG-335 on stage is given in the note as Guitar.com's, as "relied mostly". Its "main guitar" and "main stage guitars" for the Explorers are its own words too; the note says "stage guitars" and calls none the main one.
+- Earnie Bailey "worked with Grohl during the early Foo Fighter days" (gc-debut) and is "Dave Grohl’s guitar tech" in gc-colour; the Les Paul note says he worked with him at the time.
+- The Trini Lopez note gives Guitar.com's quotation of his interview with Gibson as his words to Gibson, "quoted by Guitar.com in 2025".
 - The black 1990 Explorer that Bailey bought in 1995 (gc-colour) may be one of the two black stage Explorers of gc-dg335, but neither page says so; the note gives the two statements side by side without joining them.
 
 The order. Within the guitars the Trini Lopez is first: he called it his favorite in 1999, and in the interview Guitar.com quotes he says it is the guitar of most of every record. The DG-335, his signature model, is second; then the Les Paul Standard of the first album and the Explorers of the early stage shows. Among the amps the ToneMaster of The Colour and the Shape and Wasting Light comes first, then the AC30 of There Is Nothing Left to Lose and the borrowed Marshall of the first album. Among the effects the RAT, on the first album and There Is Nothing Left to Lose, comes first, then the Memory Man of 1999 and the two pedals of the 2021 board. No note calls an entry the main one.
