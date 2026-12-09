@@ -16,22 +16,27 @@
  * page lists, the index's description by its number of songs. The band
  * page's lead depends on two numbers and has one whole template per pair of
  * forms (`pluralKey2`).
+ *
+ * Every template of the namespace is filled by `fillSongs`, here and in
+ * `src/components/songs/copy.ts`: page text, titles, descriptions and the
+ * names in the JSON-LD. A French string writes `{ofBand}` where it means
+ * "de {band}", and `fillSongs` writes "d'" before a band that starts with a
+ * vowel (`fillBand` in `src/lib/songs/band.ts`).
  */
 import type { Locale } from '@/i18n/utils';
 import { refName } from '@/components/artists/artistText';
 import { getAllBands, getAllSongs, type Band, type Song } from '@/lib/data/bands';
 import {
-  descriptionFrom,
   fill,
   pickDescription,
+  pickTitle,
   required,
   templates,
-  titleFrom,
   type PageMeta,
   type Params,
 } from '@/lib/seo/meta-core';
 import { breadcrumbList, homeTrail, itemList, pageUrl, type JsonLdNode, type PageRef } from '@/lib/seo/structured-data-core';
-import { bandCounts, bandDescriptionCandidates, bandIndex, bandPageSongs, pairKey } from '@/lib/songs/band';
+import { bandCounts, bandDescriptionCandidates, bandIndex, bandPageSongs, fillBand, pairKey } from '@/lib/songs/band';
 import { songIndex, songLead } from '@/lib/songs/page';
 import { pageSources } from '@/lib/songs/sources';
 import { bandTunings, songTunings } from '@/lib/songs/tunings';
@@ -96,7 +101,22 @@ export function pluralKey2(locale: Locale, key: string, a: number, b: number): s
   return pairKey(key, rules.select(a), rules.select(b), (candidate) => exists(locale, candidate));
 }
 
-const text = (locale: Locale, key: string, params: Params) => fill(required(locale, SONGS, key), params);
+/**
+ * Fills a `songs` template: `fill` of `meta-core.ts`, and `{ofBand}`, when
+ * the template has it, from `params.band` and the file's `ofBand` forms
+ * (`fillBand`).
+ */
+export function fillSongs(locale: Locale, template: string, params: Params): string {
+  return fillBand(template, params, { templates: (key) => templates(locale, SONGS, key), fill });
+}
+
+const text = (locale: Locale, key: string, params: Params) => fillSongs(locale, required(locale, SONGS, key), params);
+
+/** `titleFrom` and `descriptionFrom` of `meta-core.ts`, each template filled by `fillSongs`. */
+const titleFrom = (locale: Locale, key: string, params: Params = {}) =>
+  pickTitle(templates(locale, SONGS, key).map((template) => fillSongs(locale, template, params)));
+const descriptionFrom = (locale: Locale, key: string, params: Params = {}) =>
+  pickDescription(templates(locale, SONGS, key).map((template) => fillSongs(locale, template, params)));
 
 /** The `<h1>` of a song page, also the name of its `WebPage`: "Black Hole Sun by Soundgarden: guitar tuning". */
 export function songHeading(locale: Locale, song: Song): string {
@@ -172,13 +192,13 @@ export function songMeta(locale: Locale, song: Song): PageMeta {
   const lead = leadKey(locale, song, 'description.lead');
   const around = templates(locale, SONGS, pluralKey(locale, `description.${tuner}`, sourceCount));
   const descriptions = templates(locale, SONGS, lead.key)
-    .map((template) => fill(template, lead.params))
-    .flatMap((sentence) => around.map((template) => fill(template, { lead: sentence })));
+    .map((template) => fillSongs(locale, template, lead.params))
+    .flatMap((sentence) => around.map((template) => fillSongs(locale, template, { lead: sentence })));
   return {
     title:
       tunings.length === 1
-        ? titleFrom(locale, SONGS, 'title.oneTuning', { ...params, tuning: refName(locale, tunings[0].ref) })
-        : titleFrom(locale, SONGS, 'title.tunings', params),
+        ? titleFrom(locale, 'title.oneTuning', { ...params, tuning: refName(locale, tunings[0].ref) })
+        : titleFrom(locale, 'title.tunings', params),
     description: pickDescription(descriptions),
   };
 }
@@ -187,8 +207,8 @@ export function songMeta(locale: Locale, song: Song): PageMeta {
 export function songsIndexMeta(locale: Locale): PageMeta {
   const count = getAllSongs().length;
   return {
-    title: titleFrom(locale, SONGS, 'index.title'),
-    description: descriptionFrom(locale, SONGS, pluralKey(locale, 'index.description', count), { count }),
+    title: titleFrom(locale, 'index.title'),
+    description: descriptionFrom(locale, pluralKey(locale, 'index.description', count), { count }),
   };
 }
 
@@ -267,11 +287,11 @@ export function bandMeta(locale: Locale, band: Band): PageMeta {
   const names = bandTunings(band).map((tuning) => refName(locale, tuning.ref));
   const candidates = bandDescriptionCandidates(band.name, names, {
     templates: (key, n) => templates(locale, SONGS, n === undefined ? key : pluralKey(locale, key, n)),
-    fill,
+    fill: (template, params) => fillSongs(locale, template, params),
     list: (items) => listText(locale, items),
   });
   return {
-    title: titleFrom(locale, SONGS, 'band.title', { band: band.name }),
+    title: titleFrom(locale, 'band.title', { band: band.name }),
     description: pickDescription(candidates),
   };
 }
@@ -280,8 +300,8 @@ export function bandMeta(locale: Locale, band: Band): PageMeta {
 export function bandsIndexMeta(locale: Locale): PageMeta {
   const count = getAllBands().length;
   return {
-    title: titleFrom(locale, SONGS, 'bands.title'),
-    description: descriptionFrom(locale, SONGS, pluralKey(locale, 'bands.description', count), { count }),
+    title: titleFrom(locale, 'bands.title'),
+    description: descriptionFrom(locale, pluralKey(locale, 'bands.description', count), { count }),
   };
 }
 
