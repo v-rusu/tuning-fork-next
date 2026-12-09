@@ -445,6 +445,20 @@
       ]
     },
     {
+      "kind": "guitar",
+      "brand": "Ken Lawrence",
+      "model": "Explorer",
+      "note": {
+        "en": "In 2016 he said it had always been his best-sounding guitar for clean parts.",
+        "es": "En 2016 dijo que siempre había sido su guitarra con mejor sonido para las partes limpias.",
+        "de": "2016 sagte er, für cleane Parts habe sie immer am besten geklungen.",
+        "fr": "En 2016, il disait que c'était depuis toujours sa guitare qui sonnait le mieux en son clair."
+      },
+      "sources": [
+        "mr-hardwired"
+      ]
+    },
+    {
       "kind": "pickup",
       "brand": "EMG",
       "model": "Het Set",
@@ -528,14 +542,6 @@
         "de": "Auf Petersons Profilseite über ihn steht es spätestens seit 2019 unter den Produkten, die er benutzt, neben dem Model 520 und dem AutoStrobe 590. Dort heißt es auch, Metallica habe immer Stimmgeräte von Peterson benutzt, im Proberaum wie im Stadion.",
         "fr": "La page que Peterson lui consacre le cite depuis au moins 2019 parmi les produits qu'il utilise, avec le Model 520 et l'AutoStrobe 590. Elle précise que Metallica a toujours utilisé des accordeurs Peterson, en répétition comme dans les stades."
       },
-      "sources": [
-        "peterson-hetfield"
-      ]
-    },
-    {
-      "kind": "tuner",
-      "brand": "Peterson",
-      "model": "Model 520",
       "sources": [
         "peterson-hetfield"
       ]

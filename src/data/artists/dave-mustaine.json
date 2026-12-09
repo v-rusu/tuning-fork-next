@@ -338,15 +338,21 @@
       "sources": ["pg-final-album"]
     },
     {
-      "kind": "tuner",
-      "brand": "Peterson",
-      "model": "StroboStomp HD",
-      "sources": ["pg-final-album"]
+      "kind": "effect",
+      "brand": "Boss",
+      "model": "SD-1 Super OverDrive",
+      "note": {
+        "en": "In his 2016 gear list, with an Xotic Effects BB Preamp and an XTS Precision Multi-Drive.",
+        "es": "En su lista de equipo de 2016, con un Xotic Effects BB Preamp y un XTS Precision Multi-Drive.",
+        "de": "In seiner Ausrüstungsliste von 2016, neben einem Xotic Effects BB Preamp und einem XTS Precision Multi-Drive.",
+        "fr": "Dans la liste de son matériel de 2016, avec un Xotic Effects BB Preamp et un XTS Precision Multi-Drive."
+      },
+      "sources": ["pg-dystopia"]
     },
     {
       "kind": "tuner",
       "brand": "Peterson",
-      "model": "StroboRack",
+      "model": "StroboStomp HD",
       "sources": ["pg-final-album"]
     }
   ],
