@@ -338,28 +338,16 @@
       "sources": ["pg-final-album"]
     },
     {
-      "kind": "effect",
-      "brand": "MXR",
-      "model": "Phase 90",
-      "note": {
-        "en": "Premier Guitar listed it in 2026 in his studio gear for Megadeth, with an MXR Flanger.",
-        "es": "Premier Guitar lo incluyó en 2026 en su equipo de estudio para Megadeth, con un MXR Flanger.",
-        "de": "Premier Guitar führte ihn 2026 zusammen mit einem MXR Flanger in seiner Studioausrüstung für Megadeth.",
-        "fr": "Premier Guitar le citait en 2026 dans son matériel de studio pour Megadeth, avec un MXR Flanger."
-      },
+      "kind": "tuner",
+      "brand": "Peterson",
+      "model": "StroboStomp HD",
       "sources": ["pg-final-album"]
     },
     {
-      "kind": "effect",
-      "brand": "Boss",
-      "model": "SD-1 Super OverDrive",
-      "note": {
-        "en": "In his 2016 gear list, with an Xotic Effects BB Preamp and an XTS Precision Multi-Drive.",
-        "es": "En su lista de equipo de 2016, con un Xotic Effects BB Preamp y un XTS Precision Multi-Drive.",
-        "de": "In seiner Ausrüstungsliste von 2016, neben einem Xotic Effects BB Preamp und einem XTS Precision Multi-Drive.",
-        "fr": "Dans la liste de son matériel de 2016, avec un Xotic Effects BB Preamp et un XTS Precision Multi-Drive."
-      },
-      "sources": ["pg-dystopia"]
+      "kind": "tuner",
+      "brand": "Peterson",
+      "model": "StroboRack",
+      "sources": ["pg-final-album"]
     }
   ],
   "text": {
