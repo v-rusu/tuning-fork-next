@@ -74,6 +74,13 @@
       "title": "Sonic Gear: Thurston Moore",
       "publisher": "sonicyouth.com (Internet Archive copy)",
       "read": "2026-12-09"
+    },
+    {
+      "id": "gp-flow",
+      "url": "https://www.guitarplayer.com/players/thurston-moore-flow-critical-lucidity",
+      "title": "“I said, 'Well, Lee, I've been using a lot of Black Sabbath–style moves in Sonic Youth.' He said, 'You're not!' I said, 'Yes, I am.'\" Thurston Moore explains an unlikely influence on his unique guitar style",
+      "publisher": "Guitar Player",
+      "read": "2026-12-09"
     }
   ],
   "tunings": [
@@ -83,12 +90,12 @@
         "notes": ["C2", "G2", "D3", "G3", "C4", "D4"]
       },
       "note": {
-        "en": "His usual tuning for about the last six years, by his own account in 2024.",
-        "es": "Su afinación habitual desde hace unos seis años, según contó él mismo en 2024.",
-        "de": "Nach eigener Aussage von 2024 seit etwa sechs Jahren seine übliche Stimmung.",
-        "fr": "Son accordage habituel depuis environ six ans, selon ce qu'il disait lui-même en 2024."
+        "en": "His usual tuning for about the last six years, by his own account in 2024. Guitar Player's report on Flow Critical Lucidity gives the notes in another order, C G D D C G from low to high.",
+        "es": "Su afinación habitual desde hace unos seis años, según contó él mismo en 2024. El reportaje de Guitar Player sobre Flow Critical Lucidity da las notas en otro orden, Do Sol Re Re Do Sol de grave a agudo.",
+        "de": "Nach eigener Aussage von 2024 seit etwa sechs Jahren seine übliche Stimmung. Der Bericht von Guitar Player über Flow Critical Lucidity nennt die Töne in anderer Reihenfolge, von tief nach hoch C G D D C G.",
+        "fr": "Son accordage habituel depuis environ six ans, selon ce qu'il disait lui-même en 2024. L'article de Guitar Player sur Flow Critical Lucidity donne les notes dans un autre ordre, Do Sol Ré Ré Do Sol du grave à l'aigu."
       },
-      "sources": ["pg-moore", "sy-tuninglist"]
+      "sources": ["pg-moore", "sy-tuninglist", "gp-flow"]
     },
     {
       "tuning": {
@@ -161,12 +168,12 @@
         "notes": ["C2", "G2", "D3", "G3", "C4", "D4"]
       },
       "note": {
-        "en": "From Flow Critical Lucidity (2024). Moore said he believed the whole album was in this tuning.",
-        "es": "Del disco Flow Critical Lucidity (2024). Moore dijo que, hasta donde recordaba, todo el disco estaba en esta afinación.",
-        "de": "Aus Flow Critical Lucidity (2024). Moore glaubte, das ganze Album sei in dieser Stimmung.",
-        "fr": "Extrait de Flow Critical Lucidity (2024). Moore pensait que tout l'album était dans cet accordage."
+        "en": "From Flow Critical Lucidity (2024). Moore told Premier Guitar he believed the whole album was in this tuning. Guitar Player, from its own interview with him that year, reports another tuning for this closing track, a droning D# D# A# A# C# D# from low to high.",
+        "es": "Del disco Flow Critical Lucidity (2024). Moore le contó a Premier Guitar que, según creía, todo el disco estaba en esta afinación. Guitar Player, que lo entrevistó ese mismo año, recoge otra para este tema, el que cierra el disco: Re# Re# La# La# Do# Re# de grave a agudo, con sonido de drone.",
+        "de": "Aus Flow Critical Lucidity (2024). Moore sagte gegenüber Premier Guitar, er glaube, das ganze Album sei in dieser Stimmung. Guitar Player interviewte ihn im selben Jahr ebenfalls und berichtet für diesen Schlusstrack von einer anderen, dröhnenden Stimmung, von tief nach hoch Dis Dis Ais Ais Cis Dis.",
+        "fr": "Extrait de Flow Critical Lucidity (2024). Moore a dit à Premier Guitar qu'il croyait tout l'album dans cet accordage. Guitar Player, qui l'a aussi interviewé cette année-là, rapporte un autre accordage pour ce morceau, le dernier de l'album : un Ré# Ré# La# La# Do# Ré# en bourdon, du grave à l'aigu."
       },
-      "sources": ["pg-moore"]
+      "sources": ["pg-moore", "gp-flow"]
     },
     {
       "title": "Hypnogram",
