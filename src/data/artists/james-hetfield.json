@@ -4,7 +4,7 @@
     "Metallica"
   ],
   "genre": "metal",
-  "checked": "2026-12-04",
+  "checked": "2026-12-09",
   "status": "sourced",
   "sources": [
     {
@@ -139,6 +139,27 @@
       "title": "Kirk Hammett, String Theory",
       "publisher": "Ernie Ball",
       "read": "2026-12-04"
+    },
+    {
+      "id": "gw-fidelman",
+      "url": "https://www.guitarworld.com/features/greg-fidelman-metallica-72-seasons-gear-secrets",
+      "title": "The guitar gear secrets behind James Hetfield and Kirk Hammett’s tones on 72 Seasons",
+      "publisher": "Guitar World",
+      "read": "2026-12-09"
+    },
+    {
+      "id": "gw-messengers",
+      "url": "https://www.guitarworld.com/news/messengers-james-hetfield-guitars-book",
+      "title": "James Hetfield says “if there was a guitar that changed the course of my history” it was this one – and it’s a cheap copy",
+      "publisher": "Guitar World",
+      "read": "2026-12-09"
+    },
+    {
+      "id": "mr-hetset",
+      "url": "https://www.musicradar.com/guitarist/james-hetfield-signature-emg-hetset-449441",
+      "title": "James Hetfield Signature EMG HetSet",
+      "publisher": "MusicRadar",
+      "read": "2026-12-09"
     }
   ],
   "tunings": [
@@ -354,7 +375,185 @@
       ]
     }
   ],
-  "gear": [],
+  "gear": [
+    {
+      "kind": "guitar",
+      "brand": "ESP",
+      "model": "Explorer",
+      "note": {
+        "en": "For Death Magnetic (2008) he went back to the first Explorers ESP made for him, the ones he had played on the band's first albums. On the Black Album, by his account, it was an ESP Explorer with EMG pickups.",
+        "es": "Para Death Magnetic (2008) volvió a las primeras Explorer que le hizo ESP, las que había tocado en los primeros discos del grupo. En el Black Album, según contó, tocó una ESP Explorer con pastillas EMG.",
+        "de": "Für Death Magnetic (2008) griff er wieder zu den ersten Explorer-Gitarren, die ESP für ihn gebaut hatte und die er auf den ersten Alben der Band gespielt hatte. Auf dem Black Album war es nach eigener Aussage eine ESP Explorer mit EMG-Tonabnehmern.",
+        "fr": "Pour Death Magnetic (2008), il a ressorti les premières Explorer qu'ESP lui avait fabriquées, celles des premiers albums du groupe. Sur le Black Album, d'après lui, c'était une ESP Explorer équipée de micros EMG."
+      },
+      "sources": [
+        "gw-death-magnetic",
+        "gw-black-album"
+      ]
+    },
+    {
+      "kind": "guitar",
+      "brand": "Electra",
+      "model": "Flying Wedge",
+      "note": {
+        "en": "A white Japanese copy of a Gibson Flying V, which Guitar World says he played almost exclusively from 1980 until its headstock snapped in 1984. He went back to it for Death Magnetic, and Greg Fidelman, who co-produced 72 Seasons, says it was on every fast song there.",
+        "es": "Una copia japonesa blanca de una Gibson Flying V; según Guitar World, la tocó casi en exclusiva desde 1980 hasta que se le partió la pala en 1984. Volvió a ella en Death Magnetic, y Greg Fidelman, coproductor de 72 Seasons, cuenta que sonó en todas las canciones rápidas del disco.",
+        "de": "Eine weiße japanische Kopie einer Gibson Flying V, die er laut Guitar World ab 1980 fast ausschließlich spielte, bis 1984 die Kopfplatte abbrach. Für Death Magnetic holte er sie wieder hervor, und Greg Fidelman, Koproduzent von 72 Seasons, sagt, sie sei dort auf jedem schnellen Song zum Einsatz gekommen.",
+        "fr": "Une copie japonaise blanche de Gibson Flying V, qu'il a jouée presque exclusivement, selon Guitar World, de 1980 jusqu'à ce que la tête se casse en 1984. Il l'a reprise pour Death Magnetic, et Greg Fidelman, coproducteur de 72 Seasons, dit qu'elle est sur tous les morceaux rapides de l'album."
+      },
+      "sources": [
+        "gw-messengers",
+        "gw-death-magnetic",
+        "gw-fidelman"
+      ]
+    },
+    {
+      "kind": "guitar",
+      "brand": "ESP",
+      "model": "Snakebyte",
+      "note": {
+        "en": "His signature model. He named one, the Copperhead, as the main guitar of Hardwired... to Self-Destruct, and Greg Fidelman says a copper-colored Snakebyte was used on 72 Seasons.",
+        "es": "Su modelo signature. Según él, una de ellas, la Copperhead, fue la guitarra principal de Hardwired... to Self-Destruct; Greg Fidelman cuenta que en 72 Seasons sonó una Snakebyte color cobre.",
+        "de": "Sein Signature-Modell. Eine davon, die Copperhead, nannte er die Hauptgitarre von Hardwired... to Self-Destruct, und laut Greg Fidelman kam auf 72 Seasons eine kupferfarbene Snakebyte zum Einsatz.",
+        "fr": "Son modèle signature. Il a présenté l'une d'elles, la Copperhead, comme la guitare principale de Hardwired... to Self-Destruct, et d'après Greg Fidelman, une Snakebyte couleur cuivre a servi sur 72 Seasons."
+      },
+      "sources": [
+        "mr-hardwired",
+        "gw-fidelman"
+      ]
+    },
+    {
+      "kind": "guitar",
+      "brand": "ESP",
+      "model": "Vulture",
+      "note": {
+        "en": "A V shape of his own design, which he told Guitar Player in 2017 he had come up with the year before. On the M72 tour in 2023, Chad Zaemisch handed him a black 72 Seasons Vulture with a yellow stripe for the new songs.",
+        "es": "Una forma de V diseñada por él mismo; en 2017 le contó a Guitar Player que la había ideado el año anterior. En la gira M72, en 2023, Chad Zaemisch le daba para las canciones nuevas una Vulture 72 Seasons negra con una franja amarilla.",
+        "de": "Eine V-Form nach seinem eigenen Entwurf, die er sich, wie er 2017 Guitar Player erzählte, im Jahr davor ausgedacht hatte. Auf der M72-Tour 2023 reichte ihm Chad Zaemisch für die neuen Songs eine schwarze 72-Seasons-Vulture mit gelbem Streifen.",
+        "fr": "Une forme en V de sa propre conception, qu'il disait en 2017 à Guitar Player avoir imaginée l'année précédente. Sur la tournée M72, en 2023, Chad Zaemisch lui tendait pour les nouveaux morceaux une Vulture 72 Seasons noire à bande jaune."
+      },
+      "sources": [
+        "gp-hardwired",
+        "gw-zaemisch"
+      ]
+    },
+    {
+      "kind": "guitar",
+      "brand": "Ken Lawrence",
+      "model": "Explorer",
+      "note": {
+        "en": "In 2016 he said it had always been his best-sounding guitar for clean parts.",
+        "es": "En 2016 dijo que siempre había sido su guitarra con mejor sonido para las partes limpias.",
+        "de": "2016 sagte er, für cleane Parts habe sie immer am besten geklungen.",
+        "fr": "En 2016, il disait que c'était depuis toujours sa guitare qui sonnait le mieux en son clair."
+      },
+      "sources": [
+        "mr-hardwired"
+      ]
+    },
+    {
+      "kind": "guitar",
+      "brand": "Line 6",
+      "model": "Variax 700",
+      "note": {
+        "en": "It is called Unforgiven, after the pyrography Dino Muradian burned into it. Modeling inside the guitar lets it sound like an acoustic on stage, without the feedback of a miked hollow guitar in an arena.",
+        "es": "Se llama Unforgiven, por el pirograbado que le hizo Dino Muradian. Su modelado interno le permite sonar como una acústica en directo, sin los acoples de una guitarra hueca microfoneada en un pabellón.",
+        "de": "Sie heißt Unforgiven, nach der Brandmalerei von Dino Muradian. Die Modeling-Elektronik in der Gitarre lässt sie live wie eine Akustik klingen, ohne die Rückkopplungen einer mikrofonierten Hohlkörpergitarre in einer Arena.",
+        "fr": "Elle s'appelle Unforgiven, d'après la pyrogravure de Dino Muradian. La modélisation intégrée lui donne sur scène un son d'acoustique, sans le larsen qu'on aurait en repiquant une guitare creuse dans une grande salle."
+      },
+      "sources": [
+        "gw-zaemisch"
+      ]
+    },
+    {
+      "kind": "pickup",
+      "brand": "EMG",
+      "model": "Het Set",
+      "note": {
+        "en": "His signature set, which EMG began working on with him in 2009. In 2017 he told Guitar Player that his ESPs all had it.",
+        "es": "Su juego de pastillas signature, que EMG empezó a desarrollar con él en 2009. En 2017 le dijo a Guitar Player que lo llevaban todas sus ESP.",
+        "de": "Sein Signature-Set, das EMG ab 2009 mit ihm entwickelte. 2017 sagte er gegenüber Guitar Player, alle seine ESPs seien damit bestückt.",
+        "fr": "Son jeu de micros signature, qu'EMG a commencé à mettre au point avec lui en 2009. En 2017, il disait à Guitar Player que toutes ses ESP en étaient équipées."
+      },
+      "sources": [
+        "mr-hetset",
+        "gp-hardwired"
+      ]
+    },
+    {
+      "kind": "amp",
+      "brand": "Mesa/Boogie",
+      "model": "Mark IIC+",
+      "note": {
+        "en": "He calls it Crunch Berries and said in 2021 that it had been part of his sound since the band found Mesa/Boogie, between Ride the Lightning and Master of Puppets. Greg Fidelman says it was always in the blend of amps on 72 Seasons.",
+        "es": "Lo llama Crunch Berries; en 2021 dijo que formaba parte de su sonido desde que el grupo descubrió Mesa/Boogie, entre Ride the Lightning y Master of Puppets. Según Greg Fidelman, siempre estuvo en la mezcla de amplis de 72 Seasons.",
+        "de": "Er nennt ihn Crunch Berries und sagte 2021, er gehöre zu seinem Sound, seit die Band zwischen Ride the Lightning und Master of Puppets Mesa/Boogie entdeckt habe. Laut Greg Fidelman war er auf 72 Seasons immer Teil der Amp-Mischung.",
+        "fr": "Il l'appelle Crunch Berries et disait en 2021 qu'il faisait partie de sa sonorité depuis que le groupe avait découvert Mesa/Boogie, entre Ride the Lightning et Master of Puppets. D'après Greg Fidelman, il était toujours dans le mélange d'amplis de 72 Seasons."
+      },
+      "sources": [
+        "gw-black-album",
+        "gw-fidelman"
+      ]
+    },
+    {
+      "kind": "amp",
+      "brand": "Fractal Audio Systems",
+      "model": "Axe-Fx",
+      "note": {
+        "en": "Chad Zaemisch says the band moved to it on stage after the show in Antarctica, where amp stacks could not go. In 2017 Hetfield said its sounds were his Mesa/Boogie amps with a little of his Diezel mixed in.",
+        "es": "Según Chad Zaemisch, el grupo lo adoptó en directo después del concierto en la Antártida, adonde no podían llevar pilas de amplis. En 2017 Hetfield contó que sus sonidos eran los de sus Mesa/Boogie con un poco de su Diezel.",
+        "de": "Laut Chad Zaemisch stieg die Band live darauf um, nachdem sie in der Antarktis gespielt hatte, wohin keine Amp-Türme mitdurften. 2017 sagte Hetfield, die Sounds darin seien seine Mesa/Boogie-Amps mit etwas von seinem Diezel.",
+        "fr": "D'après Chad Zaemisch, le groupe l'a adopté en concert après le show en Antarctique, où les murs d'amplis n'avaient pas leur place. En 2017, Hetfield expliquait que ses sons venaient de ses Mesa/Boogie, avec un peu de son Diezel."
+      },
+      "sources": [
+        "gw-zaemisch",
+        "gp-hardwired"
+      ]
+    },
+    {
+      "kind": "amp",
+      "brand": "Marshall",
+      "model": "Super Lead",
+      "note": {
+        "en": "A late-'60s or early-'70s head modded by José Arredondo, who worked on amps for Eddie Van Halen. Dave Friedman fixed it for 72 Seasons, and Greg Fidelman says it ended up on every song.",
+        "es": "Un cabezal de finales de los 60 o principios de los 70 modificado por José Arredondo, que trabajó en amplis de Eddie Van Halen. Dave Friedman lo arregló para 72 Seasons y, según Greg Fidelman, acabó sonando en todas las canciones.",
+        "de": "Ein Topteil aus den späten Sechzigern oder frühen Siebzigern, modifiziert von José Arredondo, der auch Amps von Eddie Van Halen umgebaut hat. Dave Friedman brachte es für 72 Seasons wieder in Ordnung, und laut Greg Fidelman landete es auf jedem Song.",
+        "fr": "Une tête de la fin des années 60 ou du début des années 70, modifiée par José Arredondo, qui a travaillé sur des amplis d'Eddie Van Halen. Dave Friedman l'a remise en état pour 72 Seasons et, d'après Greg Fidelman, elle a fini sur tous les morceaux."
+      },
+      "sources": [
+        "gw-fidelman"
+      ]
+    },
+    {
+      "kind": "amp",
+      "brand": "Roland",
+      "model": "JC-120",
+      "note": {
+        "en": "In 2016 he called it his favorite clean amp. A year later he said the clean sounds in his Fractal came from it.",
+        "es": "En 2016 dijo que era su ampli favorito para el sonido limpio. Un año después contó que los limpios de su Fractal salían de él.",
+        "de": "2016 nannte er ihn seinen liebsten Amp für cleane Sounds. Ein Jahr später sagte er, die Clean-Sounds in seinem Fractal stammten von ihm.",
+        "fr": "En 2016, il en parlait comme de son ampli préféré pour le son clair. Un an plus tard, il expliquait que les sons clairs de son Fractal venaient de lui."
+      },
+      "sources": [
+        "mr-hardwired",
+        "gp-hardwired"
+      ]
+    },
+    {
+      "kind": "pick",
+      "brand": "Dunlop",
+      "model": "Black Fang",
+      "note": {
+        "en": "He worked on it with Dunlop through several versions. In 2016 he said its point and material made it last longer under his harder picking.",
+        "es": "La desarrolló con Dunlop a lo largo de varias versiones. En 2016 dijo que, por la punta y el material, aguantaba más ahora que atacaba más fuerte.",
+        "de": "Er hat es mit Dunlop über mehrere Versionen hinweg entwickelt. 2016 sagte er, dank Spitze und Material halte es länger, seit er härter anschlage.",
+        "fr": "Il l'a mis au point avec Dunlop sur plusieurs versions. En 2016, il disait que sa pointe et sa matière le faisaient durer plus longtemps, maintenant qu'il attaquait plus fort."
+      },
+      "sources": [
+        "mr-hardwired"
+      ]
+    }
+  ],
   "text": {
     "summary": {
       "en": "James Hetfield has recorded with Metallica in standard tuning, a whole step down (Sad But True, Dream No More), a half step down (all of Load, and Fuel) and drop C (St. Anger). On stage the band tunes a half step down. His Ernie Ball signature set, Papa Het's Hardwired Master Cores, runs .011 to .050.",
