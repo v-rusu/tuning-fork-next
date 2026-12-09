@@ -14,12 +14,27 @@
  * its notes from the lowest string up, the tuner link of a site tuning, and
  * its songs by title, each linked to its page with its citations and, when
  * the parts in this tuning are not all of the song's parts, the guitarists
- * whose parts they are; the page's Sources list (`pageSources`, in the order
- * of the rows); the corrections line. No date, strings, setup or notes of the
- * song entries: the song and artist pages have them.
+ * whose parts they are; the guitarists' gear (`bandGear`), only when at least
+ * one of them has gear; the page's Sources list (`pageSources`, numbered in
+ * the order of the rows, then of the gear); the corrections line. No date,
+ * strings, setup or notes of the song entries: the song and artist pages
+ * have them.
  *
- * Chrome: `songs` namespace (`./copy.ts`). Tuning names and notes:
- * `artistText.ts`. Title, description, heading and JSON-LD: `src/lib/seo/songs.ts`.
+ * The gear section: a heading and one sentence, each in the plural form of
+ * the number of guitarists it lists (`band.gear.heading`, `band.gear.intro`),
+ * then each guitarist with gear, in the order of `band.artists`, named and
+ * linked to the artist page, with the gear grouped by kind under the artist
+ * page's kind headings (`gearKindHeading`), each entry its name (`gearName`)
+ * and its citations. The sentence says that the list is what the sources name
+ * for each guitarist, whether or not it was used with this band, because an
+ * artist file does not tie gear to a band; the notes of the entries, which
+ * say when and on what, stay on the artist page. No note, date or "main"
+ * label here. A page whose guitarists have no gear has no trace of the
+ * section: nothing of it is written outside the condition.
+ *
+ * Chrome: `songs` namespace (`./copy.ts`). Tuning names, notes, gear names and
+ * kind headings: `artistText.ts`. Title, description, heading and JSON-LD:
+ * `src/lib/seo/songs.ts`.
  */
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import { getLocalizedPath, type Locale } from '@/i18n/utils';
@@ -36,11 +51,11 @@ import {
   pluralKey,
   songPath,
 } from '@/lib/seo/songs';
-import { bandPageParts, guitaristsCase, rowArtists } from '@/lib/songs/band';
+import { bandGear, bandGearEntries, bandPageParts, guitaristsCase, rowArtists } from '@/lib/songs/band';
 import { citedNumbers } from '@/lib/songs/page';
 import { pageSources } from '@/lib/songs/sources';
 import { bandTunings } from '@/lib/songs/tunings';
-import { notesText, refName } from '@/components/artists/artistText';
+import { gearKindHeading, gearName, notesText, refName } from '@/components/artists/artistText';
 import { songsCopy } from './copy';
 import Corrections from './Corrections.astro';
 import PageCite from './PageCite.astro';
@@ -55,7 +70,8 @@ const { locale, band } = Astro.props;
 const { t, count, around } = songsCopy(locale);
 
 const tunings = bandTunings(band);
-const { sources, cites } = pageSources(bandPageParts(tunings));
+const gear = bandGear(band.artists);
+const { sources, cites, gearCites } = pageSources(bandPageParts(tunings), bandGearEntries(gear));
 
 // The sentence names only what the page of every guitarist it lists has.
 const guitarists = {
@@ -85,6 +101,20 @@ const blocks = tunings.map((tuning) => {
     }),
   };
 });
+
+// Each entry here is one that `bandGearEntries` gave `pageSources`, so `gearCites` has its numbers.
+const gearSection = gear.length > 0 && {
+  heading: count('band.gear.heading', gear.length),
+  intro: count('band.gear.intro', gear.length, { band: band.name }),
+  guitarists: gear.map(({ artist, groups }) => ({
+    name: artist.name,
+    href: getLocalizedPath(`/artists/${artist.slug}`, locale),
+    groups: groups.map((group) => ({
+      heading: gearKindHeading(locale, group.kind, group.entries.length),
+      entries: group.entries.map((entry) => ({ name: gearName(entry.gear), numbers: gearCites.get(entry)! })),
+    })),
+  })),
+};
 
 const { title, description } = bandMeta(locale, band);
 const jsonLd = bandJsonLd(Astro.site, locale, band);
@@ -132,7 +162,33 @@ const jsonLd = bandJsonLd(Astro.site, locale, band);
             </li>
           ))}
         </ul>
-      </section>
+      </section>{gearSection && (
+        <section>
+          <h2 class="text-xl font-semibold text-white mb-4">{gearSection.heading}</h2>
+          <p class="mb-4 text-text-secondary leading-relaxed">{gearSection.intro}</p>
+          <ul class="space-y-4">
+            {gearSection.guitarists.map((guitarist) => (
+              <li class="bg-tuner-card rounded-lg p-5">
+                <h3 class="font-semibold text-white">
+                  <a href={guitarist.href} class="text-primary-500 hover:text-primary-400">{guitarist.name}</a>
+                </h3>
+                <div class="mt-4 pt-4 border-t border-tuner-faded/30 space-y-4">
+                  {guitarist.groups.map((group) => (
+                    <div>
+                      <h4 class="text-sm font-medium text-text-secondary uppercase tracking-wide mb-2">{group.heading}</h4>
+                      <ul class="space-y-2">
+                        {group.entries.map((entry) => (
+                          <li class="text-white">{entry.name}<PageCite locale={locale} numbers={entry.numbers} /></li>
+                        ))}
+                      </ul>
+                    </div>
+                  ))}
+                </div>
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
 
       <PageSources locale={locale} sources={sources} />
 

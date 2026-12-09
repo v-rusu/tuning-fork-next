@@ -134,12 +134,12 @@
     },
     "guitarists": {
       "stringsAndSetup": {
-        "one": "Las cuerdas y el equipo del guitarrista están en su página: {artists}.",
-        "other": "Las cuerdas y el equipo de cada guitarrista están en su página: {artists}."
+        "one": "Las cuerdas y las notas sobre el ajuste están en la página del guitarrista: {artists}.",
+        "other": "Las cuerdas y las notas sobre el ajuste están en la página de cada guitarrista: {artists}."
       },
       "setup": {
-        "one": "Las notas sobre el equipo del guitarrista están en su página: {artists}.",
-        "other": "Las notas sobre el equipo de cada guitarrista están en su página: {artists}."
+        "one": "Las notas sobre el ajuste están en la página del guitarrista: {artists}.",
+        "other": "Las notas sobre el ajuste están en la página de cada guitarrista: {artists}."
       },
       "strings": {
         "one": "La marca y el calibre de las cuerdas del guitarrista están en su página: {artists}.",
@@ -156,6 +156,16 @@
     "partArtists": {
       "one": "{artists} la tocó con esta afinación.",
       "other": "{artists} la tocaron con esta afinación."
+    },
+    "gear": {
+      "heading": {
+        "one": "Equipo del guitarrista",
+        "other": "Equipo de los guitarristas"
+      },
+      "intro": {
+        "one": "Este es el equipo que, según las fuentes, usó el guitarrista, fuera o no con {band}; los detalles, si los hay, están en su página.",
+        "other": "Este es el equipo que, según las fuentes, usó cada guitarrista, fuera o no con {band}; los detalles, si los hay, están en la página de cada uno."
+      }
     },
     "title": [
       "{band}: afinaciones de guitarra por canción",

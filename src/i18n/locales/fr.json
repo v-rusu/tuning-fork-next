@@ -462,9 +462,9 @@
       "other": "{count} morceaux"
     },
     "tunerLink": "Accordeur : {tuning}",
-    "stringSetup": "Cordes et matériel",
+    "stringSetup": "Cordes et réglages",
     "brandAndGauge": "Marque et tirant",
-    "gearNotes": "Notes sur le matériel",
+    "gearNotes": "Notes sur les réglages",
     "gear": "Matériel",
     "gearKinds": {
       "guitar": {

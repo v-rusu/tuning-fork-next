@@ -7,7 +7,8 @@
 import { describe, expect, it } from 'vitest';
 import { getAllArtists } from '../../src/lib/data/artists';
 import { getAllBands, getAllSongs, getBandByName, getBandBySlug, getSongBySlug, getSongOfEntry } from '../../src/lib/data/bands';
-import { bandCounts, bandPageParts, guitaristsCase } from '../../src/lib/songs/band';
+import { bandCounts, bandGear, bandGearEntries, bandPageParts, guitaristsCase } from '../../src/lib/songs/band';
+import { pageSources } from '../../src/lib/songs/sources';
 import { bandTunings } from '../../src/lib/songs/tunings';
 
 describe('the published bands and songs', () => {
@@ -54,6 +55,41 @@ describe('the published bands and songs', () => {
       }
       expect(namesStrings, `${band.name}: strings`).toBe(band.artists.every((artist) => artist.strings.length > 0));
       expect(namesSetup, `${band.name}: setup`).toBe(band.artists.every((artist) => artist.text.setup.length > 0));
+    }
+  });
+
+  it("every band page's data builds: the gear section lists exactly the guitarists with gear, and the rows keep the numbers they have without it", () => {
+    for (const band of getAllBands()) {
+      const parts = bandPageParts(bandTunings(band));
+      const gear = bandGear(band.artists);
+      const rows = pageSources(parts);
+      const page = pageSources(parts, bandGearEntries(gear));
+      expect(gear.map((guitarist) => guitarist.artist), band.name).toEqual(band.artists.filter((artist) => artist.gear.length > 0));
+      for (const { artist, groups } of gear) {
+        // Every entry of the file, each once, as the file's own object.
+        const shown = groups.flatMap((group) => group.entries.map((entry) => entry.gear));
+        expect([shown.length, new Set(shown).size], `${band.name}: ${artist.file}`).toEqual([artist.gear.length, artist.gear.length]);
+        expect(shown.every((entry) => artist.gear.includes(entry)), `${band.name}: ${artist.file}`).toBe(true);
+      }
+      expect(page.sources.slice(0, rows.sources.length), band.name).toEqual(rows.sources);
+      for (const part of parts) expect(page.cites.get(part), `${band.name}: ${part.artist.file} ${part.song.title}`).toEqual(rows.cites.get(part));
+    }
+  });
+
+  it('every gear citation of every published band resolves to the URLs its ids have in its own file', () => {
+    for (const band of getAllBands()) {
+      const entries = bandGearEntries(bandGear(band.artists));
+      const { sources, gearCites } = pageSources(bandPageParts(bandTunings(band)), entries);
+      for (const entry of entries) {
+        const where = `${band.name}: ${entry.artist.file} gear[${entry.artist.gear.indexOf(entry.gear)}]`;
+        const numbers = gearCites.get(entry)!;
+        expect(numbers, where).toEqual([...new Set(numbers)].sort((a, b) => a - b));
+        const urls = (list: string[]) => [...new Set(list)].sort();
+        const cited = numbers.map((number) => sources.find((source) => source.number === number)?.url);
+        const own = entry.gear.sources.map((id) => entry.artist.sources.find((source) => source.id === id)?.url);
+        expect(own, where).not.toContain(undefined);
+        expect(urls(cited as string[]), where).toEqual(urls(own as string[]));
+      }
     }
   });
 

@@ -134,12 +134,12 @@
     },
     "guitarists": {
       "stringsAndSetup": {
-        "one": "Les cordes et le matériel du guitariste figurent sur sa page : {artists}.",
-        "other": "Les cordes et le matériel de chaque guitariste figurent sur sa page : {artists}."
+        "one": "Les cordes et les notes sur les réglages figurent sur la page du guitariste : {artists}.",
+        "other": "Les cordes et les notes sur les réglages figurent sur la page de chaque guitariste : {artists}."
       },
       "setup": {
-        "one": "Les notes sur le matériel du guitariste figurent sur sa page : {artists}.",
-        "other": "Les notes sur le matériel de chaque guitariste figurent sur sa page : {artists}."
+        "one": "Les notes sur les réglages figurent sur la page du guitariste : {artists}.",
+        "other": "Les notes sur les réglages figurent sur la page de chaque guitariste : {artists}."
       },
       "strings": {
         "one": "La marque et le tirant des cordes du guitariste figurent sur sa page : {artists}.",
@@ -156,6 +156,16 @@
     "partArtists": {
       "one": "{artists} l'a joué dans cet accordage.",
       "other": "{artists} l'ont joué dans cet accordage."
+    },
+    "gear": {
+      "heading": {
+        "one": "Matériel du guitariste",
+        "other": "Matériel des guitaristes"
+      },
+      "intro": {
+        "one": "Voici, d'après les sources, le matériel utilisé par le guitariste, avec {band} ou non ; les éventuelles précisions figurent sur sa page.",
+        "other": "Voici, d'après les sources, le matériel utilisé par chaque guitariste, avec {band} ou non ; les éventuelles précisions figurent sur sa page."
+      }
     },
     "title": [
       "{band} : accordages de guitare par morceau",

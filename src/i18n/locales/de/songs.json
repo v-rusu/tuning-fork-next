@@ -157,6 +157,16 @@
       "one": "{artists} spielte ihn in dieser Stimmung.",
       "other": "{artists} spielten ihn in dieser Stimmung."
     },
+    "gear": {
+      "heading": {
+        "one": "Equipment des Gitarristen",
+        "other": "Equipment der Gitarristen"
+      },
+      "intro": {
+        "one": "Hier steht das Equipment, das der Gitarrist den Quellen zufolge nutzte, ob mit {band} oder nicht; etwaige Anmerkungen dazu stehen auf seiner Seite.",
+        "other": "Hier steht für jeden Gitarristen das Equipment, das er den Quellen zufolge nutzte, ob mit {band} oder nicht; etwaige Anmerkungen dazu stehen auf seiner Seite."
+      }
+    },
     "title": [
       "{band}: Gitarrenstimmungen Song für Song",
       "{band}: Gitarrenstimmungen",

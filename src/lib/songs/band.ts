@@ -2,18 +2,21 @@
  * What the band pages (`/bands/<slug>/`) and the band index (`/bands/`)
  * show, decided from the catalogue and `bandTunings`: the counts of the lead,
  * the guitarists named on a song row, the parts and songs in the order the
- * page shows them, and the forms of a cut list of tunings for the meta
- * description.
+ * page shows them, the guitarists of the gear section with their gear and
+ * its entries in the order the page shows them, and the forms of a cut list
+ * of tunings for the meta description.
  *
  * The tunings come in the order of `bandTunings`, most songs first. That
  * order is a count and the page shows it as one: no tuning is called the
- * band's main or usual one.
+ * band's main or usual one. The gear is grouped as the artist page groups it
+ * (`gearByKind`), and no entry is called the main one either.
  *
  * Pure code with relative imports only, so the tests load it directly.
  */
-import type { Artist } from '../data/artistModel';
+import { gearByKind, type Artist, type GearKind } from '../data/artistModel';
 import type { Band, Song, SongPart } from './catalogue';
 import { partArtists } from './page';
+import type { PageGear } from './sources';
 import { bandTunings, type BandTuning, type BandTuningSong } from './tunings';
 
 /** The two numbers of a band page's lead, counted from its list. */
@@ -73,6 +76,49 @@ export function guitaristsCase(artists: Artist[]): GuitaristsCase {
   if (setup) return 'setup';
   if (strings) return 'strings';
   return 'names';
+}
+
+/** A guitarist's gear of one kind, in the file's order. */
+export interface BandGearGroup {
+  kind: GearKind;
+  entries: PageGear[];
+}
+
+/** A guitarist of the band page's gear section, with the gear grouped by kind. */
+export interface BandGuitaristGear {
+  artist: Artist;
+  /** In the order of `GEAR_KINDS`, kinds without entries left out (`gearByKind`). */
+  groups: BandGearGroup[];
+}
+
+/**
+ * The gear section of a band page: each of the band's guitarists
+ * (`band.artists`) whose file lists gear, in the order given, with that gear
+ * grouped by kind as the artist page groups it. A guitarist without gear is
+ * left out; when none has gear the list is empty and the page has no section.
+ * The section shows what the sources name for each guitarist, whether or not
+ * it was used with this band: an artist file does not tie gear to a band.
+ */
+export function bandGear(artists: Artist[]): BandGuitaristGear[] {
+  return artists
+    .filter((artist) => artist.gear.length > 0)
+    .map((artist) => ({
+      artist,
+      groups: gearByKind(artist.gear).map((group) => ({
+        kind: group.kind,
+        entries: group.entries.map((gear) => ({ artist, gear })),
+      })),
+    }));
+}
+
+/**
+ * Every gear entry of the section, in the order the page shows them:
+ * guitarist by guitarist, kind by kind, entry by entry. `pageSources` numbers
+ * them after the parts of the rows (`bandPageParts`), so the rows keep the
+ * numbers they have without the gear.
+ */
+export function bandGearEntries(gear: BandGuitaristGear[]): PageGear[] {
+  return gear.flatMap((guitarist) => guitarist.groups.flatMap((group) => group.entries));
 }
 
 export interface IndexEntry {
