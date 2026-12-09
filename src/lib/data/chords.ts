@@ -60,7 +60,7 @@ export const guitarChords: Chord[] = [
       {
         frets: [-1, 3, 5, 5, 4, 3],
         fingers: [0, 1, 3, 4, 2, 1],
-        baseFret: 1,
+        baseFret: 3,
         barres: [[3, 1, 5]],
       },
     ],
@@ -251,7 +251,7 @@ export const guitarChords: Chord[] = [
       {
         frets: [3, 5, 5, 3, 3, 3],
         fingers: [1, 3, 4, 1, 1, 1],
-        baseFret: 1,
+        baseFret: 3,
         barres: [[3, 0, 5]],
       },
     ],
