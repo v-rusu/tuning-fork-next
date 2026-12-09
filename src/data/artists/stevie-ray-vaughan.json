@@ -243,10 +243,10 @@
       "brand": "Fender",
       "model": "Stratocaster",
       "note": {
-        "en": "In 1984 he said he had recorded everything with Number One, which he called his '59, except the song Lenny, played on the Strat his wife Lenny found for him. René Martinez remembered that guitar on Riviera Paradise too.",
-        "es": "En 1984 dijo que todo lo había grabado con la Number One, a la que llamaba su '59, salvo el tema Lenny, que tocó con la Strat que le encontró su mujer, Lenny. René Martinez recordaba esa guitarra también en Riviera Paradise.",
-        "de": "1984 sagte er, er habe alles mit der Number One aufgenommen, die er seine '59 nannte, außer dem Song Lenny, gespielt auf der Strat, die seine Frau Lenny für ihn gefunden hatte. René Martinez erinnerte sich an diese Gitarre auch auf Riviera Paradise.",
-        "fr": "En 1984, il disait avoir tout enregistré avec la Number One, qu'il appelait sa '59, sauf le morceau Lenny, joué sur la Strat que sa femme Lenny lui avait trouvée. René Martinez se souvenait aussi de cette guitare sur Riviera Paradise."
+        "en": "In 1984 he said he had recorded everything with Number One, which he called his '59, except the song Lenny, played on the Strat his wife Lenny found for him. René Martinez remembered him using it on Riviera Paradise too.",
+        "es": "En 1984 dijo que todo lo había grabado con la Number One, a la que llamaba su '59, salvo el tema Lenny, que tocó con la Strat que le encontró su mujer, Lenny. René Martinez recordaba que también la usó para grabar Riviera Paradise.",
+        "de": "1984 sagte er, er habe alles mit der Number One aufgenommen, die er seine '59 nannte, außer dem Song Lenny, gespielt auf der Strat, die seine Frau Lenny für ihn gefunden hatte. René Martinez erinnerte sich, dass er sie auch für Riviera Paradise nahm.",
+        "fr": "En 1984, il disait avoir tout enregistré avec la Number One, qu'il appelait sa '59, sauf le morceau Lenny, joué sur la Strat que sa femme Lenny lui avait trouvée. René Martinez se souvenait qu'il l'avait aussi prise pour enregistrer Riviera Paradise."
       },
       "sources": ["gp-1984", "mr-martinez", "pg-gear-gallery"]
     },
@@ -291,8 +291,8 @@
       "brand": "Fender",
       "model": "Vibratone",
       "note": {
-        "en": "In 1984 he said the underwater sound of Cold Shot was the Vibratone, which he used instead of his Uni-Vibes. Guitar World names the song Couldn't Stand the Weather too.",
-        "es": "En 1984 contó que el sonido como bajo el agua de Cold Shot salía del Vibratone, que usaba en lugar de sus Uni-Vibe. Guitar World cita también la canción Couldn't Stand the Weather.",
+        "en": "In 1984 he said the underwater sound on Cold Shot was the Vibratone, which he used instead of his Uni-Vibes. Guitar World names the song Couldn't Stand the Weather too.",
+        "es": "En 1984 contó que ese sonido como de debajo del agua de Cold Shot salía del Vibratone, que usaba en lugar de sus Uni-Vibe. Guitar World cita también la canción Couldn't Stand the Weather.",
         "de": "1984 sagte er, der Unterwassersound von Cold Shot komme vom Vibratone, das er statt seiner Uni-Vibes benutze. Guitar World nennt auch den Song Couldn't Stand the Weather.",
         "fr": "En 1984, il expliquait que le son « sous l'eau » de Cold Shot venait du Vibratone, qu'il utilisait à la place de ses Uni-Vibe. Guitar World cite aussi le morceau Couldn't Stand the Weather."
       },
@@ -303,10 +303,10 @@
       "brand": "Marshall",
       "model": "Major",
       "note": {
-        "en": "Guitar World writes that from 1988 his stage amps came down to the Dumbles and a 200-watt Major, and that when the Major lasted the set he closed with Voodoo Child (Slight Return) on it. In Craig Hopkins's list of the 1985 rig it sometimes took the place of the second Dumble.",
-        "es": "Según Guitar World, desde 1988 sus amplificadores de escenario se redujeron a los Dumble y un Major de 200 vatios, y cuando el Major aguantaba todo el concierto, cerraba con Voodoo Child (Slight Return) tocando con él. En la lista de Craig Hopkins del equipo de 1985, a veces sustituía al segundo Dumble.",
-        "de": "Laut Guitar World bestand seine Bühnenanlage ab 1988 nur noch aus den Dumbles und einem 200-Watt-Major, und wenn der Major das Konzert durchhielt, spielte er darüber zum Schluss Voodoo Child (Slight Return). In Craig Hopkins' Liste der Anlage von 1985 ersetzte er manchmal den zweiten Dumble.",
-        "fr": "D'après Guitar World, à partir de 1988 ses amplis de scène se résumaient aux Dumble et à un Major de 200 watts, et quand le Major tenait tout le concert, il finissait dessus avec Voodoo Child (Slight Return). Dans la liste du matériel de 1985 dressée par Craig Hopkins, il remplaçait parfois la deuxième Dumble."
+        "en": "Guitar World writes that from 1988 his stage amps came down to the Dumbles and a 200-watt Major, and that when the Major lasted the set he closed with Voodoo Child (Slight Return) on it. In the list of his 1985 rig by Craig Hopkins, it sometimes stood in for the second Dumble.",
+        "es": "Según Guitar World, desde 1988 sus amplificadores de escenario se redujeron a los Dumble y un Major de 200 vatios, y cuando el Major aguantaba todo el concierto, lo usaba para cerrar con Voodoo Child (Slight Return). En la lista que hizo Craig Hopkins de su equipo de 1985, a veces sustituía al segundo Dumble.",
+        "de": "Laut Guitar World bestand seine Bühnenanlage ab 1988 nur noch aus den Dumbles und einem 200-Watt-Major, und wenn der Major das Konzert durchhielt, spielte er darüber zum Schluss Voodoo Child (Slight Return). In der Liste von Craig Hopkins zu seiner Anlage von 1985 ersetzte er manchmal den zweiten Dumble.",
+        "fr": "D'après Guitar World, à partir de 1988 ses amplis de scène se résumaient aux Dumble et à un Major de 200 watts, et quand le Major tenait tout le concert, il s'en servait pour finir avec Voodoo Child (Slight Return). Dans la liste du matériel de 1985 dressée par Craig Hopkins, il remplaçait parfois la deuxième Dumble."
       },
       "sources": ["gw-srv-rig", "pg-gear-gallery"]
     },
@@ -342,7 +342,7 @@
         "en": "Guitar World writes that he added an original 1960s one in 1988, to get closer to the sounds of Jimi Hendrix. His amp tech César Diaz fitted it with matched germanium transistors.",
         "es": "Según Guitar World, en 1988 añadió uno original de los años 60 para acercarse al sonido de Jimi Hendrix. Su técnico de amplificadores, César Diaz, le puso transistores de germanio emparejados.",
         "de": "Laut Guitar World nahm er 1988 ein Original aus den 60ern dazu, um näher an den Sound von Jimi Hendrix zu kommen. Sein Verstärkertechniker César Diaz baute aufeinander abgestimmte Germaniumtransistoren ein.",
-        "fr": "D'après Guitar World, il en a ajouté une d'origine, des années 60, en 1988, pour se rapprocher du son de Jimi Hendrix. Son technicien amplis, César Diaz, y a monté des transistors au germanium appairés."
+        "fr": "D'après Guitar World, il a ajouté en 1988 une Fuzz Face originale des années 60, pour se rapprocher du son de Jimi Hendrix. Son technicien amplis, César Diaz, y a monté des transistors au germanium appairés."
       },
       "sources": ["gw-srv-rig", "pg-gear-gallery"]
     },
@@ -351,9 +351,9 @@
       "brand": "Tycobrahe",
       "model": "Octavia",
       "note": {
-        "en": "César Diaz found three that had never been used, and they replaced the Roger Mayer Octavias he had played before. By René Martinez's account, Vaughan thought it the best Octavia he had ever heard.",
+        "en": "César Diaz found three that had never been used, and they replaced the Roger Mayer Octavias he had played before. René Martinez said Vaughan thought it the best Octavia he had ever heard.",
         "es": "César Diaz encontró tres sin estrenar, que sustituyeron a los Octavia de Roger Mayer que había usado antes. Según René Martinez, a Vaughan le parecía el mejor Octavia que había oído nunca.",
-        "de": "César Diaz trieb drei unbenutzte auf, die die Octavias von Roger Mayer ablösten, die er vorher gespielt hatte. Nach René Martinez hielt Vaughan es für das beste Octavia, das er je gehört hatte.",
+        "de": "César Diaz trieb drei unbenutzte auf; sie lösten die Octavias von Roger Mayer ab, die er vorher gespielt hatte. Laut René Martinez hielt Vaughan es für das beste Octavia, das er je gehört hatte.",
         "fr": "César Diaz en a déniché trois jamais utilisées, qui ont remplacé les Octavia de Roger Mayer dont il se servait avant. D'après René Martinez, Vaughan la trouvait meilleure que toutes les Octavia qu'il avait entendues."
       },
       "sources": ["gw-srv-rig", "pg-gear-gallery"]
