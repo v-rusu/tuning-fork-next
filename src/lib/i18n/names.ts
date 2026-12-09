@@ -6,8 +6,10 @@
  * They are read at build time from strings that already exist in the locale
  * files (`seo.genreNames`, `tunings`, `tuningDescriptions.guitar`), through the
  * helpers `src/lib/seo/meta.ts` exports, so the body of a page shows the same
- * name as its title and its breadcrumb. As in `meta.ts`, a name without a
- * translation falls back to the English data.
+ * name as its title and its breadcrumb. As in `meta.ts`, a genre's name without
+ * a translation falls back to the English data, and so does a guitar tuning's
+ * description. A tuning's name does not: `tuningName` throws on a missing or
+ * empty `tunings.<id>`, failing the build.
  */
 import type { Locale } from '@/i18n/utils';
 import { optional, tuningName } from '@/lib/seo/meta';
@@ -16,7 +18,8 @@ import type { Tuning } from '@/lib/data/instruments';
 
 /**
  * An app tuning's name, as the page titles and the JSON-LD breadcrumbs give it:
- * the `tunings` namespace, else the English data name.
+ * `tunings.<id>` of the locale file. It has no fallback: a missing or empty
+ * name throws, failing the build.
  */
 export { tuningName };
 
