@@ -13,8 +13,11 @@
  */
 import {
   ARTIST_LOCALES,
+  GEAR_KINDS,
+  MAX_GEAR,
   tuningKey,
   type Artist,
+  type ArtistGear,
   type ArtistSource,
   type ArtistStrings,
   type ArtistTuning,
@@ -48,13 +51,18 @@ const NOTE = /^[A-G](#|b)?\d?$/;
 const LANGUAGE = /^[a-z]{2,3}(-[A-Za-z0-9]{2,8})*$/;
 const MAX_GAUGE = 0.2;
 
-const TOP_FIELDS = ['name', 'bands', 'genre', 'checked', 'status', 'sources', 'tunings', 'songs', 'strings', 'text'];
+const TOP_FIELDS = ['name', 'bands', 'genre', 'checked', 'status', 'sources', 'tunings', 'songs', 'strings', 'gear', 'text'];
 const SOURCE_FIELDS = ['id', 'url', 'title', 'publisher', 'read', 'language'];
 const TUNING_FIELDS = ['tuning', 'note', 'sources'];
 const SONG_FIELDS = ['title', 'tuning', 'band', 'slug', 'note', 'sources'];
 /** A song's `slug`: lower-case ASCII letters and digits in groups joined by single hyphens. */
 const SONG_SLUG = /^[a-z0-9]+(-[a-z0-9]+)*$/;
 const STRINGS_FIELDS = ['brand', 'set', 'gauges', 'range', 'note', 'sources'];
+const GEAR_FIELDS = ['kind', 'brand', 'model', 'note', 'sources'];
+const GEAR_BRAND = 'who made it, as the company writes its name ("Fender", "Electro-Harmonix"), or the builder of a hand-built instrument';
+const GEAR_MODEL = 'the product as the maker or the source names it, without the brand ("Jaguar", "DS-1 Distortion")';
+/** Every kind of statement that must cite a source. */
+const NEEDS_SOURCE = 'on a sourced artist every tuning, song, strings entry, gear entry, summary and paragraph cites a source';
 
 type Json = Record<string, unknown>;
 const isObject = (value: unknown): value is Json => typeof value === 'object' && value !== null && !Array.isArray(value);
@@ -233,6 +241,9 @@ function checkArtist(
     });
   }
 
+  // Gear
+  const gear = checkGear(data.gear, checks);
+
   // Texts
   let text: Artist['text'] | undefined;
   if (!isObject(data.text)) {
@@ -280,14 +291,67 @@ function checkArtist(
     siteTunings: [...new Map(tunings.flatMap((t) => (t.ref.kind === 'site' ? [[t.ref.tuning.id, t.ref.tuning]] : []))).values()],
     songs,
     strings,
+    gear,
     text,
   };
 }
 
-/** Every source id the file cites: on tunings, songs, strings, the summary and the setup paragraphs. */
+/**
+ * The gear entries, in the file's order, of those that are valid. A file
+ * whose `gear` has any problem is refused, so the list is whole whenever the
+ * artist loads.
+ */
+function checkGear(value: unknown, checks: Checks): ArtistGear[] {
+  const { problem } = checks;
+  const gear: ArtistGear[] = [];
+  if (!Array.isArray(value)) {
+    problem('gear', 'must be a list (an empty list if none)');
+    return gear;
+  }
+  if (value.length > MAX_GEAR) {
+    problem(
+      'gear',
+      `${value.length} entries, more than the limit of ${MAX_GEAR}: keep those the sources tie most closely to the guitarist and list the others in the research note`,
+    );
+  }
+  /** The first index of each kind, brand and model, compared exactly. */
+  const firstIndex = new Map<string, number>();
+  value.forEach((entry, index) => {
+    const at = `gear[${index}]`;
+    if (!isObject(entry)) return problem(at, 'must be an object { kind, brand, model, note, sources }');
+    unknownFields(entry, GEAR_FIELDS, at, problem);
+    const kinds = GEAR_KINDS.map((kind) => JSON.stringify(kind)).join(', ');
+    const kind = GEAR_KINDS.find((known) => known === entry.kind);
+    if (entry.kind === undefined) problem(`${at}.kind`, `missing: one of ${kinds}`);
+    else if (!kind) problem(`${at}.kind`, `${JSON.stringify(entry.kind)} is not a kind of gear: write one of ${kinds}`);
+    const { brand, model } = entry;
+    if (!isText(brand)) problem(`${at}.brand`, `${brand === undefined ? 'missing' : 'must be text'}: ${GEAR_BRAND}`);
+    if (!isText(model)) problem(`${at}.model`, `${model === undefined ? 'missing' : 'must be text'}: ${GEAR_MODEL}`);
+    else if (isText(brand) && model.toLowerCase().startsWith(`${brand.toLowerCase()} `)) {
+      problem(`${at}.model`, `"${model}" starts with the brand "${brand}": write the model without it ("${model.slice(brand.length + 1)}")`);
+    }
+    const note = checkNote(entry.note, `${at}.note`, checks);
+    const sources = checkSourceRefs(entry.sources, `${at}.sources`, checks);
+    if (!kind || !isText(brand) || !isText(model)) return;
+    const key = JSON.stringify([kind, brand, model]);
+    const first = firstIndex.get(key);
+    if (first !== undefined) {
+      problem(
+        at,
+        `the same kind, brand and model as gear[${first}] (${kind}, ${brand} ${model}): two instruments of one model are one entry, whose note tells them apart`,
+      );
+    } else {
+      firstIndex.set(key, index);
+    }
+    gear.push({ kind, brand, model, ...(note !== undefined && { note }), sources });
+  });
+  return gear;
+}
+
+/** Every source id the file cites: on tunings, songs, strings, gear, the summary and the setup paragraphs. */
 function citedIds(data: Json): string[] {
   const lists: unknown[] = [];
-  for (const field of ['tunings', 'songs', 'strings'] as const) {
+  for (const field of ['tunings', 'songs', 'strings', 'gear'] as const) {
     const entries = data[field];
     if (Array.isArray(entries)) for (const entry of entries) if (isObject(entry)) lists.push(entry.sources);
   }
@@ -411,7 +475,7 @@ function checkNote(value: unknown, at: string, checks: Checks): LocalizedText | 
 
 function checkSourceRefs(value: unknown, at: string, { problem, sourceIds }: Checks): string[] {
   if (value === undefined) {
-    problem(at, 'missing: on a sourced artist every tuning, song, strings entry, summary and paragraph cites a source');
+    problem(at, `missing: ${NEEDS_SOURCE}`);
     return [];
   }
   if (!Array.isArray(value)) {
@@ -419,7 +483,7 @@ function checkSourceRefs(value: unknown, at: string, { problem, sourceIds }: Che
     return [];
   }
   if (value.length === 0) {
-    problem(at, 'empty: on a sourced artist every tuning, song, strings entry, summary and paragraph cites a source');
+    problem(at, `empty: ${NEEDS_SOURCE}`);
   }
   value.forEach((id, index) => {
     if (typeof id !== 'string' || !sourceIds.has(id)) {

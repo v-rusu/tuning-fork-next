@@ -12,14 +12,18 @@
  *   ("D2 G2 C3 F3 A3 D4", "G D G B D"), as the tuner pages write them, in every
  *   language. Never a local note name with a scientific octave number: in
  *   French the 440 Hz A is "La3", so "La3" for A3 would name the wrong octave.
+ * - A gear entry is named by its brand and model ("Fender Jaguar", `gearName`)
+ *   under the heading of its kind in the page's language (`gearKindHeading`).
  *
- * Artist names, band names, song titles and source titles are never translated.
+ * Artist names, band names, song titles, source titles and the names of gear
+ * are never translated.
  */
 import type { Locale } from '@/i18n/utils';
 import type { Artist, ArtistStrings, TuningRef } from '@/lib/data/artists';
-import { formatGauge, gaugeSpan, type LocalizedText } from '@/lib/data/artistModel';
+import { formatGauge, gaugeSpan, gearName, type GearKind, type LocalizedText } from '@/lib/data/artistModel';
 import type { Tuning } from '@/lib/data/instruments';
 import { tuningName } from '@/lib/i18n/names';
+import { pageCopy } from './copy';
 
 /** A text of the model in the page's language. */
 export function localized(text: LocalizedText | undefined, locale: Locale, where: string): string {
@@ -60,10 +64,24 @@ export function firstTuningName(locale: Locale, artist: Artist): string {
 /** The notes line of a tuning: its notes from the lowest string up, in letters, space-separated. */
 export const notesText = (ref: TuningRef) => refNotes(ref).join(' ');
 
-export { formatGauge, gaugeSpan };
+export { formatGauge, gaugeSpan, gearName };
 
 /** "Dean Markley Nickel Steel": brand and set name. */
 export const stringsName = (strings: ArtistStrings) => (strings.set ? `${strings.brand} ${strings.set}` : strings.brand);
+
+/**
+ * The heading of a kind of gear over `count` entries, in the page's language:
+ * the singular over one entry, the plural over several ("Guitar", "Guitars"),
+ * from `artists.gearKinds.<kind>.one` and `.other`. A form missing in a locale
+ * file fails the build of a page that reads it; `tests/artists/gear.test.ts`
+ * checks that every kind has both in the four files. For one to twelve
+ * entries (`MAX_GEAR`) this is the form `Intl.PluralRules` gives in en, es, de
+ * and fr. Every page that heads gear by kind calls it, so the labels are
+ * written once.
+ */
+export function gearKindHeading(locale: Locale, kind: GearKind, count: number): string {
+  return pageCopy(locale, 'artists').t(`gearKinds.${kind}.${count === 1 ? 'one' : 'other'}`);
+}
 
 /** The band line under the name: the bands as the data names them. */
 export const bandsText = (artist: Artist) => (artist.bands.length > 0 ? artist.bands.join(', ') : undefined);

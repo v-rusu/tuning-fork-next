@@ -429,6 +429,33 @@
     "stringSetup": "Strings and setup",
     "brandAndGauge": "Brand and gauge",
     "gearNotes": "Setup notes",
+    "gear": "Gear",
+    "gearKinds": {
+      "guitar": {
+        "one": "Guitar",
+        "other": "Guitars"
+      },
+      "pickup": {
+        "one": "Pickup",
+        "other": "Pickups"
+      },
+      "amp": {
+        "one": "Amp",
+        "other": "Amps"
+      },
+      "effect": {
+        "one": "Effect",
+        "other": "Effects"
+      },
+      "tuner": {
+        "one": "Tuner",
+        "other": "Tuners"
+      },
+      "pick": {
+        "one": "Pick",
+        "other": "Picks"
+      }
+    },
     "sources": "Sources",
     "corrections": "If you spot a mistake on this page, email us at {email}.",
     "openTuner": "Open the tuner",
