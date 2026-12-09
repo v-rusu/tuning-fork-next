@@ -2,7 +2,7 @@
   "name": "Dave Mustaine",
   "bands": ["Megadeth"],
   "genre": "metal",
-  "checked": "2026-12-04",
+  "checked": "2026-12-09",
   "status": "sourced",
   "sources": [
     {
@@ -88,6 +88,34 @@
       "title": "Dave Mustaine unveils signature Cleartone strings",
       "publisher": "MusicRadar",
       "read": "2026-12-04"
+    },
+    {
+      "id": "gw-mustaine-life",
+      "url": "https://www.guitarworld.com/artists/guitarists/dave-mustaine-a-life-in-guitars",
+      "title": "“Slayer’s Kerry King saw Mustaine rip it up on this guitar, leading to him accepting the offer to join Megadeth… for three weeks”: Dave Mustaine’s life in guitars – how the Megadeth main man weaponized the Flying V",
+      "publisher": "Guitar World",
+      "read": "2026-12-09"
+    },
+    {
+      "id": "gw-budget-amp",
+      "url": "https://www.guitarworld.com/artists/guitarists/the-budget-amp-that-defined-the-sound-of-early-megadeth",
+      "title": "The budget amp that defined the sound of early Megadeth: “I laugh whenever people ask about my tone in the beginning”",
+      "publisher": "Guitar World",
+      "read": "2026-12-09"
+    },
+    {
+      "id": "pg-rockman",
+      "url": "https://www.premierguitar.com/news/mxr-rockman",
+      "title": "MXR Launches the Rockman X100",
+      "publisher": "Premier Guitar",
+      "read": "2026-12-09"
+    },
+    {
+      "id": "mr-thrash-factor",
+      "url": "https://www.musicradar.com/news/seymour-duncan-recreates-the-sound-of-megadeths-rust-in-peace-with-dave-mustaine-thrash-factor-pickup",
+      "title": "Seymour Duncan recreates the sound of Megadeth’s Rust In Peace with Dave Mustaine Thrash Factor pickup",
+      "publisher": "MusicRadar",
+      "read": "2026-12-09"
     }
   ],
   "tunings": [
@@ -188,7 +216,152 @@
       "sources": ["pg-megalife", "pg-rr-2022", "pg-dystopia", "mr-cleartone"]
     }
   ],
-  "gear": [],
+  "gear": [
+    {
+      "kind": "guitar",
+      "brand": "Gibson",
+      "model": "Flying V EXP",
+      "note": {
+        "en": "He became a Gibson ambassador in 2021. Premier Guitar wrote in 2022 that he went straight to this signature model, and to his signature Songwriter acoustic, for the sessions of The Sick, the Dying… and the Dead!",
+        "es": "Se hizo embajador de Gibson en 2021. Premier Guitar escribió en 2022 que para las sesiones de The Sick, the Dying… and the Dead! fue directo a este modelo signature y a su acústica signature Songwriter.",
+        "de": "2021 wurde er Markenbotschafter von Gibson. Premier Guitar schrieb 2022, für die Aufnahmen zu The Sick, the Dying… and the Dead! habe er gleich zu diesem Signature-Modell gegriffen, dazu zu seiner Signature-Akustikgitarre Songwriter.",
+        "fr": "Il est devenu ambassadeur de Gibson en 2021. Premier Guitar écrivait en 2022 que pour les sessions de The Sick, the Dying… and the Dead!, il était allé droit à ce modèle signature et à sa guitare acoustique signature Songwriter."
+      },
+      "sources": ["pg-rr-2022", "pg-megalife"]
+    },
+    {
+      "kind": "guitar",
+      "brand": "Jackson",
+      "model": "King V",
+      "note": {
+        "en": "Guitar World writes that his silver one, Number One, is on almost every classic Megadeth record from Peace Sells… But Who's Buying? (1986) on. From 1986 he also played a white one and a black King V Custom.",
+        "es": "Guitar World escribe que la plateada, Number One, suena en casi todos los discos clásicos de Megadeth desde Peace Sells… But Who's Buying? (1986). Desde 1986 tocó también una blanca y una King V Custom negra.",
+        "de": "Laut Guitar World ist seine silberne, Number One, auf fast jeder klassischen Megadeth-Platte ab Peace Sells… But Who's Buying? (1986) zu hören. Ab 1986 spielte er außerdem eine weiße und eine schwarze King V Custom.",
+        "fr": "Selon Guitar World, l'argentée, surnommée Number One, s'entend sur presque tous les disques classiques de Megadeth à partir de Peace Sells… But Who's Buying? (1986). Dès 1986, il jouait aussi une blanche et une King V Custom noire."
+      },
+      "sources": ["gw-mustaine-life"]
+    },
+    {
+      "kind": "guitar",
+      "brand": "Dean",
+      "model": "VMNT",
+      "note": {
+        "en": "He mostly played Jacksons, with a short spell at ESP, until he joined Dean in the mid-2000s. This signature model was shown at NAMM in January 2007, and his 2016 gear list has two.",
+        "es": "Tocó sobre todo Jackson, con un breve paso por ESP, hasta que fichó por Dean a mediados de los 2000. Este modelo signature se presentó en el NAMM en enero de 2007, y su lista de equipo de 2016 incluye dos.",
+        "de": "Er spielte überwiegend Jackson, mit einem kurzen Abstecher zu ESP, bis er Mitte der 2000er zu Dean ging. Dieses Signature-Modell wurde im Januar 2007 auf der NAMM vorgestellt, und seine Ausrüstungsliste von 2016 nennt zwei davon.",
+        "fr": "Il a surtout joué des Jackson, avec un bref passage chez ESP, jusqu'à son arrivée chez Dean au milieu des années 2000. Ce modèle signature a été présenté au NAMM en janvier 2007, et la liste de son matériel de 2016 en compte deux."
+      },
+      "sources": ["gw-mustaine-life", "pg-dystopia"]
+    },
+    {
+      "kind": "guitar",
+      "brand": "B.C. Rich",
+      "model": "Bich",
+      "note": {
+        "en": "Guitar World writes that this guitar and a second Bich were his main guitars until he moved to Jackson Vs in 1986. David Ellefson, cofounder and bassist of Megadeth, said the two of them wrote the band's first two records with Mustaine on a Bich.",
+        "es": "Guitar World escribe que esta y una segunda Bich fueron sus guitarras principales hasta que pasó a las V de Jackson en 1986. David Ellefson, cofundador y bajista de Megadeth, contó que los dos compusieron los dos primeros discos del grupo con Mustaine tocando una Bich.",
+        "de": "Laut Guitar World waren diese und eine zweite Bich seine Hauptgitarren, bis er 1986 zu Jackson-Vs wechselte. David Ellefson, Mitgründer und Bassist von Megadeth, erzählte, die beiden hätten die ersten zwei Platten der Band geschrieben, Mustaine auf einer Bich.",
+        "fr": "Selon Guitar World, celle-ci et une deuxième Bich ont été ses guitares principales jusqu'à son passage aux V de Jackson en 1986. David Ellefson, cofondateur et bassiste de Megadeth, racontait que tous deux avaient composé les deux premiers disques du groupe, Mustaine sur une Bich."
+      },
+      "sources": ["gw-mustaine-life", "pg-dystopia"]
+    },
+    {
+      "kind": "pickup",
+      "brand": "Seymour Duncan",
+      "model": "JB",
+      "note": {
+        "en": "It was the bridge pickup of the Jackson King V he recorded Rust in Peace (1990) with. He said that one sounded unlike a stock JB, and in 2017 Seymour Duncan recreated it, with a changed winding, as his Thrash Factor.",
+        "es": "Era la pastilla del puente de la Jackson King V con la que grabó Rust in Peace (1990). Él decía que aquella sonaba distinta de una JB de serie, y en 2017 Seymour Duncan la recreó, cambiando el bobinado, como su Thrash Factor.",
+        "de": "Es war der Steg-Tonabnehmer der Jackson King V, mit der er Rust in Peace (1990) aufnahm. Nach seinen Worten klang dieser anders als ein JB von der Stange, und 2017 baute Seymour Duncan ihn mit geänderter Wicklung als seinen Thrash Factor nach.",
+        "fr": "C'était le micro chevalet de la Jackson King V avec laquelle il a enregistré Rust in Peace (1990). Il disait que celui-là sonnait autrement qu'un JB de série, et en 2017 Seymour Duncan l'a recréé, avec un bobinage modifié, sous le nom de Thrash Factor."
+      },
+      "sources": ["mr-thrash-factor", "gw-mustaine-life"]
+    },
+    {
+      "kind": "amp",
+      "brand": "Marshall",
+      "model": "JCM800",
+      "note": {
+        "en": "In his 2022 gear list, with a Marshall 1959RR Randy Rhoads head. That year he told Premier Guitar that Marshalls are all the band uses in the studio.",
+        "es": "En su lista de equipo de 2022, junto a un cabezal Marshall 1959RR Randy Rhoads. Ese año dijo a Premier Guitar que en el estudio el grupo solo usa Marshall.",
+        "de": "In seiner Ausrüstungsliste von 2022, neben einem Topteil Marshall 1959RR Randy Rhoads. Im selben Jahr sagte er Premier Guitar, im Studio nutze die Band nur Marshall.",
+        "fr": "Dans la liste de son matériel de 2022, à côté d'une tête Marshall 1959RR Randy Rhoads. Cette année-là, il disait à Premier Guitar qu'en studio le groupe n'utilise que du Marshall."
+      },
+      "sources": ["pg-megalife"]
+    },
+    {
+      "kind": "amp",
+      "brand": "Marshall",
+      "model": "JVM410HJS",
+      "note": {
+        "en": "Premier Guitar listed it in 2026 in his studio gear for Megadeth, the band's final album. His 2016 gear list has a JVM410H.",
+        "es": "Premier Guitar lo incluyó en 2026 en su equipo de estudio para Megadeth, el último disco del grupo. Su lista de 2016 tiene un JVM410H.",
+        "de": "Premier Guitar führte ihn 2026 in seiner Studioausrüstung für Megadeth, das letzte Album der Band. Seine Liste von 2016 nennt einen JVM410H.",
+        "fr": "Premier Guitar le citait en 2026 dans son matériel de studio pour Megadeth, le dernier album du groupe. Sa liste de 2016 donne un JVM410H."
+      },
+      "sources": ["pg-final-album", "pg-dystopia"]
+    },
+    {
+      "kind": "amp",
+      "brand": "Neural DSP",
+      "model": "Quad Cortex",
+      "note": {
+        "en": "Live in 2022, set to Marshall sounds. Premier Guitar writes that he dropped his Axe-Fx for it after seeing the one lead guitarist Kiko Loureiro used at rehearsals.",
+        "es": "En directo en 2022, con sonidos de Marshall. Premier Guitar cuenta que dejó su Axe-Fx por él después de ver el del guitarrista solista Kiko Loureiro en los ensayos.",
+        "de": "Live 2022, mit Marshall-Sounds. Laut Premier Guitar gab er sein Axe-Fx dafür auf, nachdem er bei den Proben das Gerät von Leadgitarrist Kiko Loureiro gesehen hatte.",
+        "fr": "En concert en 2022, réglé sur des sons Marshall. Selon Premier Guitar, il a lâché son Axe-Fx pour lui après avoir vu celui du guitariste soliste Kiko Loureiro en répétition."
+      },
+      "sources": ["pg-rr-2022", "pg-megalife"]
+    },
+    {
+      "kind": "amp",
+      "brand": "Scholz Research & Development",
+      "model": "Rockman",
+      "note": {
+        "en": "He told Guitar World in 2026 that he used it on Killing Is My Business… and Business Is Good! (1985) and Peace Sells… But Who's Buying? (1986). Tom Scholz, the guitarist who founded Boston, designed it as a headphone amp.",
+        "es": "Contó a Guitar World en 2026 que lo usó en Killing Is My Business… and Business Is Good! (1985) y en Peace Sells… But Who's Buying? (1986). Lo diseñó como amplificador de auriculares Tom Scholz, el guitarrista que fundó Boston.",
+        "de": "Er erzählte Guitar World 2026, er habe ihn auf Killing Is My Business… and Business Is Good! (1985) und Peace Sells… But Who's Buying? (1986) benutzt. Entworfen hat ihn Tom Scholz, Gitarrist und Gründer von Boston, als Kopfhörerverstärker.",
+        "fr": "Il a raconté à Guitar World en 2026 s'en être servi sur Killing Is My Business… and Business Is Good! (1985) et Peace Sells… But Who's Buying? (1986). Tom Scholz, le guitariste fondateur de Boston, l'avait conçu comme ampli pour casque."
+      },
+      "sources": ["gw-budget-amp", "pg-rockman"]
+    },
+    {
+      "kind": "effect",
+      "brand": "TWA",
+      "model": "Chemical Z",
+      "note": {
+        "en": "Premier Guitar listed this overdrive in 2026 in his studio gear for Megadeth, next to a Fortin ZUUL+ noise gate.",
+        "es": "Premier Guitar incluyó este overdrive en 2026 en su equipo de estudio para Megadeth, junto a una puerta de ruido Fortin ZUUL+.",
+        "de": "Premier Guitar führte diesen Overdrive 2026 in seiner Studioausrüstung für Megadeth, neben dem Noise-Gate Fortin ZUUL+.",
+        "fr": "Premier Guitar citait cet overdrive en 2026 dans son matériel de studio pour Megadeth, à côté d'un noise gate Fortin ZUUL+."
+      },
+      "sources": ["pg-final-album"]
+    },
+    {
+      "kind": "effect",
+      "brand": "MXR",
+      "model": "Phase 90",
+      "note": {
+        "en": "Premier Guitar listed it in 2026 in his studio gear for Megadeth, with an MXR Flanger.",
+        "es": "Premier Guitar lo incluyó en 2026 en su equipo de estudio para Megadeth, con un MXR Flanger.",
+        "de": "Premier Guitar führte ihn 2026 zusammen mit einem MXR Flanger in seiner Studioausrüstung für Megadeth.",
+        "fr": "Premier Guitar le citait en 2026 dans son matériel de studio pour Megadeth, avec un MXR Flanger."
+      },
+      "sources": ["pg-final-album"]
+    },
+    {
+      "kind": "effect",
+      "brand": "Boss",
+      "model": "SD-1 Super OverDrive",
+      "note": {
+        "en": "In his 2016 gear list, with an Xotic Effects BB Preamp and an XTS Precision Multi-Drive.",
+        "es": "En su lista de equipo de 2016, con un Xotic Effects BB Preamp y un XTS Precision Multi-Drive.",
+        "de": "In seiner Ausrüstungsliste von 2016, neben einem Xotic Effects BB Preamp und einem XTS Precision Multi-Drive.",
+        "fr": "Dans la liste de son matériel de 2016, avec un Xotic Effects BB Preamp et un XTS Precision Multi-Drive."
+      },
+      "sources": ["pg-dystopia"]
+    }
+  ],
   "text": {
     "summary": {
       "en": "Dave Mustaine almost always played in standard tuning, as Guitar World put it in 2009, although Hal Leonard transcribes Peace Sells a quarter step down and À Tout le Monde, Train of Consequences and Angry Again a half step down. Megadeth recorded The Sick, the Dying… and the Dead! in D standard. His Gibson signature strings, .010-.052, followed Cleartone sets, .010-.052 for standard and .011-.054 for D standard.",
