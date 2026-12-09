@@ -16,7 +16,8 @@ export interface ChordPosition {
   frets: number[];
   // finger positions (0 = none, 1-4 = finger number)
   fingers: number[];
-  // starting fret for barre chords
+  // the fret the chart's first row stands for: 1 means the chart starts at the
+  // nut, which ChordDiagram then draws; above 1 it writes the number instead
   baseFret: number;
   // barres: [fret, startString, endString]
   barres?: [number, number, number][];
@@ -60,7 +61,7 @@ export const guitarChords: Chord[] = [
       {
         frets: [-1, 3, 5, 5, 4, 3],
         fingers: [0, 1, 3, 4, 2, 1],
-        baseFret: 1,
+        baseFret: 3,
         barres: [[3, 1, 5]],
       },
     ],
@@ -251,7 +252,7 @@ export const guitarChords: Chord[] = [
       {
         frets: [3, 5, 5, 3, 3, 3],
         fingers: [1, 3, 4, 1, 1, 1],
-        baseFret: 1,
+        baseFret: 3,
         barres: [[3, 0, 5]],
       },
     ],

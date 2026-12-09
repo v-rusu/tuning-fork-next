@@ -21,6 +21,7 @@ import { bandsText, cardStringsText, firstTuningName } from '@/components/artist
 import { genres, type Genre } from '@/lib/data/genres';
 import { getChordsByInstrument } from '@/lib/data/chords';
 import { fill, instrumentParams, optional, required, tuningName } from '@/lib/seo/meta';
+import { withLinks } from '@/lib/i18n/withLinks';
 import { HomeTuningFork } from './HomeTuningFork';
 import { HomeTuner } from '@/components/tuner/HomeTuner';
 import { TONE_GENERATOR_PATH } from '@/lib/seo/toneGenerator';
@@ -34,25 +35,18 @@ const { locale } = Astro.props;
 type Params = Record<string, string | number>;
 
 const t = (key: string, params: Params = {}) => fill(required(locale, 'home', key), params);
-const countOf = (key: string, count: number) => t(`${key}.${count === 1 ? 'one' : 'other'}`, { count });
+const pluralRules = new Intl.PluralRules(locale);
+/**
+ * A `home` text with a count: `<key>.<category>` for the plural category of
+ * the count in the page's language (`Intl.PluralRules`: French puts 0 under
+ * `one`), else `<key>.other`, as `count` in `src/components/artists/copy.ts`.
+ */
+const countOf = (key: string, count: number) =>
+  fill(optional(locale, 'home', `${key}.${pluralRules.select(count)}`) ?? required(locale, 'home', `${key}.other`), { count });
 /** A `home` sentence split around its `{link}` placeholder. */
 function aroundLink(key: string) {
   const [before, after = ''] = required(locale, 'home', key).split('{link}');
   return { before, after };
-}
-/**
- * A `home` sentence with several links: its text cut at each `{name}`, which
- * becomes the link `links[name]`. The build fails unless each name of `links`
- * is there exactly once and no other placeholder is left.
- */
-function withLinks(key: string, links: Record<string, { href: string; text: string }>) {
-  const parts = required(locale, 'home', key).split(/\{(\w+)\}/);
-  const names = parts.filter((_, index) => index % 2 === 1);
-  if (names.length !== Object.keys(links).length || names.some((name, index) => !(name in links) || names.indexOf(name) !== index)) {
-    const expected = Object.keys(links).map((name) => `{${name}}`).join(' and ');
-    throw new Error(`home.${key} in the ${locale} locale file must contain ${expected} once each and no other placeholder`);
-  }
-  return parts.map((part, index) => (index % 2 === 0 ? part : links[part]));
 }
 const capitalize = (text: string) => text.charAt(0).toLocaleUpperCase(locale) + text.slice(1);
 const noteName = (note: string) => optional(locale, 'seo', `noteNames.${note}`) ?? note;
@@ -125,7 +119,7 @@ const chordLinks = (['guitar', 'ukulele'] as const).map((instrument) => ({
 const instrumentsText = aroundLink('instruments.text');
 const tonesText = aroundLink('tones.text');
 /** After the tuning fork: the tone generator for any other frequency, the note pages for a single note. */
-const tonesMore = withLinks('tones.more', {
+const tonesMore = withLinks(locale, 'home', 'tones.more', {
   generator: { href: getLocalizedPath(TONE_GENERATOR_PATH, locale), text: t('tones.generatorLink') },
   notes: { href: getLocalizedPath('/notes', locale), text: t('tones.notesLink') },
 });

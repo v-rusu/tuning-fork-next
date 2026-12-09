@@ -117,6 +117,7 @@ const jsonLdScript = !noindex && jsonLd && jsonLd.length > 0 ? serializeJsonLd(j
       <Header
         client:load
         locale={locale}
+        path={Astro.url.pathname}
         messages={{ nav: messages.nav }}
       />
       <main class="flex-1">

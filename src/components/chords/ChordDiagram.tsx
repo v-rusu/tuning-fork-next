@@ -42,11 +42,12 @@ export function ChordDiagram({
 }: ChordDiagramProps) {
   const { frets, fingers, baseFret, barres } = position;
 
-  // Size configurations
+  // Size configurations. `baseFretFontSize`: the starting fret's number, as
+  // large as fits left of the first string (see the number below).
   const sizes = {
-    sm: { width: 100, height: 120, stringSpacing: 14, fretSpacing: 20, dotRadius: 5 },
-    md: { width: 150, height: 180, stringSpacing: 22, fretSpacing: 30, dotRadius: 8 },
-    lg: { width: 200, height: 240, stringSpacing: 30, fretSpacing: 40, dotRadius: 10 },
+    sm: { width: 100, height: 120, stringSpacing: 14, fretSpacing: 20, dotRadius: 5, baseFretFontSize: 12 },
+    md: { width: 150, height: 180, stringSpacing: 22, fretSpacing: 30, dotRadius: 8, baseFretFontSize: 12 },
+    lg: { width: 200, height: 240, stringSpacing: 30, fretSpacing: 40, dotRadius: 10, baseFretFontSize: 10 },
   };
 
   const config = sizes[size];
@@ -98,14 +99,19 @@ export function ChordDiagram({
         />
       )}
 
-      {/* Base fret indicator */}
+      {/*
+        Base fret indicator, beside the first row. Its right edge (text-anchor end)
+        is 3 units left of a dot or barre on the first string, and its size is set
+        by the attribute alone (no text-size class) so that one digit fits between
+        there and the left edge of the drawing; a two-digit fret would not.
+      */}
       {showBaseFret && (
         <text
-          x={padding.left - 10}
+          x={padding.left - config.dotRadius - 3}
           y={getFretY(0.5) + 4}
           textAnchor="end"
-          className="fill-text-secondary text-xs"
-          fontSize={size === 'lg' ? 12 : 10}
+          className="fill-text-secondary"
+          fontSize={config.baseFretFontSize}
         >
           {baseFret}
         </text>
