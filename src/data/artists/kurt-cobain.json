@@ -249,6 +249,20 @@
       "title": "You can now buy a Kurt Cobain-used Tortex pick - for $400",
       "publisher": "Guitar World",
       "read": "2026-12-09"
+    },
+    {
+      "id": "mn-lithium",
+      "url": "https://www.musicnotes.com/sheetmusic/nirvana/lithium/MN0073396",
+      "title": "Lithium, guitar tab, page 1 (publisher's preview)",
+      "publisher": "Musicnotes",
+      "read": "2026-12-09"
+    },
+    {
+      "id": "gc-guitar-moments",
+      "url": "https://guitar.com/features/nirvana-10-greatest-guitar-moments-ranked/",
+      "title": "Nirvana's 10 greatest guitar moments, ranked",
+      "publisher": "Guitar.com",
+      "read": "2026-12-09"
     }
   ],
   "tunings": [
@@ -284,7 +298,13 @@
       "title": "Lithium",
       "tuning": "fullStepDown",
       "band": "Nirvana",
-      "sources": ["gw-lithium"]
+      "note": {
+        "en": "A Guitar World lesson that looks at the verse has the guitar and the bass tuned down a whole step and names no recording. Musicnotes' transcription, listed under Nevermind, gives a whole step down for all guitars. Guitar.com's ranking of Nirvana's greatest guitar moments places the song on Nevermind and says the guitar was tuned down half a step.",
+        "es": "En una lección de Guitar World que analiza la estrofa, la guitarra y el bajo van afinados un tono más abajo, y no se nombra ninguna grabación. En la transcripción de Musicnotes, que figura bajo el disco Nevermind, todas las guitarras van un tono más abajo. La lista de Guitar.com con los mejores momentos de guitarra de Nirvana sitúa la canción en Nevermind y dice que la guitarra iba afinada medio tono más abajo.",
+        "de": "In einer Lektion von Guitar World, die auf die Strophe eingeht, sind Gitarre und Bass einen Ganzton tiefer gestimmt; eine Aufnahme nennt sie nicht. Die Transkription von Musicnotes, die unter Nevermind geführt wird, gibt für alle Gitarren einen Ganzton tiefer an. Guitar.com ordnet den Song in einer Rangliste der besten Gitarrenmomente von Nirvana dem Album Nevermind zu und schreibt, die Gitarre sei einen Halbton tiefer gestimmt gewesen.",
+        "fr": "Dans une leçon de Guitar World qui s'arrête sur le couplet, la guitare et la basse sont accordées un ton plus bas, et aucun enregistrement n'est nommé. La transcription de Musicnotes, classée sous Nevermind, indique un accordage un ton plus bas pour toutes les guitares. Le classement des plus grands moments de guitare de Nirvana publié par Guitar.com place le morceau sur Nevermind et dit que la guitare était accordée un demi-ton plus bas."
+      },
+      "sources": ["gw-lithium", "mn-lithium", "gc-guitar-moments"]
     },
     {
       "title": "Smells Like Teen Spirit",

@@ -239,7 +239,7 @@
       "starterChords": "Offene Akkorde für den Anfang",
       "instrumentIntro": "{count} Griffbilder. Suchen Sie nach Name oder Ton, oder filtern Sie nach Grundton und Typ.",
       "tipsHeading": "Der Einstieg",
-      "chartHelp": "Auf jedem Griffbild sind die senkrechten Linien die Saiten, links Saite {strings}, und die waagerechten Linien die Bünde, mit dem Sattel oben. Ein Punkt zeigt, wo ein Finger greift; welcher Finger, steht auf der Seite des Akkords.",
+      "chartHelp": "Auf jedem Griffbild sind die senkrechten Linien die Saiten, links Saite {strings}, und die waagerechten Linien die Bünde, mit dem Sattel oben. Steht links neben einem Griffbild eine Zahl, gibt sie den Bund an, in dem es beginnt; der Sattel ist dann nicht eingezeichnet. Ein Punkt zeigt, wo ein Finger greift; welcher Finger, steht auf der Seite des Akkords.",
       "tips": {
         "guitar": "Fangen Sie mit den offenen Akkorden ohne Barré an: C, D, E, G und A, dazu a-Moll, d-Moll und e-Moll sowie die Septakkorde. F-Dur, H-Dur und die Mollakkorde auf C, F, G und H brauchen einen Barré: Ein Finger drückt mehrere Saiten gleichzeitig.",
         "ukulele": "C-Dur und a-Moll greift man mit einem Finger, F-Dur und A-Dur mit zwei: Damit fangen Sie am besten an. G-Dur, D-Dur, e-Moll und c-Moll brauchen drei Finger."
@@ -254,7 +254,7 @@
       "related": "Verwandte Akkorde",
       "howToRead": "So lesen Sie das Griffbild",
       "howToReadSteps": {
-        "step1": "Die senkrechten Linien sind die Saiten, links Saite {strings}, rechts Saite 1. Die waagerechten Linien sind die Bünde; der dicke Balken oben ist der Sattel.",
+        "step1": "Die senkrechten Linien sind die Saiten, links Saite {strings}, rechts Saite 1. Die waagerechten Linien sind die Bünde; der dicke Balken oben ist der Sattel. Steht stattdessen links eine Zahl, gibt sie den Bund an, in dem das Griffbild beginnt, und der Sattel ist nicht eingezeichnet.",
         "step2": "Ein Punkt ist ein gegriffener Ton, die Zahl darin der Finger: 1 Zeigefinger, 2 Mittelfinger, 3 Ringfinger, 4 kleiner Finger.",
         "step3": "Ein Balken über mehrere Saiten ist ein Barré: Ein Finger drückt sie alle.",
         "step4": "Ein x über einer Saite heißt: nicht anschlagen. Ein Kreis heißt: leer anschlagen.",

@@ -46,7 +46,7 @@
       "link": "accordeur chromatique",
       "title": "Accordeur {instrumentLower}",
       "count": {
-        "one": "1 accordage",
+        "one": "{count} accordage",
         "other": "{count} accordages"
       },
       "notes": "{tuning} : {notes}"
@@ -71,7 +71,7 @@
       "heading": "Comment s'accordent les guitaristes",
       "text": "Les accordages et les tirants de cordes utilisés par les guitaristes, avec des morceaux classés par accordage, sources à l'appui.",
       "songs": {
-        "one": "1 morceau",
+        "one": "{count} morceau",
         "other": "{count} morceaux"
       },
       "byTuning": "Par accordage",
@@ -239,7 +239,7 @@
       "starterChords": "Accords ouverts pour débuter",
       "instrumentIntro": "{count} diagrammes. Cherchez par nom ou par note, ou filtrez par fondamentale et par type.",
       "tipsHeading": "Par où commencer",
-      "chartHelp": "Sur chaque diagramme, les lignes verticales sont les cordes, la corde {strings} à gauche, et les lignes horizontales les frettes, avec le sillet en haut. Un point indique où poser un doigt ; la page de chaque accord précise aussi quel doigt.",
+      "chartHelp": "Sur chaque diagramme, les lignes verticales sont les cordes, la corde {strings} à gauche, et les lignes horizontales les frettes, avec le sillet en haut. Quand un numéro figure à gauche d'un diagramme, celui-ci commence à cette case et le sillet n'est pas dessiné. Un point indique où poser un doigt ; la page de chaque accord précise aussi quel doigt.",
       "tips": {
         "guitar": "Commencez par les accords ouverts, sans barré : Do, Ré, Mi, Sol et La, les mineurs Lam, Rém et Mim, et les accords de septième. Fa, Si et les mineurs de Do, Fa, Sol et Si demandent un barré : un doigt appuie sur plusieurs cordes à la fois.",
         "ukulele": "Do et Lam se jouent avec un doigt, Fa et La avec deux : commencez par ceux-là. Sol, Ré, Mim et Dom demandent trois doigts."
@@ -254,7 +254,7 @@
       "related": "Accords apparentés",
       "howToRead": "Lire le diagramme",
       "howToReadSteps": {
-        "step1": "Les lignes verticales sont les cordes : la {strings} à gauche, la 1 à droite. Les lignes horizontales sont les frettes ; la barre épaisse en haut est le sillet.",
+        "step1": "Les lignes verticales sont les cordes : la {strings} à gauche, la 1 à droite. Les lignes horizontales sont les frettes ; la barre épaisse en haut est le sillet. Si l'on voit plutôt un numéro à gauche, le diagramme commence à cette case et le sillet n'est pas dessiné.",
         "step2": "Un point est une note appuyée, et le chiffre indique le doigt : 1 index, 2 majeur, 3 annulaire, 4 auriculaire.",
         "step3": "Une barre sur plusieurs cordes est un barré : un seul doigt les appuie toutes.",
         "step4": "Un x au-dessus d'une corde : on ne la joue pas. Un rond : on la joue à vide.",
@@ -429,18 +429,18 @@
   },
   "footer": {
     "copyright": "© {year} TuningFork. Accordeur en ligne gratuit.",
-    "privacy": "Politique de Confidentialité",
-    "terms": "Conditions d'Utilisation",
+    "privacy": "Politique de confidentialité",
+    "terms": "Conditions d'utilisation",
     "description": "Accordeur en ligne gratuit pour guitare, basse, ukulélé, violon et plus. Détection précise de tonalité avec votre microphone.",
-    "quickLinks": "Liens Rapides",
+    "quickLinks": "Liens rapides",
     "resources": "Ressources",
-    "guitarTuner": "Accordeur de Guitare",
-    "bassTuner": "Accordeur de Basse",
-    "ukuleleTuner": "Accordeur d'Ukulélé",
+    "guitarTuner": "Accordeur de guitare",
+    "bassTuner": "Accordeur de basse",
+    "ukuleleTuner": "Accordeur d'ukulélé",
     "a440TuningFork": "Diapason A440",
     "metronome": "Métronome",
-    "guitarChords": "Accords de Guitare",
-    "ukuleleChords": "Accords d'Ukulélé",
+    "guitarChords": "Accords de guitare",
+    "ukuleleChords": "Accords d'ukulélé",
     "toneGenerator": "Générateur de fréquence",
     "notes": "Fréquence des notes"
   },
@@ -448,7 +448,7 @@
     "title": "Accordages et cordes des guitaristes",
     "description": "Accordages, tirants de cordes et morceaux classés par accordage, tirés de sources publiées comme les interviews, les articles sur le matériel des guitaristes, les pages des fabricants ou les partitions éditées. Sur chaque fiche, toutes les informations sont sourcées.",
     "artistsCount": {
-      "one": "1 guitariste",
+      "one": "{count} guitariste",
       "other": "{count} guitaristes"
     },
     "songPages": "Certains morceaux ont aussi leur propre page, à retrouver dans « {songs} » et « {bands} ».",
@@ -458,7 +458,7 @@
     "genrePage": "Page du genre",
     "allArtists": "Tous les guitaristes",
     "songs": {
-      "one": "1 morceau",
+      "one": "{count} morceau",
       "other": "{count} morceaux"
     },
     "tunerLink": "Accordeur : {tuning}",

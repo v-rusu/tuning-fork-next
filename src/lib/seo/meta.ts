@@ -54,7 +54,16 @@ export function instrumentParams(locale: Locale, id: string, fallback: string): 
   return { instrument, instrumentLower: lower(instrument, locale) };
 }
 
-export const tuningName = (locale: Locale, tuning: Tuning) => optional(locale, 'tunings', tuning.id) ?? tuning.name;
+/**
+ * A tuning's name in the page's language, `tunings.<id>` of the locale file.
+ * Every tuning must have one in every language: a missing or empty name throws,
+ * failing the build, rather than putting the English name in a title.
+ */
+export function tuningName(locale: Locale, tuning: Tuning): string {
+  const name = required(locale, 'tunings', tuning.id);
+  if (name.trim() === '') throw new Error(`seo meta: empty "tunings.${tuning.id}" in the ${locale} locale file`);
+  return name;
+}
 
 const noteName = (locale: Locale, note: string) => optional(locale, 'seo', `noteNames.${note}`) ?? note;
 

@@ -4,7 +4,10 @@
  * the guitarists named on a song row, the parts and songs in the order the
  * page shows them, the guitarists of the gear section with their gear and
  * its entries in the order the page shows them, and the forms of a cut list
- * of tunings for the meta description.
+ * of tunings for the meta description. Also `fillBand`, which writes French
+ * "de" or "d'" before the band's name, and through which
+ * `src/lib/seo/songs.ts` and `src/components/songs/copy.ts` fill every
+ * `songs` template, those of the song pages included.
  *
  * The tunings come in the order of `bandTunings`, most songs first. That
  * order is a count and the page shows it as one: no tuning is called the
@@ -13,6 +16,7 @@
  *
  * Pure code with relative imports only, so the tests load it directly.
  */
+import { startsWithVowel } from '../../components/artists/sourcedDescription';
 import { gearByKind, type Artist, type GearKind } from '../data/artistModel';
 import type { Band, Song, SongPart } from './catalogue';
 import { partArtists } from './page';
@@ -161,12 +165,42 @@ export function listForms(names: string[], format: (items: string[]) => string, 
   return forms;
 }
 
-/** What the band description is made of, read from the `songs` namespace by the caller. */
-export interface BandDescriptionText {
-  /** The templates of a key, preferred first; with `n`, of its plural form for `n`. Throws if missing. */
-  templates: (key: string, n?: number) => string[];
+/** The `songs` namespace of one locale, as the caller reads it. */
+export interface SongsText {
+  /** The templates of a key, preferred first. Throws if missing. */
+  templates: (key: string) => string[];
   /** Fills a template's `{placeholder}`s; throws if a value is missing. */
   fill: (template: string, params: Record<string, string | number>) => string;
+}
+
+/**
+ * Fills a `songs` template whose word before the band changes with the
+ * band's first letter. French writes "de" before a name and "d'" before one
+ * that starts with a vowel ("Autres morceaux de Nirvana", "Autres morceaux
+ * d'Alice in Chains"), so a French string writes `{ofBand}` where it means
+ * "de {band}", and the file gives the two forms: `ofBand.vowel` ("d'{band}")
+ * and `ofBand.other` ("de {band}"), each with `{band}`. The form is chosen by
+ * `startsWithVowel`, the rule of the artist descriptions
+ * (`src/components/artists/sourcedDescription.ts`): `vowel` for a, e, i, o or
+ * u, accented or not, in either case ("d'AC/DC", "d'Iron Maiden"), `other`
+ * otherwise, h and y included ("de Hole", "de Yes"). Both forms are read
+ * whenever the template has `{ofBand}`, so a missing one fails the build
+ * whatever the band. A template without `{ofBand}` (every template of en, es
+ * and de) is filled as it is, `{band}` with the name unchanged.
+ */
+export function fillBand(template: string, params: Record<string, string | number>, text: SongsText): string {
+  if (!template.includes('{ofBand}')) return text.fill(template, params);
+  const band = params.band;
+  if (typeof band !== 'string') throw new Error(`songs: no band for {ofBand} in "${template}"`);
+  const vowel = text.templates('ofBand.vowel')[0];
+  const other = text.templates('ofBand.other')[0];
+  return text.fill(template, { ...params, ofBand: text.fill(startsWithVowel(band) ? vowel : other, { band }) });
+}
+
+/** What the band description is made of, read from the `songs` namespace by the caller. */
+export interface BandDescriptionText extends SongsText {
+  /** The templates of a key, preferred first; with `n`, of its plural form for `n`. Throws if missing. */
+  templates: (key: string, n?: number) => string[];
   /** Joins names as the language lists things ("A, B, and C"). */
   list: (items: string[]) => string;
 }
@@ -175,7 +209,8 @@ export interface BandDescriptionText {
  * Every candidate meta description of a band page, in the order of the rule;
  * the caller takes the first of 70 to 160 characters. The lead
  * (`band.description.lead`, by the number of tunings) names the tunings in
- * the page's order; `band.description.text` puts sentences around it. The
+ * the page's order, and names the band with `fillBand` (French "des morceaux
+ * d'Alice in Chains"); `band.description.text` puts sentences around it. The
  * list is cut by `listForms`, with `band.description.more` as the last item:
  * for each form of the list, fullest first, each lead template with each text
  * template, preferred first. So a shorter sentence around the list wins over
@@ -186,6 +221,6 @@ export function bandDescriptionCandidates(band: string, tunings: string[], text:
   const leads = text.templates('band.description.lead', tunings.length);
   const around = text.templates('band.description.text');
   return listForms(tunings, text.list, more).flatMap((form) =>
-    leads.flatMap((lead) => around.map((template) => text.fill(template, { lead: text.fill(lead, { band, tunings: form }) }))),
+    leads.flatMap((lead) => around.map((template) => text.fill(template, { lead: fillBand(lead, { band, tunings: form }, text) }))),
   );
 }

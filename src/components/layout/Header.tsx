@@ -1,4 +1,4 @@
-import { useState, useEffect } from 'react';
+import { useState } from 'react';
 import { getLocalizedPath, getPathnameWithoutLocale, type Locale } from '@/i18n/utils';
 import { LocaleSwitcher } from './LocaleSwitcher';
 
@@ -34,10 +34,17 @@ export function inSection(pathname: string, section: string) {
 
 interface HeaderProps {
   locale: Locale;
+  /**
+   * The page's path with its locale prefix, `Astro.url.pathname` in
+   * `BaseLayout` (`/es/artists/`). The lit item is read from it in the server
+   * render and in the browser alike, so the HTML as built lights it and
+   * hydration changes nothing.
+   */
+  path: string;
   messages: { nav: Record<string, string> };
 }
 
-export function Header({ locale, messages }: HeaderProps) {
+export function Header({ locale, path, messages }: HeaderProps) {
   /** A `nav` label; a key missing from the locale file fails the build, which renders this component. */
   const t = (key: string) => {
     const label = messages.nav[key];
@@ -46,14 +53,10 @@ export function Header({ locale, messages }: HeaderProps) {
   };
   // Read on every render, the server one included, so a missing label fails the build even though the menu starts closed.
   const toolItems = toolLinks.map((link) => ({ href: getLocalizedPath(link.path, locale), label: t(link.key) }));
-  const [pathname, setPathname] = useState('/');
+  const pathname = getPathnameWithoutLocale(path);
   const [isMenuOpen, setIsMenuOpen] = useState(false);
 
-  useEffect(() => {
-    setPathname(getPathnameWithoutLocale(window.location.pathname));
-  }, []);
-
-  const isActive = (path: string) => inSection(pathname, path);
+  const isActive = (section: string) => inSection(pathname, section);
   const artistsActive = artistsSections.some((section) => isActive(section));
 
   return (

@@ -601,20 +601,8 @@ export const instruments: Instrument[] = [
   },
 ];
 
-import { getEnglishSlug } from './slugs';
-import type { Locale } from '@/i18n/utils';
-
 export function getInstrumentBySlug(slug: string): Instrument | undefined {
   return instruments.find((i) => i.slug === slug);
-}
-
-// Get instrument by localized slug (converts to English slug first)
-export function getInstrumentByLocalizedSlug(
-  localizedSlug: string,
-  locale: Locale
-): Instrument | undefined {
-  const englishSlug = getEnglishSlug(localizedSlug, locale, 'instrument');
-  return instruments.find((i) => i.slug === englishSlug);
 }
 
 export function getTuningBySlug(
@@ -622,16 +610,6 @@ export function getTuningBySlug(
   tuningSlug: string
 ): Tuning | undefined {
   return instrument.tunings.find((t) => t.slug === tuningSlug);
-}
-
-// Get tuning by localized slug (converts to English slug first)
-export function getTuningByLocalizedSlug(
-  instrument: Instrument,
-  localizedSlug: string,
-  locale: Locale
-): Tuning | undefined {
-  const englishSlug = getEnglishSlug(localizedSlug, locale, 'tuning');
-  return instrument.tunings.find((t) => t.slug === englishSlug);
 }
 
 export function getDefaultTuning(instrument: Instrument): Tuning {

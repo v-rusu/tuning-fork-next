@@ -8,8 +8,9 @@
  * the page's language and come from the locale files (nav labels, headings,
  * instrument and tuning names) or from the name helpers in `meta.ts`, which
  * also build the page titles. A missing label or template fails the build;
- * translated names (instruments, tunings, chords, genres) fall back to the
- * English data, as in `meta.ts`.
+ * translated names (instruments, chords, genres) fall back to the English
+ * data, as in `meta.ts`. Tuning names do not: `tuningName` throws on a missing
+ * or empty `tunings.<id>`, so the build fails.
  *
  * Breadcrumbs follow the URL hierarchy: Home › Tools › Tuner › Guitar › Drop D.
  * `/browse/` and `/browse/{tuning,genre}/` have no page of their own, so the
