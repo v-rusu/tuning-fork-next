@@ -2,7 +2,7 @@
   "name": "Kurt Cobain",
   "bands": ["Nirvana"],
   "genre": "grunge_alt_rock",
-  "checked": "2026-12-04",
+  "checked": "2026-12-09",
   "status": "sourced",
   "sources": [
     {
@@ -207,6 +207,41 @@
       "title": "Tourrets (Tourette's), guitar tab transcription, page 1",
       "publisher": "Hal Leonard (Sheet Music Direct)",
       "read": "2026-12-04"
+    },
+    {
+      "id": "gc-in-utero",
+      "url": "https://guitar.com/features/artist-rigs/the-gear-used-on-nirvana-in-utero/",
+      "title": "The Gear Used on Nirvana's In Utero",
+      "publisher": "Guitar.com",
+      "read": "2026-12-09"
+    },
+    {
+      "id": "fender-cobain-jaguar",
+      "url": "https://www.fender.com/newsroom/271307-fender-introduces-kurt-cobain-jaguar-guitar/",
+      "title": "Fender introduces Kurt Cobain Jaguar guitar",
+      "publisher": "Fender",
+      "read": "2026-12-09"
+    },
+    {
+      "id": "gc-gear-myths",
+      "url": "https://guitar.com/features/opinion-analysis/kurt-cobain-nirvana-guitar-gear-myths/",
+      "title": "Eight myths about Kurt Cobain's gear that people still believe",
+      "publisher": "Guitar.com",
+      "read": "2026-12-09"
+    },
+    {
+      "id": "gp-unplugged-martin",
+      "url": "https://www.guitarplayer.com/news/kurt-cobains-legendary-mtv-unplugged-martin-d-18e-is-going-up-for-auction",
+      "title": "Kurt Cobain's Legendary \"MTV Unplugged\" Martin D-18E is Going Up for Auction",
+      "publisher": "Guitar Player",
+      "read": "2026-12-09"
+    },
+    {
+      "id": "gw-unplugged-pick",
+      "url": "https://www.guitarworld.com/gear/guitar-picks/royal-college-of-music-kurt-cobain-mtv-unplugged-pick-raffle",
+      "title": "A Kurt Cobain MTV Unplugged guitar pick is being raffled off",
+      "publisher": "Guitar World",
+      "read": "2026-12-09"
     }
   ],
   "tunings": [
@@ -380,7 +415,152 @@
       "sources": ["gw-slts"]
     }
   ],
-  "gear": [],
+  "gear": [
+    {
+      "kind": "guitar",
+      "brand": "Fender",
+      "model": "Mustang",
+      "note": {
+        "en": "He told Guitar World in 1991 that the Mustang was his favorite guitar. He played a 1969 Competition Mustang in the Smells Like Teen Spirit video, and Mustangs built for him in Japan, in Sonic Blue and Fiesta Red, on the In Utero tour.",
+        "es": "En 1991 le dijo a Guitar World que la Mustang era su guitarra favorita. En el videoclip de Smells Like Teen Spirit tocó una Competition Mustang de 1969, y en la gira de In Utero, unas Mustang en Sonic Blue y Fiesta Red que le fabricaron en Japón.",
+        "de": "1991 sagte er gegenüber Guitar World, die Mustang sei seine Lieblingsgitarre. Im Video zu Smells Like Teen Spirit spielte er eine Competition Mustang von 1969, auf der In-Utero-Tour Mustangs in Sonic Blue und Fiesta Red, die in Japan für ihn gebaut worden waren.",
+        "fr": "En 1991, il a dit à Guitar World que la Mustang était sa guitare préférée. Il a joué une Competition Mustang de 1969 dans le clip de Smells Like Teen Spirit et, pendant la tournée d'In Utero, des Mustang en Sonic Blue et en Fiesta Red construites pour lui au Japon."
+      },
+      "sources": ["gw-1991-interview", "mr-mustangs"]
+    },
+    {
+      "kind": "guitar",
+      "brand": "Fender",
+      "model": "Jaguar",
+      "note": {
+        "en": "Guitar.com writes that he used it for most of the electric guitar parts on In Utero. Fender's Kurt Cobain Jaguar, introduced in 2011, is modeled on it.",
+        "es": "Según Guitar.com, con ella grabó la mayoría de las guitarras eléctricas de In Utero. La Kurt Cobain Jaguar que Fender sacó en 2011 reproduce esta guitarra.",
+        "de": "Laut Guitar.com spielte er die meisten E-Gitarren-Parts auf In Utero mit ihr ein. Die Kurt Cobain Jaguar, die Fender 2011 herausbrachte, ist ihr nachempfunden.",
+        "fr": "D'après Guitar.com, c'est avec elle qu'il a enregistré la plupart des parties de guitare électrique d'In Utero. La Kurt Cobain Jaguar, sortie chez Fender en 2011, est calquée sur elle."
+      },
+      "sources": ["gc-in-utero", "fender-cobain-jaguar"]
+    },
+    {
+      "kind": "guitar",
+      "brand": "Fender",
+      "model": "Stratocaster",
+      "note": {
+        "en": "He played Japanese-made Strats, which he said in 1991 were a bit cheaper than the American ones and had smaller frets. Judging from live videos shot just before and after the Nevermind sessions, Guitar World names one as the guitar he recorded Smells Like Teen Spirit with.",
+        "es": "Tocaba Strat japonesas: en 1991 dijo que eran algo más baratas que las americanas y tenían los trastes más pequeños. Por vídeos en directo de justo antes y justo después de las sesiones de Nevermind, Guitar World deduce que grabó Smells Like Teen Spirit con una de ellas.",
+        "de": "Er spielte japanische Strats; 1991 sagte er, sie seien etwas billiger als die amerikanischen und hätten kleinere Bünde. Nach Live-Videos von kurz vor und kurz nach den Nevermind-Sessions nimmt Guitar World an, dass er Smells Like Teen Spirit mit einer davon aufnahm.",
+        "fr": "Il jouait des Strat japonaises : en 1991, il disait qu'elles coûtaient un peu moins cher que les américaines et avaient des frettes plus petites. D'après des vidéos de concerts filmées juste avant et juste après les sessions de Nevermind, Guitar World estime qu'il a enregistré Smells Like Teen Spirit avec l'une d'elles."
+      },
+      "sources": ["gw-1991-interview", "gw-slts"]
+    },
+    {
+      "kind": "guitar",
+      "brand": "Univox",
+      "model": "Hi-Flyer",
+      "note": {
+        "en": "Jack Endino, with whom the band recorded its first studio demo, remembered him playing them at the Bleach sessions. Rick King, whose shop in Tacoma sold him several, said he broke a lot of them.",
+        "es": "Jack Endino, con quien el grupo grabó su primera maqueta en estudio, recordaba que las tocaba en las sesiones de Bleach. Rick King, cuya tienda de Tacoma le vendió varias, contó que rompió muchas.",
+        "de": "Jack Endino, mit dem die Band ihr erstes Studiodemo aufgenommen hatte, erinnerte sich, dass er sie bei den Aufnahmen zu Bleach spielte. Rick King, dessen Laden in Tacoma ihm mehrere verkaufte, erzählte, dass er viele davon kaputt machte.",
+        "fr": "Jack Endino, avec qui le groupe avait enregistré sa première démo en studio, se souvenait qu'il en jouait pendant les sessions de Bleach. Rick King, dont le magasin de Tacoma lui en a vendu plusieurs, racontait qu'il en avait cassé beaucoup."
+      },
+      "sources": ["gw-gear-guide"]
+    },
+    {
+      "kind": "guitar",
+      "brand": "Martin",
+      "model": "D-18E",
+      "note": {
+        "en": "He played this 1959 guitar at Nirvana's MTV Unplugged show in 1993, with a Bartolini pickup added.",
+        "es": "Tocó esta guitarra de 1959 en el MTV Unplugged de Nirvana, en 1993, con una pastilla Bartolini añadida.",
+        "de": "Diese Gitarre von 1959 spielte er 1993 beim MTV Unplugged von Nirvana, mit einem nachgerüsteten Bartolini-Tonabnehmer.",
+        "fr": "Il a joué cette guitare de 1959 au MTV Unplugged de Nirvana en 1993, avec un micro Bartolini ajouté."
+      },
+      "sources": ["gp-unplugged-martin"]
+    },
+    {
+      "kind": "pickup",
+      "brand": "Seymour Duncan",
+      "model": "JB",
+      "note": {
+        "en": "It was the bridge pickup of the Strat that Guitar World ties to Smells Like Teen Spirit and, on the In Utero tour, of his Jaguar and of some of his Mustangs.",
+        "es": "Iba en el puente de la Strat que Guitar World asocia a Smells Like Teen Spirit y, en la gira de In Utero, en el de su Jaguar y en el de algunas de sus Mustang.",
+        "de": "Er saß am Steg der Strat, die Guitar World mit Smells Like Teen Spirit in Verbindung bringt, und auf der In-Utero-Tour am Steg seiner Jaguar und einiger seiner Mustangs.",
+        "fr": "Il était monté en position chevalet sur la Strat que Guitar World associe à Smells Like Teen Spirit et, pendant la tournée d'In Utero, sur sa Jaguar et sur certaines de ses Mustang."
+      },
+      "sources": ["gw-slts", "gc-in-utero", "mr-mustangs"]
+    },
+    {
+      "kind": "amp",
+      "brand": "Mesa/Boogie",
+      "model": "Studio preamp",
+      "note": {
+        "en": "It was part of the rack rig he took to the Nevermind sessions. In 1991 he said he turned all the midrange up.",
+        "es": "Formaba parte del rack que se llevó a las sesiones de Nevermind. En 1991 contó que le subía los medios al máximo.",
+        "de": "Er gehörte zu dem Rack, das er zu den Aufnahmen von Nevermind mitnahm. 1991 sagte er, er drehe die Mitten ganz auf.",
+        "fr": "Il faisait partie du rack qu'il a emporté aux sessions de Nevermind. En 1991, il disait pousser les médiums à fond."
+      },
+      "sources": ["gw-gear-guide", "gw-1991-interview"]
+    },
+    {
+      "kind": "amp",
+      "brand": "Crown",
+      "model": "Power Base 2",
+      "note": {
+        "en": "In 1991 he described it as a power amp meant for a PA, which he used as a guitar head because he could never find an amp powerful enough.",
+        "es": "En 1991 contó que era una etapa de potencia pensada para PA y que la usaba como cabezal porque nunca encontraba un amplificador con potencia suficiente.",
+        "de": "1991 beschrieb er sie als PA-Endstufe, die er als Gitarren-Topteil benutzte, weil er nie einen Verstärker fand, der stark genug war.",
+        "fr": "En 1991, il en parlait comme d'un ampli de puissance prévu pour la sono, dont il se servait comme tête parce qu'il ne trouvait jamais d'ampli assez puissant."
+      },
+      "sources": ["gw-slts", "gw-1991-interview"]
+    },
+    {
+      "kind": "effect",
+      "brand": "Boss",
+      "model": "DS-1 Distortion",
+      "note": {
+        "en": "Jack Endino remembered it at the Bleach sessions. On Smells Like Teen Spirit, as Guitar World tells it, it gave his distortion while the Mesa/Boogie stayed clean.",
+        "es": "Jack Endino lo recordaba en las sesiones de Bleach. En Smells Like Teen Spirit, según Guitar World, la distorsión salía de este pedal y el Mesa/Boogie sonaba limpio.",
+        "de": "Jack Endino erinnerte sich an das Pedal bei den Aufnahmen zu Bleach. Bei Smells Like Teen Spirit kam die Verzerrung laut Guitar World aus dem DS-1, während der Mesa/Boogie-Preamp clean blieb.",
+        "fr": "Jack Endino se souvenait de cette pédale aux sessions de Bleach. Sur Smells Like Teen Spirit, d'après Guitar World, c'est elle qui donnait la distorsion, le préampli Mesa/Boogie restant en son clair."
+      },
+      "sources": ["gw-gear-guide", "gw-slts"]
+    },
+    {
+      "kind": "effect",
+      "brand": "Electro-Harmonix",
+      "model": "Small Clone",
+      "note": {
+        "en": "On Nevermind, by Butch Vig's account, it made the watery sound of Come as You Are and of the build-up to the chorus in Smells Like Teen Spirit. Guitar.com lists it on In Utero too.",
+        "es": "En Nevermind, según Butch Vig, daba el sonido líquido de Come as You Are y del preestribillo de Smells Like Teen Spirit. Guitar.com lo incluye también entre los efectos de In Utero.",
+        "de": "Auf Nevermind kam laut Butch Vig der wabernde Sound von Come as You Are und vom Pre-Chorus von Smells Like Teen Spirit aus diesem Pedal. Guitar.com nennt es auch unter den Effekten auf In Utero.",
+        "fr": "Sur Nevermind, d'après Butch Vig, c'est lui qui donnait le son liquide de Come as You Are et du pré-refrain de Smells Like Teen Spirit. Guitar.com le cite aussi parmi les effets d'In Utero."
+      },
+      "sources": ["gw-gear-guide", "gc-in-utero"]
+    },
+    {
+      "kind": "effect",
+      "brand": "Boss",
+      "model": "DS-2 Turbo Distortion",
+      "note": {
+        "en": "Guitar.com writes that it gave the distortion on In Utero and at MTV Unplugged.",
+        "es": "Según Guitar.com, fue el pedal de distorsión de In Utero y del MTV Unplugged.",
+        "de": "Laut Guitar.com war es sein Verzerrer auf In Utero und beim MTV Unplugged.",
+        "fr": "D'après Guitar.com, c'était sa pédale de distorsion sur In Utero et au MTV Unplugged."
+      },
+      "sources": ["gc-gear-myths", "gc-in-utero"]
+    },
+    {
+      "kind": "pick",
+      "brand": "Dunlop",
+      "model": ".60 mm",
+      "note": {
+        "en": "He used an orange one at Nirvana's MTV Unplugged show, as Guitar World reported.",
+        "es": "Usó una de color naranja en el MTV Unplugged de Nirvana, según contó Guitar World.",
+        "de": "Beim MTV Unplugged von Nirvana benutzte er ein orangefarbenes, wie Guitar World berichtete.",
+        "fr": "Il en a utilisé un orange au MTV Unplugged de Nirvana, comme l'a rapporté Guitar World."
+      },
+      "sources": ["gw-unplugged-pick"]
+    }
+  ],
   "text": {
     "summary": {
       "en": "Kurt Cobain often tuned a whole step down, D G C F A D from low to high, and that is how Come as You Are and Lithium were played. Smells Like Teen Spirit was recorded in standard tuning, with Dean Markley Nickel Steel strings, .010 to .052. On In Utero, Pennyroyal Tea and Frances Farmer Will Have Her Revenge on Seattle are played a half step down, and Heart-Shaped Box is in drop D tuned a half step lower.",
