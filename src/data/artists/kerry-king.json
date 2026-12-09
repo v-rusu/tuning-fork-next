@@ -144,6 +144,13 @@
       "title": "Kerry King: King of Pain",
       "publisher": "Guitar World",
       "read": "2026-12-09"
+    },
+    {
+      "id": "gc-rig-2002",
+      "url": "https://guitar.com/rig-diagrams/rig-diagram-kerry-king-slayer-2002/",
+      "title": "Rig Diagram: Kerry King, Slayer (2002)",
+      "publisher": "Guitar.com",
+      "read": "2026-12-09"
     }
   ],
   "tunings": [
@@ -456,16 +463,16 @@
       "sources": ["pg-rr-2013", "pg-2024"]
     },
     {
-      "kind": "pick",
-      "brand": "Dunlop",
-      "model": "Tortex Triangle .88mm",
+      "kind": "tuner",
+      "brand": "Korg",
+      "model": "DTR-1",
       "note": {
-        "en": "With custom graphics, in Premier Guitar's 2013 rig rundown. Premier Guitar's 2024 gear list has a .73 mm Dunlop Triangle.",
-        "es": "Con gráficos personalizados, en el Rig Rundown de Premier Guitar de 2013. La lista de Premier Guitar de 2024 tiene una Dunlop Triangle de 0,73 mm.",
-        "de": "Mit eigenen Motiven, im Rig Rundown von Premier Guitar 2013. Die Liste von 2024 nennt ein Dunlop Triangle mit 0,73 mm.",
-        "fr": "Avec des graphismes personnalisés, dans le Rig Rundown de Premier Guitar de 2013. Celle de 2024 mentionne un Dunlop Triangle de 0,73 mm."
+        "en": "In Guitar.com's diagram of his 2002 rig, it sits in his rack.",
+        "es": "En el diagrama de su equipo de 2002 que publicó Guitar.com, va montado en su rack.",
+        "de": "Im Diagramm seines Rigs von 2002 bei Guitar.com steckt es in seinem Rack.",
+        "fr": "Sur le schéma de son matériel de 2002 publié par Guitar.com, il est monté dans son rack."
       },
-      "sources": ["pg-rr-2013", "pg-2024"]
+      "sources": ["gc-rig-2002"]
     }
   ],
   "text": {
