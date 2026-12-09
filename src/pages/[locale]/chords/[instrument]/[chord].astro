@@ -1,15 +1,12 @@
 ---
 import type { GetStaticPaths } from 'astro';
-import { guitarChords, ukuleleChords } from '@/lib/data/chords';
+import { LEGACY_CHORDS } from '@/pages/chords/_legacyChords';
 
+// Only the old site's addresses: a chord added later gets no stub.
 export const getStaticPaths: GetStaticPaths = () => {
   const locales = ['es', 'de', 'fr'] as const;
-  const chordPaths = [
-    ...guitarChords.map((c) => ({ instrument: 'guitar', chord: c.slug })),
-    ...ukuleleChords.map((c) => ({ instrument: 'ukulele', chord: c.slug })),
-  ];
   return locales.flatMap((locale) =>
-    chordPaths.map((p) => ({ params: { locale, instrument: p.instrument, chord: p.chord } }))
+    LEGACY_CHORDS.map(({ instrument, chord }) => ({ params: { locale, instrument, chord } }))
   );
 };
 
