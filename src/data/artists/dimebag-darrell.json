@@ -433,18 +433,6 @@
       "sources": ["mr-cfh", "mr-grady"]
     },
     {
-      "kind": "amp",
-      "brand": "Randall",
-      "model": "Century 200",
-      "note": {
-        "en": "Solid-state 125-watt heads, in his rig list of November 1994. Grady Champion remembered running six of them with a Bradshaw splitter.",
-        "es": "Cabezales de transistores de 125 vatios, en la lista de su equipo de noviembre de 1994. Grady Champion recordaba que llegaron a usar seis con un splitter Bradshaw.",
-        "de": "Transistortopteile mit 125 Watt, in seiner Rig-Liste vom November 1994. Grady Champion erinnerte sich, dass sie sechs davon mit einem Bradshaw-Splitter betrieben.",
-        "fr": "Des têtes à transistors de 125 watts, dans la liste de son matériel de novembre 1994. Grady Champion se souvenait qu'ils en faisaient tourner six avec un splitter Bradshaw."
-      },
-      "sources": ["gw-qa", "mr-grady"]
-    },
-    {
       "kind": "effect",
       "brand": "DigiTech",
       "model": "Whammy",
@@ -503,6 +491,18 @@
         "fr": "En 1994, il écrivait qu'il y tenait beaucoup, vu tout le gain qu'il envoyait avant l'ampli. D'après Grady Champion, c'est le noise gate plus que l'égalisation qui rendait son son si serré, et celui-ci était leur préféré."
       },
       "sources": ["gw-qa", "mr-grady"]
+    },
+    {
+      "kind": "tuner",
+      "brand": "Korg",
+      "model": "DT-7",
+      "note": {
+        "en": "He named it when he described his live rig for Seymour Duncan.",
+        "es": "Lo nombró al describir su equipo de directo para Seymour Duncan.",
+        "de": "Er nannte es, als er für Seymour Duncan sein Live-Rig beschrieb.",
+        "fr": "Il l'a cité en décrivant son matériel de scène pour Seymour Duncan."
+      },
+      "sources": ["sd-dime"]
     },
     {
       "kind": "pick",
