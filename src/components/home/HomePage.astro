@@ -35,7 +35,14 @@ const { locale } = Astro.props;
 type Params = Record<string, string | number>;
 
 const t = (key: string, params: Params = {}) => fill(required(locale, 'home', key), params);
-const countOf = (key: string, count: number) => t(`${key}.${count === 1 ? 'one' : 'other'}`, { count });
+const pluralRules = new Intl.PluralRules(locale);
+/**
+ * A `home` text with a count: `<key>.<category>` for the plural category of
+ * the count in the page's language (`Intl.PluralRules`: French puts 0 under
+ * `one`), else `<key>.other`, as `count` in `src/components/artists/copy.ts`.
+ */
+const countOf = (key: string, count: number) =>
+  fill(optional(locale, 'home', `${key}.${pluralRules.select(count)}`) ?? required(locale, 'home', `${key}.other`), { count });
 /** A `home` sentence split around its `{link}` placeholder. */
 function aroundLink(key: string) {
   const [before, after = ''] = required(locale, 'home', key).split('{link}');
