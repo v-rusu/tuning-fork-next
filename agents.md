@@ -376,7 +376,7 @@ npm test         # vitest run: tests/, about 15 s, Node 20 or later, no browser
 npm run build    # astro build, writes dist/
 ```
 
-- Tests live in `tests/` (outside `src/`, so Tailwind and Astro never read them). On 2026-12-09 `npm test` ran 1015 tests in 44 files. `npx vitest run tests/tuner/notes.test.ts` runs one file; `npx vitest` watches.
+- Tests live in `tests/` (outside `src/`, so Tailwind and Astro never read them). On 2026-12-09 `npm test` ran 1165 tests in 49 files. `npx vitest run tests/tuner/notes.test.ts` runs one file; `npx vitest` watches.
 - `tests/tuner/pitch-detector.test.ts` synthesises a tone for every string of every tuning in `instruments.ts` (pure sine, harmonic-rich, harmonic-rich with the fundamental 30 dB down, and with white noise at 20 dB SNR; in tune and detuned by -30, -10, +10 and +30 cents) at 44.1 and 48 kHz and expects the note, the octave and the offset within 1.5 cents; also 16 kHz, the range limits, silence and noise. `plucked-string.test.ts` analyses decaying plucks with stretched overtones every 50 ms and expects the right note and octave every time. `note-on-off.test.ts` replays silence, a tone and silence through the detector and the tracker as the hook does and checks every reading shown. `regression.test.ts` runs the old detector, kept unchanged in `tests/tuner/reference/old-detector.ts`, next to the new one and fails if the old one is right where the new one is not. The signals come from `tests/tuner/signals.ts` (seeded, so a failure reproduces).
 - A new tuning in `instruments.ts` is tested automatically; a re-entrant string must be added to `RE_ENTRANT` in `tests/data/instruments.test.ts`.
 
