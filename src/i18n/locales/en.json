@@ -239,7 +239,7 @@
       "starterChords": "Open chords to start with",
       "instrumentIntro": "{count} charts. Search by name or note, or filter by root and type.",
       "tipsHeading": "Where to start",
-      "chartHelp": "On each chart the vertical lines are the strings, string {strings} on the left, and the horizontal lines are the frets, with the nut at the top. A dot shows where a finger goes; the chord's own page also gives the finger numbers.",
+      "chartHelp": "On each chart the vertical lines are the strings, string {strings} on the left, and the horizontal lines are the frets, with the nut at the top. If a chart has a number on its left, it starts at that fret and has no nut. A dot shows where a finger goes; the chord's own page also gives the finger numbers.",
       "tips": {
         "guitar": "Start with the open chords, which need no barre: C, D, E, G and A, the minor chords Am, Dm and Em, and the seventh chords. F, B and the minor chords on C, F, G and B need a barre, one finger pressing several strings at once.",
         "ukulele": "C and Am take one finger each, F and A two, so start with those. G, D, Em and Cm need three fingers."
@@ -254,7 +254,7 @@
       "related": "Related chords",
       "howToRead": "How to read the chart",
       "howToReadSteps": {
-        "step1": "The vertical lines are the strings, string {strings} on the left and string 1 on the right. The horizontal lines are the frets; the thick bar at the top is the nut.",
+        "step1": "The vertical lines are the strings, string {strings} on the left and string 1 on the right. The horizontal lines are the frets; the thick bar at the top is the nut. If there is a number on the left instead, the chart starts at that fret and has no nut.",
         "step2": "A dot is a fretted note. The number in it is the finger: 1 index, 2 middle, 3 ring, 4 little finger.",
         "step3": "A bar across several strings is a barre: one finger presses all of them.",
         "step4": "An x above a string means you don't play it; a circle means you play it open.",

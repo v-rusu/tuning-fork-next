@@ -239,7 +239,7 @@
       "starterChords": "Accords ouverts pour débuter",
       "instrumentIntro": "{count} diagrammes. Cherchez par nom ou par note, ou filtrez par fondamentale et par type.",
       "tipsHeading": "Par où commencer",
-      "chartHelp": "Sur chaque diagramme, les lignes verticales sont les cordes, la corde {strings} à gauche, et les lignes horizontales les frettes, avec le sillet en haut. Un point indique où poser un doigt ; la page de chaque accord précise aussi quel doigt.",
+      "chartHelp": "Sur chaque diagramme, les lignes verticales sont les cordes, la corde {strings} à gauche, et les lignes horizontales les frettes, avec le sillet en haut. Quand un numéro figure à gauche d'un diagramme, celui-ci commence à cette case et le sillet n'est pas dessiné. Un point indique où poser un doigt ; la page de chaque accord précise aussi quel doigt.",
       "tips": {
         "guitar": "Commencez par les accords ouverts, sans barré : Do, Ré, Mi, Sol et La, les mineurs Lam, Rém et Mim, et les accords de septième. Fa, Si et les mineurs de Do, Fa, Sol et Si demandent un barré : un doigt appuie sur plusieurs cordes à la fois.",
         "ukulele": "Do et Lam se jouent avec un doigt, Fa et La avec deux : commencez par ceux-là. Sol, Ré, Mim et Dom demandent trois doigts."
@@ -254,7 +254,7 @@
       "related": "Accords apparentés",
       "howToRead": "Lire le diagramme",
       "howToReadSteps": {
-        "step1": "Les lignes verticales sont les cordes : la {strings} à gauche, la 1 à droite. Les lignes horizontales sont les frettes ; la barre épaisse en haut est le sillet.",
+        "step1": "Les lignes verticales sont les cordes : la {strings} à gauche, la 1 à droite. Les lignes horizontales sont les frettes ; la barre épaisse en haut est le sillet. Si l'on voit plutôt un numéro à gauche, le diagramme commence à cette case et le sillet n'est pas dessiné.",
         "step2": "Un point est une note appuyée, et le chiffre indique le doigt : 1 index, 2 majeur, 3 annulaire, 4 auriculaire.",
         "step3": "Une barre sur plusieurs cordes est un barré : un seul doigt les appuie toutes.",
         "step4": "Un x au-dessus d'une corde : on ne la joue pas. Un rond : on la joue à vide.",

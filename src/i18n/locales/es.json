@@ -239,7 +239,7 @@
       "starterChords": "Acordes abiertos para empezar",
       "instrumentIntro": "{count} diagramas. Busca por nombre o por nota, o filtra por fundamental y tipo.",
       "tipsHeading": "Por dónde empezar",
-      "chartHelp": "En cada diagrama, las líneas verticales son las cuerdas, con la {strings} a la izquierda, y las horizontales son los trastes, con la cejuela arriba. Un punto marca dónde va un dedo; en la página de cada acorde aparece también qué dedo usar.",
+      "chartHelp": "En cada diagrama, las líneas verticales son las cuerdas, con la {strings} a la izquierda, y las horizontales son los trastes, con la cejuela arriba. Si un diagrama tiene un número a la izquierda, empieza en ese traste y no muestra la cejuela. Un punto marca dónde va un dedo; en la página de cada acorde aparece también qué dedo usar.",
       "tips": {
         "guitar": "Empieza por los acordes abiertos, que no llevan cejilla: Do, Re, Mi, Sol y La, los menores Lam, Rem y Mim, y los de séptima. Fa, Si y los menores de Do, Fa, Sol y Si llevan cejilla: un dedo pisa varias cuerdas a la vez.",
         "ukulele": "Do y Lam se tocan con un dedo, y Fa y La con dos: empieza por esos. Sol, Re, Mim y Dom necesitan tres."
@@ -254,7 +254,7 @@
       "related": "Acordes relacionados",
       "howToRead": "Cómo leer el diagrama",
       "howToReadSteps": {
-        "step1": "Las líneas verticales son las cuerdas: la {strings} a la izquierda y la 1 a la derecha. Las horizontales son los trastes; la barra gruesa de arriba es la cejuela.",
+        "step1": "Las líneas verticales son las cuerdas: la {strings} a la izquierda y la 1 a la derecha. Las horizontales son los trastes; la barra gruesa de arriba es la cejuela. Si en su lugar hay un número a la izquierda, el diagrama empieza en ese traste y no muestra la cejuela.",
         "step2": "Un punto es una nota pisada, y el número indica el dedo: 1 índice, 2 medio, 3 anular, 4 meñique.",
         "step3": "Una barra sobre varias cuerdas es una cejilla: un solo dedo las pisa todas.",
         "step4": "Una x sobre una cuerda indica que no se toca; un círculo, que se toca al aire.",
