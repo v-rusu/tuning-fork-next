@@ -16,7 +16,8 @@ export interface ChordPosition {
   frets: number[];
   // finger positions (0 = none, 1-4 = finger number)
   fingers: number[];
-  // starting fret for barre chords
+  // the fret the chart's first row stands for: 1 means the chart starts at the
+  // nut, which ChordDiagram then draws; above 1 it writes the number instead
   baseFret: number;
   // barres: [fret, startString, endString]
   barres?: [number, number, number][];
