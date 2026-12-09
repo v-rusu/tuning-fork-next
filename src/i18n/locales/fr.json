@@ -465,6 +465,33 @@
     "stringSetup": "Cordes et matériel",
     "brandAndGauge": "Marque et tirant",
     "gearNotes": "Notes sur le matériel",
+    "gear": "Matériel",
+    "gearKinds": {
+      "guitar": {
+        "one": "Guitare",
+        "other": "Guitares"
+      },
+      "pickup": {
+        "one": "Micro",
+        "other": "Micros"
+      },
+      "amp": {
+        "one": "Ampli",
+        "other": "Amplis"
+      },
+      "effect": {
+        "one": "Effet",
+        "other": "Effets"
+      },
+      "tuner": {
+        "one": "Accordeur",
+        "other": "Accordeurs"
+      },
+      "pick": {
+        "one": "Médiator",
+        "other": "Médiators"
+      }
+    },
     "sources": "Sources",
     "corrections": "Si vous repérez une erreur sur cette page, écrivez-nous à {email}.",
     "openTuner": "Ouvrir l'accordeur",

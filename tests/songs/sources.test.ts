@@ -63,6 +63,7 @@ describe('the sources of a page', () => {
       tunings: [{ tuning: 'dropD', sources: ['a'] }],
       songs: [{ title: 'Song', tuning: 'dropD', band: 'Test Band', sources: ['b', 'a'] }],
       strings: [],
+      gear: [],
       text: { summary: { en: 'S.', es: 'S.', de: 'S.', fr: 'S.', sources: ['a'] }, setup: [] },
     };
     const [artist] = loadArtistFiles({ 'src/data/artists/test-player.json': file }, context);

@@ -461,6 +461,33 @@
     "stringSetup": "Cuerdas y equipo",
     "brandAndGauge": "Marca y calibre",
     "gearNotes": "Notas sobre el equipo",
+    "gear": "Equipo",
+    "gearKinds": {
+      "guitar": {
+        "one": "Guitarra",
+        "other": "Guitarras"
+      },
+      "pickup": {
+        "one": "Pastilla",
+        "other": "Pastillas"
+      },
+      "amp": {
+        "one": "Amplificador",
+        "other": "Amplificadores"
+      },
+      "effect": {
+        "one": "Efecto",
+        "other": "Efectos"
+      },
+      "tuner": {
+        "one": "Afinador",
+        "other": "Afinadores"
+      },
+      "pick": {
+        "one": "Púa",
+        "other": "Púas"
+      }
+    },
     "sources": "Fuentes",
     "corrections": "Si ves algún error en esta página, escríbenos a {email}.",
     "openTuner": "Abrir el afinador",

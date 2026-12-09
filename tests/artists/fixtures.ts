@@ -1,7 +1,8 @@
 /**
- * Fixtures for the artist validation tests: a valid file, the context the
- * loader gets in the build, and one broken fixture per validation rule with
- * the exact error line it must produce.
+ * Fixtures for the artist validation tests: a valid file (with gear, so that
+ * the gear rules have entries to break), the context the loader gets in the
+ * build, and one broken fixture per validation rule with the exact error line
+ * it must produce.
  */
 import { instruments } from '../../src/lib/data/instruments';
 import { genres } from '../../src/lib/data/genres';
@@ -43,6 +44,11 @@ export function validSourced(): any {
       { brand: 'Brand', set: 'Set', gauges: [0.01, 0.013, 0.017, 0.026, 0.036, 0.046], note: four('Studio'), sources: ['mag'] },
       { brand: 'Brand', gauges: [0.011, 0.049], range: true, sources: ['heft'] },
     ],
+    gear: [
+      { kind: 'amp', brand: 'Amp Maker', model: 'Head 100', sources: ['heft'] },
+      { kind: 'guitar', brand: 'Fender', model: 'Jaguar', note: four('Studio, from 1991'), sources: ['mag'] },
+      { kind: 'guitar', brand: 'A Builder', model: 'Custom', sources: ['mag', 'heft'] },
+    ],
     text: {
       summary: { ...four('The summary.'), sources: ['mag', 'heft'] },
       setup: [{ ...four('A paragraph.'), sources: ['mag'] }],
@@ -65,11 +71,13 @@ const sourcedWith = (change: (file: any) => void, path = FILE) => () => {
   return { [path]: file };
 };
 const at = (field: string, message: string) => `${FILE}: ${field}: ${message}`;
-const NEEDS_SOURCE = 'on a sourced artist every tuning, song, strings entry, summary and paragraph cites a source';
+const NEEDS_SOURCE = 'on a sourced artist every tuning, song, strings entry, gear entry, summary and paragraph cites a source';
 const NEEDS_LANGUAGES = 'missing: every text and note needs en, es, de and fr';
 const ONLY_SOURCED = 'must be "sourced", the only status an artist file has (write "status": "sourced")';
-const TOP_FIELDS = 'name, bands, genre, checked, status, sources, tunings, songs, strings, text';
+const TOP_FIELDS = 'name, bands, genre, checked, status, sources, tunings, songs, strings, gear, text';
 export const SONG_FIELDS = 'title, tuning, band, slug, note, sources';
+const GEAR_BRAND = 'who made it, as the company writes its name ("Fender", "Electro-Harmonix"), or the builder of a hand-built instrument';
+const GEAR_MODEL = 'the product as the maker or the source names it, without the brand ("Jaguar", "DS-1 Distortion")';
 
 /** One broken fixture per rule, with the exact error line. */
 export const RULE_CASES: RuleCase[] = [
@@ -318,5 +326,109 @@ export const RULE_CASES: RuleCase[] = [
     rule: 'a song slug without a band',
     files: sourcedWith((file) => (file.songs[0].slug = 'song-one')),
     message: at('songs[0].slug', 'allowed only on a song with a band: add band, or leave slug out'),
+  },
+  // The gear (agents.md, "Data: artists"). The valid file's gear[1] is guitar, Fender Jaguar.
+  {
+    rule: 'no gear field',
+    files: sourcedWith((file) => delete file.gear),
+    message: at('gear', 'must be a list (an empty list if none)'),
+  },
+  {
+    rule: 'gear that is not a list',
+    files: sourcedWith((file) => (file.gear = { kind: 'guitar', brand: 'Fender', model: 'Jaguar', sources: ['mag'] })),
+    message: at('gear', 'must be a list (an empty list if none)'),
+  },
+  {
+    rule: 'a gear entry that is not an object',
+    files: sourcedWith((file) => (file.gear[1] = 'Fender Jaguar')),
+    message: at('gear[1]', 'must be an object { kind, brand, model, note, sources }'),
+  },
+  {
+    rule: 'a field a gear entry does not have',
+    files: sourcedWith((file) => (file.gear[1].year = 1965)),
+    message: at('gear[1].year', 'unknown field (allowed: kind, brand, model, note, sources)'),
+  },
+  {
+    rule: 'a gear kind that is not one of the six',
+    files: sourcedWith((file) => (file.gear[0].kind = 'amplifier')),
+    message: at('gear[0].kind', '"amplifier" is not a kind of gear: write one of "guitar", "pickup", "amp", "effect", "tuner", "pick"'),
+  },
+  {
+    rule: 'a gear entry without kind',
+    files: sourcedWith((file) => delete file.gear[0].kind),
+    message: at('gear[0].kind', 'missing: one of "guitar", "pickup", "amp", "effect", "tuner", "pick"'),
+  },
+  {
+    rule: 'a gear entry without brand',
+    files: sourcedWith((file) => delete file.gear[1].brand),
+    message: at('gear[1].brand', `missing: ${GEAR_BRAND}`),
+  },
+  {
+    rule: 'a gear brand that is not text',
+    files: sourcedWith((file) => (file.gear[1].brand = ['Fender'])),
+    message: at('gear[1].brand', `must be text: ${GEAR_BRAND}`),
+  },
+  {
+    rule: 'a gear entry without model',
+    files: sourcedWith((file) => delete file.gear[1].model),
+    message: at('gear[1].model', `missing: ${GEAR_MODEL}`),
+  },
+  {
+    rule: 'a gear model that is not text',
+    files: sourcedWith((file) => (file.gear[1].model = 1965)),
+    message: at('gear[1].model', `must be text: ${GEAR_MODEL}`),
+  },
+  {
+    rule: 'a gear model that starts with the brand and a space, in another case',
+    files: sourcedWith((file) => (file.gear[1].model = 'FENDER Jaguar')),
+    message: at('gear[1].model', '"FENDER Jaguar" starts with the brand "Fender": write the model without it ("Jaguar")'),
+  },
+  {
+    rule: 'a gear note missing one of the four languages',
+    files: sourcedWith((file) => delete file.gear[1].note.fr),
+    message: at('gear[1].note.fr', NEEDS_LANGUAGES),
+  },
+  {
+    rule: 'a gear note in a language the site does not have',
+    files: sourcedWith((file) => (file.gear[1].note.it = 'Studio, dal 1991')),
+    message: at('gear[1].note.it', 'unknown field (allowed: en, es, de, fr)'),
+  },
+  {
+    rule: 'sourced: a gear entry without sources',
+    files: sourcedWith((file) => delete file.gear[0].sources),
+    message: at('gear[0].sources', `missing: ${NEEDS_SOURCE}`),
+  },
+  {
+    rule: 'sourced: a gear entry with an empty sources list',
+    files: sourcedWith((file) => (file.gear[2].sources = [])),
+    message: at('gear[2].sources', `empty: ${NEEDS_SOURCE}`),
+  },
+  {
+    rule: 'gear sources that are not a list',
+    files: sourcedWith((file) => (file.gear[2].sources = 'mag')),
+    message: at('gear[2].sources', 'must be a list of source ids'),
+  },
+  {
+    rule: 'a gear entry citing a source the file does not have',
+    files: sourcedWith((file) => (file.gear[2].sources = ['mag', 'maker'])),
+    message: at('gear[2].sources[1]', '"maker" is not the id of a source of this file'),
+  },
+  {
+    rule: 'two gear entries with the same kind, brand and model',
+    files: sourcedWith((file) => file.gear.push({ kind: 'guitar', brand: 'Fender', model: 'Jaguar', note: four('Live, 1992'), sources: ['heft'] })),
+    message: at(
+      'gear[3]',
+      'the same kind, brand and model as gear[1] (guitar, Fender Jaguar): two instruments of one model are one entry, whose note tells them apart',
+    ),
+  },
+  {
+    rule: 'more than 12 gear entries',
+    files: sourcedWith((file) => {
+      for (let n = 1; file.gear.length < 13; n += 1) file.gear.push({ kind: 'effect', brand: 'Pedal Maker', model: `Pedal ${n}`, sources: ['mag'] });
+    }),
+    message: at(
+      'gear',
+      '13 entries, more than the limit of 12: keep those the sources tie most closely to the guitarist and list the others in the research note',
+    ),
   },
 ];

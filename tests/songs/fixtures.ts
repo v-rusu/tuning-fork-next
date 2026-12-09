@@ -49,6 +49,7 @@ function playerFile(name: string, bands: string[], sources: [string, string][], 
     ],
     songs,
     strings: [],
+    gear: [],
     text: { summary: { ...four('The summary.'), sources: ids }, setup: [] },
   };
 }
