@@ -2,7 +2,7 @@
   "name": "Billy Corgan",
   "bands": ["Smashing Pumpkins"],
   "genre": "grunge_alt_rock",
-  "checked": "2026-12-04",
+  "checked": "2026-12-09",
   "status": "sourced",
   "sources": [
     {
@@ -46,6 +46,27 @@
       "title": "Rig Rundown: The Smashing Pumpkins [2022]",
       "publisher": "Premier Guitar",
       "read": "2026-12-04"
+    },
+    {
+      "id": "ehx-opamp",
+      "url": "https://www.ehx.com/products/op-amp-big-muff-pi/",
+      "title": "Op Amp Big Muff Pi",
+      "publisher": "Electro-Harmonix",
+      "read": "2026-12-09"
+    },
+    {
+      "id": "louder-2023",
+      "url": "https://www.loudersound.com/features/billy-corgans-guide-to-getting-the-classic-pumpkins-guitar-sound",
+      "title": "Billy Corgan's guide to getting that classic Smashing Pumpkins guitar sound",
+      "publisher": "Louder",
+      "read": "2026-12-09"
+    },
+    {
+      "id": "gw-2024",
+      "url": "https://www.guitarworld.com/artists/guitarists/billy-corgan-smashing-pumpkins-2024-pedalboard",
+      "title": "Billy Corgan shares his Smashing Pumpkins pedalboard secrets",
+      "publisher": "Guitar World",
+      "read": "2026-12-09"
     }
   ],
   "tunings": [
@@ -166,7 +187,140 @@
       "sources": ["pg-2022"]
     }
   ],
-  "gear": [],
+  "gear": [
+    {
+      "kind": "guitar",
+      "brand": "Fender",
+      "model": "Stratocaster",
+      "note": {
+        "en": "The Strat he played in the Gish era was stolen in the '90s. In 2012 his rig held a mid-'70s Strat with DiMarzios that he says comes closest to it, Premier Guitar reported.",
+        "es": "Le robaron en los 90 la Strat que tocaba en la época de Gish. En 2012, según Premier Guitar, llevaba una Strat de mediados de los 70 con pastillas DiMarzio que, dice él, es la que más se le parece.",
+        "de": "Die Strat aus der Gish-Zeit wurde ihm in den 90ern gestohlen. 2012 hatte er laut Premier Guitar eine Strat aus der Mitte der 70er mit DiMarzio-Tonabnehmern dabei, die ihr nach seinen Worten am nächsten kommt.",
+        "fr": "La Strat qu'il jouait à l'époque de Gish lui a été volée dans les années 90. En 2012, d'après Premier Guitar, il avait une Strat du milieu des années 70 à micros DiMarzio qui, selon lui, s'en rapproche le plus."
+      },
+      "sources": ["pg-2012"]
+    },
+    {
+      "kind": "guitar",
+      "brand": "Reverend",
+      "model": "Z-One",
+      "note": {
+        "en": "In 2022 Premier Guitar called it his main guitar, and the third model he had worked out with Joe Naylor of Reverend.",
+        "es": "En 2022 Premier Guitar la llamó su guitarra principal y la tercera que había diseñado con Joe Naylor, de Reverend.",
+        "de": "Premier Guitar nannte sie 2022 seine Hauptgitarre und das dritte Modell, das er mit Joe Naylor von Reverend entwickelt hatte.",
+        "fr": "En 2022, Premier Guitar en faisait sa guitare principale, et le troisième modèle qu'il avait conçu avec Joe Naylor, de Reverend."
+      },
+      "sources": ["pg-2022"]
+    },
+    {
+      "kind": "amp",
+      "brand": "Marshall",
+      "model": "JCM800",
+      "note": {
+        "en": "In 1995 he said his '84 head, known in the band as the soul head, had been used on everything the Pumpkins had ever done. In 2012 a copy of it was among the preamp modules of his stage rig, Premier Guitar reported.",
+        "es": "En 1995 dijo que su cabezal del 84, al que en la banda llamaban el soul head, se había usado en todo lo que habían hecho los Pumpkins. En 2012, según Premier Guitar, una copia suya estaba entre los módulos de previo de su equipo de directo.",
+        "de": "1995 sagte er, sein Topteil von 1984, in der Band Soul Head genannt, sei auf allem zu hören, was die Pumpkins je gemacht hätten. 2012 steckte laut Premier Guitar ein Nachbau davon unter den Vorstufenmodulen seines Live-Rigs.",
+        "fr": "En 1995, il disait que sa tête de 1984, que le groupe appelait la soul head, avait servi sur tout ce que les Pumpkins avaient fait. En 2012, d'après Premier Guitar, une copie figurait parmi les modules de préampli de son matériel de scène."
+      },
+      "sources": ["gw-1995", "pg-2012"]
+    },
+    {
+      "kind": "amp",
+      "brand": "Mesa/Boogie",
+      "model": "Strategy 500",
+      "note": {
+        "en": "Power amps from his Mellon Collie touring rig. In 2012 he still used them, with different tubes and run at half power, Premier Guitar reported.",
+        "es": "Etapas de potencia de su equipo de la gira de Mellon Collie. En 2012 seguía usándolas, con otras válvulas y a media potencia, según Premier Guitar.",
+        "de": "Endstufen aus seinem Tour-Rig der Mellon-Collie-Zeit. 2012 waren sie laut Premier Guitar noch im Einsatz, mit anderen Röhren und auf halber Leistung.",
+        "fr": "Des amplis de puissance de son matériel de la tournée Mellon Collie. En 2012, il s'en servait encore, avec d'autres lampes et à mi-puissance, d'après Premier Guitar."
+      },
+      "sources": ["pg-2012"]
+    },
+    {
+      "kind": "amp",
+      "brand": "Carstens",
+      "model": "Grace",
+      "note": {
+        "en": "One of the four heads of his 2022 touring rig, each used for its own tones, Premier Guitar reported. In 2024 he told Guitar World that the signature Carstens amps he plays are super high-gain.",
+        "es": "Uno de los cuatro cabezales de su equipo de la gira de 2022, cada uno para sus propios sonidos, según Premier Guitar. En 2024 contó a Guitar World que los Carstens signature que usa tienen muchísima ganancia.",
+        "de": "Eines der vier Topteile seines Tour-Rigs 2022, jedes für eigene Sounds, so Premier Guitar. 2024 sagte er Guitar World, die Carstens-Signature-Amps, die er spielt, hätten extrem viel Gain.",
+        "fr": "L'une des quatre têtes de son matériel de tournée en 2022, chacune pour ses propres sons, d'après Premier Guitar. En 2024, il disait à Guitar World que les amplis Carstens signature qu'il utilise ont énormément de gain."
+      },
+      "sources": ["pg-2022", "gw-2024"]
+    },
+    {
+      "kind": "effect",
+      "brand": "Electro-Harmonix",
+      "model": "Big Muff Pi",
+      "note": {
+        "en": "Mike Matthews of Electro-Harmonix says Corgan first used the op-amp version on Siamese Dream (1993), and the maker's current Op Amp Big Muff Pi re-creates it. In 2024 Corgan said he had not used a Big Muff since 1993.",
+        "es": "Según Mike Matthews, de Electro-Harmonix, Corgan usó por primera vez la versión con amplificador operacional en Siamese Dream (1993), y el Op Amp Big Muff Pi que vende hoy la marca la recrea. En 2024 Corgan dijo que no usaba un Big Muff desde 1993.",
+        "de": "Laut Mike Matthews von Electro-Harmonix setzte Corgan die Op-Amp-Version zum ersten Mal auf Siamese Dream (1993) ein; der heutige Op Amp Big Muff Pi des Herstellers bildet sie nach. 2024 sagte Corgan, er habe seit 1993 keinen Big Muff mehr benutzt.",
+        "fr": "D'après Mike Matthews, d'Electro-Harmonix, Corgan a utilisé la version à amplificateur opérationnel pour la première fois sur Siamese Dream (1993), et l'Op Amp Big Muff Pi actuel de la marque la recrée. En 2024, Corgan disait ne plus avoir utilisé de Big Muff depuis 1993."
+      },
+      "sources": ["ehx-opamp", "gw-2024"]
+    },
+    {
+      "kind": "effect",
+      "brand": "MXR",
+      "model": "Distortion+",
+      "note": {
+        "en": "He said in 2023 that he played the leads of Siamese Dream on it, run into a Big Muff. His markings from those sessions are still on the pedal.",
+        "es": "En 2023 contó que con él tocó las partes solistas de Siamese Dream, pasándolo por un Big Muff. Las marcas de aquellas sesiones siguen en el pedal.",
+        "de": "2023 erzählte er, dass er damit die Leads auf Siamese Dream gespielt habe, in einen Big Muff geschickt. Seine Markierungen aus den Sessions sind noch auf dem Pedal.",
+        "fr": "En 2023, il racontait avoir joué les solos de Siamese Dream avec elle, envoyée dans une Big Muff. Ses repères de ces séances sont toujours sur la pédale."
+      },
+      "sources": ["louder-2023"]
+    },
+    {
+      "kind": "effect",
+      "brand": "MXR",
+      "model": "Phase 100",
+      "note": {
+        "en": "In 2023 he told fans who want the Siamese Dream lead sound to get one and turn the speed all the way down.",
+        "es": "En 2023 recomendó a quien busque el sonido solista de Siamese Dream hacerse con uno y bajar la velocidad del todo.",
+        "de": "2023 riet er allen, die den Leadsound von Siamese Dream suchen, zu diesem Phaser mit ganz heruntergedrehtem Speed.",
+        "fr": "En 2023, il conseillait à ceux qui cherchent le son solo de Siamese Dream d'en prendre un et de baisser la vitesse au minimum."
+      },
+      "sources": ["louder-2023"]
+    },
+    {
+      "kind": "effect",
+      "brand": "MXR",
+      "model": "Phase 90",
+      "note": {
+        "en": "Premier Guitar found two on his 2012 board, used for solos. In 2024 he said he had just put one back in his rig, and that Siamese Dream fans would know its semi-flangy sound from the Cherub Rock solo.",
+        "es": "Premier Guitar vio dos en su pedalera de 2012, para los solos. En 2024 contó que acababa de volver a meter uno en su equipo y que quien conozca Siamese Dream reconocerá ese sonido casi de flanger del solo de Cherub Rock.",
+        "de": "Premier Guitar fand 2012 zwei davon auf seinem Board, für Soli. 2024 sagte er, er habe gerade wieder einen ins Rig genommen, und wer Siamese Dream kennt, erkenne diesen halb nach Flanger klingenden Sound aus dem Solo von Cherub Rock.",
+        "fr": "Premier Guitar en a vu deux sur son pedalboard de 2012, pour les solos. En 2024, il disait venir d'en remettre un dans son matériel, et que ceux qui connaissent Siamese Dream reconnaîtront ce son presque flanger du solo de Cherub Rock."
+      },
+      "sources": ["pg-2012", "gw-2024"]
+    },
+    {
+      "kind": "effect",
+      "brand": "Fender",
+      "model": "Blender",
+      "note": {
+        "en": "Kevin Shields of My Bloody Valentine told him to get one. In 1995 he said it is the pedal behind the loud, thick part after the key change, about two and a half minutes into Bullet with Butterfly Wings.",
+        "es": "Kevin Shields, de My Bloody Valentine, le dijo que se comprara uno. En 1995 contó que es el pedal de la parte fuerte y espesa que llega tras el cambio de tonalidad, hacia los dos minutos y medio de Bullet with Butterfly Wings.",
+        "de": "Kevin Shields von My Bloody Valentine riet ihm dazu. 1995 sagte er, der laute, dicke Teil nach dem Tonartwechsel, etwa zweieinhalb Minuten in Bullet with Butterfly Wings, komme von diesem Pedal.",
+        "fr": "C'est Kevin Shields, de My Bloody Valentine, qui lui avait dit d'en prendre une. En 1995, il expliquait que le passage fort et épais après le changement de tonalité, vers deux minutes et demie dans Bullet with Butterfly Wings, vient de cette pédale."
+      },
+      "sources": ["gw-1995"]
+    },
+    {
+      "kind": "effect",
+      "brand": "Warm Audio",
+      "model": "Warmdrive",
+      "note": {
+        "en": "In 2024 he called it his favorite lead pedal, and the one he would pick if he could take only one pedal to a show.",
+        "es": "En 2024 dijo que era su pedal favorito para los solos y el que elegiría si solo pudiera llevar un pedal a un concierto.",
+        "de": "2024 nannte er es sein liebstes Lead-Pedal und das, für das er sich entscheiden würde, wenn er nur ein Pedal für eine ganze Show mitnehmen dürfte.",
+        "fr": "En 2024, il en parlait comme de sa pédale solo préférée, celle qu'il choisirait s'il ne pouvait en prendre qu'une pour tout un concert."
+      },
+      "sources": ["gw-2024"]
+    }
+  ],
   "text": {
     "summary": {
       "en": "Billy Corgan said in 1995 that everything on Mellon Collie and the Infinite Sadness was tuned down a half step, so its drop D songs were really in drop C#. On the 2022 tour his Reverend signature guitars were in standard with Ernie Ball Regular Slinky, .010 to .046, and a half step down with Power Slinky, .011 to .048, while his 1994 Les Paul Special was in C# standard with Not Even Slinky, .012 to .056.",

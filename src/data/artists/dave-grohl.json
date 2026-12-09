@@ -2,7 +2,7 @@
   "name": "Dave Grohl",
   "bands": ["Foo Fighters"],
   "genre": "grunge_alt_rock",
-  "checked": "2026-12-04",
+  "checked": "2026-12-09",
   "status": "sourced",
   "sources": [
     {
@@ -67,6 +67,41 @@
       "title": "Interview: Foo Fighters Discuss Their Heavy 2011 Album, 'Wasting Light'",
       "publisher": "Guitar World",
       "read": "2026-12-04"
+    },
+    {
+      "id": "gc-dg335",
+      "url": "https://guitar.com/features/artist-rigs/the-story-of-dave-grohl-signature-gibson-dg-335/",
+      "title": "The Story Of Dave Grohl's Signature Gibson DG-335",
+      "publisher": "Guitar.com",
+      "read": "2026-12-09"
+    },
+    {
+      "id": "gc-debut",
+      "url": "https://guitar.com/features/artist-rigs/the-gear-used-by-dave-grohl-on-foo-fighters-debut-album/",
+      "title": "The gear used by Dave Grohl on the Foo Fighters' debut album",
+      "publisher": "Guitar.com",
+      "read": "2026-12-09"
+    },
+    {
+      "id": "gc-colour",
+      "url": "https://guitar.com/features/artist-rigs/the-guitar-gear-used-on-the-foo-fighters-the-colour-and-the-shape/",
+      "title": "The Gear Used on The Foo Fighters' The Colour and the Shape",
+      "publisher": "Guitar.com",
+      "read": "2026-12-09"
+    },
+    {
+      "id": "mr-pedalboards-2021",
+      "url": "https://www.musicradar.com/news/foo-fighters-dave-grohl-chris-shiflett-pedalboard",
+      "title": "Foo Fighters Chris Shiflett, Dave Grohl and Pat Smear touring pedalboards revealed",
+      "publisher": "MusicRadar",
+      "read": "2026-12-09"
+    },
+    {
+      "id": "gw-pedalboards-2021",
+      "url": "https://www.guitarworld.com/news/foo-fighters-pedalboards",
+      "title": "Take a look at Dave Grohl, Chris Shiflett and Pat Smear's pedalboards for the Foo Fighters 2021 tour dates",
+      "publisher": "Guitar World",
+      "read": "2026-12-09"
     }
   ],
   "tunings": [
@@ -153,7 +188,140 @@
     }
   ],
   "strings": [],
-  "gear": [],
+  "gear": [
+    {
+      "kind": "guitar",
+      "brand": "Gibson",
+      "model": "Trini Lopez Standard",
+      "note": {
+        "en": "In 1999 he called it his favorite guitar and named it as the guitar of Breakout and Next Year. Quoted by Guitar.com in 2025, he told Gibson that on every record he has played mostly this guitar.",
+        "es": "En 1999 dijo que era su guitarra favorita y que con ella grabó Breakout y Next Year. En una entrevista con Gibson que citó Guitar.com en 2025, contó que en cada disco ha tocado sobre todo esta guitarra.",
+        "de": "1999 nannte er sie seine Lieblingsgitarre und die Gitarre von Breakout und Next Year. Gibson erzählte er, wie Guitar.com 2025 zitierte, dass er auf jeder Platte vor allem diese Gitarre spiele.",
+        "fr": "En 1999, il en parlait comme de sa guitare préférée et disait l'avoir jouée sur Breakout et Next Year. Cité par Guitar.com en 2025, il disait à Gibson que sur chaque disque, c'est surtout elle qu'il joue."
+      },
+      "sources": ["gp-1999", "gc-dg335"]
+    },
+    {
+      "kind": "guitar",
+      "brand": "Gibson",
+      "model": "DG-335",
+      "note": {
+        "en": "His signature model, based on the Trini Lopez. Guitar.com wrote in 2025 that he has relied mostly on DG-335s on stage since 2007.",
+        "es": "Su modelo signature, basado en la Trini Lopez. Guitar.com escribió en 2025 que desde 2007 toca sobre todo DG-335 en directo.",
+        "de": "Sein Signature-Modell, das auf der Trini Lopez beruht. Guitar.com schrieb 2025, dass er seit 2007 live vor allem DG-335s spielt.",
+        "fr": "Son modèle signature, basé sur la Trini Lopez. Guitar.com écrivait en 2025 que depuis 2007, il joue surtout des DG-335 sur scène."
+      },
+      "sources": ["gc-dg335"]
+    },
+    {
+      "kind": "guitar",
+      "brand": "Gibson",
+      "model": "Les Paul Standard",
+      "note": {
+        "en": "He recorded the first Foo Fighters album (1995) on a 1980s tobacco burst one, Guitar.com writes. The magazine had that from the producer, Barrett Jones, and from Earnie Bailey, who worked with him at the time.",
+        "es": "Grabó el primer disco de Foo Fighters (1995) con una tobacco burst de los años 80, según Guitar.com. La revista lo supo por el productor, Barrett Jones, y por Earnie Bailey, que trabajaba con él en aquella época.",
+        "de": "Das erste Album der Foo Fighters (1995) nahm er laut Guitar.com auf einer Tobacco-Burst-Les-Paul aus den 80ern auf. Das Magazin hat es vom Produzenten Barrett Jones und von Earnie Bailey, der damals mit ihm arbeitete.",
+        "fr": "Il a enregistré le premier album des Foo Fighters (1995) sur une tobacco burst des années 80, d'après Guitar.com. Le magazine le tient du producteur, Barrett Jones, et d'Earnie Bailey, qui travaillait avec lui à l'époque."
+      },
+      "sources": ["gc-debut"]
+    },
+    {
+      "kind": "guitar",
+      "brand": "Gibson",
+      "model": "Explorer",
+      "note": {
+        "en": "Guitar.com writes that two near-identical black ones were his stage guitars in the early Foo Fighters years. Earnie Bailey bought him a black 1990 Explorer in 1995.",
+        "es": "Según Guitar.com, en los primeros años de Foo Fighters tocaba en directo con dos negras casi idénticas. Earnie Bailey le compró una Explorer negra de 1990 en 1995.",
+        "de": "Laut Guitar.com waren in den frühen Jahren der Foo Fighters zwei fast identische schwarze Explorer seine Bühnengitarren. Earnie Bailey kaufte ihm 1995 eine schwarze Explorer von 1990.",
+        "fr": "D'après Guitar.com, deux Explorer noires presque identiques étaient ses guitares de scène dans les premières années des Foo Fighters. Earnie Bailey lui a acheté une Explorer noire de 1990 en 1995."
+      },
+      "sources": ["gc-dg335", "gc-colour"]
+    },
+    {
+      "kind": "amp",
+      "brand": "Fender",
+      "model": "ToneMaster",
+      "note": {
+        "en": "Guitar.com writes that he played the bulk of his parts on The Colour and the Shape through a Custom Shop ToneMaster that was at the studio. For Wasting Light he said his Trini Lopez guitars went mostly through the ToneMasters he owns.",
+        "es": "Según Guitar.com, grabó la mayor parte de sus guitarras de The Colour and the Shape con un ToneMaster del Custom Shop que había en el estudio. Para Wasting Light contó que sus Trini Lopez pasaron sobre todo por sus propios ToneMaster.",
+        "de": "Laut Guitar.com spielte er den Großteil seiner Parts auf The Colour and the Shape über einen ToneMaster aus dem Custom Shop, der im Studio stand. Bei Wasting Light liefen seine Trini Lopez nach eigener Aussage meist über seine eigenen ToneMaster.",
+        "fr": "D'après Guitar.com, il a joué l'essentiel de ses parties de The Colour and the Shape sur un ToneMaster du Custom Shop qui se trouvait au studio. Pour Wasting Light, il disait avoir branché ses Trini Lopez surtout dans ses propres ToneMaster."
+      },
+      "sources": ["gc-colour", "gw-wasting-light"]
+    },
+    {
+      "kind": "amp",
+      "brand": "Vox",
+      "model": "AC30",
+      "note": {
+        "en": "In 1999 he said an AC30 was used for pretty much everything on There Is Nothing Left to Lose, turned up loud rather than pushed with pedals. The tube rattle behind the opening riff of every song is the AC30; they kept meaning to replace the tube and never did.",
+        "es": "En 1999 contó que en There Is Nothing Left to Lose usaron un AC30 para casi todo, a todo volumen en vez de saturarlo con pedales. El traqueteo de válvula detrás del riff inicial de cada canción es el AC30; siempre decían que iban a cambiar la válvula y nunca lo hicieron.",
+        "de": "1999 sagte er, auf There Is Nothing Left to Lose sei für so gut wie alles ein AC30 im Einsatz gewesen, laut aufgedreht statt mit Pedalen angezerrt. Das Klirren hinter dem Eröffnungsriff jedes Songs ist der AC30; die Röhre wollten sie immer austauschen und haben es nie getan.",
+        "fr": "En 1999, il disait qu'un AC30 avait servi pour à peu près tout sur There Is Nothing Left to Lose, poussé à fond plutôt que saturé par des pédales. Le grésillement derrière le riff d'ouverture de chaque morceau, c'est l'AC30 ; ils se promettaient de changer la lampe et ne l'ont jamais fait."
+      },
+      "sources": ["gp-1999"]
+    },
+    {
+      "kind": "amp",
+      "brand": "Marshall",
+      "model": "JCM800",
+      "note": {
+        "en": "Guitar.com writes that the half stack of Barrett Jones was the amp used throughout the first album.",
+        "es": "Según Guitar.com, el half stack de Barrett Jones fue el amplificador de todo el primer disco.",
+        "de": "Laut Guitar.com war das Halfstack von Barrett Jones der Verstärker für das ganze erste Album.",
+        "fr": "D'après Guitar.com, le demi-stack de Barrett Jones est l'ampli utilisé sur tout le premier album."
+      },
+      "sources": ["gc-debut"]
+    },
+    {
+      "kind": "effect",
+      "brand": "Pro Co",
+      "model": "RAT",
+      "note": {
+        "en": "Guitar.com counts it among the few pedals of the first album. In 1999 he said they sometimes doubled a track with an old one on There Is Nothing Left to Lose, and that the choruses of Headwires went through it.",
+        "es": "Guitar.com lo cuenta entre los pocos pedales del primer disco. En 1999 contó que en There Is Nothing Left to Lose a veces doblaban una pista con uno viejo, y que los estribillos de Headwires pasaban por él.",
+        "de": "Guitar.com zählt ihn zu den wenigen Pedalen auf dem ersten Album. 1999 erzählte er, auf There Is Nothing Left to Lose hätten sie manchmal eine Spur mit einem alten RAT gedoppelt, und die Refrains von Headwires liefen über ihn.",
+        "fr": "Guitar.com la compte parmi les rares pédales du premier album. En 1999, il racontait que sur There Is Nothing Left to Lose, ils doublaient parfois une piste avec une vieille RAT, et que les refrains de Headwires passaient par elle."
+      },
+      "sources": ["gc-debut", "gp-1999"]
+    },
+    {
+      "kind": "effect",
+      "brand": "Electro-Harmonix",
+      "model": "Memory Man",
+      "note": {
+        "en": "In 1999 he said it made the undulating sound of Breakout and was on the main riff of Headwires.",
+        "es": "En 1999 contó que de él salía el sonido ondulante de Breakout y que estaba en el riff principal de Headwires.",
+        "de": "1999 sagte er, der wabernde Sound von Breakout komme von diesem Pedal, und auch das Hauptriff von Headwires laufe darüber.",
+        "fr": "En 1999, il disait que le son ondulant de Breakout venait de cette pédale, et qu'elle était aussi sur le riff principal de Headwires."
+      },
+      "sources": ["gp-1999"]
+    },
+    {
+      "kind": "effect",
+      "brand": "MXR",
+      "model": "Phase 90",
+      "note": {
+        "en": "MusicRadar wrote in 2021 that his small stage pedalboard had been pretty much unchanged for years, with this phaser on it.",
+        "es": "MusicRadar escribió en 2021 que su pequeña pedalera de directo llevaba años prácticamente igual, con este phaser.",
+        "de": "MusicRadar schrieb 2021, sein kleines Pedalboard für die Bühne sei seit Jahren so gut wie unverändert, mit diesem Phaser darauf.",
+        "fr": "MusicRadar écrivait en 2021 que son petit pedalboard de scène n'avait presque pas changé depuis des années, avec ce phaser dessus."
+      },
+      "sources": ["mr-pedalboards-2021", "gw-pedalboards-2021"]
+    },
+    {
+      "kind": "effect",
+      "brand": "Boss",
+      "model": "DD-3 Digital Delay",
+      "note": {
+        "en": "He had two in 2021, one labelled for Aurora and one used on songs such as Rope.",
+        "es": "En 2021 tenía dos, uno marcado para Aurora y otro que usaba en canciones como Rope.",
+        "de": "2021 hatte er zwei, eins mit der Aufschrift Aurora und eins für Songs wie Rope.",
+        "fr": "En 2021, il en avait deux, l'un marqué pour Aurora, l'autre utilisé sur des morceaux comme Rope."
+      },
+      "sources": ["gw-pedalboards-2021", "mr-pedalboards-2021"]
+    }
+  ],
   "text": {
     "summary": {
       "en": "Everlong and Monkey Wrench, from the Foo Fighters' The Colour and the Shape (1997), are in drop D, D A D G B E from low to high. On There Is Nothing Left to Lose (1999), where Dave Grohl played all the guitars, Headwires is in drop D as well. For Stacked Actors he tuned the low E string down to A, and M.I.A. is in drop D with the B string tuned down to A.",
