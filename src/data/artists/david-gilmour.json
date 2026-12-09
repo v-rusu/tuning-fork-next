@@ -2,7 +2,7 @@
   "name": "David Gilmour",
   "bands": ["Pink Floyd"],
   "genre": "classic_rock",
-  "checked": "2026-12-04",
+  "checked": "2026-12-09",
   "status": "sourced",
   "sources": [
     {
@@ -67,6 +67,34 @@
       "title": "“I like to approach every track and every solo I do with an open mind”: David Gilmour discusses his blues influences, Steinbergers, his oft-imitated tone and more in 1988 GW interview",
       "publisher": "Guitar World",
       "read": "2026-12-04"
+    },
+    {
+      "id": "gw-auction-2019",
+      "url": "https://www.guitarworld.com/gear/five-notable-highlights-from-david-gilmours-christies-guitar-auction",
+      "title": "Five Notable Highlights from David Gilmour's Christie's Guitar Auction",
+      "publisher": "Guitar World",
+      "read": "2026-12-09"
+    },
+    {
+      "id": "mr-studio-2015",
+      "url": "https://www.musicradar.com/news/guitars/in-pictures-david-gilmours-guitars-amps-and-effects-616154",
+      "title": "In pictures: David Gilmour's guitars, amps and effects",
+      "publisher": "MusicRadar",
+      "read": "2026-12-09"
+    },
+    {
+      "id": "gw-acoustic-50",
+      "url": "https://www.guitarworld.com/features/50-greatest-acoustic-guitar-songs-of-all-time",
+      "title": "The 50 greatest acoustic guitar songs of all time",
+      "publisher": "Guitar World",
+      "read": "2026-12-09"
+    },
+    {
+      "id": "gw-luck-strange",
+      "url": "https://www.guitarworld.com/artists/guitarists/david-gilmour-luck-and-strange-guitar-gear-list",
+      "title": "David Gilmour's current guitar gear, used on Luck & Strange",
+      "publisher": "Guitar World",
+      "read": "2026-12-09"
     }
   ],
   "tunings": [
@@ -176,7 +204,152 @@
       "sources": ["gw-tonal2"]
     }
   ],
-  "gear": [],
+  "gear": [
+    {
+      "kind": "guitar",
+      "brand": "Fender",
+      "model": "Stratocaster",
+      "note": {
+        "en": "The black one is on The Dark Side of the Moon and Wish You Were Here, and Guitar World calls it his main guitar for much of his career. A Candy Apple Red '57 reissue is heard through much of A Momentary Lapse of Reason and The Division Bell.",
+        "es": "La negra suena en The Dark Side of the Moon y en Wish You Were Here, y Guitar World la considera su guitarra principal durante buena parte de su carrera. Una reedición del 57 en Candy Apple Red se oye en gran parte de A Momentary Lapse of Reason y de The Division Bell.",
+        "de": "Die schwarze ist auf The Dark Side of the Moon und Wish You Were Here zu hören, und Guitar World nennt sie seine Hauptgitarre über einen großen Teil seiner Laufbahn. Eine 57er-Reissue in Candy Apple Red hört man auf weiten Strecken von A Momentary Lapse of Reason und The Division Bell.",
+        "fr": "La noire s'entend sur The Dark Side of the Moon et Wish You Were Here, et Guitar World en fait sa guitare principale pendant une bonne partie de sa carrière. Une réédition 57 Candy Apple Red est présente sur une grande partie d'A Momentary Lapse of Reason et de The Division Bell."
+      },
+      "sources": ["mr-studio-2015", "gw-auction-2019"]
+    },
+    {
+      "kind": "guitar",
+      "brand": "Gibson",
+      "model": "Les Paul",
+      "note": {
+        "en": "Phil Taylor, his guitar tech since 1974, says the 1955 Goldtop is the guitar on the solo of Another Brick in the Wall, Part 2. He played a 1956 Goldtop with a factory Bigsby a lot on On an Island.",
+        "es": "Según Phil Taylor, su técnico de guitarras desde 1974, la Goldtop de 1955 es la del solo de Another Brick in the Wall, Part 2. Con una Goldtop de 1956 que traía el Bigsby de fábrica tocó mucho en On an Island.",
+        "de": "Laut Phil Taylor, seit 1974 sein Gitarrentechniker, ist die Goldtop von 1955 die Gitarre im Solo von Another Brick in the Wall, Part 2. Eine Goldtop von 1956 mit Bigsby ab Werk spielte er auf On an Island oft.",
+        "fr": "D'après Phil Taylor, son technicien guitare depuis 1974, c'est la Goldtop de 1955 qu'on entend sur le solo d'Another Brick in the Wall, Part 2. Sur On an Island, il a beaucoup joué une Goldtop de 1956 équipée d'un Bigsby d'origine."
+      },
+      "sources": ["mr-studio-2015", "gw-auction-2019"]
+    },
+    {
+      "kind": "guitar",
+      "brand": "Martin",
+      "model": "D-35",
+      "note": {
+        "en": "Guitar World says he played the leads that follow the opening chords of Wish You Were Here on his 1969 D-35. In 1988 it stayed in the studio, judged too precious to take on tour.",
+        "es": "Según Guitar World, los punteos que siguen a los acordes del principio de Wish You Were Here los tocó con su D-35 de 1969. En 1988 no salía del estudio: se consideraba demasiado valiosa para llevarla de gira.",
+        "de": "Laut Guitar World spielte er die Leadlinien nach den Anfangsakkorden von Wish You Were Here auf seiner D-35 von 1969. 1988 blieb sie im Studio, weil sie als zu wertvoll für Tourneen galt.",
+        "fr": "D'après Guitar World, il a joué sur sa D-35 de 1969 les parties lead qui suivent les accords d'ouverture de Wish You Were Here. En 1988, elle restait au studio, jugée trop précieuse pour partir en tournée."
+      },
+      "sources": ["gw-acoustic-50", "gw-1988"]
+    },
+    {
+      "kind": "guitar",
+      "brand": "Martin",
+      "model": "D12-28",
+      "note": {
+        "en": "Wish You Were Here opens on this 12-string, as Guitar World tells it. Phil Taylor says it is a 1971 guitar that he bought second-hand from a friend before the album.",
+        "es": "Según Guitar World, Wish You Were Here empieza con esta 12 cuerdas. Phil Taylor cuenta que es de 1971 y que la compró de segunda mano a un amigo antes del disco.",
+        "de": "Laut Guitar World beginnt Wish You Were Here mit dieser Zwölfsaitigen. Phil Taylor zufolge stammt sie von 1971, und er kaufte sie noch vor dem Album einem Freund gebraucht ab.",
+        "fr": "D'après Guitar World, c'est cette 12 cordes qu'on entend au début de Wish You Were Here. Phil Taylor raconte qu'elle date de 1971 et qu'il l'a achetée d'occasion à un ami avant l'album."
+      },
+      "sources": ["gw-acoustic-50", "mr-studio-2015"]
+    },
+    {
+      "kind": "pickup",
+      "brand": "Seymour Duncan",
+      "model": "SSL-1C",
+      "note": {
+        "en": "A custom-wound one went into the bridge position of the black Stratocaster in 1979, in place of a DiMarzio FS-1.",
+        "es": "En 1979 se montó una bobinada a medida en la posición del puente de la Stratocaster negra, en lugar de una DiMarzio FS-1.",
+        "de": "1979 kam ein eigens gewickeltes Exemplar an den Steg der schwarzen Stratocaster, anstelle eines DiMarzio FS-1.",
+        "fr": "En 1979, un exemplaire bobiné sur mesure a pris la place d'un DiMarzio FS-1 en position chevalet sur la Stratocaster noire."
+      },
+      "sources": ["mr-studio-2015", "gw-auction-2019"]
+    },
+    {
+      "kind": "amp",
+      "brand": "Hiwatt",
+      "model": "DR103",
+      "note": {
+        "en": "Guitar World's gear lists for Shine On You Crazy Diamond and the Comfortably Numb solos name one from about 1973 or 1974, modified so its two channels are linked.",
+        "es": "Las listas de equipo de Guitar World para Shine On You Crazy Diamond y los solos de Comfortably Numb incluyen uno de hacia 1973 o 1974, modificado para enlazar sus dos canales.",
+        "de": "Guitar Worlds Equipmentlisten nennen für Shine On You Crazy Diamond und die Soli von Comfortably Numb ein Exemplar von etwa 1973 oder 1974, umgebaut mit verbundenen Kanälen.",
+        "fr": "Les listes de matériel de Guitar World pour Shine On You Crazy Diamond et les solos de Comfortably Numb en citent un de 1973 ou 1974 environ, modifié pour relier ses deux canaux."
+      },
+      "sources": ["gw-tonal2", "gw-numb"]
+    },
+    {
+      "kind": "amp",
+      "brand": "Yamaha",
+      "model": "RA-200",
+      "note": {
+        "en": "A rotating speaker cabinet, run beside the Hiwatt on the Comfortably Numb solos in Guitar World's gear list. Phil Taylor names it among the amps of The Endless River and of Luck and Strange.",
+        "es": "Un altavoz rotatorio que, según la lista de Guitar World, sonaba junto al Hiwatt en los solos de Comfortably Numb. Phil Taylor lo incluye entre los amplificadores de The Endless River y de Luck and Strange.",
+        "de": "Ein Rotationslautsprecher, der laut Guitar Worlds Liste bei den Soli von Comfortably Numb parallel zum Hiwatt lief. Phil Taylor zählt ihn zu den Verstärkern auf The Endless River und Luck and Strange.",
+        "fr": "Une cabine à haut-parleur rotatif, branchée en parallèle avec le Hiwatt sur les solos de Comfortably Numb d'après la liste de Guitar World. Phil Taylor la cite parmi les amplis de The Endless River et de Luck and Strange."
+      },
+      "sources": ["gw-numb", "mr-studio-2015", "gw-luck-strange"]
+    },
+    {
+      "kind": "effect",
+      "brand": "Electro-Harmonix",
+      "model": "Big Muff Pi",
+      "note": {
+        "en": "One from about 1974 is in Guitar World's list of the gear on the Comfortably Numb solos, and Phil Taylor lists a Big Muff for Luck and Strange (2024).",
+        "es": "Guitar World incluye uno de hacia 1974 en el equipo de los solos de Comfortably Numb, y Phil Taylor pone un Big Muff en su lista de Luck and Strange (2024).",
+        "de": "Ein Exemplar von etwa 1974 steht in Guitar Worlds Equipmentliste zu den Soli von Comfortably Numb, und auch Phil Taylors Liste für Luck and Strange (2024) führt einen Big Muff.",
+        "fr": "Un exemplaire de 1974 environ figure dans la liste du matériel des solos de Comfortably Numb dressée par Guitar World, et Phil Taylor cite un Big Muff dans sa liste pour Luck and Strange (2024)."
+      },
+      "sources": ["gw-numb", "gw-luck-strange"]
+    },
+    {
+      "kind": "effect",
+      "brand": "Binson",
+      "model": "Echorec 2",
+      "note": {
+        "en": "A reissue was part of his studio when MusicRadar toured it in 2015, and Phil Taylor lists an Echorec 2 for Luck and Strange (2024).",
+        "es": "Había una reedición en su estudio cuando MusicRadar lo visitó en 2015, y Phil Taylor incluye un Echorec 2 en su lista de Luck and Strange (2024).",
+        "de": "Als MusicRadar 2015 sein Studio besuchte, stand dort eine Neuauflage, und Phil Taylor führt ein Echorec 2 in seiner Liste für Luck and Strange (2024).",
+        "fr": "Une réédition faisait partie de son studio quand MusicRadar l'a visité en 2015, et Phil Taylor cite un Echorec 2 dans sa liste pour Luck and Strange (2024)."
+      },
+      "sources": ["mr-studio-2015", "gw-luck-strange"]
+    },
+    {
+      "kind": "effect",
+      "brand": "MXR",
+      "model": "Phase 90",
+      "note": {
+        "en": "Guitar World hears it on Shine On You Crazy Diamond, from the droning four-note figure to the arpeggios at the end.",
+        "es": "Según Guitar World, suena en Shine On You Crazy Diamond, desde la figura de cuatro notas sobre un bordón hasta los arpegios del final.",
+        "de": "Laut Guitar World ist es auf Shine On You Crazy Diamond zu hören, von der dröhnenden Figur aus vier Tönen bis zu den Arpeggien am Schluss.",
+        "fr": "D'après Guitar World, on l'entend sur Shine On You Crazy Diamond, de la figure de quatre notes en bourdon jusqu'aux arpèges de la fin."
+      },
+      "sources": ["gw-tonal2"]
+    },
+    {
+      "kind": "effect",
+      "brand": "DigiTech",
+      "model": "Whammy",
+      "note": {
+        "en": "Phil Taylor added one to his pedals at the 1993 sessions for The Division Bell. Gilmour had never used one before, and Marooned came out of it.",
+        "es": "Phil Taylor se lo añadió a los pedales en las sesiones de 1993 de The Division Bell. Gilmour nunca había usado uno, y de ahí salió Marooned.",
+        "de": "Phil Taylor stellte es ihm 1993 bei den Aufnahmen zu The Division Bell zu den anderen Pedalen. Gilmour hatte noch nie eins benutzt, und daraus entstand Marooned.",
+        "fr": "Phil Taylor l'a ajoutée à ses pédales pendant les sessions de 1993 de The Division Bell. Gilmour ne s'en était jamais servi, et Marooned en est sorti."
+      },
+      "sources": ["mr-studio-2015"]
+    },
+    {
+      "kind": "tuner",
+      "brand": "Conn",
+      "model": "ST-11 Strobotuner",
+      "note": {
+        "en": "MusicRadar's 2015 tour of his studio calls it a regular part of his rig for years.",
+        "es": "En su visita al estudio en 2015, MusicRadar lo describe como una pieza fija de su equipo desde hacía años.",
+        "de": "Bei MusicRadars Studiobesuch 2015 heißt es, es gehöre seit Jahren fest zu seiner Ausrüstung.",
+        "fr": "Lors de sa visite du studio en 2015, MusicRadar le présente comme un élément fixe de son matériel depuis des années."
+      },
+      "sources": ["mr-studio-2015"]
+    }
+  ],
   "text": {
     "summary": {
       "en": "David Gilmour played Shine On You Crazy Diamond (Parts I–V) and the Comfortably Numb solos in standard tuning, and Hal Leonard's transcription puts one guitar of Another Brick in the Wall, Part 2 in drop D. GHS says he started on its Boomers for The Wall in 1979 and uses .010 to .048 on his Stratocaster and .0105 to .050 on his Les Paul, while Guitar World lists Gibson Sonomatic strings, .010 to .044, on the Comfortably Numb solos.",

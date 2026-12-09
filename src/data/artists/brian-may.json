@@ -2,7 +2,7 @@
   "name": "Brian May",
   "bands": ["Queen"],
   "genre": "classic_rock",
-  "checked": "2026-12-04",
+  "checked": "2026-12-09",
   "status": "sourced",
   "sources": [
     {
@@ -95,6 +95,48 @@
       "title": "Brian May on his symbiotic songwriting relationship with Freddie Mercury – and the guitar innovations he never got credit for",
       "publisher": "Guitar World",
       "read": "2026-12-04"
+    },
+    {
+      "id": "mr-guitars-2022",
+      "url": "https://www.musicradar.com/news/brian-may-talks-nine-queen-guitars-that-are-not-the-Red-Special",
+      "title": "Brian May on 9 Queen guitars that aren't his Red Special (plus his Vox AC-30)",
+      "publisher": "MusicRadar",
+      "read": "2026-12-09"
+    },
+    {
+      "id": "mr-other-gear-2011",
+      "url": "https://www.musicradar.com/guitarist/brian-mays-other-equipment-340394",
+      "title": "Brian May's other equipment",
+      "publisher": "MusicRadar",
+      "read": "2026-12-09"
+    },
+    {
+      "id": "mr-rig-2020",
+      "url": "https://www.musicradar.com/news/brian-may-rig-tour-brians-not-going-to-use-a-fractal-rackmount-and-in-ears-he-wants-to-hear-three-screaming-ac30s-behind-him-thumping-him-in-the-back",
+      "title": "Brian May rig tour: “Brian’s not going to use a Fractal rackmount and in-ears; he wants to hear three screaming AC30s behind him thumping him in the back”",
+      "publisher": "MusicRadar",
+      "read": "2026-12-09"
+    },
+    {
+      "id": "fryer-deacy",
+      "url": "https://fryerguitars.com/deacy-amp/",
+      "title": "Deacy Amp",
+      "publisher": "Fryer Guitars",
+      "read": "2026-12-09"
+    },
+    {
+      "id": "peterson-may",
+      "url": "https://www.petersontuners.com/inTune/Brian-May",
+      "title": "In-Tune Profiles: Brian May",
+      "publisher": "Peterson Strobe Tuners",
+      "read": "2026-12-09"
+    },
+    {
+      "id": "gw-sixpence",
+      "url": "https://www.guitarworld.com/news/brian-may-sixpence-guitar-pick-explanation",
+      "title": "Brian May explains why he uses sixpences instead of picks",
+      "publisher": "Guitar World",
+      "read": "2026-12-09"
     }
   ],
   "tunings": [
@@ -206,7 +248,152 @@
       "sources": ["gw-tymd"]
     }
   ],
-  "gear": [],
+  "gear": [
+    {
+      "kind": "guitar",
+      "brand": "Brian May",
+      "model": "Red Special",
+      "note": {
+        "en": "Guitar World lists it for Tie Your Mother Down. By his account in 2014, everything on it was still original except the tuning pegs and the bridge rollers.",
+        "es": "Aparece en la lista de equipo de Guitar World para Tie Your Mother Down. Según contaba en 2014, todo en ella seguía siendo original salvo las clavijas y los rodillos del puente.",
+        "de": "Guitar Worlds Equipmentliste zu Tie Your Mother Down nennt sie. Nach seinen Worten war 2014 noch alles an ihr original bis auf die Mechaniken und die Rollen des Stegs.",
+        "fr": "Guitar World la cite dans sa liste du matériel de Tie Your Mother Down. D'après lui, en 2014, tout y était encore d'origine sauf les mécaniques et les rouleaux du chevalet."
+      },
+      "sources": ["gw-tymd", "pg-rig-rundown"]
+    },
+    {
+      "kind": "guitar",
+      "brand": "Fender",
+      "model": "Esquire",
+      "note": {
+        "en": "It belongs to Roger Taylor, the drummer of Queen. May recorded Crazy Little Thing Called Love on it after the producer Mack asked why he did not just use a Telecaster if he wanted a Telecaster sound.",
+        "es": "Es del batería de Queen, Roger Taylor. May grabó con ella Crazy Little Thing Called Love después de que el productor Mack le preguntara por qué no usaba directamente una Telecaster si quería sonar a Telecaster.",
+        "de": "Sie gehört Roger Taylor, dem Schlagzeuger von Queen. May nahm Crazy Little Thing Called Love darauf auf, nachdem Produzent Mack ihn gefragt hatte, warum er nicht gleich eine Telecaster nehme, wenn er nach Telecaster klingen wolle.",
+        "fr": "Elle appartient au batteur de Queen, Roger Taylor. May a enregistré Crazy Little Thing Called Love avec elle après que le producteur Mack lui a demandé pourquoi il ne prenait pas tout simplement une Telecaster s'il voulait le son d'une Telecaster."
+      },
+      "sources": ["mr-guitars-2022", "mr-other-gear-2011"]
+    },
+    {
+      "kind": "guitar",
+      "brand": "Ovation",
+      "model": "Pacemaker 1615",
+      "note": {
+        "en": "A 12-string, on stage from 1977 to 1986, above all for Love of My Life, '39 and the rhythm part at the start of Crazy Little Thing Called Love. He strings it upside down, with the lighter strings on the treble side.",
+        "es": "Una 12 cuerdas que tocó en directo de 1977 a 1986, sobre todo en Love of My Life, '39 y la rítmica del principio de Crazy Little Thing Called Love. La encuerda al revés, con las cuerdas más finas del lado de los agudos.",
+        "de": "Eine Zwölfsaitige, live von 1977 bis 1986, vor allem bei Love of My Life, '39 und dem Rhythmuspart am Anfang von Crazy Little Thing Called Love. Er bespannt sie umgekehrt, mit den dünneren Saiten auf der Diskantseite.",
+        "fr": "Une 12 cordes jouée sur scène de 1977 à 1986, surtout sur Love of My Life, '39 et la rythmique du début de Crazy Little Thing Called Love. Il la monte à l'envers, les cordes les plus fines du côté des aigus."
+      },
+      "sources": ["mr-guitars-2022"]
+    },
+    {
+      "kind": "guitar",
+      "brand": "Greg Fryer",
+      "model": "Red Special replica",
+      "note": {
+        "en": "Greg Fryer, who did the first repairs on the Red Special, made three, named George, Paul and John. In 2020 John was the spare for the original and George the guitar for Fat Bottomed Girls, by Pete Malandrone's account.",
+        "es": "Greg Fryer, que hizo las primeras reparaciones de la Red Special, construyó tres, a las que llamaron George, Paul y John. En 2020, según Pete Malandrone, John era la de repuesto de la original y George la de Fat Bottomed Girls.",
+        "de": "Greg Fryer, der die ersten Reparaturen an der Red Special machte, baute drei davon, getauft auf George, Paul und John. 2020 war John laut Pete Malandrone die Ersatzgitarre für das Original und George die Gitarre für Fat Bottomed Girls.",
+        "fr": "Greg Fryer, qui a fait les premières réparations de la Red Special, en a construit trois, baptisées George, Paul et John. En 2020, d'après Pete Malandrone, John servait de guitare de secours pour l'originale et George de guitare pour Fat Bottomed Girls."
+      },
+      "sources": ["gw-2024", "mr-rig-2020"]
+    },
+    {
+      "kind": "pickup",
+      "brand": "Burns",
+      "model": "Tri-Sonic",
+      "note": {
+        "en": "He bought a set for the Red Special after the pickups his father had made turned out to give a rushing sound whenever he bent a string.",
+        "es": "Compró un juego para la Red Special cuando las pastillas que había hecho su padre resultaron soltar una especie de soplido cada vez que estiraba una cuerda.",
+        "de": "Er kaufte einen Satz für die Red Special, nachdem sich herausgestellt hatte, dass die Tonabnehmer, die sein Vater gebaut hatte, bei jedem Ziehen einer Saite rauschten.",
+        "fr": "Il en a acheté un jeu pour la Red Special quand les micros fabriqués par son père se sont révélés produire une sorte de souffle à chaque tiré de corde."
+      },
+      "sources": ["gp-red-special", "gw-tymd"]
+    },
+    {
+      "kind": "amp",
+      "brand": "Vox",
+      "model": "AC30",
+      "note": {
+        "en": "He got his first two used, trading in a Burns transistor amp. In 2020 nine stood on stage, three of them in use: the centre one dry and the outer two with the effects, as Pete Malandrone described the rig.",
+        "es": "Sus dos primeros los compró de segunda mano, dando a cambio un amplificador de transistores Burns. En 2020 había nueve en el escenario y sonaban tres, el del centro en seco y los dos de fuera con los efectos, según describía el equipo Pete Malandrone.",
+        "de": "Seine ersten beiden kaufte er gebraucht und gab dafür einen Burns-Transistorverstärker in Zahlung. 2020 standen neun auf der Bühne, von denen drei in Betrieb waren, der mittlere trocken und die beiden äußeren mit den Effekten, wie Pete Malandrone das Rig beschrieb.",
+        "fr": "Il a eu ses deux premiers d'occasion en échange d'un ampli à transistors Burns. En 2020, neuf étaient alignés sur scène et trois sonnaient, celui du milieu sans effet et les deux autres avec les effets, d'après la description de Pete Malandrone."
+      },
+      "sources": ["mr-guitars-2022", "mr-rig-2020"]
+    },
+    {
+      "kind": "amp",
+      "brand": "John Deacon",
+      "model": "Deacy Amp",
+      "note": {
+        "en": "John Deacon, the bassist of Queen, put it together from parts out of a skip, May said. Greg Fryer writes that May recorded his layered guitar harmonies through it, on Procession and Killer Queen among others.",
+        "es": "John Deacon, el bajista de Queen, lo montó con piezas sacadas de un contenedor, según contó May. Greg Fryer escribe que May grabó con él sus armonías de guitarras superpuestas, en Procession y Killer Queen, entre otras.",
+        "de": "John Deacon, der Bassist von Queen, baute ihn laut May aus Teilen zusammen, die er aus einem Container geholt hatte. Greg Fryer schreibt, dass May seine geschichteten Gitarrenharmonien darüber aufnahm, unter anderem bei Procession und Killer Queen.",
+        "fr": "John Deacon, le bassiste de Queen, l'a monté avec des pièces récupérées dans une benne, d'après May. Greg Fryer écrit que May a enregistré avec lui ses harmonies de guitares superposées, entre autres sur Procession et Killer Queen."
+      },
+      "sources": ["mr-other-gear-2011", "fryer-deacy", "gw-2008"]
+    },
+    {
+      "kind": "effect",
+      "brand": "Dallas-Arbiter",
+      "model": "Rangemaster",
+      "note": {
+        "en": "He took the idea of driving an AC30 with one from the Irish guitarist Rory Gallagher. In Guitar World's account of Tie Your Mother Down he kept it on all the time.",
+        "es": "La idea de empujar un AC30 con uno de estos la tomó del guitarrista irlandés Rory Gallagher. Según el relato de Guitar World sobre Tie Your Mother Down, lo tenía siempre encendido.",
+        "de": "Die Idee, einen AC30 mit so einem Booster anzutreiben, übernahm er vom irischen Gitarristen Rory Gallagher. In Guitar Worlds Darstellung von Tie Your Mother Down war der Booster ständig eingeschaltet.",
+        "fr": "L'idée de pousser un AC30 avec un de ces boosters, il l'a empruntée au guitariste irlandais Rory Gallagher. Dans le récit de Guitar World sur Tie Your Mother Down, il le laissait toujours allumé."
+      },
+      "sources": ["mr-guitars-2022", "mr-rig-2020", "gw-tymd"]
+    },
+    {
+      "kind": "effect",
+      "brand": "TC Electronic",
+      "model": "G-Major 2",
+      "note": {
+        "en": "Premier Guitar found two in 2014, one set to 800 ms and the other to 1600 ms. Pete Malandrone said in 2020 that he had moved to them from a TC G-Force, which could not reach 1600 ms.",
+        "es": "Premier Guitar encontró dos en 2014, uno ajustado a 800 ms y el otro a 1600 ms. Pete Malandrone contó en 2020 que los había adoptado en lugar de un TC G-Force, que no llegaba a los 1600 ms.",
+        "de": "Premier Guitar fand 2014 zwei davon vor, eines auf 800 ms und das andere auf 1600 ms eingestellt. Pete Malandrone sagte 2020, er sei von einem TC G-Force auf sie umgestiegen, weil der keine 1600 ms schaffte.",
+        "fr": "Premier Guitar en a trouvé deux en 2014, l'un réglé sur 800 ms, l'autre sur 1600 ms. Pete Malandrone a expliqué en 2020 qu'il les avait adoptés à la place d'un TC G-Force, qui ne montait pas jusqu'à 1600 ms."
+      },
+      "sources": ["pg-rig-rundown", "mr-rig-2020"]
+    },
+    {
+      "kind": "effect",
+      "brand": "Dunlop",
+      "model": "Cry Baby DCR-2SR",
+      "note": {
+        "en": "Premier Guitar found a rack-mounted Dunlop wah in his rig in 2014. In 2020 Pete Malandrone was switching the other effects from offstage and said the wah was the only one May worked himself.",
+        "es": "Premier Guitar encontró un wah Dunlop de rack en su equipo en 2014. En 2020, Pete Malandrone se ocupaba de los demás efectos desde fuera del escenario y contó que el wah era lo único que May accionaba él mismo.",
+        "de": "Premier Guitar fand 2014 ein Dunlop-Wah in seinem Rack. 2020 schaltete Pete Malandrone die übrigen Effekte abseits der Bühne und sagte, das Wah sei das Einzige, was May selbst bediene.",
+        "fr": "Premier Guitar a trouvé une wah Dunlop en rack dans son matériel en 2014. En 2020, Pete Malandrone pilotait les autres effets depuis les coulisses et disait que la wah était le seul effet que May actionnait lui-même."
+      },
+      "sources": ["pg-rig-rundown", "mr-rig-2020"]
+    },
+    {
+      "kind": "tuner",
+      "brand": "Peterson",
+      "model": "450",
+      "note": {
+        "en": "Peterson's artist page says it was on stage with him at Live Aid in 1985, and MusicRadar wrote in 2011 that he had kept it on top of his AC30s before retiring it. In 2020 Pete Malandrone named a Korg Pitchblack as the tuner of the stage rig.",
+        "es": "Según la página de artistas de Peterson, estuvo con él en el escenario del Live Aid en 1985, y MusicRadar escribió en 2011 que lo tenía encima de sus AC30 antes de retirarlo. En 2020, Pete Malandrone dijo que el afinador del equipo de directo era un Korg Pitchblack.",
+        "de": "Laut der Künstlerseite von Peterson stand es 1985 bei Live Aid mit ihm auf der Bühne, und MusicRadar schrieb 2011, er habe es oben auf seinen AC30s stehen gehabt, bevor er es ausmusterte. 2020 nannte Pete Malandrone ein Korg Pitchblack als Stimmgerät des Live-Rigs.",
+        "fr": "D'après la page artiste de Peterson, il était sur scène avec lui au Live Aid en 1985, et MusicRadar écrivait en 2011 qu'il le posait sur ses AC30 avant de le mettre à la retraite. En 2020, Pete Malandrone citait un Korg Pitchblack comme accordeur du matériel de scène."
+      },
+      "sources": ["peterson-may", "mr-other-gear-2011", "mr-rig-2020"]
+    },
+    {
+      "kind": "pick",
+      "brand": "Royal Mint",
+      "model": "Sixpence",
+      "note": {
+        "en": "In 2023 he said he played with one pretty much always, and liked a 1947 sixpence best, from the year he was born. Turning its serrated edge to the string, he said, gives a more percussive attack.",
+        "es": "En 2023 dijo que tocaba casi siempre con una moneda de seis peniques, y que su preferida era una de 1947, el año en que nació. Según él, girar el canto dentado hacia la cuerda da un ataque más percusivo.",
+        "de": "2023 sagte er, er spiele fast immer mit einem Sixpence, am liebsten mit einem von 1947, seinem Geburtsjahr. Dreht er den geriffelten Rand schräg zur Saite, gibt das nach seinen Worten einen perkussiveren Anschlag.",
+        "fr": "En 2023, il disait jouer presque toujours avec une pièce de six pence, de préférence une de 1947, l'année de sa naissance. Selon lui, tourner la tranche crénelée vers la corde donne une attaque plus percussive."
+      },
+      "sources": ["gw-sixpence", "pg-rig-rundown", "gw-tymd"]
+    }
+  ],
   "text": {
     "summary": {
       "en": "Brian May recorded Queen's Tie Your Mother Down in standard tuning and tuned the low string down to D for The Prophet's Song, White Man and Fat Bottomed Girls. Hal Leonard transcribes Hammer to Fall (1984) a half step down. In 2014 all his guitars were strung with Optima gold strings, .009 to .042, the gauges of his signature set, and in 1976 he recorded Tie Your Mother Down with Rotosound strings, .008 to .034.",

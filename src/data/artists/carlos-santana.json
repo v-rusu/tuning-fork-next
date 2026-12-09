@@ -2,7 +2,7 @@
   "name": "Carlos Santana",
   "bands": [],
   "genre": "classic_rock",
-  "checked": "2026-12-04",
+  "checked": "2026-12-09",
   "status": "sourced",
   "sources": [
     {
@@ -103,6 +103,20 @@
       "title": "Santana Signature Model Specs",
       "publisher": "PRS Guitars (Internet Archive copy)",
       "read": "2026-12-04"
+    },
+    {
+      "id": "gp-2023",
+      "url": "https://www.guitarplayer.com/gear/carlos-santana-favorite-guitars",
+      "title": "“I’m Definitely Not a One-Guitar Person”: Carlos Santana Pulls out His Favorite PRS, Gibson and Fender Axes",
+      "publisher": "Guitar Player",
+      "read": "2026-12-09"
+    },
+    {
+      "id": "gi-48",
+      "url": "https://www.guitarinteractivemagazine.com/issues/issue-48/tech-sessions/carlos-santana-a-brief-encounter-with/",
+      "title": "Carlos Santana - A Brief Encounter With",
+      "publisher": "Guitar Interactive (Internet Archive copy)",
+      "read": "2026-12-09"
     }
   ],
   "tunings": [
@@ -157,7 +171,146 @@
       "sources": ["pg-shape-shifter", "ghs-sig-santana"]
     }
   ],
-  "gear": [],
+  "gear": [
+    {
+      "kind": "guitar",
+      "brand": "PRS",
+      "model": "Santana II",
+      "note": {
+        "en": "He told Guitar Player in 2023 that he played most of the Supernatural songs on one, which he calls his Red Coral guitar. In 2006 his guitar tech Edwin Adair said an amber PRS prototype from 1981 had been his #1 guitar for years and went on the road through 1994.",
+        "es": "En 2023 contó a Guitar Player que tocó la mayoría de los temas de Supernatural con una de ellas, a la que llama su guitarra Red Coral. En 2006, su técnico de guitarras, Edwin Adair, contaba que un prototipo PRS ámbar de 1981 había sido durante años su guitarra número uno y que lo llevaron de gira hasta 1994.",
+        "de": "2023 erzählte er Guitar Player, er habe die meisten Songs von Supernatural auf einer davon gespielt, die er seine Red-Coral-Gitarre nennt. 2006 sagte sein Gitarrentechniker Edwin Adair, ein bernsteinfarbener PRS-Prototyp von 1981 sei jahrelang seine Nummer-eins-Gitarre gewesen und bis 1994 mit auf Tour gegangen.",
+        "fr": "En 2023, il a raconté à Guitar Player avoir joué la plupart des morceaux de Supernatural sur l'une d'elles, qu'il appelle sa guitare Red Coral. En 2006, son technicien guitare, Edwin Adair, expliquait qu'un prototype PRS ambré de 1981 avait été pendant des années sa guitare numéro un et l'avait suivi en tournée jusqu'en 1994."
+      },
+      "sources": ["gp-2023", "pg-shape-shifter", "vg-2006"]
+    },
+    {
+      "kind": "guitar",
+      "brand": "Gibson",
+      "model": "SG",
+      "note": {
+        "en": "The red one he played at Woodstock in 1969 would not stay in tune, so he destroyed it, he told Guitar Player in 2023. At the festival he played it through a Gallien-Krueger solid-state amp that, by his account in 2006, sounded horrible.",
+        "es": "La roja que tocó en Woodstock en 1969 no se mantenía afinada, así que la destrozó, según contó a Guitar Player en 2023. En el festival la tocó con un amplificador de transistores Gallien-Krueger que, según dijo en 2006, sonaba fatal.",
+        "de": "Die rote, die er 1969 in Woodstock spielte, hielt die Stimmung nicht, also zerstörte er sie, wie er 2023 Guitar Player erzählte. Auf dem Festival spielte er sie über einen Gallien-Krueger-Transistorverstärker, der nach seinen Worten von 2006 furchtbar klang.",
+        "fr": "La rouge qu'il a jouée à Woodstock en 1969 ne tenait pas l'accord, alors il l'a détruite, a-t-il raconté à Guitar Player en 2023. Au festival, il la branchait sur un ampli à transistors Gallien-Krueger qui, d'après ce qu'il disait en 2006, sonnait horriblement."
+      },
+      "sources": ["gp-2023", "vg-2006"]
+    },
+    {
+      "kind": "guitar",
+      "brand": "Gibson",
+      "model": "Les Paul Custom",
+      "note": {
+        "en": "He bought it at Prune Music in San Francisco in 1970, and the leads of Black Magic Woman/Gypsy Queen and Oye Como Va on Abraxas were played on it. He told Guitar Player it was his main workhorse for at least seven albums.",
+        "es": "La compró en Prune Music, en San Francisco, en 1970, y con ella tocó los solos de Black Magic Woman/Gypsy Queen y Oye Como Va en Abraxas. Según contó a Guitar Player, fue su principal caballo de batalla durante al menos siete discos.",
+        "de": "Er kaufte sie 1970 bei Prune Music in San Francisco, und die Leadparts von Black Magic Woman/Gypsy Queen und Oye Como Va auf Abraxas spielte er auf ihr. Guitar Player sagte er, sie sei mindestens sieben Alben lang sein wichtigstes Arbeitspferd gewesen.",
+        "fr": "Il l'a achetée chez Prune Music, à San Francisco, en 1970, et c'est avec elle qu'il a joué les solos de Black Magic Woman/Gypsy Queen et d'Oye Como Va sur Abraxas. Il a dit à Guitar Player qu'elle avait été sa principale guitare de travail sur au moins sept albums."
+      },
+      "sources": ["gp-2023"]
+    },
+    {
+      "kind": "guitar",
+      "brand": "Yamaha",
+      "model": "SG2000",
+      "note": {
+        "en": "Guitar Interactive writes that it was his main guitar until he moved to Paul Reed Smith in the early 1980s, after an SG-175 with an abalone Buddha inlaid in its top. In 2006 he still had three, green, black and blue, which had not been on the road in a long time.",
+        "es": "Según Guitar Interactive, fue su guitarra principal hasta que se pasó a Paul Reed Smith a principios de los años ochenta, después de una SG-175 con un Buda de abulón incrustado en la tapa. En 2006 aún tenía tres, verde, negra y azul, que llevaban mucho tiempo sin salir de gira.",
+        "de": "Laut Guitar Interactive war sie seine Hauptgitarre, bis er Anfang der Achtzigerjahre zu Paul Reed Smith wechselte, nach einer SG-175 mit einem in die Decke eingelegten Buddha aus Abalone. 2006 hatte er noch drei, eine grüne, eine schwarze und eine blaue, die schon lange nicht mehr auf Tour gewesen waren.",
+        "fr": "Selon Guitar Interactive, elle a été sa guitare principale jusqu'à son passage à Paul Reed Smith au début des années 1980, après une SG-175 dont la table portait un Bouddha incrusté en abalone. En 2006, il en avait encore trois, une verte, une noire et une bleue, qui n'étaient pas parties en tournée depuis longtemps."
+      },
+      "sources": ["gi-48", "vg-2006"]
+    },
+    {
+      "kind": "guitar",
+      "brand": "Fender",
+      "model": "Stratocaster",
+      "note": {
+        "en": "He said in 2006 that he played a Strat for almost half of each concert. Guitar Player wrote in 2023 that one he bought at a Guitar Center sale is on his version of Little Wing on the album Guitar Heaven, and that he played it at Madison Square Garden through the Dumble Steel String Singer of Stevie Ray Vaughan.",
+        "es": "En 2006 dijo que tocaba una Strat durante casi la mitad de cada concierto. Guitar Player escribió en 2023 que una que compró en unas rebajas de Guitar Center suena en su versión de Little Wing del disco Guitar Heaven, y que la tocó en el Madison Square Garden con el Dumble Steel String Singer de Stevie Ray Vaughan.",
+        "de": "2006 sagte er, er spiele fast die Hälfte jedes Konzerts auf einer Strat. Guitar Player schrieb 2023, eine, die er bei einem Sonderverkauf von Guitar Center kaufte, sei auf seiner Version von Little Wing auf dem Album Guitar Heaven zu hören, und er habe sie im Madison Square Garden über den Dumble Steel String Singer von Stevie Ray Vaughan gespielt.",
+        "fr": "En 2006, il disait jouer sur une Strat près de la moitié de chaque concert. Guitar Player écrivait en 2023 qu'on entend celle qu'il a achetée lors de soldes chez Guitar Center sur sa version de Little Wing de l'album Guitar Heaven, et qu'il l'a branchée au Madison Square Garden sur le Dumble Steel String Singer de Stevie Ray Vaughan."
+      },
+      "sources": ["vg-2006", "gp-2023"]
+    },
+    {
+      "kind": "guitar",
+      "brand": "Toru Nittono",
+      "model": "Jazz Electric Nylon",
+      "note": {
+        "en": "Premier Guitar wrote in 2014 that he turns to it when he wants to play old-school Spanish guitar. It is on the magazine's lists of his gear in 2012 and 2022 as well.",
+        "es": "Premier Guitar escribía en 2014 que recurre a ella cuando quiere tocar guitarra española de la vieja escuela. También figura en las listas de su equipo que publicó la revista en 2012 y 2022.",
+        "de": "Premier Guitar schrieb 2014, er greife zu ihr, wenn er spanische Gitarre nach alter Schule spielen wolle. Sie steht auch auf den Listen seiner Ausrüstung, die das Magazin 2012 und 2022 veröffentlichte.",
+        "fr": "Premier Guitar écrivait en 2014 qu'il la prend quand il veut jouer de la guitare espagnole à l'ancienne. Elle figure aussi sur les listes de son matériel publiées par le magazine en 2012 et en 2022."
+      },
+      "sources": ["pg-rr-2014", "pg-shape-shifter", "pg-2022"]
+    },
+    {
+      "kind": "amp",
+      "brand": "Mesa/Boogie",
+      "model": "Mark I",
+      "note": {
+        "en": "He told Vintage Guitar in 2006 that he had been playing the amp Randy Smith built for him since the early 1970s. In 2014 the original 100-watt one, covered in snakeskin, was back on stage after some time out of use.",
+        "es": "En 2006 contó a Vintage Guitar que tocaba desde principios de los años setenta el amplificador que le había hecho Randy Smith. En 2014, el original de 100 vatios, forrado de piel de serpiente, había vuelto al escenario después de pasar un tiempo retirado.",
+        "de": "2006 erzählte er Vintage Guitar, er spiele seit Anfang der Siebzigerjahre den Verstärker, den Randy Smith für ihn gebaut hatte. 2014 stand das Original mit 100 Watt und Schlangenlederbezug nach einiger Zeit im Ruhestand wieder auf der Bühne.",
+        "fr": "En 2006, il a raconté à Vintage Guitar qu'il jouait depuis le début des années 1970 sur l'ampli que Randy Smith lui avait fabriqué. En 2014, l'original de 100 watts, gainé de peau de serpent, était de retour sur scène après avoir été mis de côté un temps."
+      },
+      "sources": ["vg-2006", "pg-rr-2014", "pg-shape-shifter"]
+    },
+    {
+      "kind": "amp",
+      "brand": "Dumble",
+      "model": "Overdrive Reverb",
+      "note": {
+        "en": "In 2006 he said the Dumbles gave him the middle and low tones he had long lacked, and he was recording through an Overdrive Special and a Steel-String Singer. Premier Guitar found two Overdrive Reverbs in his rig in 2014.",
+        "es": "En 2006 dijo que los Dumble le daban los medios y graves que le habían faltado durante mucho tiempo, y grababa con un Overdrive Special y un Steel-String Singer. Premier Guitar encontró dos Overdrive Reverb en su equipo en 2014.",
+        "de": "2006 sagte er, die Dumbles gäben ihm die Mitten und Bässe, die ihm lange gefehlt hätten, und er nahm über einen Overdrive Special und einen Steel-String Singer auf. Premier Guitar fand 2014 zwei Overdrive Reverbs in seinem Rig.",
+        "fr": "En 2006, il disait que les Dumble lui apportaient les médiums et les graves qui lui avaient longtemps manqué, et il enregistrait avec un Overdrive Special et un Steel-String Singer. Premier Guitar a trouvé deux Overdrive Reverb dans son matériel en 2014."
+      },
+      "sources": ["vg-2006", "pg-rr-2014", "pg-shape-shifter", "pg-2022"]
+    },
+    {
+      "kind": "amp",
+      "brand": "Bludotone",
+      "model": "Universal Tone",
+      "note": {
+        "en": "In 2012 he said it sounds full and warm without being turned past 7, while Boogies and Dumbles only sound full when they are loud. Premier Guitar found two in 2014, one of them a prototype, with a TC Electronic D-Two delay in their effects loops.",
+        "es": "En 2012 dijo que suena lleno y cálido sin pasar del 7, mientras que los Boogie y los Dumble solo suenan llenos a mucho volumen. Premier Guitar encontró dos en 2014, uno de ellos un prototipo, con un delay TC Electronic D-Two en sus bucles de efectos.",
+        "de": "2012 sagte er, er klinge voll und warm, ohne dass man ihn über 7 aufdrehen müsse, während Boogies und Dumbles erst laut richtig voll klängen. Premier Guitar fand 2014 zwei, einer davon ein Prototyp, mit einem TC Electronic D-Two-Delay in ihren Effektschleifen.",
+        "fr": "En 2012, il disait qu'il sonne plein et chaud sans qu'on le pousse au-delà de 7, alors que les Boogie et les Dumble ne sonnent pleins que joués fort. Premier Guitar en a trouvé deux en 2014, dont un prototype, avec un delay TC Electronic D-Two dans leurs boucles d'effets."
+      },
+      "sources": ["pg-shape-shifter", "pg-rr-2014"]
+    },
+    {
+      "kind": "effect",
+      "brand": "Real McCoy Custom",
+      "model": "RMC10",
+      "note": {
+        "en": "He recalled in 2022 that he had used a wah only on some songs in the studio until 1970, when Miles Davis told him in an elevator in New York to get one. Premier Guitar found an RMC4 in 2014, and his gear list of 2012 has a customized RMC3, both made by Geoffrey Teese.",
+        "es": "En 2022 recordó que solo había usado el wah en algunos temas en el estudio hasta que, en 1970, Miles Davis le dijo en un ascensor de Nueva York que se comprara uno. Premier Guitar encontró un RMC4 en 2014, y su lista de equipo de 2012 recoge un RMC3 modificado, ambos de Geoffrey Teese.",
+        "de": "2022 erinnerte er sich, dass er ein Wah nur bei einigen Songs im Studio benutzt hatte, bis ihm Miles Davis 1970 in einem Aufzug in New York sagte, er solle sich eins besorgen. Premier Guitar fand 2014 ein RMC4, und seine Ausrüstungsliste von 2012 nennt ein angepasstes RMC3, beide von Geoffrey Teese.",
+        "fr": "En 2022, il se souvenait qu'il n'utilisait la wah que sur quelques morceaux en studio jusqu'à ce que Miles Davis lui dise en 1970, dans un ascenseur à New York, de s'en procurer une. Premier Guitar a trouvé une RMC4 en 2014, et sa liste de matériel de 2012 indique une RMC3 modifiée, toutes deux de Geoffrey Teese."
+      },
+      "sources": ["pg-2022", "pg-rr-2014", "pg-shape-shifter"]
+    },
+    {
+      "kind": "tuner",
+      "brand": "Peterson",
+      "model": "AutoStrobe 490",
+      "sources": ["peterson"]
+    },
+    {
+      "kind": "pick",
+      "brand": "Dunlop",
+      "model": "Carlos Santana Signature",
+      "note": {
+        "en": "In 2006 he showed Vintage Guitar how he holds a large, triangular, fairly flexible Dunlop pick, with his thumb, index and middle fingers all pointing down. Premier Guitar's list of January 2022 gives this signature model in medium soft, next to custom red V-Picks of 3 mm.",
+        "es": "En 2006 enseñó a Vintage Guitar cómo sujeta una púa Dunlop grande, triangular y bastante flexible, con el pulgar, el índice y el corazón apuntando hacia abajo. La lista de Premier Guitar de enero de 2022 da este modelo signature en medium soft, junto a unas V-Picks rojas de 3 mm hechas a medida.",
+        "de": "2006 zeigte er Vintage Guitar, wie er ein großes, dreieckiges, recht flexibles Dunlop-Plektrum hält, mit Daumen, Zeige- und Mittelfinger nach unten. Die Liste von Premier Guitar vom Januar 2022 nennt dieses Signature-Modell in Medium Soft, neben roten 3-mm-V-Picks nach Maß.",
+        "fr": "En 2006, il a montré à Vintage Guitar comment il tient un grand médiator Dunlop triangulaire et assez souple, le pouce, l'index et le majeur pointés vers le bas. La liste de Premier Guitar de janvier 2022 donne ce modèle signature en medium soft, à côté de V-Picks rouges de 3 mm faits sur mesure."
+      },
+      "sources": ["vg-2006", "pg-2022"]
+    }
+  ],
   "text": {
     "summary": {
       "en": "PRS's Santana Retro, one of its versions of Carlos Santana's signature model, ships in standard tuning, which is the maker's specification for the model rather than a statement about his own guitars. Premier Guitar's 2022 list of his gear gives PRS Signature Series strings, .0095 to .044. In 2012 his PRS guitars had the GHS Big Core set developed by René Martinez, then his guitar tech, .0095 to .043, and his Strats the heavier .0105 to .048 set.",
