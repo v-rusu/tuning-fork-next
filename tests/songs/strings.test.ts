@@ -42,7 +42,20 @@ function leaves(value: unknown, path = ''): [string, string[]][] {
   return Object.entries(value as Record<string, unknown>).flatMap(([key, inner]) => leaves(inner, path ? `${path}.${key}` : key));
 }
 
-const placeholders = (templates: string[]) => [...new Set(templates.flatMap((t) => [...t.matchAll(/\{(\w+)\}/g)].map((m) => m[1])))].sort();
+/**
+ * The two forms of `{ofBand}`, "de {band}" and "d'{band}" in French
+ * (`fillBand` in `src/lib/songs/band.ts`): only in a file whose templates
+ * write `{ofBand}`, so not one of the texts every file has.
+ */
+const OF_BAND_FORMS = ['ofBand.vowel', 'ofBand.other'];
+
+/** The leaves of a file but the forms of `{ofBand}`: the texts of the pages. */
+const texts = (file: unknown) => leaves(file).filter(([path]) => !OF_BAND_FORMS.includes(path));
+
+const rawPlaceholders = (templates: string[]) => [...new Set(templates.flatMap((t) => [...t.matchAll(/\{(\w+)\}/g)].map((m) => m[1])))].sort();
+
+/** The placeholders of a text, `{ofBand}` counted as `{band}`: both name the band, the first with the word before it. */
+const placeholders = (templates: string[]) => [...new Set(rawPlaceholders(templates).map((name) => (name === 'ofBand' ? 'band' : name)))].sort();
 
 /** The texts with one whole template per plural form, by the number the code passes. */
 const PLURAL = [
@@ -74,20 +87,35 @@ const PLURAL2 = ['band.lead'];
 const FORM = '(?:zero|one|two|few|many|other)';
 
 describe('the songs strings', () => {
-  const english = new Map(leaves(en));
+  const english = new Map(texts(en));
 
-  it('the four files have the same keys', () => {
+  it('the four files have the same keys, but for the forms of {ofBand}', () => {
     for (const [locale, file] of Object.entries(files)) {
-      expect(leaves(file).map(([path]) => path), locale).toEqual([...english.keys()]);
+      expect(texts(file).map(([path]) => path), locale).toEqual([...english.keys()]);
     }
   });
 
-  it('every key takes the same placeholders in every language', () => {
+  it('every key takes the same placeholders in every language, {ofBand} standing for {band}', () => {
     for (const [locale, file] of Object.entries(files)) {
-      for (const [path, templates] of leaves(file)) {
+      for (const [path, templates] of texts(file)) {
         expect(placeholders(templates), `${locale} ${path}`).toEqual(placeholders(english.get(path)!));
       }
     }
+  });
+
+  it('a file whose texts write {ofBand} has its two forms, each one template with {band} once; a file without it has none', () => {
+    for (const [locale, file] of Object.entries(files)) {
+      const writesOfBand = texts(file).some(([, templates]) => templates.some((template) => template.includes('{ofBand}')));
+      const forms = leaves(file).filter(([path]) => OF_BAND_FORMS.includes(path));
+      expect(forms.map(([path]) => path).sort(), locale).toEqual(writesOfBand ? [...OF_BAND_FORMS].sort() : []);
+      for (const [path, templates] of forms) {
+        expect(templates, `${locale} ${path}`).toHaveLength(1);
+        expect(rawPlaceholders(templates), `${locale} ${path}`).toEqual(['band']);
+        expect(templates[0].split('{band}').length, `${locale} ${path}`).toBe(2);
+      }
+    }
+    // Today only French writes it: "de" before a band, "d'" before one that starts with a vowel.
+    expect(fr.ofBand).toEqual({ vowel: "d'{band}", other: 'de {band}' });
   });
 
   it('every template is text, and no list is empty', () => {
@@ -101,7 +129,7 @@ describe('the songs strings', () => {
 
   it('every plural text has the forms one and other in every language, and nothing else is split by number', () => {
     for (const [locale, file] of Object.entries(files)) {
-      const paths = leaves(file).map(([path]) => path);
+      const paths = texts(file).map(([path]) => path);
       for (const key of PLURAL) {
         expect(paths, `${locale} ${key}`).toContain(`${key}.one`);
         expect(paths, `${locale} ${key}`).toContain(`${key}.other`);
@@ -182,9 +210,8 @@ describe('the songs strings', () => {
     }
   });
 
-  it('no French gear string puts the band after "de", which would need an elision before a vowel', () => {
-    for (const [path, templates] of leaves(fr)) {
-      if (!path.startsWith('band.gear.')) continue;
+  it('no French text writes "de", "du", "des" or "d\'" before {band}: where it means "de {band}" it writes {ofBand}, which takes "d\'" before a vowel', () => {
+    for (const [path, templates] of texts(fr)) {
       for (const template of templates) expect(template, `fr ${path}`).not.toMatch(/\b(?:de|du|des|d')\s*\{band\}/i);
     }
   });
