@@ -458,9 +458,9 @@
       "other": "{count} canciones"
     },
     "tunerLink": "Afinador: {tuning}",
-    "stringSetup": "Cuerdas y equipo",
+    "stringSetup": "Cuerdas y ajuste",
     "brandAndGauge": "Marca y calibre",
-    "gearNotes": "Notas sobre el equipo",
+    "gearNotes": "Notas sobre el ajuste",
     "gear": "Equipo",
     "gearKinds": {
       "guitar": {

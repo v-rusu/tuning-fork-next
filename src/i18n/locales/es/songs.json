@@ -134,12 +134,12 @@
     },
     "guitarists": {
       "stringsAndSetup": {
-        "one": "Las cuerdas y el equipo del guitarrista están en su página: {artists}.",
-        "other": "Las cuerdas y el equipo de cada guitarrista están en su página: {artists}."
+        "one": "Las cuerdas y las notas sobre el ajuste están en la página del guitarrista: {artists}.",
+        "other": "Las cuerdas y las notas sobre el ajuste están en la página de cada guitarrista: {artists}."
       },
       "setup": {
-        "one": "Las notas sobre el equipo del guitarrista están en su página: {artists}.",
-        "other": "Las notas sobre el equipo de cada guitarrista están en su página: {artists}."
+        "one": "Las notas sobre el ajuste están en la página del guitarrista: {artists}.",
+        "other": "Las notas sobre el ajuste están en la página de cada guitarrista: {artists}."
       },
       "strings": {
         "one": "La marca y el calibre de las cuerdas del guitarrista están en su página: {artists}.",

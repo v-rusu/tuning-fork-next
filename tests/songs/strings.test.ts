@@ -21,7 +21,19 @@ import mainFr from '../../src/i18n/locales/fr.json';
 
 const files: Record<string, unknown> = { en, es, de, fr };
 /** The main locale files, for the artist page's words that the band page reuses. */
-const mainFiles: Record<string, { artists: { gear: string } }> = { en: mainEn, es: mainEs, de: mainDe, fr: mainFr };
+const mainFiles: Record<string, { artists: { gear: string; stringSetup: string; gearNotes: string } }> = {
+  en: mainEn,
+  es: mainEs,
+  de: mainDe,
+  fr: mainFr,
+};
+
+/**
+ * The word for the setup (how the guitar is set up and adjusted) in each
+ * language, as the artist page's headings write it (`artists.stringSetup`,
+ * `artists.gearNotes`). The gear has another word (`artists.gear`).
+ */
+const SETUP_WORD: Record<string, RegExp> = { en: /setup/i, es: /ajuste/i, de: /setup/i, fr: /réglage/i };
 
 /** Every leaf of a strings file: its dot path and its templates (a string is a list of one). */
 function leaves(value: unknown, path = ''): [string, string[]][] {
@@ -127,7 +139,6 @@ describe('the songs strings', () => {
 
   it("the guitarists sentence names only what its case allows: no strings word in setup or names, no setup word in strings or names", () => {
     const stringsWord: Record<string, RegExp> = { en: /string/i, es: /cuerda/i, de: /saite/i, fr: /corde/i };
-    const setupWord: Record<string, RegExp> = { en: /setup/i, es: /equipo/i, de: /setup/i, fr: /matériel/i };
     for (const [locale, file] of Object.entries(files)) {
       for (const [path, templates] of leaves(file)) {
         const match = /^band\.guitarists\.(\w+)\.\w+$/.exec(path);
@@ -136,8 +147,22 @@ describe('the songs strings', () => {
         expect(names, `${locale} ${path}`).toBeDefined();
         for (const template of templates) {
           expect(stringsWord[locale].test(template), `${locale} ${path}: strings`).toBe(names![0]);
-          expect(setupWord[locale].test(template), `${locale} ${path}: setup`).toBe(names![1]);
+          expect(SETUP_WORD[locale].test(template), `${locale} ${path}: setup`).toBe(names![1]);
         }
+      }
+    }
+  });
+
+  it("the setup and the gear are two words: no guitarists sentence and no setup heading of the artist page uses the gear word, and the headings use the setup word", () => {
+    for (const [locale, file] of Object.entries(files)) {
+      const { gear, stringSetup, gearNotes } = mainFiles[locale].artists;
+      for (const [path, templates] of leaves(file)) {
+        if (!path.startsWith('band.guitarists.')) continue;
+        for (const template of templates) expect(template.toLowerCase(), `${locale} ${path}`).not.toContain(gear.toLowerCase());
+      }
+      for (const [key, label] of Object.entries({ stringSetup, gearNotes })) {
+        expect(label, `${locale} artists.${key}`).toMatch(SETUP_WORD[locale]);
+        expect(label.toLowerCase(), `${locale} artists.${key}`).not.toContain(gear.toLowerCase());
       }
     }
   });
