@@ -4,7 +4,7 @@
     "Metallica"
   ],
   "genre": "metal",
-  "checked": "2026-12-04",
+  "checked": "2026-12-09",
   "status": "sourced",
   "sources": [
     {
@@ -118,6 +118,69 @@
       "title": "St. Anger, guitar tab, page 1 (publisher's preview)",
       "publisher": "Musicnotes",
       "read": "2026-12-04"
+    },
+    {
+      "id": "gw-dm-hammett",
+      "url": "https://www.guitarworld.com/features/interview-kirk-hammett-discusses-metallicas-death-magnetic",
+      "title": "Interview: Kirk Hammett Discusses Metallica's 'Death Magnetic'",
+      "publisher": "Guitar World",
+      "read": "2026-12-09"
+    },
+    {
+      "id": "gw-72s-hammett",
+      "url": "https://www.guitarworld.com/features/metallica-kirk-hammett-robert-trujillo-72-seasons",
+      "title": "Metallica’s Kirk Hammett: “With 72 Seasons, I improvised 20, 30 solos, gave them all to Lars and Greg Fidelman, and went, ‘You guys edit them!’”",
+      "publisher": "Guitar World",
+      "read": "2026-12-09"
+    },
+    {
+      "id": "gc-bone-breaker",
+      "url": "https://guitar.com/news/kirk-hammett-has-a-new-emg-signature-pickup-set/",
+      "title": "Kirk Hammett has a new EMG signature pickup set",
+      "publisher": "Guitar.com",
+      "read": "2026-12-09"
+    },
+    {
+      "id": "gc-metallica-facts",
+      "url": "https://guitar.com/features/artist-rigs/metallica-gear-facts/",
+      "title": "5 Metallica gear facts only superfans will know",
+      "publisher": "Guitar.com",
+      "read": "2026-12-09"
+    },
+    {
+      "id": "gw-fidelman",
+      "url": "https://www.guitarworld.com/features/greg-fidelman-metallica-72-seasons-gear-secrets",
+      "title": "The guitar gear secrets behind James Hetfield and Kirk Hammett’s tones on 72 Seasons",
+      "publisher": "Guitar World",
+      "read": "2026-12-09"
+    },
+    {
+      "id": "gw-crew",
+      "url": "https://www.guitarworld.com/news/kirk-hammett-tech-justin-crew-on-why-metallica-use-fractal-axe-fx",
+      "title": "“We can do things with a Fractal that we can’t do with a real amp”: Kirk Hammett’s guitar tech reveals why Metallica converted to Axe-Fx",
+      "publisher": "Guitar World",
+      "read": "2026-12-09"
+    },
+    {
+      "id": "gw-fav-wah",
+      "url": "https://www.guitarworld.com/news/kirk-hammett-favorite-wah-pedal",
+      "title": "“It’s the greatest wah, for me, that’s ever been made”: Kirk Hammett owns 200 wah pedals, but this is his studio go-to – and it’s not his signature Cry Baby",
+      "publisher": "Guitar World",
+      "read": "2026-12-09"
+    },
+    {
+      "id": "dunlop-kh-jazz3",
+      "url": "https://www.jimdunlop.com/kirk-hammett-jazz-iii-yellow-glitter-pick-1-38mm/",
+      "title": "Kirk Hammett Jazz III Yellow Glitter Pick 1.38mm",
+      "publisher": "Dunlop",
+      "read": "2026-12-09"
+    },
+    {
+      "id": "gw-kh-pick",
+      "url": "https://www.guitarworld.com/gear/kirk-hammett-guitar-pick-was-best-thing-happen-my-playing",
+      "title": "Kirk Hammett: “This Guitar Pick Was the Best Thing to Happen to My Playing”",
+      "publisher": "Guitar World",
+      "read": "2026-12-09"
     }
   ],
   "tunings": [
@@ -306,7 +369,183 @@
       ]
     }
   ],
-  "gear": [],
+  "gear": [
+    {
+      "kind": "guitar",
+      "brand": "ESP",
+      "model": "KH-2",
+      "note": {
+        "en": "Skully, the first ESP he got, is the original KH-2. He said nearly all of Death Magnetic (2008) was played on it and his ESP Mummy, and in 2017 the two were the guitars of his two touring rigs.",
+        "es": "Skully, la primera ESP que tuvo, es la KH-2 original. Según él, casi todo Death Magnetic (2008) lo tocó con ella y con su ESP Mummy, y en 2017 eran las guitarras de sus dos equipos de gira.",
+        "de": "Skully, seine erste ESP, ist die Original-KH-2. Fast alles auf Death Magnetic (2008) spielte er nach eigener Aussage auf ihr und seiner ESP Mummy ein, und 2017 waren die beiden die Gitarren seiner zwei Tour-Rigs.",
+        "fr": "Skully, la première ESP qu'il a eue, est la KH-2 d'origine. D'après lui, presque tout Death Magnetic (2008) a été joué sur elle et sur son ESP Mummy, et en 2017 c'étaient les guitares de ses deux rigs de tournée."
+      },
+      "sources": [
+        "gw-dm-hammett",
+        "gp-hardwired"
+      ]
+    },
+    {
+      "kind": "guitar",
+      "brand": "Gibson",
+      "model": "Les Paul Standard",
+      "note": {
+        "en": "Greeny, the 1959 Les Paul that belonged to Peter Green of Fleetwood Mac and then to Gary Moore. He bought it in 2014, and in 2023 said he went back and forth between it and the Mummy on 72 Seasons.",
+        "es": "Greeny, la Les Paul de 1959 que fue de Peter Green, de Fleetwood Mac, y después de Gary Moore. La compró en 2014, y en 2023 contó que en 72 Seasons fue alternando entre ella y la Mummy.",
+        "de": "Greeny, die Les Paul von 1959, die erst Peter Green von Fleetwood Mac und dann Gary Moore gehörte. Er kaufte sie 2014 und sagte 2023, auf 72 Seasons habe er zwischen ihr und der Mummy hin und her gewechselt.",
+        "fr": "Greeny, la Les Paul de 1959 qui a appartenu à Peter Green, de Fleetwood Mac, puis à Gary Moore. Il l'a achetée en 2014, et racontait en 2023 avoir alterné entre elle et la Mummy sur 72 Seasons."
+      },
+      "sources": [
+        "gp-hardwired",
+        "gw-72s-hammett"
+      ]
+    },
+    {
+      "kind": "guitar",
+      "brand": "Gibson",
+      "model": "Flying V",
+      "note": {
+        "en": "On the Black Album, by his account in 2021, he played the black Flying V he always used then.",
+        "es": "En el Black Album, según contó en 2021, tocó la Flying V negra que usaba siempre por entonces.",
+        "de": "Auf dem Black Album spielte er nach eigener Aussage von 2021 die schwarze Flying V, die er damals immer benutzte.",
+        "fr": "Sur le Black Album, d'après ce qu'il racontait en 2021, il jouait la Flying V noire dont il se servait toujours à l'époque."
+      },
+      "sources": [
+        "gw-black-album"
+      ]
+    },
+    {
+      "kind": "guitar",
+      "brand": "Fender",
+      "model": "Stratocaster",
+      "note": {
+        "en": "A white 1963 Strat. He played the clean parts of The Unforgiven on it, and the chords at the end of Enter Sandman.",
+        "es": "Una Strat blanca de 1963. Con ella tocó las partes limpias de The Unforgiven y los acordes del final de Enter Sandman.",
+        "de": "Eine weiße Strat von 1963. Darauf spielte er die cleanen Parts von The Unforgiven und die Akkorde am Ende von Enter Sandman.",
+        "fr": "Une Strat blanche de 1963. Il a joué dessus les parties en son clair de The Unforgiven et les accords de la fin d'Enter Sandman."
+      },
+      "sources": [
+        "gw-black-album"
+      ]
+    },
+    {
+      "kind": "pickup",
+      "brand": "EMG",
+      "model": "81",
+      "note": {
+        "en": "Guitar.com called him a longtime user of the 81 in 2018, when EMG brought out his Bone Breaker set, which is based on it.",
+        "es": "En 2018, cuando EMG sacó su juego Bone Breaker, basado en la 81, Guitar.com lo describía como usuario de la 81 desde hacía mucho.",
+        "de": "Guitar.com nannte ihn 2018 einen langjährigen Nutzer des 81, als EMG sein Bone-Breaker-Set herausbrachte, das auf dem 81 aufbaut.",
+        "fr": "En 2018, quand EMG a sorti son jeu Bone Breaker, dérivé du 81, Guitar.com le présentait comme un utilisateur de longue date de ce micro."
+      },
+      "sources": [
+        "gc-bone-breaker"
+      ]
+    },
+    {
+      "kind": "amp",
+      "brand": "Randall",
+      "model": "KH103",
+      "note": {
+        "en": "His signature head, which Guitar.com writes Mike Fortin designed as a three-channel variation on the Fortin Meathead. In 2016 he named it first among his amps on Hardwired... to Self-Destruct.",
+        "es": "Su cabezal signature; según Guitar.com, lo diseñó Mike Fortin como una variante de tres canales del Fortin Meathead. En 2016 lo nombró el primero entre los amplis que usó en Hardwired... to Self-Destruct.",
+        "de": "Sein Signature-Topteil, laut Guitar.com von Mike Fortin als dreikanalige Variante des Fortin Meathead entworfen. 2016 nannte er es als ersten unter seinen Amps auf Hardwired... to Self-Destruct.",
+        "fr": "Sa tête signature, conçue d'après Guitar.com par Mike Fortin comme une variante à trois canaux du Fortin Meathead. En 2016, il la citait en premier parmi ses amplis sur Hardwired... to Self-Destruct."
+      },
+      "sources": [
+        "gp-hardwired",
+        "gc-metallica-facts",
+        "mr-hardwired"
+      ]
+    },
+    {
+      "kind": "amp",
+      "brand": "Mesa/Boogie",
+      "model": "Dual Rectifier",
+      "note": {
+        "en": "In 2016 he said it suited his simpler setup and let him find a sound of his own next to James Hetfield, the band's other guitarist. Greg Fidelman, who co-produced 72 Seasons, says it was part of his solo sound there.",
+        "es": "En 2016 dijo que encajaba mejor con su equipo, más sencillo, y que le dejaba encontrar un sonido propio junto al de James Hetfield, el otro guitarrista del grupo. Greg Fidelman, coproductor de 72 Seasons, cuenta que formaba parte de su sonido de solos en ese disco.",
+        "de": "2016 sagte er, er passe besser zu seinem einfacheren Setup und lasse ihn neben James Hetfield, dem zweiten Gitarristen der Band, einen eigenen Sound finden. Laut Greg Fidelman, Koproduzent von 72 Seasons, gehörte er dort zu seinem Solosound.",
+        "fr": "En 2016, il disait qu'il convenait mieux à son installation, plus simple, et lui permettait de trouver une sonorité à lui à côté de James Hetfield, l'autre guitariste du groupe. D'après Greg Fidelman, coproducteur de 72 Seasons, il faisait partie de sa sonorité en solo sur cet album."
+      },
+      "sources": [
+        "mr-hardwired",
+        "gw-fidelman"
+      ]
+    },
+    {
+      "kind": "amp",
+      "brand": "Fractal Audio Systems",
+      "model": "Axe-Fx",
+      "note": {
+        "en": "The band moved to it after the show in Antarctica, as his longtime guitar tech Justin Crew tells it. In 2023 Hammett said his live sound on it was modeled on a blend of his Fortin Meathead and his Dual Rectifier.",
+        "es": "Según Justin Crew, su técnico de guitarras desde hace años, el grupo lo adoptó después del concierto en la Antártida. En 2023 Hammett contó que su sonido en directo con él imitaba una mezcla de su Fortin Meathead y su Dual Rectifier.",
+        "de": "Laut Justin Crew, seinem langjährigen Gitarrentechniker, stieg die Band nach dem Konzert in der Antarktis darauf um. 2023 sagte Hammett, sein Livesound darauf sei einer Mischung aus seinem Fortin Meathead und seinem Dual Rectifier nachgebildet.",
+        "fr": "D'après Justin Crew, son technicien guitare de longue date, le groupe l'a adopté après le concert en Antarctique. En 2023, Hammett expliquait que son son de scène y était modélisé sur un mélange de son Fortin Meathead et de son Dual Rectifier."
+      },
+      "sources": [
+        "gw-crew",
+        "gw-72s-hammett"
+      ]
+    },
+    {
+      "kind": "effect",
+      "brand": "Dunlop",
+      "model": "Dimebag Cry Baby From Hell",
+      "note": {
+        "en": "The signature wah of Dimebag Darrell of Pantera. In 2023 Hammett said that of the 200 or so wahs he owns, this is the one he takes into the studio every time, ahead of his own signature Cry Babys.",
+        "es": "El wah signature de Dimebag Darrell, de Pantera. En 2023 Hammett contó que, de los unos 200 wah que tiene, es el que se lleva al estudio cada vez, por delante de sus propios Cry Baby signature.",
+        "de": "Das Signature-Wah des Pantera-Gitarristen Dimebag Darrell. 2023 sagte Hammett, von seinen rund 200 Wahs nehme er jedes Mal dieses mit ins Studio, nicht seine eigenen Signature-Cry-Babys.",
+        "fr": "La wah signature de Dimebag Darrell, de Pantera. En 2023, Hammett expliquait que, sur les quelque 200 wah qu'il possède, c'est celle-là qu'il sort à chaque fois en studio, plutôt que ses propres Cry Baby signature."
+      },
+      "sources": [
+        "gw-fav-wah"
+      ]
+    },
+    {
+      "kind": "effect",
+      "brand": "KHDK",
+      "model": "Ghoul Screamer",
+      "note": {
+        "en": "A pedal from KHDK, the company he founded with Dave Karon. Guitar Player writes that it gave extra drive on the solo of Hardwired, played on Greeny through three amps.",
+        "es": "Un pedal de KHDK, la empresa que fundó con Dave Karon. Según Guitar Player, le dio ganancia extra en el solo de Hardwired, que tocó con Greeny a través de tres amplis.",
+        "de": "Ein Pedal von KHDK, der Firma, die er mit Dave Karon gegründet hat. Laut Guitar Player sorgte es im Solo von Hardwired, das er auf Greeny über drei Amps spielte, für zusätzlichen Drive.",
+        "fr": "Une pédale de KHDK, la marque qu'il a fondée avec Dave Karon. D'après Guitar Player, elle donnait un surplus de saturation sur le solo de Hardwired, joué sur Greeny à travers trois amplis."
+      },
+      "sources": [
+        "gp-hardwired"
+      ]
+    },
+    {
+      "kind": "effect",
+      "brand": "Solodallas",
+      "model": "Schaffer Replica EX Tower",
+      "note": {
+        "en": "A replica of the tone circuit of the Schaffer Vega Diversity wireless that AC/DC used. In 2023 he called it a large part of his lead sound on 72 Seasons.",
+        "es": "Una réplica del circuito de tono del inalámbrico Schaffer Vega Diversity que usaba AC/DC. En 2023 dijo que buena parte de su sonido de solos en 72 Seasons salía de ahí.",
+        "de": "Ein Nachbau der Klangschaltung des Schaffer-Vega-Diversity-Funksystems, das AC/DC benutzte. 2023 sagte er, es mache einen großen Teil seines Leadsounds auf 72 Seasons aus.",
+        "fr": "Une réplique du circuit de son du système sans fil Schaffer Vega Diversity qu'utilisait AC/DC. En 2023, il disait lui devoir une grande partie de sa sonorité en solo sur 72 Seasons."
+      },
+      "sources": [
+        "gw-72s-hammett"
+      ]
+    },
+    {
+      "kind": "pick",
+      "brand": "Dunlop",
+      "model": "Jazz III",
+      "note": {
+        "en": "A Jazz III with a V cut out of the top for grip. He told Dunlop he started using it around 2004, and in 2016 said it had changed the way he picks.",
+        "es": "Una púa Jazz III con un corte en V en la parte de arriba, para agarrarla mejor. Le contó a Dunlop que empezó a usarla hacia 2004, y en 2016 dijo que le había cambiado la forma de atacar las cuerdas.",
+        "de": "Ein Jazz-III-Plektrum mit einer V-förmigen Aussparung oben für besseren Halt. Dunlop gegenüber sagte er, er habe um 2004 damit angefangen, und 2016 erzählte er, es habe seinen Anschlag verändert.",
+        "fr": "Un médiator Jazz III avec une découpe en V en haut, pour mieux le tenir. Il a dit à Dunlop avoir commencé à l'utiliser vers 2004, et en 2016 il expliquait qu'il avait changé sa façon de jouer au médiator."
+      },
+      "sources": [
+        "dunlop-kh-jazz3",
+        "gw-kh-pick"
+      ]
+    }
+  ],
   "text": {
     "summary": {
       "en": "Kirk Hammett has recorded with Metallica in standard tuning, a whole step down (Sad But True, Dream No More), a half step down (all of Load, and Fuel) and drop C (St. Anger), and the band tunes a half step down on stage. He uses Ernie Ball strings, taking the top three from a .010 set and the bottom three from a .048 set, because .011s tire his hand over a tour.",
