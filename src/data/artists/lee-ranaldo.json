@@ -2,7 +2,7 @@
   "name": "Lee Ranaldo",
   "bands": ["Sonic Youth"],
   "genre": "grunge_alt_rock",
-  "checked": "2026-12-07",
+  "checked": "2026-12-09",
   "status": "sourced",
   "sources": [
     {
@@ -60,6 +60,34 @@
       "title": "Interview: Sonic Youth's Lee Ranaldo Discusses Gear and His New Album, 'Between the Times and the Tides'",
       "publisher": "Guitar World",
       "read": "2026-12-07"
+    },
+    {
+      "id": "gw-ranaldo-jazzmasters",
+      "url": "https://www.guitarworld.com/artists/sonic-youths-lee-ranaldo-discusses-fenders-lee-ranaldo-and-thurston-moore-jazzmasters",
+      "title": "Sonic Youth's Lee Ranaldo Discusses Fender's Lee Ranaldo and Thurston Moore Jazzmasters",
+      "publisher": "Guitar World",
+      "read": "2026-12-09"
+    },
+    {
+      "id": "sy-gear",
+      "url": "https://web.archive.org/web/20020819172900/http://www.sonicyouth.com:80/mustang/eq/lee.html",
+      "title": "Sonic Gear: Lee Ranaldo",
+      "publisher": "sonicyouth.com (Internet Archive copy)",
+      "read": "2026-12-09"
+    },
+    {
+      "id": "sy-guitars",
+      "url": "https://web.archive.org/web/20020826150211/http://www.sonicyouth.com:80/mustang/eq/leeall.html",
+      "title": "Sonic Gear: Lee's guitars",
+      "publisher": "sonicyouth.com (Internet Archive copy)",
+      "read": "2026-12-09"
+    },
+    {
+      "id": "pg-free-noise",
+      "url": "https://www.premierguitar.com/artists/thurston-moore-free-noise",
+      "title": "Thurston Moore: Free Noise",
+      "publisher": "Premier Guitar",
+      "read": "2026-12-09"
     }
   ],
   "tunings": [
@@ -364,7 +392,152 @@
       "sources": ["pg-ranaldo"]
     }
   ],
-  "gear": [],
+  "gear": [
+    {
+      "kind": "guitar",
+      "brand": "Fender",
+      "model": "Jazzmaster",
+      "note": {
+        "en": "Fender writes that his original Jazzblasters were stolen from the band's tour trailer in Orange County on the morning of 4 July 1999. In 2012 he said he had played a lot of his Jazzblasters on Between the Times and the Tides.",
+        "es": "Fender cuenta que sus Jazzblaster originales desaparecieron del remolque de gira de la banda en Orange County la mañana del 4 de julio de 1999. En 2012 dijo que había tocado mucho sus Jazzblaster en Between the Times and the Tides.",
+        "de": "Laut Fender wurden seine ursprünglichen Jazzblaster am Morgen des 4. Juli 1999 in Orange County aus dem Tour-Anhänger der Band gestohlen. 2012 sagte er, auf Between the Times and the Tides habe er viel auf seinen Jazzblastern gespielt.",
+        "fr": "Selon Fender, ses Jazzblaster d'origine ont été volées dans la remorque de tournée du groupe à Orange County, le matin du 4 juillet 1999. En 2012, il disait avoir beaucoup joué ses Jazzblaster sur Between the Times and the Tides."
+      },
+      "sources": ["fender-jazzblaster", "pg-ranaldo"]
+    },
+    {
+      "kind": "guitar",
+      "brand": "Fender",
+      "model": "Lee Ranaldo Jazzmaster",
+      "note": {
+        "en": "In 2012 he said that when the guitar came out of the box he put it straight in his rack, and the band was using it on stage almost at once. Premier Guitar listed it among his guitars that year.",
+        "es": "En 2012 contó que, en cuanto la sacó de la caja, la puso en su rack de guitarras y la banda la estaba usando en directo casi de inmediato. Premier Guitar la incluyó ese año entre sus guitarras.",
+        "de": "2012 erzählte er, er habe die Gitarre gleich nach dem Auspacken in sein Rack gestellt, und die Band habe sie fast sofort live eingesetzt. Premier Guitar führte sie im selben Jahr unter seinen Gitarren.",
+        "fr": "En 2012, il racontait qu'au sortir du carton il l'avait mise directement dans son rack, et que le groupe s'en servait sur scène presque aussitôt. Premier Guitar la comptait la même année parmi ses guitares."
+      },
+      "sources": ["gw-ranaldo-jazzmasters", "pg-ranaldo"]
+    },
+    {
+      "kind": "guitar",
+      "brand": "Fender",
+      "model": "Telecaster Deluxe",
+      "note": {
+        "en": "Fender says he was a big fan of the Telecaster Deluxe through the 1980s, before he and Moore came across the Jazzmaster late in the decade. Premier Guitar still listed one among his guitars in 2012.",
+        "es": "Según Fender, fue un gran aficionado a la Telecaster Deluxe durante los años ochenta, antes de que él y Moore descubrieran la Jazzmaster a finales de la década. Premier Guitar aún incluía una entre sus guitarras en 2012.",
+        "de": "Laut Fender war er in den 1980er-Jahren ein großer Fan der Telecaster Deluxe, bevor er und Moore Ende des Jahrzehnts auf die Jazzmaster stießen. Premier Guitar führte 2012 noch eine unter seinen Gitarren.",
+        "fr": "D'après Fender, il était un grand amateur de Telecaster Deluxe dans les années 1980, avant que Moore et lui ne découvrent la Jazzmaster à la fin de la décennie. Premier Guitar en comptait encore une parmi ses guitares en 2012."
+      },
+      "sources": ["fender-jazzblaster", "pg-ranaldo"]
+    },
+    {
+      "kind": "guitar",
+      "brand": "Fender",
+      "model": "Jaguar",
+      "note": {
+        "en": "sonicyouth.com, in a copy archived in 2002, lists five Jaguars among his guitars. Moore recalled in 2017 that Ranaldo was far more into Jaguars than he was.",
+        "es": "sonicyouth.com, en una copia archivada en 2002, recoge cinco Jaguar entre sus guitarras. Moore recordaba en 2017 que a Ranaldo le tiraban mucho más las Jaguar que a él.",
+        "de": "sonicyouth.com nennt in einer 2002 archivierten Fassung fünf Jaguars unter seinen Gitarren. Moore erinnerte sich 2017, Ranaldo habe viel mehr auf Jaguars gestanden als er selbst.",
+        "fr": "sonicyouth.com, dans une copie archivée en 2002, compte cinq Jaguar parmi ses guitares. Moore se souvenait en 2017 que Ranaldo était bien plus porté sur les Jaguar que lui."
+      },
+      "sources": ["sy-guitars", "pg-free-noise"]
+    },
+    {
+      "kind": "guitar",
+      "brand": "Jarrell",
+      "model": "JZH-1x",
+      "note": {
+        "en": "The one new guitar he played on Between the Times and the Tides, sent to him to try out. He used it on the standard-tuning songs and said in 2012 that it held standard tuning really well.",
+        "es": "La única guitarra nueva que tocó en Between the Times and the Tides; se la habían enviado para que la probara. La usó en los temas en afinación estándar y en 2012 dijo que la mantenía muy bien.",
+        "de": "Die einzige neue Gitarre auf Between the Times and the Tides, die man ihm zum Ausprobieren geschickt hatte. Er spielte sie auf den Songs in Standardstimmung und sagte 2012, sie halte diese Stimmung sehr gut.",
+        "fr": "La seule guitare nouvelle qu'il a jouée sur Between the Times and the Tides ; on la lui avait envoyée à l'essai. Il s'en est servi sur les morceaux en accordage standard et disait en 2012 qu'elle tenait très bien l'accord."
+      },
+      "sources": ["pg-ranaldo", "gw-ranaldo"]
+    },
+    {
+      "kind": "pickup",
+      "brand": "Fender",
+      "model": "Wide Range humbucker",
+      "note": {
+        "en": "Premier Guitar wrote in 2012 that the ones in his Jazzblasters came from old Telecaster Thinlines. Of the reissues Fender made for his signature model, he said that year that they still did not sound like the old ones, though Fender had done a good job.",
+        "es": "Según Premier Guitar en 2012, las de sus Jazzblaster salieron de viejas Telecaster Thinline. Ese año dijo de las reediciones que Fender hizo para su modelo signature que seguían sin sonar como las antiguas, aunque Fender había hecho un buen trabajo.",
+        "de": "Premier Guitar schrieb 2012, die Tonabnehmer seiner Jazzblaster stammten aus alten Telecaster Thinlines. Über die Neuauflagen, die Fender für sein Signature-Modell baute, sagte er im selben Jahr, sie klängen immer noch nicht wie die alten, aber Fender habe gute Arbeit geleistet.",
+        "fr": "Premier Guitar écrivait en 2012 que ceux de ses Jazzblaster venaient de vieilles Telecaster Thinline. La même année, il disait des micros réédités par Fender pour son modèle signature qu'ils ne sonnaient toujours pas comme les anciens, même si Fender avait fait du bon travail."
+      },
+      "sources": ["pg-ranaldo", "gw-ranaldo-jazzmasters"]
+    },
+    {
+      "kind": "amp",
+      "brand": "Fender",
+      "model": "Super Reverb",
+      "note": {
+        "en": "sonicyouth.com has a blackface Super Reverb in his rig in 1989, and in 1991 one souped up by Harry Kolbe. In 2012 he called it his amp, and he tracked Between the Times and the Tides mainly through it and a Fender Pro Sonic.",
+        "es": "sonicyouth.com recoge un Super Reverb blackface en su equipo en 1989 y, en 1991, uno trucado por Harry Kolbe. En 2012 dijo que ese era su amplificador, y grabó Between the Times and the Tides sobre todo con él y con un Fender Pro Sonic.",
+        "de": "sonicyouth.com führt 1989 einen Blackface-Super-Reverb in seinem Setup und 1991 einen, den Harry Kolbe aufgemotzt hatte. 2012 nannte er ihn seinen Verstärker; Between the Times and the Tides nahm er vor allem damit und mit einem Fender Pro Sonic auf.",
+        "fr": "sonicyouth.com fait figurer un Super Reverb blackface dans son matériel en 1989 et, en 1991, un exemplaire gonflé par Harry Kolbe. En 2012, il disait que c'était son ampli, et il a enregistré Between the Times and the Tides surtout avec lui et un Fender Pro Sonic."
+      },
+      "sources": ["sy-gear", "gw-ranaldo"]
+    },
+    {
+      "kind": "amp",
+      "brand": "Fender",
+      "model": "Tonemaster",
+      "note": {
+        "en": "sonicyouth.com lists it in his rig from 1994 to 1999, from 1995 as a 100-watt head over Fender Custom Shop 4x12 and 2x12 cabinets. In 1995, by the site's account, he found it too loud and thought of fitting a switch to take it down to 50 watts.",
+        "es": "sonicyouth.com lo recoge en su equipo de 1994 a 1999, desde 1995 como cabezal de 100 vatios con pantallas Fender Custom Shop 4x12 y 2x12. Según la web, en 1995 le parecía demasiado fuerte y pensaba ponerle un conmutador para bajarlo a 50 vatios.",
+        "de": "sonicyouth.com führt den Tonemaster von 1994 bis 1999 in seinem Setup, ab 1995 als 100-Watt-Topteil über Fender-Custom-Shop-Boxen mit 4x12 und 2x12. Laut der Seite war ihm der Amp 1995 zu laut, und er überlegte, einen Schalter einzubauen, um ihn auf 50 Watt zu drosseln.",
+        "fr": "sonicyouth.com fait figurer le Tonemaster dans son matériel de 1994 à 1999, à partir de 1995 sous forme de tête de 100 watts sur des baffles Fender Custom Shop 4x12 et 2x12. En 1995, selon le site, il le trouvait trop fort et pensait y ajouter un interrupteur pour le ramener à 50 watts."
+      },
+      "sources": ["sy-gear"]
+    },
+    {
+      "kind": "effect",
+      "brand": "Ibanez",
+      "model": "AD80 Analog Delay",
+      "note": {
+        "en": "In his rig on sonicyouth.com from 1994 to 2002. In 2012 he called it his main pedal, though he was not sure whether his was the AD9 or the AD80, and said he could not live without it.",
+        "es": "Figura en su equipo en sonicyouth.com de 1994 a 2002. En 2012 lo llamó su pedal principal, aunque no tenía claro si el suyo era el AD9 o el AD80, y dijo que no podría vivir sin él.",
+        "de": "Laut sonicyouth.com von 1994 bis 2002 in seinem Setup. 2012 nannte er es sein Hauptpedal, ohne sicher zu sein, ob es das AD9 oder das AD80 sei, und sagte, darauf könne er nicht verzichten.",
+        "fr": "Dans son matériel sur sonicyouth.com de 1994 à 2002. En 2012, il en parlait comme de sa pédale principale, sans être sûr qu'il s'agisse de l'AD9 ou de l'AD80, et disait ne pas pouvoir s'en passer."
+      },
+      "sources": ["sy-gear", "gw-ranaldo"]
+    },
+    {
+      "kind": "effect",
+      "brand": "Voodoo Lab",
+      "model": "Sparkle Drive",
+      "note": {
+        "en": "One of the two drive pedals he used on Between the Times and the Tides, by his own account in 2012.",
+        "es": "Uno de los dos pedales de saturación que usó en Between the Times and the Tides, según contó él mismo en 2012.",
+        "de": "Eines der beiden Zerrpedale, die er nach eigener Aussage von 2012 auf Between the Times and the Tides benutzte.",
+        "fr": "L'une des deux pédales de saturation qu'il a utilisées sur Between the Times and the Tides, d'après ce qu'il disait en 2012."
+      },
+      "sources": ["pg-ranaldo", "gw-ranaldo"]
+    },
+    {
+      "kind": "effect",
+      "brand": "BJF Electronics",
+      "model": "Honey Bee",
+      "note": {
+        "en": "The other drive pedal of Between the Times and the Tides. In 2012 he described it as a boutique overdrive made by a company in Scandinavia.",
+        "es": "El otro pedal de saturación de Between the Times and the Tides. En 2012 lo describió como un overdrive boutique de una empresa escandinava.",
+        "de": "Das andere Zerrpedal auf Between the Times and the Tides. 2012 beschrieb er es als Boutique-Overdrive einer Firma aus Skandinavien.",
+        "fr": "L'autre pédale de saturation de Between the Times and the Tides. En 2012, il la décrivait comme une overdrive boutique, faite par une société scandinave."
+      },
+      "sources": ["pg-ranaldo", "gw-ranaldo"]
+    },
+    {
+      "kind": "effect",
+      "brand": "Maestro",
+      "model": "Ring Modulator",
+      "note": {
+        "en": "sonicyouth.com lists it in his rig from 1994 to 1999. From 1999 the list also has a Moogerfooger ring modulator, the only one left in 2000 and 2002.",
+        "es": "sonicyouth.com lo recoge en su equipo de 1994 a 1999. Desde 1999 la lista incluye también un modulador en anillo Moogerfooger, el único que queda en 2000 y 2002.",
+        "de": "sonicyouth.com führt ihn von 1994 bis 1999 in seinem Setup. Ab 1999 steht dort auch ein Moogerfooger-Ringmodulator, 2000 und 2002 dann nur noch dieser.",
+        "fr": "sonicyouth.com le fait figurer dans son matériel de 1994 à 1999. À partir de 1999, la liste comprend aussi un modulateur en anneau Moogerfooger, le seul qui reste en 2000 et 2002."
+      },
+      "sources": ["sy-gear"]
+    }
+  ],
   "text": {
     "summary": {
       "en": "Lee Ranaldo played Teen Age Riot, The Sprawl, Total Trash and Eliminator Jr. in GGDDGG, which is G G D D G G from low to high, and Eric's Trip, Hey Joni and Kissability in EBEEAB. His bandmate Thurston Moore played all of these in other tunings, but on Kool Thing and 100% the two were both in F#F#F#F#EB. Premier Guitar's 2012 list of his gear gives Ernie Ball strings, in gauges that depend on the tuning.",
