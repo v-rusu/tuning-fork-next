@@ -2,7 +2,7 @@
   "name": "Zakk Wylde",
   "bands": [],
   "genre": "metal",
-  "checked": "2026-12-04",
+  "checked": "2026-12-09",
   "status": "sourced",
   "sources": [
     {
@@ -268,7 +268,146 @@
       "sources": ["gw-nmt"]
     }
   ],
-  "gear": [],
+  "gear": [
+    {
+      "kind": "guitar",
+      "brand": "Gibson",
+      "model": "Les Paul Custom",
+      "note": {
+        "en": "In 2021 he said he recorded the album No More Tears with the Grail or the Rebel, two of his old Les Paul Customs. In 2014 he said nearly all the rhythm parts of Catacombs of the Black Vatican were played on another one, Maple Vertigo.",
+        "es": "En 2021 contó que grabó el disco No More Tears con la Grail o con la Rebel, dos de sus viejas Les Paul Custom. En 2014 dijo que casi todas las rítmicas de Catacombs of the Black Vatican las grabó con otra, la Maple Vertigo.",
+        "de": "2021 sagte er, er habe das Album No More Tears mit der Grail oder der Rebel aufgenommen, zwei seiner alten Les Paul Customs. 2014 erzählte er, die Rhythmusgitarren auf Catacombs of the Black Vatican habe er fast alle mit einer weiteren eingespielt, der Maple Vertigo.",
+        "fr": "En 2021, il a raconté avoir enregistré l'album No More Tears avec la Grail ou la Rebel, deux de ses vieilles Les Paul Custom. En 2014, il disait avoir joué presque toutes les rythmiques de Catacombs of the Black Vatican sur une autre, la Maple Vertigo."
+      },
+      "sources": ["mr-nmt", "pg-2014"]
+    },
+    {
+      "kind": "guitar",
+      "brand": "Gibson",
+      "model": "Les Paul Junior",
+      "note": {
+        "en": "A 1957 one. He played it through a Roland JC-120 for the clean parts of Shot to Hell, he said in 2006, and in 2014 he called it his guitar for anything clean.",
+        "es": "Una de 1957. En 2006 contó que la tocó con un Roland JC-120 en las partes limpias de Shot to Hell, y en 2014 dijo que era su guitarra para todo lo que fuera limpio.",
+        "de": "Eine von 1957. 2006 sagte er, er habe sie für die cleanen Parts auf Shot to Hell über einen Roland JC-120 gespielt, und 2014 nannte er sie seine Gitarre für alles Cleane.",
+        "fr": "Une 1957. En 2006, il disait l'avoir jouée dans un Roland JC-120 pour les parties en son clair de Shot to Hell, et en 2014 il en parlait comme de sa guitare pour tout ce qui se joue en clair."
+      },
+      "sources": ["am-2006", "pg-2014"]
+    },
+    {
+      "kind": "guitar",
+      "brand": "Wylde Audio",
+      "model": "Odin",
+      "note": {
+        "en": "The Les Paul-shaped one of the three Wylde Audio models in Premier Guitar's 2016 gear list, with the Warhammer and the Viking V.",
+        "es": "De los tres modelos de Wylde Audio de la lista de su equipo que publicó Premier Guitar en 2016, junto a la Warhammer y la Viking V, es el que tiene forma de Les Paul.",
+        "de": "Von den drei Wylde-Audio-Modellen in der Ausrüstungsliste von Premier Guitar aus dem Jahr 2016, neben Warhammer und Viking V, ist sie die mit der Les-Paul-Form.",
+        "fr": "Des trois modèles Wylde Audio de la liste de son matériel publiée par Premier Guitar en 2016, avec la Warhammer et la Viking V, c'est celui qui a la forme d'une Les Paul."
+      },
+      "sources": ["pg-2016"]
+    },
+    {
+      "kind": "pickup",
+      "brand": "EMG",
+      "model": "81/85",
+      "note": {
+        "en": "He switched to them from the stock PAFs of his Les Pauls after hearing EMGs in a student's guitar. In 2021 he told MusicRadar he had never tried another EMG set.",
+        "es": "Se pasó a ellas, dejando las PAF de serie de sus Les Paul, después de oír unas EMG en la guitarra de un alumno. En 2021 le dijo a MusicRadar que nunca había probado otro juego de EMG.",
+        "de": "Er wechselte von den serienmäßigen PAFs seiner Les Pauls zu ihnen, nachdem er EMGs in der Gitarre eines Schülers gehört hatte. 2021 sagte er MusicRadar, er habe nie einen anderen EMG-Satz ausprobiert.",
+        "fr": "Il est passé aux EMG, à la place des PAF d'origine de ses Les Paul, après en avoir entendu sur la guitare d'un de ses élèves. En 2021, il a dit à MusicRadar n'avoir jamais essayé d'autre jeu de micros EMG."
+      },
+      "sources": ["mr-nmt", "gw-nmt"]
+    },
+    {
+      "kind": "amp",
+      "brand": "Marshall",
+      "model": "JCM800 2203",
+      "note": {
+        "en": "His amp on No More Tears and, by his account in 2006, on Shot to Hell. Premier Guitar's 2014 gear list has a 2203ZW head.",
+        "es": "Su amplificador en No More Tears y, según contó en 2006, en Shot to Hell. La lista de su equipo que publicó Premier Guitar en 2014 incluye un cabezal 2203ZW.",
+        "de": "Sein Verstärker auf No More Tears und, wie er 2006 erzählte, auf Shot to Hell. Die Ausrüstungsliste von Premier Guitar aus dem Jahr 2014 nennt ein Topteil 2203ZW.",
+        "fr": "Sa tête sur No More Tears et, d'après ce qu'il racontait en 2006, sur Shot to Hell. La liste de son matériel publiée par Premier Guitar en 2014 cite une tête 2203ZW."
+      },
+      "sources": ["gw-nmt", "mr-nmt", "am-2006", "pg-2014"]
+    },
+    {
+      "kind": "amp",
+      "brand": "Wylde Audio",
+      "model": "Master 100",
+      "note": {
+        "en": "In 2018 he said he recorded even the clean parts of Grimmest Hits with it, with the guitar's volume rolled back and the distortion pedal off.",
+        "es": "En 2018 contó que con él grabó incluso las partes limpias de Grimmest Hits, con el volumen de la guitarra bajado y el pedal de distorsión apagado.",
+        "de": "2018 sagte er, er habe damit sogar die cleanen Parts von Grimmest Hits aufgenommen, mit zurückgedrehtem Volume-Poti und ausgeschaltetem Verzerrerpedal.",
+        "fr": "En 2018, il disait avoir enregistré avec elle jusqu'aux parties en son clair de Grimmest Hits, volume de la guitare baissé et pédale de saturation coupée."
+      },
+      "sources": ["pg-2016", "gp-2018"]
+    },
+    {
+      "kind": "effect",
+      "brand": "Boss",
+      "model": "SD-1 Super Overdrive",
+      "note": {
+        "en": "On No More Tears it went in front of his JCM800, as he told MusicRadar in 2021. Guitar World credits it, with the EMGs, for the extra output behind his rhythm sound on the song.",
+        "es": "En No More Tears iba delante de su JCM800, según le contó a MusicRadar en 2021. Guitar World le atribuye, junto con las EMG, el empuje extra de su sonido rítmico en la canción.",
+        "de": "Auf No More Tears hing es vor seinem JCM800, wie er 2021 MusicRadar erzählte. Guitar World schreibt ihm und den EMGs den zusätzlichen Output seines Rhythmussounds im Song zu.",
+        "fr": "Sur No More Tears, elle était placée devant sa JCM800, comme il l'a raconté à MusicRadar en 2021. Guitar World lui attribue, avec les EMG, le surcroît de puissance de sa rythmique sur le morceau."
+      },
+      "sources": ["mr-nmt", "gw-nmt"]
+    },
+    {
+      "kind": "effect",
+      "brand": "Boss",
+      "model": "CH-1 Super Chorus",
+      "note": {
+        "en": "On the song No More Tears it stayed on throughout, as Guitar World tells it, and its two outputs fed his two Marshall heads in stereo.",
+        "es": "En la canción No More Tears, según Guitar World, estuvo encendido de principio a fin, y sus dos salidas alimentaban en estéreo sus dos cabezales Marshall.",
+        "de": "Im Song No More Tears war er laut Guitar World durchgehend an, und seine beiden Ausgänge speisten die zwei Marshall-Topteile in Stereo.",
+        "fr": "Sur le morceau No More Tears, d'après Guitar World, elle restait enclenchée du début à la fin, et ses deux sorties attaquaient ses deux têtes Marshall en stéréo."
+      },
+      "sources": ["gw-nmt"]
+    },
+    {
+      "kind": "effect",
+      "brand": "MXR",
+      "model": "ZW44 Berzerker Overdrive",
+      "note": {
+        "en": "In 2018 he said it gave him the same sound as his amp, only more of it. It is in the gear lists of 2014, 2016 and 2023, the last for the Pantera shows.",
+        "es": "En 2018 dijo que le daba el mismo sonido que su amplificador, pero con más ganancia. Aparece en las listas de su equipo de 2014, 2016 y 2023, esta última para los conciertos de Pantera.",
+        "de": "2018 sagte er, es liefere ihm denselben Sound wie sein Verstärker, nur mehr davon. Es steht in den Ausrüstungslisten von 2014, 2016 und 2023, die letzte für die Pantera-Konzerte.",
+        "fr": "En 2018, il disait qu'elle lui donnait le même son que son ampli, en plus poussé. On la retrouve dans les listes de son matériel de 2014, 2016 et 2023, la dernière pour les concerts de Pantera."
+      },
+      "sources": ["gp-2018", "pg-2014", "pg-2016", "gw-pantera"]
+    },
+    {
+      "kind": "effect",
+      "brand": "Dunlop",
+      "model": "ZW45 Cry Baby Wah",
+      "sources": ["pg-2014", "pg-2016", "gw-pantera", "gp-2018"]
+    },
+    {
+      "kind": "effect",
+      "brand": "MXR",
+      "model": "ZW38 Black Label Chorus",
+      "note": {
+        "en": "For the Pantera shows in 2023 it fed his two Wylde Audio heads in stereo, as Guitar World lists his rig.",
+        "es": "En los conciertos de Pantera de 2023 alimentaba en estéreo sus dos cabezales Wylde Audio, según la lista de su equipo de Guitar World.",
+        "de": "Bei den Pantera-Konzerten 2023 speiste er laut der Liste von Guitar World seine zwei Wylde-Audio-Topteile in Stereo.",
+        "fr": "Pour les concerts de Pantera en 2023, il attaquait ses deux têtes Wylde Audio en stéréo, d'après la liste de son matériel publiée par Guitar World."
+      },
+      "sources": ["gw-pantera", "pg-2014", "pg-2016"]
+    },
+    {
+      "kind": "pick",
+      "brand": "Dunlop",
+      "model": "Tortex 1.14mm",
+      "note": {
+        "en": "On the song No More Tears, as Guitar World lists his gear. Premier Guitar's 2016 list has 1 mm Dunlop Ultex Sharp picks.",
+        "es": "En la canción No More Tears, según la lista de Guitar World. La lista de Premier Guitar de 2016 da púas Dunlop Ultex Sharp de 1 mm.",
+        "de": "Im Song No More Tears, laut der Ausrüstungsliste von Guitar World. Die Liste von Premier Guitar aus dem Jahr 2016 nennt Dunlop-Ultex-Sharp-Plektren mit 1 mm.",
+        "fr": "Sur le morceau No More Tears, d'après la liste de Guitar World. Celle de Premier Guitar en 2016 indique des médiators Dunlop Ultex Sharp de 1 mm."
+      },
+      "sources": ["gw-nmt", "pg-2016"]
+    }
+  ],
   "text": {
     "summary": {
       "en": "With Ozzy Osbourne, Zakk Wylde tuned a half step down for Miracle Man and Mama, I'm Coming Home, and for the song No More Tears he dropped the low string further, to C#, with GHS Boomers from .010 to .060. In 2006 he said he now tuned everything a whole step down. He tuned to C# standard for Black Label Society's Grimmest Hits, and his guitars for the Pantera shows were in C# standard with Dunlop .010-.052 strings.",
