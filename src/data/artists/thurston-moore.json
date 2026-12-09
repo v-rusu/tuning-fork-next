@@ -509,16 +509,16 @@
       "sources": ["sy-gear", "mr-best-day", "pg-free-noise"]
     },
     {
-      "kind": "pick",
-      "brand": "Dunlop",
-      "model": ".60 mm",
+      "kind": "tuner",
+      "brand": "Boss",
+      "model": "TU-3W",
       "note": {
-        "en": "Premier Guitar listed them as his picks in 2024, without naming a model.",
-        "es": "Son las púas de la lista de Premier Guitar de 2024, que no indica el modelo.",
-        "de": "Die Plektren aus der Equipmentliste von Premier Guitar aus dem Jahr 2024; ein Modell nennt die Liste nicht.",
-        "fr": "Les médiators de la liste publiée par Premier Guitar en 2024, qui ne précise pas de modèle."
+        "en": "In Premier Guitar's 2017 list of his gear. A photo caption in the same article has a Boss tuner among his pedals on a 2012 tour of Spain, without naming the model.",
+        "es": "Aparece en la lista de su equipo que publicó Premier Guitar en 2017. El pie de una foto del mismo artículo cita un afinador Boss entre sus pedales en una gira por España en 2012, sin decir el modelo.",
+        "de": "Steht in der Equipmentliste, die Premier Guitar 2017 veröffentlichte. Eine Bildunterschrift im selben Artikel nennt ein Boss-Stimmgerät unter seinen Pedalen auf einer Spanien-Tour 2012, ohne das Modell anzugeben.",
+        "fr": "Il figure dans la liste de son matériel publiée par Premier Guitar en 2017. Une légende photo du même article cite un accordeur Boss parmi ses pédales lors d'une tournée en Espagne en 2012, sans en donner le modèle."
       },
-      "sources": ["pg-moore"]
+      "sources": ["pg-free-noise"]
     }
   ],
   "text": {
