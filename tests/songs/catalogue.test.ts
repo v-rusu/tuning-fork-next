@@ -1,10 +1,22 @@
 import { describe, expect, it } from 'vitest';
 import { buildCatalogue, CatalogueError } from '../../src/lib/songs/catalogue';
-import { artistsOf, BAND_FILE, CATALOGUE_CASES, catalogueOf, FIRST, fixture, problemsOf } from './fixtures';
+import { artistSlugOverrides } from '../../src/lib/data/artistSlugs';
+import {
+  artistsOf,
+  BAND_FILE,
+  CATALOGUE_CASES,
+  catalogueOf,
+  FIRST,
+  fixture,
+  MOTORHEAD,
+  motorheadBand,
+  problemsOf,
+  withWrittenSlugs,
+} from './fixtures';
 
 describe('catalogue: one broken fixture per problem', () => {
   it.each(CATALOGUE_CASES.map((rule) => [rule.rule, rule] as const))('%s', (_name, rule) => {
-    expect(problemsOf(rule.change)).toEqual(rule.messages);
+    expect(problemsOf(rule.change, rule.slugs)).toEqual(rule.messages);
   });
 
   it('the error names every problem, each with its file', () => {
@@ -130,6 +142,30 @@ describe('bands', () => {
       files.second.songs.forEach((song: any) => delete song.band);
     });
     expect(catalogue.bandBySlug('test-band')!.artists.map((artist) => artist.slug)).toEqual(['first-player']);
+  });
+
+  it('a band name outside plain ASCII is published at the slug written for it in artistSlugOverrides', () => {
+    const file = 'src/data/bands/motorhead.json';
+    const { catalogue, first } = withWrittenSlugs({ [MOTORHEAD]: 'motorhead' }, () => catalogueOf(motorheadBand(file)));
+    const band = catalogue.bandBySlug('motorhead')!;
+    expect(band).toMatchObject({ slug: 'motorhead', name: 'Motörhead', file });
+    expect(band.songs.map((song) => [song.slug, song.bandSlug])).toEqual([['motorhead-other-song', 'motorhead']]);
+    expect(catalogue.songOfEntry(first.songs[4])).toBe(band.songs[0]);
+    expect(catalogue.bandByName('Motörhead')).toBe(band);
+    expect(catalogue.bandBySlug('mot-rhead')).toBeUndefined();
+    expect(Object.hasOwn(artistSlugOverrides, MOTORHEAD)).toBe(false);
+  });
+
+  it('without the written slug, the band file at the slug it would be written for is a problem too', () => {
+    expect(problemsOf(motorheadBand('src/data/bands/motorhead.json'))).toEqual([
+      `src/data/bands/motorhead.json: name: the band name "Motörhead" has a character that is not plain ASCII ("ö"), and the slug rule keeps only ASCII letters and digits; write the band's slug, in lower-case ASCII letters and digits joined by hyphens, in artistSlugOverrides in src/lib/data/artistSlugs.ts ("Motörhead": "<slug>"), and name this file <slug>.json`,
+    ]);
+  });
+
+  it('with the written slug, a band file named otherwise is a problem', () => {
+    expect(problemsOf(motorheadBand('src/data/bands/mot-rhead.json'), { [MOTORHEAD]: 'motorhead' })).toEqual([
+      'src/data/bands/mot-rhead.json: name: the file name must be the slug of "Motörhead": motorhead.json, not mot-rhead.json',
+    ]);
   });
 
   it('every band by name, every song band by band, each band by title', () => {

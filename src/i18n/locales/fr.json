@@ -46,7 +46,7 @@
       "link": "accordeur chromatique",
       "title": "Accordeur {instrumentLower}",
       "count": {
-        "one": "1 accordage",
+        "one": "{count} accordage",
         "other": "{count} accordages"
       },
       "notes": "{tuning} : {notes}"
@@ -71,7 +71,7 @@
       "heading": "Comment s'accordent les guitaristes",
       "text": "Les accordages et les tirants de cordes utilisés par les guitaristes, avec des morceaux classés par accordage, sources à l'appui.",
       "songs": {
-        "one": "1 morceau",
+        "one": "{count} morceau",
         "other": "{count} morceaux"
       },
       "byTuning": "Par accordage",
@@ -448,7 +448,7 @@
     "title": "Accordages et cordes des guitaristes",
     "description": "Accordages, tirants de cordes et morceaux classés par accordage, tirés de sources publiées comme les interviews, les articles sur le matériel des guitaristes, les pages des fabricants ou les partitions éditées. Sur chaque fiche, toutes les informations sont sourcées.",
     "artistsCount": {
-      "one": "1 guitariste",
+      "one": "{count} guitariste",
       "other": "{count} guitaristes"
     },
     "songPages": "Certains morceaux ont aussi leur propre page, à retrouver dans « {songs} » et « {bands} ».",
@@ -458,7 +458,7 @@
     "genrePage": "Page du genre",
     "allArtists": "Tous les guitaristes",
     "songs": {
-      "one": "1 morceau",
+      "one": "{count} morceau",
       "other": "{count} morceaux"
     },
     "tunerLink": "Accordeur : {tuning}",

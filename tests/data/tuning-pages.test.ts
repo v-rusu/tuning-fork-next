@@ -1,6 +1,5 @@
 import { describe, expect, it } from 'vitest';
 import { instruments } from '../../src/lib/data/instruments';
-import { tuningSlugs } from '../../src/lib/data/slugs';
 import { LEGACY_TUNINGS } from '../../src/pages/tuner/_legacyTunings';
 import en from '../../src/i18n/locales/en.json';
 import es from '../../src/i18n/locales/es.json';
@@ -8,12 +7,11 @@ import de from '../../src/i18n/locales/de.json';
 import fr from '../../src/i18n/locales/fr.json';
 
 /**
- * Every tuning has its name, description and heading in the four locale files,
- * and its slugs in `tuningSlugs`. The build fails on a missing description or
- * heading (the tuner page reads them with `required`), but not on a missing
- * name: `tuningName` in `meta.ts` and the islands fall back to the English
- * `name` in `instruments.ts`. Nothing reads `tuningSlugs` today, so a missing
- * slug fails nothing either. This test is what catches those two.
+ * Every tuning has its name, description and heading in the four locale files.
+ * The build fails without any of them: each tuning's tuner page reads the
+ * description and the heading with `required`, and its title and description
+ * call `tuningName` in `meta.ts`, which throws on a missing or empty name. This
+ * test finds a missing one without a build.
  */
 const files = { en, es, de, fr } as Record<string, Record<string, any>>;
 const locales = ['en', 'es', 'de', 'fr'] as const;
@@ -40,24 +38,6 @@ describe('tuning strings', () => {
       }
     });
   }
-});
-
-describe('tuning slugs', () => {
-  it('every tuning slug has a URL-safe slug in each locale', () => {
-    for (const { instrument, tuning } of all) {
-      const slugs = tuningSlugs[tuning.slug];
-      expect(slugs, `${instrument.slug}/${tuning.slug}`).toBeDefined();
-      expect(slugs.en, tuning.slug).toBe(tuning.slug);
-      for (const locale of locales) expect(slugs[locale], `${tuning.slug} ${locale}`).toMatch(/^[a-z0-9]+(-[a-z0-9]+)*$/);
-    }
-  });
-
-  it('no two tunings share a slug within a locale (getEnglishSlug maps each back to one tuning)', () => {
-    for (const locale of locales) {
-      const values = Object.values(tuningSlugs).map((slugs) => slugs[locale]);
-      expect(new Set(values).size, locale).toBe(values.length);
-    }
-  });
 });
 
 /**
