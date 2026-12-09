@@ -2,7 +2,7 @@
   "name": "Keith Richards",
   "bands": ["Rolling Stones"],
   "genre": "classic_rock",
-  "checked": "2026-12-04",
+  "checked": "2026-12-09",
   "status": "sourced",
   "sources": [
     {
@@ -109,6 +109,20 @@
       "title": "Keith Richards on the simple guitar trick at the heart of the Rolling Stones' sound",
       "publisher": "MusicRadar",
       "read": "2026-12-04"
+    },
+    {
+      "id": "peterson-de-beauport",
+      "url": "https://www.petersontuners.com/inTune/Pierre-de-Beauport",
+      "title": "Pierre de Beauport, In-Tune Profiles",
+      "publisher": "Peterson Strobe Tuners",
+      "read": "2026-12-09"
+    },
+    {
+      "id": "gw-pedals",
+      "url": "https://www.guitarworld.com/artists/keith-richards-why-i-hardly-ever-use-effect-pedals",
+      "title": "Keith Richards: Why I Hardly Ever Use Effect Pedals",
+      "publisher": "Guitar World",
+      "read": "2026-12-09"
     }
   ],
   "tunings": [
@@ -285,7 +299,152 @@
       "sources": ["gw-studio-rig", "reverb-micawber"]
     }
   ],
-  "gear": [],
+  "gear": [
+    {
+      "kind": "guitar",
+      "brand": "Fender",
+      "model": "Telecaster",
+      "note": {
+        "en": "In 1983 he said that ninety percent of the guitars he used were probably old Telecasters. In 2002 he said Micawber is a 1953 and Malcolm a 1954.",
+        "es": "En 1983 dijo que probablemente el noventa por ciento de las guitarras que usaba eran Telecaster antiguas. En 2002 contó que Micawber es de 1953 y Malcolm de 1954.",
+        "de": "1983 sagte er, von den Gitarren, die er spiele, seien wahrscheinlich neunzig Prozent alte Telecasters. 2002 sagte er, Micawber sei von 1953 und Malcolm von 1954.",
+        "fr": "En 1983, il disait que quatre-vingt-dix pour cent des guitares qu'il utilisait étaient probablement de vieilles Telecaster. En 2002, il précisait que Micawber date de 1953 et Malcolm de 1954."
+      },
+      "sources": ["gp-1983", "gw-lespaul"]
+    },
+    {
+      "kind": "guitar",
+      "brand": "Gibson",
+      "model": "Les Paul Custom",
+      "note": {
+        "en": "Guitar World writes that he played the two solos on Sympathy for the Devil on a three-pickup Custom through a Vox AC30. The magazine links him perhaps most closely with black Customs, particularly a late-1950s one he painted with a moon and a star.",
+        "es": "Guitar World escribe que tocó los dos solos de Sympathy for the Devil con una Custom de tres pastillas a través de un Vox AC30. Según la revista, quizá sean las Custom negras las guitarras que más se asocian con él, sobre todo una de finales de los años cincuenta que él mismo pintó con una luna y una estrella.",
+        "de": "Laut Guitar World spielte er die beiden Soli von Sympathy for the Devil auf einer Custom mit drei Tonabnehmern über einen Vox AC30. Am engsten verbindet ihn die Zeitschrift vielleicht mit schwarzen Customs, vor allem mit einer vom Ende der Fünfzigerjahre, die er selbst mit Mond und Stern bemalt hat.",
+        "fr": "D'après Guitar World, il a joué les deux solos de Sympathy for the Devil sur une Custom à trois micros branchée dans un Vox AC30. Le magazine l'associe peut-être avant tout aux Custom noires, en particulier à une Custom de la fin des années 1950 qu'il a peinte lui-même d'une lune et d'une étoile."
+      },
+      "sources": ["gw-best-riffs", "gw-lespaul", "gc-moments"]
+    },
+    {
+      "kind": "guitar",
+      "brand": "Gibson",
+      "model": "Hummingbird",
+      "note": {
+        "en": "Asked in 1983 which acoustics he liked to use, he named old Martins and certain Gibsons, particularly old Hummingbirds. Guitar Player writes that as the Stones rose to fame in the 1960s, he was mainly seen with a Hummingbird and a 1959 Les Paul Standard.",
+        "es": "En 1983, cuando le preguntaron qué acústicas le gustaba usar, nombró Martin antiguas y algunas Gibson, sobre todo Hummingbird antiguas. Guitar Player escribe que, cuando los Stones se hicieron famosos en los años sesenta, se le veía sobre todo con una Hummingbird y una Les Paul Standard de 1959.",
+        "de": "1983 nannte er auf die Frage nach seinen liebsten Akustikgitarren alte Martins und bestimmte Gibsons, vor allem alte Hummingbirds. Laut Guitar Player sah man ihn, als die Stones in den Sechzigerjahren berühmt wurden, meist mit einer Hummingbird und einer Les Paul Standard von 1959.",
+        "fr": "En 1983, quand on lui a demandé quelles acoustiques il aimait jouer, il a cité de vieilles Martin et certaines Gibson, surtout de vieilles Hummingbird. Guitar Player écrit que, pendant l'ascension des Stones dans les années 1960, on le voyait surtout avec une Hummingbird et une Les Paul Standard de 1959."
+      },
+      "sources": ["gp-1983", "gp-fender"]
+    },
+    {
+      "kind": "guitar",
+      "brand": "Maton",
+      "model": "EG240",
+      "note": {
+        "en": "He said a man who crashed at his place for a couple of days left it behind, and that he played it on Midnight Rambler as well as Gimme Shelter. Guitar.com quotes him saying the neck fell off just as they were finishing Gimme Shelter.",
+        "es": "Contó que un tipo que pasó un par de días durmiendo en su casa se fue y se la dejó, y que la tocó en Midnight Rambler además de en Gimme Shelter. Guitar.com cita sus palabras: el mástil se soltó justo cuando estaban terminando Gimme Shelter.",
+        "de": "Er erzählte, ein Typ, der ein paar Tage bei ihm übernachtet hatte, habe sie dagelassen, und er habe sie auf Midnight Rambler wie auf Gimme Shelter gespielt. Guitar.com zitiert ihn damit, dass der Hals abfiel, gerade als sie mit Gimme Shelter fertig wurden.",
+        "fr": "Il a raconté qu'un type qui avait dormi deux ou trois jours chez lui la lui avait laissée en partant, et qu'il l'a jouée sur Midnight Rambler comme sur Gimme Shelter. Guitar.com le cite : le manche s'est détaché juste au moment où ils terminaient Gimme Shelter."
+      },
+      "sources": ["gc-moments", "mr-gimme-shelter-lesson", "gw-lespaul", "gw-10-riffs"]
+    },
+    {
+      "kind": "guitar",
+      "brand": "Martin",
+      "model": "00-21",
+      "note": {
+        "en": "Guitar World wrote in 2019 that a 1958 00-21 was his main acoustic guitar for the Crosseyed Heart sessions.",
+        "es": "Guitar World escribió en 2019 que una 00-21 de 1958 fue su guitarra acústica principal en las sesiones de Crosseyed Heart.",
+        "de": "Guitar World schrieb 2019, eine 00-21 von 1958 sei bei den Aufnahmen zu Crosseyed Heart seine wichtigste Akustikgitarre gewesen.",
+        "fr": "Guitar World écrivait en 2019 qu'une 00-21 de 1958 était sa principale guitare acoustique pendant les séances de Crosseyed Heart."
+      },
+      "sources": ["gw-studio-rig"]
+    },
+    {
+      "kind": "guitar",
+      "brand": "Harmony",
+      "model": "1270",
+      "note": {
+        "en": "A 1963 twelve-string. Guitar World wrote in 2019 that it is heard on Sixties Stones tracks such as Play with Fire, Not Fade Away and Tell Me, and on Goodnight Irene from Crosseyed Heart.",
+        "es": "Una doce cuerdas de 1963. Guitar World escribió en 2019 que se oye en temas de los Stones de los años sesenta como Play with Fire, Not Fade Away y Tell Me, y en Goodnight Irene, de Crosseyed Heart.",
+        "de": "Eine Zwölfsaitige von 1963. Guitar World schrieb 2019, sie sei auf Stones-Aufnahmen der Sechzigerjahre wie Play with Fire, Not Fade Away und Tell Me zu hören und auf Goodnight Irene von Crosseyed Heart.",
+        "fr": "Une douze-cordes de 1963. Guitar World écrivait en 2019 qu'on l'entend sur des titres des Stones des années 1960 comme Play with Fire, Not Fade Away et Tell Me, et sur Goodnight Irene, extrait de Crosseyed Heart."
+      },
+      "sources": ["gw-studio-rig"]
+    },
+    {
+      "kind": "guitar",
+      "brand": "Gibson",
+      "model": "Les Paul Junior",
+      "note": {
+        "en": "MusicRadar wrote in 2022 that he has played Gimme Shelter live on one. Guitar World counted at least one of his vintage Juniors among the electrics always brought to the Crosseyed Heart sessions.",
+        "es": "MusicRadar escribió en 2022 que ha tocado Gimme Shelter en directo con una. Guitar World contaba al menos una de sus Junior antiguas entre las eléctricas que siempre se llevaban a las sesiones de Crosseyed Heart.",
+        "de": "MusicRadar schrieb 2022, er habe Gimme Shelter live auf einer gespielt. Guitar World zählte mindestens eine seiner alten Juniors zu den E-Gitarren, die bei den Aufnahmen zu Crosseyed Heart immer dabei waren.",
+        "fr": "MusicRadar écrivait en 2022 qu'il a joué Gimme Shelter sur scène avec une Junior. Guitar World comptait au moins une de ses Junior anciennes parmi les électriques toujours apportées aux séances de Crosseyed Heart."
+      },
+      "sources": ["mr-gimme-shelter-lesson", "gw-studio-rig"]
+    },
+    {
+      "kind": "amp",
+      "brand": "Fender",
+      "model": "Twin",
+      "note": {
+        "en": "In 1992 he said that for live work he put up the Twin, and that in the studio he might slave a little Champ to it and mix the two. On Brown Sugar, Guitar.com writes, he played a black SG through a Twin.",
+        "es": "En 1992 contó que en directo ponía el Twin, y que en el estudio a veces le conectaba en esclavo un pequeño Champ y mezclaba los dos. En Brown Sugar, según Guitar.com, tocó una SG negra a través de un Twin.",
+        "de": "1992 sagte er, live stelle er den Twin auf, und im Studio hänge er manchmal einen kleinen Champ als Slave dran und mische beide. Auf Brown Sugar spielte er laut Guitar.com eine schwarze SG über einen Twin.",
+        "fr": "En 1992, il disait qu'en concert il installait le Twin, et qu'en studio il lui arrivait d'y brancher un petit Champ en esclave pour mélanger les deux. Sur Brown Sugar, d'après Guitar.com, il jouait une SG noire dans un Twin."
+      },
+      "sources": ["gp-1992", "gc-moments"]
+    },
+    {
+      "kind": "amp",
+      "brand": "Fender",
+      "model": "Champ",
+      "note": {
+        "en": "Guitar World wrote in 2019 that his usual studio setup paired a tweed Champ with a modified tweed Harvard. His tech said he always plugs into Input 2 of the Champ, set to about 4, where it just starts to break up.",
+        "es": "Guitar World escribió en 2019 que en el estudio solía usar un Champ tweed junto a un Harvard tweed modificado. Según su técnico, siempre se enchufa a la entrada 2 del Champ, con el volumen en torno a 4, justo donde empieza a saturar.",
+        "de": "Guitar World schrieb 2019, im Studio spiele er üblicherweise einen Tweed-Champ zusammen mit einem umgebauten Tweed-Harvard. Laut seinem Techniker steckt er immer in Input 2 des Champ, der auf etwa 4 steht, genau da, wo er anfängt zu zerren.",
+        "fr": "Guitar World écrivait en 2019 qu'en studio il jouait d'habitude dans un Champ tweed couplé à un Harvard tweed modifié. Selon son technicien, il se branche toujours sur l'entrée 2 du Champ, réglé vers 4, juste là où il commence à saturer."
+      },
+      "sources": ["gw-studio-rig", "gp-1992", "mr-five-string"]
+    },
+    {
+      "kind": "amp",
+      "brand": "Vox",
+      "model": "AC30",
+      "note": {
+        "en": "The band had an endorsement deal with Vox around the time of Get Off My Cloud, and in 2002 he said he had no doubt those were the amps he used in the studio. He called the AC30 a damn good amp.",
+        "es": "El grupo tenía un contrato de patrocinio con Vox por la época de Get Off My Cloud, y en 2002 dijo no tener ninguna duda de que esos eran los amplificadores que usaba en el estudio. Del AC30 dijo que era un amplificador condenadamente bueno.",
+        "de": "Um die Zeit von Get Off My Cloud hatte die Band einen Werbevertrag mit Vox, und 2002 sagte er, er habe keinen Zweifel, dass er im Studio diese Verstärker spielte. Den AC30 nannte er einen verdammt guten Verstärker.",
+        "fr": "À l'époque de Get Off My Cloud, le groupe avait un contrat de partenariat avec Vox, et en 2002 il disait ne pas douter que c'étaient bien ces amplis qu'il utilisait en studio. L'AC30 était pour lui un sacré bon ampli."
+      },
+      "sources": ["gw-lespaul", "gw-best-riffs"]
+    },
+    {
+      "kind": "effect",
+      "brand": "Maestro",
+      "model": "Fuzz-Tone FZ-1",
+      "note": {
+        "en": "He said Gibson handed him one of the first at RCA in Hollywood when the band was recording Satisfaction, and that he used it to sketch out the riff as a horn line. In a video Guitar World reported in 2017, he called that a one-off effect and said he wants his sound to come straight out of the amp.",
+        "es": "Contó que Gibson le pasó uno de los primeros en los estudios RCA de Hollywood cuando el grupo grababa Satisfaction, y que lo usó para esbozar el riff como una línea de metales. En un vídeo del que informó Guitar World en 2017, dijo que aquello fue un efecto de una sola vez y que quiere que su sonido salga tal cual del amplificador.",
+        "de": "Nach seinen Worten drückte ihm Gibson in den RCA-Studios in Hollywood eines der ersten Exemplare in die Hand, als die Band Satisfaction aufnahm, und er skizzierte damit das Riff als Bläserlinie. In einem Video, über das Guitar World 2017 berichtete, nannte er das einen einmaligen Effekt und sagte, sein Sound solle direkt aus dem Verstärker kommen.",
+        "fr": "Il a raconté que Gibson lui avait refilé l'un des tout premiers exemplaires aux studios RCA de Hollywood, pendant l'enregistrement de Satisfaction, et qu'il s'en était servi pour esquisser le riff comme une ligne de cuivres. Dans une vidéo relayée par Guitar World en 2017, il parlait d'un effet sans lendemain et disait vouloir que son son sorte directement de l'ampli."
+      },
+      "sources": ["gw-lespaul", "gw-10-riffs", "gp-1992", "gc-moments", "gw-pedals"]
+    },
+    {
+      "kind": "tuner",
+      "brand": "Peterson",
+      "model": "AutoStrobe 490",
+      "note": {
+        "en": "An undated profile on the Peterson website lists it among the tuners chosen by Pierre de Beauport, his guitar tech since the late 1980s, with an AutoStrobe 590, a Node 12 window strobe and Peterson virtual strobe tuners.",
+        "es": "Un perfil sin fecha en la web de Peterson lo cita entre los afinadores que elige Pierre de Beauport, su técnico de guitarras desde finales de los años ochenta, junto con un AutoStrobe 590, un estroboscópico de ventana Node 12 y afinadores estroboscópicos virtuales de Peterson.",
+        "de": "Ein undatiertes Porträt auf der Website von Peterson nennt es unter den Stimmgeräten, die Pierre de Beauport, seit Ende der Achtzigerjahre sein Gitarrentechniker, ausgewählt hat, neben einem AutoStrobe 590, einem Fensterstroboskop Node 12 und virtuellen Strobe-Stimmgeräten von Peterson.",
+        "fr": "Un portrait non daté publié sur le site de Peterson le cite parmi les accordeurs choisis par Pierre de Beauport, son technicien guitare depuis la fin des années 1980, avec un AutoStrobe 590, un stroboscope à fenêtre Node 12 et des accordeurs stroboscopiques virtuels Peterson."
+      },
+      "sources": ["peterson-de-beauport"]
+    }
+  ],
   "text": {
     "summary": {
       "en": "Keith Richards recorded Honky Tonk Women, Brown Sugar, Tumbling Dice and Start Me Up in open G on five strings, G D G B D from low to high, with the low E string taken off. Jumpin' Jack Flash and Street Fighting Man were cut on acoustic guitars in open D, and Hal Leonard transcribes Gimme Shelter in open E. In 2019 Guitar World gave his strings as a custom Ernie Ball five-string set, .011 to .042.",
