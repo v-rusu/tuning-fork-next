@@ -2,7 +2,7 @@
   "name": "Eddie Van Halen",
   "bands": [],
   "genre": "classic_rock",
-  "checked": "2026-12-04",
+  "checked": "2026-12-09",
   "status": "sourced",
   "sources": [
     {
@@ -158,6 +158,20 @@
       "title": "Eddie Van Halen reveals how Van Halen brought cutting room floor jams back to life for A Different Kind of Truth",
       "publisher": "Guitar World",
       "read": "2026-12-04"
+    },
+    {
+      "id": "gw-10-tracks",
+      "url": "https://www.guitarworld.com/features/eddie-van-halen-10-tracks",
+      "title": "Eddie Van Halen goes deep on the playing and tone secrets behind 10 iconic Van Halen tracks",
+      "publisher": "Guitar World",
+      "read": "2026-12-09"
+    },
+    {
+      "id": "peterson-strobostomp-evh",
+      "url": "https://www.petersontuners.com/products/strobostompevh/",
+      "title": "StroboStomp EVH",
+      "publisher": "Peterson Strobe Tuners",
+      "read": "2026-12-09"
     }
   ],
   "tunings": [
@@ -311,7 +325,152 @@
       "sources": ["gw-ewsome", "louder-1978"]
     }
   ],
-  "gear": [],
+  "gear": [
+    {
+      "kind": "guitar",
+      "brand": "Eddie Van Halen",
+      "model": "Frankenstein",
+      "note": {
+        "en": "He put it together himself from a body and a neck bought from Charvel. Guitar World lists it in his recording rig on the first three Van Halen albums, and he said he had retired it by the time of 1984.",
+        "es": "La armó él mismo con un cuerpo y un mástil comprados a Charvel. Guitar World la sitúa en su equipo de grabación de los tres primeros discos de Van Halen, y él contó que cuando grabaron 1984 ya la había retirado.",
+        "de": "Er baute sie selbst aus Korpus und Hals zusammen, die er bei Charvel gekauft hatte. Laut Guitar World gehörte sie auf den ersten drei Van-Halen-Alben zu seiner Studioausrüstung, und als 1984 entstand, hatte er sie nach eigener Aussage schon ausgemustert.",
+        "fr": "Il l'avait montée lui-même avec un corps et un manche achetés chez Charvel. Guitar World la compte dans son matériel d'enregistrement des trois premiers albums de Van Halen, et d'après lui, elle était déjà au placard quand le groupe a enregistré 1984."
+      },
+      "sources": ["gp-1978", "gw-ewsome", "gw-1984"]
+    },
+    {
+      "kind": "guitar",
+      "brand": "Kramer",
+      "model": "5150",
+      "note": {
+        "en": "In 2014 he said he was pretty sure it was the guitar he used most on the album 1984: on Panama, Girl Gone Bad, House of Pain and the solos of Jump and I'll Wait.",
+        "es": "En 2014 dijo estar casi seguro de que fue la guitarra que más usó en el disco 1984: en Panama, Girl Gone Bad, House of Pain y los solos de Jump y I'll Wait.",
+        "de": "2014 sagte er, er sei ziemlich sicher, dass er sie auf dem Album 1984 am meisten gespielt habe: bei Panama, Girl Gone Bad, House of Pain und in den Soli von Jump und I'll Wait.",
+        "fr": "En 2014, il se disait à peu près sûr que c'était la guitare dont il s'était le plus servi sur l'album 1984 : Panama, Girl Gone Bad, House of Pain et les solos de Jump et d'I'll Wait."
+      },
+      "sources": ["gw-1984"]
+    },
+    {
+      "kind": "guitar",
+      "brand": "EVH",
+      "model": "Wolfgang USA",
+      "note": {
+        "en": "Guitar World calls a Stealth Black one his main guitar on the 2012 tour and a relic'd Ivory one his main guitar on the 2015 tour.",
+        "es": "Guitar World dice que una en Stealth Black fue su guitarra principal en la gira de 2012, y otra en Ivory con acabado envejecido, en la de 2015.",
+        "de": "Laut Guitar World war eine in Stealth Black seine Hauptgitarre auf der Tour 2012 und eine künstlich gealterte in Ivory die auf der Tour 2015.",
+        "fr": "D'après Guitar World, une Stealth Black a été sa guitare principale sur la tournée de 2012, et une Ivory au fini vieilli sur celle de 2015."
+      },
+      "sources": ["gw-final-rig"]
+    },
+    {
+      "kind": "guitar",
+      "brand": "Ibanez",
+      "model": "Destroyer",
+      "note": {
+        "en": "A copy of a Gibson Explorer, which he said in 1978 he had cut into with a chainsaw. In 2016 he called it the Shark, and said he had wired its two pickups straight to the pot because he could not work out the toggle switch.",
+        "es": "Una copia de la Gibson Explorer a la que, según contó en 1978, le había metido la motosierra. En 2016 la llamaba la Shark y contaba que conectó sus dos pastillas directamente al potenciómetro porque no supo cablearlas al selector.",
+        "de": "Eine Kopie der Gibson Explorer, in die er nach eigener Aussage von 1978 mit der Kettensäge geschnitten hatte. 2016 nannte er sie die Shark und erzählte, er habe ihre beiden Tonabnehmer direkt ans Poti angeschlossen, weil er mit dem Wahlschalter nicht klarkam.",
+        "fr": "Une copie de Gibson Explorer qu'il avait, disait-il en 1978, entaillée à la tronçonneuse. En 2016, il l'appelait la Shark et racontait avoir branché ses deux micros directement sur le potentiomètre, faute de savoir les câbler au sélecteur."
+      },
+      "sources": ["gp-1978", "mr-last"]
+    },
+    {
+      "kind": "pickup",
+      "brand": "Gibson",
+      "model": "PAF",
+      "note": {
+        "en": "The one pickup of the Frankenstein, at the bridge. In 1978 he said the old PAF had been rewound to his specifications, and in 2016 that he had taken it out of a Gibson ES-335.",
+        "es": "La única pastilla de la Frankenstein, en el puente. En 1978 dijo que era una PAF antigua rebobinada según sus indicaciones, y en 2016, que la había sacado de una Gibson ES-335.",
+        "de": "Der einzige Tonabnehmer der Frankenstein, am Steg. 1978 sagte er, der alte PAF sei nach seinen Vorgaben neu gewickelt worden, und 2016, er habe ihn aus einer Gibson ES-335 ausgebaut.",
+        "fr": "Le seul micro de la Frankenstein, en position chevalet. En 1978, il disait que ce vieux PAF avait été rebobiné selon ses indications, et en 2016, qu'il l'avait récupéré sur une Gibson ES-335."
+      },
+      "sources": ["gp-1978", "mr-last", "gw-ewsome"]
+    },
+    {
+      "kind": "amp",
+      "brand": "Marshall",
+      "model": "1959 Super Lead",
+      "note": {
+        "en": "Guitar World dates his to 1968. In 2014 he said he had recorded the first six Van Halen albums with the same Marshall, and in 2016 that he ran it at 60 to 90 volts through a Variac, which was his volume knob.",
+        "es": "Guitar World fecha el suyo en 1968. En 2014 dijo que había grabado los seis primeros discos de Van Halen con el mismo Marshall, y en 2016, que lo hacía funcionar a entre 60 y 90 voltios con un Variac, que le servía de control de volumen.",
+        "de": "Guitar World datiert seinen auf 1968. 2014 sagte er, er habe die ersten sechs Van-Halen-Alben mit demselben Marshall aufgenommen, und 2016, er habe ihn über einen Variac mit 60 bis 90 Volt betrieben, der ihm als Lautstärkeregler diente.",
+        "fr": "Guitar World date le sien de 1968. En 2014, il disait avoir enregistré les six premiers albums de Van Halen avec le même Marshall, et en 2016, qu'il le faisait tourner entre 60 et 90 volts grâce à un Variac, qui lui servait de bouton de volume."
+      },
+      "sources": ["gw-ewsome", "gw-1984", "mr-last"]
+    },
+    {
+      "kind": "amp",
+      "brand": "EVH",
+      "model": "5150 III",
+      "note": {
+        "en": "He played Tattoo and the solo of Blood and Fire through a 50-watt head, and the rest of A Different Kind of Truth through 100-watt ones. On the 2015 tour, Guitar World reports, he played one stock 100S all tour, with six spares.",
+        "es": "Grabó Tattoo y el solo de Blood and Fire con un cabezal de 50 vatios, y el resto de A Different Kind of Truth con los de 100. En 2015, según Guitar World, usó un solo 100S de serie durante toda la gira, con seis de reserva.",
+        "de": "Tattoo und das Solo von Blood and Fire spielte er über ein 50-Watt-Topteil ein, den Rest von A Different Kind of Truth über 100-Watt-Topteile. Auf der Tour 2015 spielte er laut Guitar World durchgehend ein einziges serienmäßiges 100S, mit sechs Ersatzgeräten.",
+        "fr": "Il a enregistré Tattoo et le solo de Blood and Fire sur une tête de 50 watts, et le reste d'A Different Kind of Truth sur des têtes de 100 watts. En 2015, d'après Guitar World, il a joué toute la tournée sur une seule 100S de série, avec six têtes de secours."
+      },
+      "sources": ["gw-tattoo", "gw-final-rig"]
+    },
+    {
+      "kind": "effect",
+      "brand": "MXR",
+      "model": "Phase 90",
+      "note": {
+        "en": "In 1978 he said it gave him a treble boost for solos. On A Different Kind of Truth (2012) he used it for the solos of Outta Space and Stay Frosty.",
+        "es": "En 1978 contaba que le daba un realce de agudos para los solos. En A Different Kind of Truth (2012) lo usó en los solos de Outta Space y Stay Frosty.",
+        "de": "1978 sagte er, es gebe ihm bei Soli mehr Höhen. Auf A Different Kind of Truth (2012) setzte er es in den Soli von Outta Space und Stay Frosty ein.",
+        "fr": "En 1978, il disait qu'elle lui donnait un surcroît d'aigus pour les solos. Sur A Different Kind of Truth (2012), il s'en est servi pour les solos d'Outta Space et de Stay Frosty."
+      },
+      "sources": ["gp-1978", "gw-adkot"]
+    },
+    {
+      "kind": "effect",
+      "brand": "MXR",
+      "model": "Flanger",
+      "note": {
+        "en": "In 1978 he said he used a flanger for subtle touches. On And the Cradle Will Rock (1980) he put a Wurlitzer electric piano through an MXR flanger.",
+        "es": "En 1978 decía que usaba un flanger para dar toques sutiles. En And the Cradle Will Rock (1980) pasó un piano eléctrico Wurlitzer por un flanger MXR.",
+        "de": "1978 sagte er, er setze einen Flanger für dezente Akzente ein. Bei And the Cradle Will Rock (1980) schickte er ein Wurlitzer-E-Piano durch einen MXR-Flanger.",
+        "fr": "En 1978, il disait se servir d'un flanger pour des touches discrètes. Sur And the Cradle Will Rock (1980), il a fait passer un piano électrique Wurlitzer dans un flanger MXR."
+      },
+      "sources": ["gp-1978", "gw-10-tracks", "gw-ewsome"]
+    },
+    {
+      "kind": "effect",
+      "brand": "Roland",
+      "model": "SDE-3000",
+      "note": {
+        "en": "On the 2015 tour he used SDE-3000 delays mainly for a reverb-like ambience, Guitar World writes: the outer cabinets carried the delays and the middle one the dry sound.",
+        "es": "En la gira de 2015, según Guitar World, usaba los delays SDE-3000 sobre todo para dar un ambiente parecido a una reverb: las pantallas de los lados sonaban con delay y la del centro, en seco.",
+        "de": "Auf der Tour 2015 nutzte er die SDE-3000-Delays laut Guitar World vor allem für einen hallähnlichen Raumklang: Die äußeren Boxen gaben die Delays wieder, die mittlere das trockene Signal.",
+        "fr": "Sur la tournée de 2015, d'après Guitar World, il se servait des delays SDE-3000 surtout pour créer une ambiance proche d'une réverb : les baffles extérieurs diffusaient les delays, celui du centre le son sec."
+      },
+      "sources": ["gw-final-rig"]
+    },
+    {
+      "kind": "tuner",
+      "brand": "Peterson",
+      "model": "Model 400",
+      "note": {
+        "en": "Peterson writes that he relied on its tuners, the Model 400 among them. Guitar World describes the Peterson he favored as a 1970s design built around a mechanical disc.",
+        "es": "Peterson escribe que confiaba en sus afinadores, entre ellos el Model 400. Guitar World describe el Peterson que prefería como un diseño de los años setenta con un disco mecánico.",
+        "de": "Laut Peterson verließ er sich auf die Stimmgeräte der Firma, darunter das Model 400. Guitar World beschreibt das Peterson, das er bevorzugte, als Konstruktion aus den 1970ern mit mechanischer Scheibe.",
+        "fr": "Peterson écrit qu'il comptait sur ses accordeurs, dont le Model 400. Guitar World décrit le Peterson qu'il préférait comme un modèle des années 1970 à disque mécanique."
+      },
+      "sources": ["peterson-strobostomp-evh", "gw-strobostomp"]
+    },
+    {
+      "kind": "pick",
+      "brand": "Dunlop",
+      "model": "EVH Max-Grip .60mm",
+      "note": {
+        "en": "On Tattoo (2012), in Guitar World's list of the gear on the recording.",
+        "es": "En Tattoo (2012), según la lista de Guitar World del equipo usado en la grabación.",
+        "de": "Auf Tattoo (2012), laut der Liste von Guitar World mit der Ausrüstung bei der Aufnahme.",
+        "fr": "Sur Tattoo (2012), d'après la liste de Guitar World du matériel utilisé pour l'enregistrement."
+      },
+      "sources": ["gw-tattoo"]
+    }
+  ],
   "text": {
     "summary": {
       "en": "Eddie Van Halen usually tuned a half step down in Van Halen, and the tuner maker Peterson puts every track of the 1978 debut but one, Runnin' with the Devil and Eruption among them, a little sharp of that tuning. Unchained is in drop D tuned down a half step, and Tattoo (2012) is in standard tuning. On Women and Children First (1980) he used Fender F-150XL strings, .009 to .040, the gauges he had named in 1978.",
