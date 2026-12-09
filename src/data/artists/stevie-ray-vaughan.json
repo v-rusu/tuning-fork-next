@@ -2,7 +2,7 @@
   "name": "Stevie Ray Vaughan",
   "bands": [],
   "genre": "classic_rock",
-  "checked": "2026-12-04",
+  "checked": "2026-12-09",
   "status": "sourced",
   "sources": [
     {
@@ -116,6 +116,20 @@
       "title": "Little Wing, guitar tab transcription, page 1",
       "publisher": "Hal Leonard (Sheet Music Direct)",
       "read": "2026-12-04"
+    },
+    {
+      "id": "gw-srv-rig",
+      "url": "https://www.guitarworld.com/magazine/blues-power-depth-guide-amps-and-effect-pedals-stevie-ray-vaughan-s-arsenal",
+      "title": "An in-depth guide to the amps and effects pedals in Stevie Ray Vaughan’s arsenal",
+      "publisher": "Guitar World",
+      "read": "2026-12-09"
+    },
+    {
+      "id": "mojotone-martinez",
+      "url": "https://mojotone.com/blogs/news/part-3-my-first-gig-working-with-stevie-ray-vaughan",
+      "title": "Part 3: My first gig working with Stevie Ray Vaughan",
+      "publisher": "Mojotone",
+      "read": "2026-12-09"
     }
   ],
   "tunings": [
@@ -223,7 +237,152 @@
       "sources": ["pg-gear-gallery"]
     }
   ],
-  "gear": [],
+  "gear": [
+    {
+      "kind": "guitar",
+      "brand": "Fender",
+      "model": "Stratocaster",
+      "note": {
+        "en": "In 1984 he said he had recorded everything with Number One, which he called his '59, except the song Lenny, played on the Strat his wife Lenny found for him. René Martinez remembered him using it on Riviera Paradise too.",
+        "es": "En 1984 dijo que todo lo había grabado con la Number One, a la que llamaba su '59, salvo el tema Lenny, que tocó con la Strat que le encontró su mujer, Lenny. René Martinez recordaba que también la usó para grabar Riviera Paradise.",
+        "de": "1984 sagte er, er habe alles mit der Number One aufgenommen, die er seine '59 nannte, außer dem Song Lenny, gespielt auf der Strat, die seine Frau Lenny für ihn gefunden hatte. René Martinez erinnerte sich, dass er sie auch für Riviera Paradise nahm.",
+        "fr": "En 1984, il disait avoir tout enregistré avec la Number One, qu'il appelait sa '59, sauf le morceau Lenny, joué sur la Strat que sa femme Lenny lui avait trouvée. René Martinez se souvenait qu'il l'avait aussi prise pour enregistrer Riviera Paradise."
+      },
+      "sources": ["gp-1984", "mr-martinez", "pg-gear-gallery"]
+    },
+    {
+      "kind": "amp",
+      "brand": "Fender",
+      "model": "Vibroverb",
+      "note": {
+        "en": "He had two, made around 1963 or 1964, and in 1984 he said he used them in the studio as well as on stage. One of them also drove his Vibratone.",
+        "es": "Tenía dos, de hacia 1963 o 1964, y en 1984 dijo que los usaba tanto en el estudio como en directo. Uno de ellos movía además su Vibratone.",
+        "de": "Er hatte zwei, gebaut um 1963 oder 1964, und 1984 sagte er, er spiele sie im Studio wie auf der Bühne. Einer davon trieb außerdem sein Vibratone an.",
+        "fr": "Il en avait deux, fabriqués vers 1963 ou 1964, et en 1984 il disait s'en servir en studio comme sur scène. L'un des deux alimentait aussi son Vibratone."
+      },
+      "sources": ["gp-1984", "pg-gear-gallery", "gw-srv-rig"]
+    },
+    {
+      "kind": "amp",
+      "brand": "Dumble",
+      "model": "Steel String Singer",
+      "note": {
+        "en": "A 150-watt head that Howard Dumble built to his order, which he called the King Tone Consoul in 1984. Guitar World writes that it was his main clean amp from its delivery that year, and that he got a second one in 1986.",
+        "es": "Un cabezal de 150 vatios que Howard Dumble le hizo por encargo y al que en 1984 llamaba King Tone Consoul. Según Guitar World, desde que se lo entregaron ese año fue su amplificador principal para el sonido limpio, y en 1986 se hizo con otro.",
+        "de": "Ein 150-Watt-Topteil, das Howard Dumble nach seinen Wünschen baute und das er 1984 King Tone Consoul nannte. Laut Guitar World war es ab der Lieferung in jenem Jahr sein Hauptverstärker für den cleanen Sound, 1986 kam ein zweites dazu.",
+        "fr": "Une tête de 150 watts construite sur commande par Howard Dumble, qu'il surnommait King Tone Consoul en 1984. D'après Guitar World, elle est devenue son principal ampli pour le son clair dès sa livraison cette année-là, et il en a eu une deuxième en 1986."
+      },
+      "sources": ["gp-1984", "gw-srv-rig"]
+    },
+    {
+      "kind": "amp",
+      "brand": "Fender",
+      "model": "Super Reverb",
+      "note": {
+        "en": "In 1984 he said he had liked best to stack two Vibroverbs and two Supers, with one Super set clean. René Martinez remembered two blackface ones with Electro-Voice speakers.",
+        "es": "En 1984 contó que lo que más le había gustado era apilar dos Vibroverb y dos Super, con uno de los Super en limpio. René Martinez recordaba dos blackface con altavoces Electro-Voice.",
+        "de": "1984 sagte er, am liebsten habe er zwei Vibroverbs und zwei Supers übereinandergestellt, einen der Supers clean eingestellt. René Martinez erinnerte sich an zwei Blackface-Amps mit Electro-Voice-Lautsprechern.",
+        "fr": "En 1984, il racontait que sa formule préférée avait été d'empiler deux Vibroverb et deux Super, l'un des Super réglé en son clair. René Martinez se souvenait de deux blackface équipés de haut-parleurs Electro-Voice."
+      },
+      "sources": ["gp-1984", "mr-martinez"]
+    },
+    {
+      "kind": "amp",
+      "brand": "Fender",
+      "model": "Vibratone",
+      "note": {
+        "en": "In 1984 he said the underwater sound on Cold Shot was the Vibratone, which he used instead of his Uni-Vibes. Guitar World names the song Couldn't Stand the Weather too.",
+        "es": "En 1984 contó que ese sonido como de debajo del agua de Cold Shot salía del Vibratone, que usaba en lugar de sus Uni-Vibe. Guitar World cita también la canción Couldn't Stand the Weather.",
+        "de": "1984 sagte er, der Unterwassersound von Cold Shot komme vom Vibratone, das er statt seiner Uni-Vibes benutze. Guitar World nennt auch den Song Couldn't Stand the Weather.",
+        "fr": "En 1984, il expliquait que le son « sous l'eau » de Cold Shot venait du Vibratone, qu'il utilisait à la place de ses Uni-Vibe. Guitar World cite aussi le morceau Couldn't Stand the Weather."
+      },
+      "sources": ["gp-1984", "gw-srv-rig"]
+    },
+    {
+      "kind": "amp",
+      "brand": "Marshall",
+      "model": "Major",
+      "note": {
+        "en": "Guitar World writes that from 1988 his stage amps came down to the Dumbles and a 200-watt Major, and that when the Major lasted the set he closed with Voodoo Child (Slight Return) on it. In the list of his 1985 rig by Craig Hopkins, it sometimes stood in for the second Dumble.",
+        "es": "Según Guitar World, desde 1988 sus amplificadores de escenario se redujeron a los Dumble y un Major de 200 vatios, y cuando el Major aguantaba todo el concierto, lo usaba para cerrar con Voodoo Child (Slight Return). En la lista que hizo Craig Hopkins de su equipo de 1985, a veces sustituía al segundo Dumble.",
+        "de": "Laut Guitar World bestand seine Bühnenanlage ab 1988 nur noch aus den Dumbles und einem 200-Watt-Major, und wenn der Major das Konzert durchhielt, spielte er darüber zum Schluss Voodoo Child (Slight Return). In der Liste von Craig Hopkins zu seiner Anlage von 1985 ersetzte er manchmal den zweiten Dumble.",
+        "fr": "D'après Guitar World, à partir de 1988 ses amplis de scène se résumaient aux Dumble et à un Major de 200 watts, et quand le Major tenait tout le concert, il s'en servait pour finir avec Voodoo Child (Slight Return). Dans la liste du matériel de 1985 dressée par Craig Hopkins, il remplaçait parfois la deuxième Dumble."
+      },
+      "sources": ["gw-srv-rig", "pg-gear-gallery"]
+    },
+    {
+      "kind": "effect",
+      "brand": "Ibanez",
+      "model": "Tube Screamer",
+      "note": {
+        "en": "In 1984 he named it as his only effect besides the wah on the Hendrix songs, and said he used it for distortion. Craig Hopkins lists the TS-808, TS-9 and TS-10 in turn; Guitar World writes that he played a TS9 from 1982 through most of the 80s, then a TS10 from 1988.",
+        "es": "En 1984 dijo que era el único efecto que usaba, aparte del wah, en los temas de Hendrix, y que con él sacaba la distorsión. Craig Hopkins enumera el TS-808, el TS-9 y el TS-10, uno tras otro; según Guitar World, usó un TS9 desde 1982 durante la mayor parte de los 80 y un TS10 a partir de 1988.",
+        "de": "1984 nannte er ihn als einzigen Effekt neben dem Wah bei den Hendrix-Songs und sagte, er hole damit seine Verzerrung. Craig Hopkins nennt nacheinander TS-808, TS-9 und TS-10; laut Guitar World spielte er ab 1982 die meiste Zeit der 80er einen TS9 und ab 1988 einen TS10.",
+        "fr": "En 1984, il le citait comme le seul effet, en dehors de la wah, sur les morceaux de Hendrix, et disait s'en servir pour la distorsion. Craig Hopkins cite tour à tour le TS-808, le TS-9 et le TS-10 ; d'après Guitar World, il a joué un TS9 dès 1982 et pendant la plus grande partie des années 80, puis un TS10 à partir de 1988."
+      },
+      "sources": ["gp-1984", "pg-gear-gallery", "gw-srv-rig"]
+    },
+    {
+      "kind": "effect",
+      "brand": "Vox",
+      "model": "V846",
+      "note": {
+        "en": "Guitar World writes that the wah he preferred was a 1960s V846 that his brother Jimmie had got from Jimi Hendrix, and that he recorded Say What with two wahs at once. René Martinez remembered a Cry Baby.",
+        "es": "Según Guitar World, su wah preferido era un V846 de los años 60 que su hermano Jimmie había conseguido de Jimi Hendrix, y grabó Say What con dos wah a la vez. René Martinez recordaba un Cry Baby.",
+        "de": "Laut Guitar World war sein liebstes Wah ein V846 aus den 60ern, das sein Bruder Jimmie von Jimi Hendrix bekommen hatte, und Say What nahm er mit zwei Wahs gleichzeitig auf. René Martinez erinnerte sich an ein Cry Baby.",
+        "fr": "D'après Guitar World, sa wah préférée était une V846 des années 60 que son frère Jimmie tenait de Jimi Hendrix, et il a enregistré Say What avec deux wahs à la fois. René Martinez, lui, se souvenait d'une Cry Baby."
+      },
+      "sources": ["gw-srv-rig", "pg-gear-gallery", "mr-martinez"]
+    },
+    {
+      "kind": "effect",
+      "brand": "Dallas-Arbiter",
+      "model": "Fuzz Face",
+      "note": {
+        "en": "Guitar World writes that he added an original 1960s one in 1988, to get closer to the sounds of Jimi Hendrix. His amp tech César Diaz fitted it with matched germanium transistors.",
+        "es": "Según Guitar World, en 1988 añadió uno original de los años 60 para acercarse al sonido de Jimi Hendrix. Su técnico de amplificadores, César Diaz, le puso transistores de germanio emparejados.",
+        "de": "Laut Guitar World nahm er 1988 ein Original aus den 60ern dazu, um näher an den Sound von Jimi Hendrix zu kommen. Sein Verstärkertechniker César Diaz baute aufeinander abgestimmte Germaniumtransistoren ein.",
+        "fr": "D'après Guitar World, il a ajouté en 1988 une Fuzz Face originale des années 60, pour se rapprocher du son de Jimi Hendrix. Son technicien amplis, César Diaz, y a monté des transistors au germanium appairés."
+      },
+      "sources": ["gw-srv-rig", "pg-gear-gallery"]
+    },
+    {
+      "kind": "effect",
+      "brand": "Tycobrahe",
+      "model": "Octavia",
+      "note": {
+        "en": "César Diaz found three that had never been used, and they replaced the Roger Mayer Octavias he had played before. René Martinez said Vaughan thought it the best Octavia he had ever heard.",
+        "es": "César Diaz encontró tres sin estrenar, que sustituyeron a los Octavia de Roger Mayer que había usado antes. Según René Martinez, a Vaughan le parecía el mejor Octavia que había oído nunca.",
+        "de": "César Diaz trieb drei unbenutzte auf; sie lösten die Octavias von Roger Mayer ab, die er vorher gespielt hatte. Laut René Martinez hielt Vaughan es für das beste Octavia, das er je gehört hatte.",
+        "fr": "César Diaz en a déniché trois jamais utilisées, qui ont remplacé les Octavia de Roger Mayer dont il se servait avant. D'après René Martinez, Vaughan la trouvait meilleure que toutes les Octavia qu'il avait entendues."
+      },
+      "sources": ["gw-srv-rig", "pg-gear-gallery"]
+    },
+    {
+      "kind": "effect",
+      "brand": "Roland",
+      "model": "Dimension D",
+      "note": {
+        "en": "Not on stage: he added it to his guitar tracks himself while mixing. Guitar World names the solos of Pride and Joy and Mary Had a Little Lamb, and most of those on the album Couldn't Stand the Weather.",
+        "es": "No lo llevaba en directo: lo añadía él mismo a sus guitarras durante la mezcla. Guitar World cita los solos de Pride and Joy y Mary Had a Little Lamb, y la mayoría de los del disco Couldn't Stand the Weather.",
+        "de": "Nicht auf der Bühne: Er legte es beim Mischen selbst auf seine Gitarrenspuren. Guitar World nennt die Soli von Pride and Joy und Mary Had a Little Lamb und die meisten auf dem Album Couldn't Stand the Weather.",
+        "fr": "Pas sur scène : il l'ajoutait lui-même à ses pistes de guitare au mixage. Guitar World cite les solos de Pride and Joy et de Mary Had a Little Lamb, et la plupart de ceux de l'album Couldn't Stand the Weather."
+      },
+      "sources": ["gw-srv-rig", "pg-gear-gallery"]
+    },
+    {
+      "kind": "tuner",
+      "brand": "Peterson",
+      "model": "420",
+      "note": {
+        "en": "The band's strobe tuner. René Martinez tuned the guitars with it at the first show he worked for Vaughan, on a riverboat in New Orleans in May 1985.",
+        "es": "El afinador estroboscópico del grupo. René Martinez afinó las guitarras con él en el primer concierto en que trabajó para Vaughan, en un barco en Nueva Orleans, en mayo de 1985.",
+        "de": "Das Stroboskop-Stimmgerät der Band. René Martinez stimmte damit die Gitarren beim ersten Konzert, bei dem er für Vaughan arbeitete, auf einem Flussschiff in New Orleans im Mai 1985.",
+        "fr": "L'accordeur stroboscopique du groupe. René Martinez s'en est servi pour accorder les guitares au premier concert où il a travaillé pour Vaughan, sur un bateau à La Nouvelle-Orléans, en mai 1985."
+      },
+      "sources": ["mojotone-martinez"]
+    }
+  ],
   "text": {
     "summary": {
       "en": "Stevie Ray Vaughan tuned down a half step, Eb Ab Db Gb Bb Eb from low to high, and Pride and Joy, Texas Flood, Couldn't Stand the Weather, Cold Shot and Lenny are all transcribed in that tuning. According to Craig Hopkins's book on Vaughan's years 1983 to 1990, his Number One Stratocaster was always tuned this way and strung with GHS Nickel Rockers, .013, .015, .019, .028, .038 and .058. In 1984 he told Guitar Player he strung his Strats with a .013 high E and a .060 or .056 low E.",
