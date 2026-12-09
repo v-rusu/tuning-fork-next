@@ -358,7 +358,7 @@
       "model": "SG Special",
       "note": {
         "en": "He got it from a right-handed player who had been playing it upside down, and a monkey sticker gave it its name. He later retired it, and in 2024 he said that in the studio he used two of the copies Gibson made of it.",
-        "es": "La consiguió de un guitarrista diestro que la tocaba al revés, y una pegatina de un mono le dio nombre. Con el tiempo la retiró, y en 2024 contó que en el estudio usa dos de las copias que Gibson hizo de ella.",
+        "es": "La consiguió de un guitarrista diestro que la tocaba al revés, y una pegatina de un mono le dio nombre. Con el tiempo la retiró, y en 2024 contó que en el estudio usaba dos de las copias que Gibson hizo de ella.",
         "de": "Er bekam sie von einem Rechtshänder, der sie umgedreht gespielt hatte, und ein Affen-Aufkleber gab ihr den Namen. Später nahm er sie nicht mehr mit auf Tour, und 2024 sagte er, im Studio spiele er zwei der Nachbauten, die Gibson davon gefertigt hat.",
         "fr": "Il l'avait récupérée auprès d'un droitier qui en jouait à l'envers, et un autocollant de singe lui a donné son nom. Il l'a ensuite mise à la retraite, et en 2024 il disait jouer en studio sur deux des copies qu'en a faites Gibson."
       },
@@ -387,18 +387,6 @@
         "fr": "Sa première guitare dans Black Sabbath. Le micro a lâché après Wicked World, le premier morceau qu'il a enregistré pour le premier album, et en 2024 il disait que s'en séparer avait été une grosse erreur."
       },
       "sources": ["gw-determination", "gw-interview-2024", "gp-1974"]
-    },
-    {
-      "kind": "pickup",
-      "brand": "Gibson",
-      "model": "P-90",
-      "note": {
-        "en": "The Monkey SG had a pair. It later got a neck pickup John Birch made for him, and Birch set the remaining P-90 in epoxy under one of his own covers to stop feedback.",
-        "es": "La SG Monkey llevaba dos. Más tarde le puso en la posición de mástil una pastilla que le hizo John Birch, y Birch metió la P-90 que quedaba en epoxi, bajo una de sus propias tapas, para evitar acoples.",
-        "de": "Die Monkey-SG hatte zwei davon. Später bekam sie einen Halstonabnehmer, den John Birch für ihn baute, und Birch goss den verbliebenen P-90 unter einer seiner eigenen Kappen in Epoxidharz ein, gegen Rückkopplungen.",
-        "fr": "La SG Monkey en avait deux. Elle a ensuite reçu un micro manche fabriqué pour lui par John Birch, qui a noyé le P-90 restant dans de l'époxy, sous un de ses propres capots, pour limiter le larsen."
-      },
-      "sources": ["gw-determination", "gw-exeter-2024"]
     },
     {
       "kind": "amp",
@@ -495,6 +483,18 @@
         "fr": "En 2024, il disait ne garder que les bonnes parmi les centaines de pédales qu'il a chez lui. Celle-ci, que lui avait apportée Mike Exeter, a fini dans son rack."
       },
       "sources": ["gw-interview-2024", "gw-exeter-2024"]
+    },
+    {
+      "kind": "effect",
+      "brand": "MXR",
+      "model": "Phase 90",
+      "note": {
+        "en": "Mike Exeter said in 2024 that Iommi likes to have one around, generally one with the script logo.",
+        "es": "Según Mike Exeter, en 2024, a Iommi le gusta tener uno a mano, normalmente uno con el logo script.",
+        "de": "Laut Mike Exeter (2024) hat Iommi gern einen dabei, meist einen mit Script-Logo.",
+        "fr": "D'après Mike Exeter, en 2024, Iommi aime en avoir une sous la main, en général une version au logo script."
+      },
+      "sources": ["gw-exeter-2024"]
     }
   ],
   "text": {
