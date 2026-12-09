@@ -4,7 +4,7 @@
     "Black Sabbath"
   ],
   "genre": "metal",
-  "checked": "2026-12-04",
+  "checked": "2026-12-09",
   "status": "sourced",
   "sources": [
     {
@@ -97,6 +97,55 @@
       "title": "The Wisdom Of Iommi",
       "publisher": "Total Guitar (MusicRadar)",
       "read": "2026-12-04"
+    },
+    {
+      "id": "tg-interview-2010",
+      "url": "https://www.musicradar.com/totalguitar/tony-iommi-interview-part-one-gear-tone-and-early-sabbath-310167",
+      "title": "Tony Iommi interview part one: Gear, tone and early 'Sabbath",
+      "publisher": "Total Guitar (MusicRadar)",
+      "read": "2026-12-09"
+    },
+    {
+      "id": "gw-interview-2024",
+      "url": "https://www.guitarworld.com/artists/guitarists/tony-iommi-on-jimmy-page-brian-may-and-jethro-tull",
+      "title": "“Jethro Tull would rehearse at a strict time every morning and then break for lunch. It was like going to work. In Black Sabbath, we never did that”: Tony Iommi on hanging out with Jimmy Page and Brian May, early Sabbath – and his time with Tull",
+      "publisher": "Guitar World",
+      "read": "2026-12-09"
+    },
+    {
+      "id": "gw-tone-secrets",
+      "url": "https://www.guitarworld.com/features/the-secrets-behind-tony-iommis-classic-black-sabbath-guitar-tone",
+      "title": "The secrets behind Tony Iommi's classic Black Sabbath guitar tone",
+      "publisher": "Guitar World",
+      "read": "2026-12-09"
+    },
+    {
+      "id": "gw-exeter-2024",
+      "url": "https://www.guitarworld.com/artists/guitarists/mike-exeter-on-how-tony-iommi-gets-his-tone",
+      "title": "“Joe Perry was running close to 15 cabs on stage, and he ended up asking Tony to turn down. The amp was only on 4”: From Eddie Van Halen’s amps to the art of boosting, here are Tony Iommi’s tone secrets – from the man who knows them best",
+      "publisher": "Guitar World",
+      "read": "2026-12-09"
+    },
+    {
+      "id": "gw-exeter-2026",
+      "url": "https://www.guitarworld.com/music-industry/producers-engineers/mike-exeter-reveals-the-secrets-to-tony-iommis-guitar-sound",
+      "title": "Tony Iommi producer Mike Exeter reveals the secrets of the metal lord’s tone: “I don’t think Tony should be defined by Black Sabbath when he’s making a solo album”",
+      "publisher": "Guitar World",
+      "read": "2026-12-09"
+    },
+    {
+      "id": "gw-ti100-launch",
+      "url": "https://www.guitarworld.com/news/laney-launches-new-tony-iommi-ti100-signature-amp",
+      "title": "Laney Launches New Tony Iommi TI100 Signature Amp",
+      "publisher": "Guitar World",
+      "read": "2026-12-09"
+    },
+    {
+      "id": "gc-five-facts",
+      "url": "https://guitar.com/features/artist-rigs/5-facts-black-sabbaths-gear/",
+      "title": "5 facts about Black Sabbath’s gear that only superfans will know",
+      "publisher": "Guitar.com",
+      "read": "2026-12-09"
     }
   ],
   "tunings": [
@@ -302,7 +351,152 @@
       ]
     }
   ],
-  "gear": [],
+  "gear": [
+    {
+      "kind": "guitar",
+      "brand": "Gibson",
+      "model": "SG Special",
+      "note": {
+        "en": "He got it from a right-handed player who had been playing it upside down, and a monkey sticker gave it its name. He later retired it, and in 2024 he said that in the studio he used two of the copies Gibson made of it.",
+        "es": "La consiguió de un guitarrista diestro que la tocaba al revés, y una pegatina de un mono le dio nombre. Con el tiempo la retiró, y en 2024 contó que en el estudio usa dos de las copias que Gibson hizo de ella.",
+        "de": "Er bekam sie von einem Rechtshänder, der sie umgedreht gespielt hatte, und ein Affen-Aufkleber gab ihr den Namen. Später nahm er sie nicht mehr mit auf Tour, und 2024 sagte er, im Studio spiele er zwei der Nachbauten, die Gibson davon gefertigt hat.",
+        "fr": "Il l'avait récupérée auprès d'un droitier qui en jouait à l'envers, et un autocollant de singe lui a donné son nom. Il l'a ensuite mise à la retraite, et en 2024 il disait jouer en studio sur deux des copies qu'en a faites Gibson."
+      },
+      "sources": ["gw-determination", "gw-interview-2024", "gp-six-ways"]
+    },
+    {
+      "kind": "guitar",
+      "brand": "John Diggins",
+      "model": "Old Boy",
+      "note": {
+        "en": "John Diggins built it in 1975 as a spare for the 24-fret SG John Birch had made him, and made its pickups too. In 2026 Mike Exeter, his producer, said much of his recent recording was done with it through his Laney TI100.",
+        "es": "John Diggins la construyó en 1975 como reserva de la SG de 24 trastes que le había hecho John Birch, y también le hizo las pastillas. En 2026 Mike Exeter, su productor, contó que buena parte de sus grabaciones recientes salían de ella y su Laney TI100.",
+        "de": "John Diggins baute sie 1975 als Ersatz für die SG mit 24 Bünden, die John Birch für ihn gemacht hatte, und fertigte auch die Tonabnehmer. 2026 sagte sein Produzent Mike Exeter, viele der jüngsten Aufnahmen seien mit ihr über seinen Laney TI100 entstanden.",
+        "fr": "John Diggins l'a construite en 1975 pour remplacer au besoin la SG 24 cases que lui avait faite John Birch, et en a aussi fabriqué les micros. En 2026, Mike Exeter, son producteur, disait qu'une bonne partie de ses enregistrements récents avaient été faits avec elle, branchée dans son Laney TI100."
+      },
+      "sources": ["gp-six-ways", "gc-five-facts", "gw-exeter-2026"]
+    },
+    {
+      "kind": "guitar",
+      "brand": "Fender",
+      "model": "Stratocaster",
+      "note": {
+        "en": "His first guitar in Black Sabbath. Its pickup gave out after Wicked World, the first song he recorded for the first album, and in 2024 he called getting rid of it a big mistake.",
+        "es": "Fue su primera guitarra en Black Sabbath. La pastilla dejó de funcionar después de Wicked World, la primera canción que grabó para el primer disco, y en 2024 dijo que deshacerse de ella fue un gran error.",
+        "de": "Seine erste Gitarre bei Black Sabbath. Nach Wicked World, dem ersten Song, den er fürs Debüt aufnahm, fiel der Tonabnehmer aus, und 2024 nannte er es einen großen Fehler, sie weggegeben zu haben.",
+        "fr": "Sa première guitare dans Black Sabbath. Le micro a lâché après Wicked World, le premier morceau qu'il a enregistré pour le premier album, et en 2024 il disait que s'en séparer avait été une grosse erreur."
+      },
+      "sources": ["gw-determination", "gw-interview-2024", "gp-1974"]
+    },
+    {
+      "kind": "pickup",
+      "brand": "Gibson",
+      "model": "P-90",
+      "note": {
+        "en": "The Monkey SG had a pair. It later got a neck pickup John Birch made for him, and Birch set the remaining P-90 in epoxy under one of his own covers to stop feedback.",
+        "es": "La SG Monkey llevaba dos. Más tarde le puso en la posición de mástil una pastilla que le hizo John Birch, y Birch metió la P-90 que quedaba en epoxi, bajo una de sus propias tapas, para evitar acoples.",
+        "de": "Die Monkey-SG hatte zwei davon. Später bekam sie einen Halstonabnehmer, den John Birch für ihn baute, und Birch goss den verbliebenen P-90 unter einer seiner eigenen Kappen in Epoxidharz ein, gegen Rückkopplungen.",
+        "fr": "La SG Monkey en avait deux. Elle a ensuite reçu un micro manche fabriqué pour lui par John Birch, qui a noyé le P-90 restant dans de l'époxy, sous un de ses propres capots, pour limiter le larsen."
+      },
+      "sources": ["gw-determination", "gw-exeter-2024"]
+    },
+    {
+      "kind": "amp",
+      "brand": "Laney",
+      "model": "LA100BL",
+      "note": {
+        "en": "In 2010 he said he had moved from a Marshall 50-watt to Laney, a young Birmingham company that offered the band gear when nobody else would. Mike Exeter said in 2024 that he went back to these amps for the final Black Sabbath tour.",
+        "es": "En 2010 contó que pasó de un Marshall de 50 vatios a Laney, una marca de Birmingham que empezaba a la vez que ellos y que les ofreció equipo cuando nadie más lo hacía. Mike Exeter dijo en 2024 que volvió a estos amplificadores para la última gira de Black Sabbath.",
+        "de": "2010 erzählte er, er sei von einem 50-Watt-Marshall zu Laney gewechselt, einer jungen Firma aus Birmingham, die der Band Equipment anbot, als sonst niemand es tat. Laut Mike Exeter (2024) kehrte er für die letzte Tour von Black Sabbath zu diesen Amps zurück.",
+        "fr": "En 2010, il racontait être passé d'un Marshall 50 watts à Laney, une jeune marque de Birmingham qui proposait du matériel au groupe quand personne d'autre ne le faisait. Selon Mike Exeter, en 2024, il est revenu à ces amplis pour la dernière tournée de Black Sabbath."
+      },
+      "sources": ["tg-interview-2010", "gw-tone-secrets", "gw-interview-2024", "gw-exeter-2024"]
+    },
+    {
+      "kind": "amp",
+      "brand": "Laney",
+      "model": "GH100TI",
+      "note": {
+        "en": "His first signature amp with Laney, from the 1990s. In 2012 he said it had served him on the biggest stages with Black Sabbath and, more recently, with Heaven & Hell.",
+        "es": "Su primer amplificador de firma con Laney, de los años noventa. En 2012 dijo que le había servido en los escenarios más grandes con Black Sabbath y, más recientemente, con Heaven & Hell.",
+        "de": "Sein erster Signature-Amp bei Laney, aus den 1990ern. 2012 sagte er, er habe ihm auf den größten Bühnen mit Black Sabbath und zuletzt mit Heaven & Hell treu gedient.",
+        "fr": "Son premier ampli signature chez Laney, sorti dans les années 1990. En 2012, il disait qu'il l'avait fidèlement servi sur les plus grandes scènes avec Black Sabbath, et plus récemment avec Heaven & Hell."
+      },
+      "sources": ["gw-ti100-launch", "gw-exeter-2026"]
+    },
+    {
+      "kind": "amp",
+      "brand": "Laney",
+      "model": "TI100",
+      "note": {
+        "en": "Laney launched it in 2012 as his second signature amp. Mike Exeter said in 2024 that, through a single 4x12, it beat the other amps they tried before Iommi played as a guest with the Hollywood Vampires.",
+        "es": "Laney lo presentó en 2012 como su segundo amplificador de firma. Mike Exeter contó en 2024 que, con una sola pantalla 4x12, ganó a los demás amplificadores que probaron antes de que Iommi tocara como invitado con los Hollywood Vampires.",
+        "de": "Laney stellte ihn 2012 als seinen zweiten Signature-Amp vor. Laut Mike Exeter (2024) setzte er sich über eine einzelne 4x12-Box gegen die anderen Amps durch, die sie vor einem Gastauftritt bei den Hollywood Vampires ausprobierten.",
+        "fr": "Laney l'a présenté en 2012 comme son deuxième ampli signature. Mike Exeter racontait en 2024 que, sur un seul baffle 4x12, il l'avait emporté sur les autres amplis essayés avant qu'Iommi ne joue en invité avec les Hollywood Vampires."
+      },
+      "sources": ["gw-ti100-launch", "gw-exeter-2024", "gw-exeter-2026"]
+    },
+    {
+      "kind": "amp",
+      "brand": "EVH",
+      "model": "5150 III",
+      "note": {
+        "en": "Mike Exeter said in 2024 that Iommi moved to these heads after The Devil You Know, and that Eddie Van Halen lent amps and cabinets while Black Sabbath wrote and recorded 13.",
+        "es": "Según contó Mike Exeter en 2024, Iommi pasó a estos cabezales después de The Devil You Know, y Eddie Van Halen les prestó amplificadores y pantallas mientras Black Sabbath componía y grababa 13.",
+        "de": "Laut Mike Exeter (2024) stieg Iommi nach The Devil You Know auf diese Topteile um, und Eddie Van Halen lieh ihnen Amps und Boxen, während Black Sabbath 13 schrieb und aufnahm.",
+        "fr": "D'après Mike Exeter, en 2024, Iommi est passé à ces têtes après The Devil You Know, et Eddie Van Halen leur a prêté amplis et baffles pendant que Black Sabbath écrivait et enregistrait 13."
+      },
+      "sources": ["gw-exeter-2024"]
+    },
+    {
+      "kind": "amp",
+      "brand": "Kemper",
+      "model": "Profiler",
+      "note": {
+        "en": "In 2024 he said his recent studio tracks went through his Kemper, sometimes alongside a Laney in the room, after Mike Exeter had profiled his Laney sound on it.",
+        "es": "En 2024 contó que sus últimas grabaciones de estudio pasaron por su Kemper, a veces junto a un Laney en la sala, después de que Mike Exeter capturara en él el sonido de su Laney.",
+        "de": "2024 sagte er, seine jüngsten Studioaufnahmen seien über seinen Kemper gelaufen, teils zusammen mit einem Laney im Raum, nachdem Mike Exeter darin ein Profil seines Laney-Sounds angelegt hatte.",
+        "fr": "En 2024, il expliquait que ses derniers enregistrements en studio passaient par son Kemper, parfois avec un Laney dans la pièce, après que Mike Exeter y avait capturé le son de son Laney."
+      },
+      "sources": ["gw-interview-2024"]
+    },
+    {
+      "kind": "effect",
+      "brand": "Dallas",
+      "model": "Rangemaster Treble Booster",
+      "note": {
+        "en": "Before Black Sabbath, a guitarist from another band modified it for him. On the early albums he ran it into the Laney for the overdrive the amp could not give, until a tech rebuilding his amps threw it away.",
+        "es": "Antes de Black Sabbath, un guitarrista de otro grupo se lo modificó. En los primeros discos lo metía al Laney para sacar la saturación que el amplificador no daba, hasta que un técnico que le estaba rehaciendo los amplificadores lo tiró.",
+        "de": "Vor Black Sabbath baute ihn ein Gitarrist aus einer anderen Band für ihn um. Auf den frühen Alben jagte er ihn in den Laney, um die Zerre zu bekommen, die der Amp allein nicht hergab, bis ein Techniker, der seine Amps umbaute, ihn wegwarf.",
+        "fr": "Avant Black Sabbath, un guitariste d'un autre groupe le lui avait modifié. Sur les premiers albums, il l'envoyait dans le Laney pour obtenir la saturation que l'ampli ne donnait pas, jusqu'à ce qu'un technicien qui refaisait ses amplis le jette."
+      },
+      "sources": ["tg-interview-2010", "gw-determination", "gp-six-ways", "gw-tone-secrets"]
+    },
+    {
+      "kind": "effect",
+      "brand": "Tycobrahe",
+      "model": "Parapedal",
+      "note": {
+        "en": "Guitar.com writes that he started using it on the band's first American tour, after the first album was recorded, so the wah on N.I.B. is not one. It adds that he has called it his favorite wah.",
+        "es": "Guitar.com cuenta que empezó a usarlo en la primera gira del grupo por Estados Unidos, después de grabar el primer disco, así que el wah de N.I.B. no es este. Añade que él lo ha llamado su wah favorito.",
+        "de": "Laut Guitar.com setzte er es erst auf der ersten US-Tour der Band ein, nach den Aufnahmen zum Debüt, das Wah auf N.I.B. ist also ein anderes. Er habe es sein Lieblings-Wah genannt, schreibt die Seite.",
+        "fr": "D'après Guitar.com, il a commencé à s'en servir lors de la première tournée américaine du groupe, après l'enregistrement du premier album, et ce n'est donc pas la wah de N.I.B. Le site ajoute qu'il l'a qualifiée de wah préférée."
+      },
+      "sources": ["gc-five-facts", "gp-six-ways"]
+    },
+    {
+      "kind": "effect",
+      "brand": "Electro-Harmonix",
+      "model": "Nano POG",
+      "note": {
+        "en": "In 2024 he said he keeps only the good ones of the hundreds of pedals he has at home. This one, which Mike Exeter brought him, ended up in his rack.",
+        "es": "En 2024 dijo que de los cientos de pedales que tiene en casa solo se quedan los buenos. Este, que le llevó Mike Exeter, acabó en su rack.",
+        "de": "2024 sagte er, von den Hunderten Pedalen, die er zu Hause hat, blieben nur die guten. Dieses, das Mike Exeter ihm mitbrachte, landete in seinem Rack.",
+        "fr": "En 2024, il disait ne garder que les bonnes parmi les centaines de pédales qu'il a chez lui. Celle-ci, que lui avait apportée Mike Exeter, a fini dans son rack."
+      },
+      "sources": ["gw-interview-2024", "gw-exeter-2024"]
+    }
+  ],
   "text": {
     "summary": {
       "en": "Tony Iommi recorded the first two Black Sabbath albums in standard tuning and, from Master of Reality (1971), tuned three half steps down to C# F# B E G# C#. By Heaven and Hell the band was back to a half step down. La Bella lists his live string gauges as .008 to .032 for the half-step-down guitars and .009 to .042 for C#.",
