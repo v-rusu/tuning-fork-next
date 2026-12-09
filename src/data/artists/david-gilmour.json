@@ -270,10 +270,10 @@
       "brand": "Hiwatt",
       "model": "DR103",
       "note": {
-        "en": "Guitar World's gear lists put one from about 1973 or 1974, modified so its two channels are linked, on Shine On You Crazy Diamond and on the Comfortably Numb solos.",
-        "es": "Las listas de equipo de Guitar World ponen uno de 1973 o 1974, modificado para enlazar sus dos canales, en Shine On You Crazy Diamond y en los solos de Comfortably Numb.",
+        "en": "Guitar World's gear lists for Shine On You Crazy Diamond and the Comfortably Numb solos name one from about 1973 or 1974, modified so its two channels are linked.",
+        "es": "Las listas de equipo de Guitar World para Shine On You Crazy Diamond y los solos de Comfortably Numb incluyen uno de hacia 1973 o 1974, modificado para enlazar sus dos canales.",
         "de": "Guitar Worlds Equipmentlisten nennen für Shine On You Crazy Diamond und die Soli von Comfortably Numb ein Exemplar von etwa 1973 oder 1974, umgebaut mit verbundenen Kanälen.",
-        "fr": "Les listes de matériel de Guitar World en placent un de 1973 ou 1974 environ, modifié pour relier ses deux canaux, sur Shine On You Crazy Diamond et sur les solos de Comfortably Numb."
+        "fr": "Les listes de matériel de Guitar World pour Shine On You Crazy Diamond et les solos de Comfortably Numb en citent un de 1973 ou 1974 environ, modifié pour relier ses deux canaux."
       },
       "sources": ["gw-tonal2", "gw-numb"]
     },
@@ -295,7 +295,7 @@
       "model": "Big Muff Pi",
       "note": {
         "en": "One from about 1974 is in Guitar World's list of the gear on the Comfortably Numb solos, and Phil Taylor lists a Big Muff for Luck and Strange (2024).",
-        "es": "La lista de Guitar World del equipo de los solos de Comfortably Numb incluye uno de hacia 1974, y Phil Taylor pone un Big Muff en su lista de Luck and Strange (2024).",
+        "es": "Guitar World incluye uno de hacia 1974 en el equipo de los solos de Comfortably Numb, y Phil Taylor pone un Big Muff en su lista de Luck and Strange (2024).",
         "de": "Ein Exemplar von etwa 1974 steht in Guitar Worlds Equipmentliste zu den Soli von Comfortably Numb, und auch Phil Taylors Liste für Luck and Strange (2024) führt einen Big Muff.",
         "fr": "Un exemplaire de 1974 environ figure dans la liste du matériel des solos de Comfortably Numb dressée par Guitar World, et Phil Taylor cite un Big Muff dans sa liste pour Luck and Strange (2024)."
       },
@@ -330,10 +330,10 @@
       "brand": "DigiTech",
       "model": "Whammy",
       "note": {
-        "en": "Phil Taylor added one to his pedals at the 1993 sessions for The Division Bell. He had never used one before, and Marooned came out of it.",
-        "es": "Phil Taylor se lo añadió a los pedales en las sesiones de 1993 de The Division Bell. Nunca había usado uno, y de ahí salió Marooned.",
-        "de": "Phil Taylor stellte es ihm 1993 bei den Aufnahmen zu The Division Bell zu den anderen Pedalen. Er hatte noch nie eins benutzt, und daraus entstand Marooned.",
-        "fr": "Phil Taylor l'a ajoutée à ses pédales pendant les sessions de 1993 de The Division Bell. Il ne s'en était jamais servi, et Marooned en est sorti."
+        "en": "Phil Taylor added one to his pedals at the 1993 sessions for The Division Bell. Gilmour had never used one before, and Marooned came out of it.",
+        "es": "Phil Taylor se lo añadió a los pedales en las sesiones de 1993 de The Division Bell. Gilmour nunca había usado uno, y de ahí salió Marooned.",
+        "de": "Phil Taylor stellte es ihm 1993 bei den Aufnahmen zu The Division Bell zu den anderen Pedalen. Gilmour hatte noch nie eins benutzt, und daraus entstand Marooned.",
+        "fr": "Phil Taylor l'a ajoutée à ses pédales pendant les sessions de 1993 de The Division Bell. Gilmour ne s'en était jamais servi, et Marooned en est sorti."
       },
       "sources": ["mr-studio-2015"]
     },

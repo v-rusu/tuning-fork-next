@@ -254,10 +254,10 @@
       "brand": "Brian May",
       "model": "Red Special",
       "note": {
-        "en": "Guitar World's gear list for Tie Your Mother Down has it. By his account in 2014, everything on it was still original except the tuning pegs and the bridge rollers.",
+        "en": "Guitar World lists it for Tie Your Mother Down. By his account in 2014, everything on it was still original except the tuning pegs and the bridge rollers.",
         "es": "Aparece en la lista de equipo de Guitar World para Tie Your Mother Down. Según contaba en 2014, todo en ella seguía siendo original salvo las clavijas y los rodillos del puente.",
         "de": "Guitar Worlds Equipmentliste zu Tie Your Mother Down nennt sie. Nach seinen Worten war 2014 noch alles an ihr original bis auf die Mechaniken und die Rollen des Stegs.",
-        "fr": "La liste du matériel de Tie Your Mother Down dressée par Guitar World la mentionne. D'après lui, en 2014, tout y était encore d'origine sauf les mécaniques et les rouleaux du chevalet."
+        "fr": "Guitar World la cite dans sa liste du matériel de Tie Your Mother Down. D'après lui, en 2014, tout y était encore d'origine sauf les mécaniques et les rouleaux du chevalet."
       },
       "sources": ["gw-tymd", "pg-rig-rundown"]
     },
@@ -314,9 +314,9 @@
       "brand": "Vox",
       "model": "AC30",
       "note": {
-        "en": "He got his first two used, trading in a Burns transistor amp. In 2020 nine stood on stage and three of them sounded, the centre one dry and the outer two with the effects, as Pete Malandrone described the rig.",
+        "en": "He got his first two used, trading in a Burns transistor amp. In 2020 nine stood on stage, three of them in use: the centre one dry and the outer two with the effects, as Pete Malandrone described the rig.",
         "es": "Sus dos primeros los compró de segunda mano, dando a cambio un amplificador de transistores Burns. En 2020 había nueve en el escenario y sonaban tres, el del centro en seco y los dos de fuera con los efectos, según describía el equipo Pete Malandrone.",
-        "de": "Seine ersten beiden kaufte er gebraucht und gab dafür einen Burns-Transistorverstärker in Zahlung. 2020 standen neun auf der Bühne, von denen drei klangen, der mittlere trocken und die beiden äußeren mit den Effekten, wie Pete Malandrone das Rig beschrieb.",
+        "de": "Seine ersten beiden kaufte er gebraucht und gab dafür einen Burns-Transistorverstärker in Zahlung. 2020 standen neun auf der Bühne, von denen drei in Betrieb waren, der mittlere trocken und die beiden äußeren mit den Effekten, wie Pete Malandrone das Rig beschrieb.",
         "fr": "Il a eu ses deux premiers d'occasion en échange d'un ampli à transistors Burns. En 2020, neuf étaient alignés sur scène et trois sonnaient, celui du milieu sans effet et les deux autres avec les effets, d'après la description de Pete Malandrone."
       },
       "sources": ["mr-guitars-2022", "mr-rig-2020"]
@@ -328,7 +328,7 @@
       "note": {
         "en": "John Deacon, the bassist of Queen, put it together from parts out of a skip, May said. Greg Fryer writes that May recorded his layered guitar harmonies through it, on Procession and Killer Queen among others.",
         "es": "John Deacon, el bajista de Queen, lo montó con piezas sacadas de un contenedor, según contó May. Greg Fryer escribe que May grabó con él sus armonías de guitarras superpuestas, en Procession y Killer Queen, entre otras.",
-        "de": "John Deacon, der Bassist von Queen, baute ihn laut May aus Teilen aus einem Container zusammen. Greg Fryer schreibt, dass May seine geschichteten Gitarrenharmonien darüber aufnahm, unter anderem bei Procession und Killer Queen.",
+        "de": "John Deacon, der Bassist von Queen, baute ihn laut May aus Teilen zusammen, die er aus einem Container geholt hatte. Greg Fryer schreibt, dass May seine geschichteten Gitarrenharmonien darüber aufnahm, unter anderem bei Procession und Killer Queen.",
         "fr": "John Deacon, le bassiste de Queen, l'a monté avec des pièces récupérées dans une benne, d'après May. Greg Fryer écrit que May a enregistré avec lui ses harmonies de guitares superposées, entre autres sur Procession et Killer Queen."
       },
       "sources": ["mr-other-gear-2011", "fryer-deacy", "gw-2008"]
@@ -338,10 +338,10 @@
       "brand": "Dallas-Arbiter",
       "model": "Rangemaster",
       "note": {
-        "en": "Seeing the Irish guitarist Rory Gallagher get his sound from one and an AC30 led him to the same pair. In Guitar World's account of Tie Your Mother Down he kept it on all the time.",
-        "es": "Ver al guitarrista irlandés Rory Gallagher sacar su sonido de uno de estos y un AC30 le llevó a la misma pareja. Según el relato de Guitar World sobre Tie Your Mother Down, lo tenía siempre encendido.",
-        "de": "Weil der irische Gitarrist Rory Gallagher seinen Sound aus so einem Booster und einem AC30 holte, griff er zur selben Kombination. In Guitar Worlds Darstellung von Tie Your Mother Down war der Booster ständig eingeschaltet.",
-        "fr": "C'est en voyant le guitariste irlandais Rory Gallagher tirer son son d'un de ces boosters et d'un AC30 qu'il a adopté le même duo. Dans le récit de Guitar World sur Tie Your Mother Down, il le laissait toujours allumé."
+        "en": "He took the idea of driving an AC30 with one from the Irish guitarist Rory Gallagher. In Guitar World's account of Tie Your Mother Down he kept it on all the time.",
+        "es": "La idea de empujar un AC30 con uno de estos la tomó del guitarrista irlandés Rory Gallagher. Según el relato de Guitar World sobre Tie Your Mother Down, lo tenía siempre encendido.",
+        "de": "Die Idee, einen AC30 mit so einem Booster anzutreiben, übernahm er vom irischen Gitarristen Rory Gallagher. In Guitar Worlds Darstellung von Tie Your Mother Down war der Booster ständig eingeschaltet.",
+        "fr": "L'idée de pousser un AC30 avec un de ces boosters, il l'a empruntée au guitariste irlandais Rory Gallagher. Dans le récit de Guitar World sur Tie Your Mother Down, il le laissait toujours allumé."
       },
       "sources": ["mr-guitars-2022", "mr-rig-2020", "gw-tymd"]
     },
@@ -362,10 +362,10 @@
       "brand": "Dunlop",
       "model": "Cry Baby DCR-2SR",
       "note": {
-        "en": "A rack wah, in Premier Guitar's 2014 rig rundown. In 2020 Pete Malandrone was switching the other effects from offstage and said the wah was the only one May still worked himself.",
-        "es": "Un wah de rack, en el rig rundown de Premier Guitar de 2014. En 2020, Pete Malandrone se ocupaba de los demás efectos desde fuera del escenario y contó que el wah era lo único que May seguía accionando él mismo.",
-        "de": "Ein Rack-Wah, in Premier Guitars Rig Rundown von 2014. 2020 schaltete Pete Malandrone die übrigen Effekte abseits der Bühne und sagte, das Wah sei das Einzige, was May noch selbst bediene.",
-        "fr": "Un wah en rack, dans le Rig Rundown de Premier Guitar de 2014. En 2020, Pete Malandrone pilotait les autres effets depuis les coulisses et disait que le wah était le seul que May actionnait encore lui-même."
+        "en": "Premier Guitar found a rack-mounted Dunlop wah in his rig in 2014. In 2020 Pete Malandrone was switching the other effects from offstage and said the wah was the only one May worked himself.",
+        "es": "Premier Guitar encontró un wah Dunlop de rack en su equipo en 2014. En 2020, Pete Malandrone se ocupaba de los demás efectos desde fuera del escenario y contó que el wah era lo único que May accionaba él mismo.",
+        "de": "Premier Guitar fand 2014 ein Dunlop-Wah in seinem Rack. 2020 schaltete Pete Malandrone die übrigen Effekte abseits der Bühne und sagte, das Wah sei das Einzige, was May selbst bediene.",
+        "fr": "Premier Guitar a trouvé une wah Dunlop en rack dans son matériel en 2014. En 2020, Pete Malandrone pilotait les autres effets depuis les coulisses et disait que la wah était le seul effet que May actionnait lui-même."
       },
       "sources": ["pg-rig-rundown", "mr-rig-2020"]
     },
