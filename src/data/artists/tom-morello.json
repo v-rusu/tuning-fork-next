@@ -2,7 +2,7 @@
   "name": "Tom Morello",
   "bands": ["Rage Against the Machine"],
   "genre": "grunge_alt_rock",
-  "checked": "2026-12-04",
+  "checked": "2026-12-09",
   "status": "sourced",
   "sources": [
     {
@@ -130,6 +130,20 @@
       "title": "The story of Rage Against The Machine's Bulls On Parade",
       "publisher": "MusicRadar",
       "read": "2026-12-04"
+    },
+    {
+      "id": "fender-ath",
+      "url": "https://www.fender.com/articles/instruments/exploring-tom-morello-arm-the-homeless-guitar",
+      "title": "Exploring Tom Morello’s “Arm the Homeless” Guitar",
+      "publisher": "Fender",
+      "read": "2026-12-09"
+    },
+    {
+      "id": "dunlop-tbm95",
+      "url": "https://www.jimdunlop.com/tom-morello-cry-baby-wah/",
+      "title": "Tom Morello Cry Baby Wah",
+      "publisher": "Dunlop",
+      "read": "2026-12-09"
     }
   ],
   "tunings": [
@@ -261,7 +275,152 @@
       "sources": ["pg-rr", "eb-hybrid"]
     }
   ],
-  "gear": [],
+  "gear": [
+    {
+      "kind": "guitar",
+      "brand": "Fender",
+      "model": "Arm the Homeless",
+      "note": {
+        "en": "Fender's copy of the custom-made guitar he has had since 1986, which Fender says it replicated down to the last detail. In 2026 he said he plays the blue one, the model on sale, interchangeably with the original.",
+        "es": "La copia que hizo Fender de la guitarra hecha a medida que tiene desde 1986, reproducida, según Fender, hasta el último detalle. En 2026 contó que usa la azul, el modelo que se vende, indistintamente con la original.",
+        "de": "Fender hat die Maßanfertigung, die er seit 1986 besitzt, nach eigenen Angaben bis ins letzte Detail nachgebaut. 2026 sagte er, er spiele die blaue, das Modell aus dem Handel, im Wechsel mit dem Original.",
+        "fr": "La copie par Fender de la guitare faite sur mesure qu'il possède depuis 1986, reproduite selon Fender jusqu'au moindre détail. En 2026, il disait jouer indifféremment la bleue, le modèle vendu dans le commerce, et l'originale."
+      },
+      "sources": ["pg-rr", "fender-ath", "pg-fully-equipped"]
+    },
+    {
+      "kind": "guitar",
+      "brand": "Fender",
+      "model": "Telecaster",
+      "note": {
+        "en": "His 2026 gear list has a Telecaster with a handmade Harlem Hellfighters pickguard, which he played on Untethered through a Fender Twin.",
+        "es": "Su lista de equipo de 2026 incluye una Telecaster con un golpeador Harlem Hellfighters hecho a mano, que tocó en Untethered a través de un Fender Twin.",
+        "de": "In seiner Ausrüstungsliste von 2026 steht eine Telecaster mit handgefertigtem Harlem-Hellfighters-Schlagbrett, die er auf Untethered über einen Fender Twin spielte.",
+        "fr": "La liste de son matériel de 2026 compte une Telecaster à plaque de protection Harlem Hellfighters faite à la main, qu'il a jouée sur Untethered dans un Fender Twin."
+      },
+      "sources": ["mr-ratm-guitars", "pg-rr", "pg-fully-equipped"]
+    },
+    {
+      "kind": "guitar",
+      "brand": "Gibson",
+      "model": "SG",
+      "note": {
+        "en": "A gift from Gibson, backstage on the Rage Against the Machine tour of 2022. In 2026 he named it first among the guitars of Everyone Gets Everything They Want.",
+        "es": "Un regalo de Gibson, entre bastidores en la gira de Rage Against the Machine de 2022. En 2026 la nombró la primera entre las guitarras de Everyone Gets Everything They Want.",
+        "de": "Ein Geschenk von Gibson, backstage auf der Tour von Rage Against the Machine 2022. 2026 nannte er sie als erste unter den Gitarren von Everyone Gets Everything They Want.",
+        "fr": "Un cadeau de Gibson, reçu en coulisses pendant la tournée de Rage Against the Machine en 2022. En 2026, il la citait en premier parmi les guitares d'Everyone Gets Everything They Want."
+      },
+      "sources": ["pg-fully-equipped"]
+    },
+    {
+      "kind": "amp",
+      "brand": "Marshall",
+      "model": "JCM800 2205",
+      "note": {
+        "en": "He bought it with a Peavey 4x12 when his gear was stolen in the 1980s. In 2008 he said the settings he marked on it in 1988 or 1989 were those of every show and record since.",
+        "es": "Lo compró junto con una pantalla Peavey 4x12 cuando le robaron el equipo en los años ochenta. En 2008 contó que los valores que marcó en sus mandos en 1988 o 1989 eran los de todos sus conciertos y discos desde entonces.",
+        "de": "Er kaufte ihn mit einer Peavey-4x12-Box, nachdem ihm in den Achtzigern das Equipment gestohlen worden war. 2008 sagte er, die Einstellungen, die er 1988 oder 1989 darauf markierte, seien die jedes Konzerts und jeder Platte seither.",
+        "fr": "Il l'a acheté avec un baffle Peavey 4x12 après le vol de son matériel, dans les années 1980. En 2008, il disait que la position des potards qu'il y avait marquée en 1988 ou 1989 était celle de tous ses concerts et disques depuis."
+      },
+      "sources": ["pg-interview", "pg-rr"]
+    },
+    {
+      "kind": "effect",
+      "brand": "DigiTech",
+      "model": "Whammy WH-1",
+      "note": {
+        "en": "The original WH-1. In 2006 he said it was the one time he went beyond his simple gear, because it was a harmonizer he could use without reading a manual.",
+        "es": "El WH-1 original. En 2006 dijo que fue la única vez que salió de su equipo sencillo, porque era un armonizador que podía usar sin leer el manual.",
+        "de": "Das originale WH-1. 2006 sagte er, nur dafür sei er über seine einfache Ausrüstung hinausgegangen, weil es ein Harmonizer war, den er ohne Handbuch bedienen konnte.",
+        "fr": "La WH-1 d'origine. En 2006, il disait que c'était la seule fois où il était sorti de son matériel minimal, parce que c'était un harmoniseur utilisable sans lire de mode d'emploi."
+      },
+      "sources": ["gw-science-friction", "pg-interview"]
+    },
+    {
+      "kind": "effect",
+      "brand": "Dunlop",
+      "model": "GCB95 Cry Baby",
+      "note": {
+        "en": "Dunlop calls the GCB95 the exact wah he has used on every album and every tour of his career. In 2021 he said the wah he bought at 18 was on every recording and show he had played.",
+        "es": "Dunlop dice que el GCB95 es exactamente el wah que ha usado en todos los discos y todas las giras de su carrera. En 2021 contó que el wah que se compró a los 18 años sonó en todas sus grabaciones y todos sus conciertos.",
+        "de": "Laut Dunlop ist das GCB95 genau das Wah, das er auf jedem Album und jeder Tour seiner Karriere gespielt hat. 2021 sagte er, das Wah, das er sich mit 18 kaufte, sei auf jeder Aufnahme und bei jedem Konzert dabei gewesen.",
+        "fr": "Selon Dunlop, la GCB95 est exactement la wah qu'il a utilisée sur tous les albums et toutes les tournées de sa carrière. En 2021, il disait que la wah achetée à 18 ans avait servi sur tous ses enregistrements et tous ses concerts."
+      },
+      "sources": ["dunlop-tbm95", "pg-rr", "gw-limitations"]
+    },
+    {
+      "kind": "effect",
+      "brand": "Boss",
+      "model": "DD-3 Digital Delay",
+      "note": {
+        "en": "Premier Guitar's 2019 Rig Rundown found two on his board, one set longer for solos and one tighter for rhythm parts. In 2008 he named a DD-2.",
+        "es": "En el Rig Rundown de Premier Guitar de 2019 había dos en su pedalera, uno con un retardo más largo para los solos y otro más corto para las rítmicas. En 2008 citaba un DD-2.",
+        "de": "Im Rig Rundown von Premier Guitar von 2019 lagen zwei auf seinem Board, eins mit längerem Delay für Soli, eins mit kürzerem für Rhythmusparts. 2008 nannte er ein DD-2.",
+        "fr": "Dans le Rig Rundown de Premier Guitar de 2019, il y en avait deux sur son pedalboard, l'une avec un écho plus long pour les solos, l'autre plus serré pour les rythmiques. En 2008, il citait une DD-2."
+      },
+      "sources": ["pg-rr", "pg-interview"]
+    },
+    {
+      "kind": "effect",
+      "brand": "DOD",
+      "model": "FX40B Equalizer",
+      "note": {
+        "en": "He named a DOD EQ pedal among his pedals in 2006, and in 2008 the FX40B, as his boost for solos.",
+        "es": "En 2006 citó un pedal ecualizador de DOD entre sus pedales, y en 2008 el FX40B, como su boost para los solos.",
+        "de": "2006 nannte er ein EQ-Pedal von DOD unter seinen Pedalen, 2008 das FX40B als seinen Booster für Soli.",
+        "fr": "En 2006, il citait une pédale d'égaliseur DOD parmi ses pédales, et en 2008 la FX40B, son boost pour les solos."
+      },
+      "sources": ["gw-science-friction", "pg-interview"]
+    },
+    {
+      "kind": "effect",
+      "brand": "MXR",
+      "model": "Phase 90",
+      "note": {
+        "en": "He listed it among his pedals in 2006, and Premier Guitar's gear lists have it in 2008 and 2019.",
+        "es": "Lo citó entre sus pedales en 2006, y las listas de equipo de Premier Guitar lo incluyen en 2008 y 2019.",
+        "de": "2006 zählte er es zu seinen Pedalen, und die Ausrüstungslisten von Premier Guitar führen es 2008 und 2019.",
+        "fr": "Il la citait parmi ses pédales en 2006, et les listes de matériel de Premier Guitar la mentionnent en 2008 et en 2019."
+      },
+      "sources": ["gw-science-friction", "pg-interview", "pg-rr"]
+    },
+    {
+      "kind": "effect",
+      "brand": "Electro-Harmonix",
+      "model": "POG",
+      "note": {
+        "en": "In 2026 he said it was on Beth From Electronics and on riffs of Adjourn It and Everything Burns, and that it sounds like two or three Black Sabbaths playing at once.",
+        "es": "En 2026 contó que suena en Beth From Electronics y en riffs de Adjourn It y Everything Burns, y que es como tener a dos o tres Black Sabbath tocando a la vez.",
+        "de": "2026 sagte er, es sei auf Beth From Electronics und in Riffs von Adjourn It und Everything Burns zu hören und klinge wie zwei oder drei Black Sabbaths gleichzeitig.",
+        "fr": "En 2026, il disait l'avoir utilisé sur Beth From Electronics et sur des riffs d'Adjourn It et d'Everything Burns, et qu'il sonne comme deux ou trois Black Sabbath jouant en même temps."
+      },
+      "sources": ["pg-fully-equipped"]
+    },
+    {
+      "kind": "tuner",
+      "brand": "Boss",
+      "model": "TU-3 Chromatic Tuner",
+      "note": {
+        "en": "In Premier Guitar's 2019 Rig Rundown he had two, one for acoustic and one for electric.",
+        "es": "En el Rig Rundown de Premier Guitar de 2019 tenía dos, uno para la acústica y otro para la eléctrica.",
+        "de": "Im Rig Rundown von Premier Guitar von 2019 hatte er zwei, eins für die Akustik- und eins für die E-Gitarre.",
+        "fr": "Dans le Rig Rundown de Premier Guitar de 2019, il en avait deux, un pour l'acoustique et un pour l'électrique."
+      },
+      "sources": ["pg-rr"]
+    },
+    {
+      "kind": "pick",
+      "brand": "Dunlop",
+      "model": "Tortex Jazz III",
+      "note": {
+        "en": "Premier Guitar wrote in 2019 that he always grabs these.",
+        "es": "Premier Guitar escribió en 2019 que siempre echa mano de estas púas.",
+        "de": "Laut Premier Guitar von 2019 greift er immer zu diesen Plektren.",
+        "fr": "Premier Guitar écrivait en 2019 qu'il prend toujours ces médiators-là."
+      },
+      "sources": ["pg-rr"]
+    }
+  ],
   "text": {
     "summary": {
       "en": "Tom Morello's Rage Against the Machine songs Killing in the Name, Freedom, Take the Power Back, Wake Up and Testify are in drop D, as is Audioslave's Show Me How to Live, and Hal Leonard transcribes Bulls on Parade a half step down. By his account in 2022, his 1982 Telecaster is for the songs in drop D and his Arm the Homeless guitar for those in E, standard tuning. In Premier Guitar's 2019 Rig Rundown the Telecaster had Ernie Ball Regular Slinky strings, .010-.046, and his guitars with a vibrato Hybrid Slinky, .009-.046.",
