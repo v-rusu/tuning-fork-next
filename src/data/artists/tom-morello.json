@@ -306,7 +306,7 @@
       "model": "SG",
       "note": {
         "en": "A gift from Gibson, backstage on the Rage Against the Machine tour of 2022. In 2026 he named it first among the guitars of Everyone Gets Everything They Want.",
-        "es": "Un regalo de Gibson, entre bastidores en la gira de Rage Against the Machine de 2022. En 2026 la nombró la primera entre las guitarras de Everyone Gets Everything They Want.",
+        "es": "Un regalo de Gibson, entre bastidores en la gira de Rage Against the Machine de 2022. En 2026 la citó en primer lugar entre las guitarras de Everyone Gets Everything They Want.",
         "de": "Ein Geschenk von Gibson, backstage auf der Tour von Rage Against the Machine 2022. 2026 nannte er sie als erste unter den Gitarren von Everyone Gets Everything They Want.",
         "fr": "Un cadeau de Gibson, reçu en coulisses pendant la tournée de Rage Against the Machine en 2022. En 2026, il la citait en premier parmi les guitares d'Everyone Gets Everything They Want."
       },
@@ -367,7 +367,7 @@
       "note": {
         "en": "He named a DOD EQ pedal among his pedals in 2006, and in 2008 the FX40B, as his boost for solos.",
         "es": "En 2006 citó un pedal ecualizador de DOD entre sus pedales, y en 2008 el FX40B, como su boost para los solos.",
-        "de": "2006 nannte er ein EQ-Pedal von DOD unter seinen Pedalen, 2008 das FX40B als seinen Booster für Soli.",
+        "de": "2006 zählte er ein EQ-Pedal von DOD zu seinen Pedalen, 2008 nannte er das FX40B als seinen Booster für Soli.",
         "fr": "En 2006, il citait une pédale d'égaliseur DOD parmi ses pédales, et en 2008 la FX40B, son boost pour les solos."
       },
       "sources": ["gw-science-friction", "pg-interview"]
@@ -390,8 +390,8 @@
       "model": "POG",
       "note": {
         "en": "In 2026 he said it was on Beth From Electronics and on riffs of Adjourn It and Everything Burns, and that it sounds like two or three Black Sabbaths playing at once.",
-        "es": "En 2026 contó que suena en Beth From Electronics y en riffs de Adjourn It y Everything Burns, y que es como tener a dos o tres Black Sabbath tocando a la vez.",
-        "de": "2026 sagte er, es sei auf Beth From Electronics und in Riffs von Adjourn It und Everything Burns zu hören und klinge wie zwei oder drei Black Sabbaths gleichzeitig.",
+        "es": "En 2026 contó que lo usó en Beth From Electronics y en riffs de Adjourn It y Everything Burns, y que suena como dos o tres Black Sabbath a la vez.",
+        "de": "2026 sagte er, es sei auf Beth From Electronics und in Riffs von Adjourn It und Everything Burns zu hören und klinge wie zwei oder drei Black Sabbath gleichzeitig.",
         "fr": "En 2026, il disait l'avoir utilisé sur Beth From Electronics et sur des riffs d'Adjourn It et d'Everything Burns, et qu'il sonne comme deux ou trois Black Sabbath jouant en même temps."
       },
       "sources": ["pg-fully-equipped"]
@@ -413,10 +413,10 @@
       "brand": "Dunlop",
       "model": "Tortex Jazz III",
       "note": {
-        "en": "Premier Guitar wrote in 2019 that he always grabs these.",
+        "en": "Premier Guitar wrote in 2019 that these are the picks he always grabs.",
         "es": "Premier Guitar escribió en 2019 que siempre echa mano de estas púas.",
-        "de": "Laut Premier Guitar von 2019 greift er immer zu diesen Plektren.",
-        "fr": "Premier Guitar écrivait en 2019 qu'il prend toujours ces médiators-là."
+        "de": "Laut Premier Guitar greift er immer zu diesen Plektren (2019).",
+        "fr": "Premier Guitar écrivait en 2019 que ce sont toujours ces médiators qu'il prend."
       },
       "sources": ["pg-rr"]
     }
