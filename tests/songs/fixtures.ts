@@ -30,6 +30,7 @@
  */
 import { loadArtistFiles } from '../../src/lib/data/artistValidation';
 import type { Artist } from '../../src/lib/data/artistModel';
+import { artistSlugOverrides } from '../../src/lib/data/artistSlugs';
 import { buildCatalogue, CatalogueError, type Catalogue } from '../../src/lib/songs/catalogue';
 import { context } from '../artists/fixtures';
 
@@ -131,10 +132,26 @@ export function catalogueOf(change: (files: Fixture) => void = () => {}, order: 
   return { catalogue, first, second };
 }
 
-/** The problems `buildCatalogue` reports for the fixture after `change`; none if it builds. */
-export function problemsOf(change: (files: Fixture) => void): string[] {
+/**
+ * Runs `run` with these slugs written in `artistSlugOverrides` (name to slug),
+ * as a band name that cannot make its own slug needs, and removes them after.
+ */
+export function withWrittenSlugs<T>(slugs: Record<string, string>, run: () => T): T {
+  for (const name of Object.keys(slugs)) {
+    if (Object.hasOwn(artistSlugOverrides, name)) throw new Error(`artistSlugOverrides already has "${name}"`);
+  }
+  Object.assign(artistSlugOverrides, slugs);
   try {
-    catalogueOf(change);
+    return run();
+  } finally {
+    for (const name of Object.keys(slugs)) delete artistSlugOverrides[name];
+  }
+}
+
+/** The problems `buildCatalogue` reports for the fixture after `change`, with `slugs` written; none if it builds. */
+export function problemsOf(change: (files: Fixture) => void, slugs: Record<string, string> = {}): string[] {
+  try {
+    withWrittenSlugs(slugs, () => catalogueOf(change));
     return [];
   } catch (error) {
     if (error instanceof CatalogueError) return error.problems;
@@ -142,13 +159,29 @@ export function problemsOf(change: (files: Fixture) => void): string[] {
   }
 }
 
+export const MOTORHEAD = 'Motörhead';
+
+/** Renames Other Band to "Motörhead", in First Player's `bands` and on its songs[4], and gives it the band file `file`. */
+export function motorheadBand(file: string): (files: Fixture) => void {
+  return (files) => {
+    files.first.bands[1] = MOTORHEAD;
+    files.first.songs[4].band = MOTORHEAD;
+    files.bands[file] = { name: MOTORHEAD };
+  };
+}
+
 export interface CatalogueCase {
   /** The problem of the bead (item 2) the case makes. */
   rule: string;
   change: (files: Fixture) => void;
+  /** Slugs the case writes in `artistSlugOverrides`, name to slug. */
+  slugs?: Record<string, string>;
   /** The error lines the build must print for it. */
   messages: string[];
 }
+
+const WRITE_BAND_SLUG = (name: string) =>
+  `write the band's slug, in lower-case ASCII letters and digits joined by hyphens, in artistSlugOverrides in src/lib/data/artistSlugs.ts ("${name}": "<slug>"), and name this file <slug>.json`;
 
 const WRITE_SLUG = `write "slug", the title's part of the song's address, in lower-case ASCII letters and digits joined by hyphens`;
 
@@ -173,6 +206,32 @@ export const CATALOGUE_CASES: CatalogueCase[] = [
     rule: 'a band file name that is not the slug of its name',
     change: (files) => (files.bands = { 'src/data/bands/testband.json': { name: 'Test Band' } }),
     messages: ['src/data/bands/testband.json: name: the file name must be the slug of "Test Band": test-band.json, not testband.json'],
+  },
+  {
+    rule: 'a band name with a character that is not plain ASCII and no slug written for it',
+    change: motorheadBand('src/data/bands/mot-rhead.json'),
+    messages: [
+      `src/data/bands/mot-rhead.json: name: the band name "Motörhead" has a character that is not plain ASCII ("ö"), and the slug rule keeps only ASCII letters and digits; ${WRITE_BAND_SLUG('Motörhead')}`,
+    ],
+  },
+  {
+    rule: 'a band name without a letter or digit and no slug written for it',
+    change: (files) => {
+      files.first.bands[1] = '!!!';
+      files.first.songs[4].band = '!!!';
+      files.bands['src/data/bands/chk-chk-chk.json'] = { name: '!!!' };
+    },
+    messages: [
+      `src/data/bands/chk-chk-chk.json: name: the band name "!!!" has no letter or digit to make a slug of; ${WRITE_BAND_SLUG('!!!')}`,
+    ],
+  },
+  {
+    rule: 'a slug written for a band name that is not lower-case ASCII letters and digits joined by hyphens',
+    change: motorheadBand('src/data/bands/motörhead.json'),
+    slugs: { Motörhead: 'motörhead' },
+    messages: [
+      'src/data/bands/motörhead.json: name: the slug written for "Motörhead" in artistSlugOverrides in src/lib/data/artistSlugs.ts, "motörhead", must be lower-case ASCII letters and digits joined by hyphens',
+    ],
   },
   {
     rule: 'two band files with one name',
