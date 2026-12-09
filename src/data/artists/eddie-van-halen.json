@@ -331,7 +331,7 @@
       "brand": "Eddie Van Halen",
       "model": "Frankenstein",
       "note": {
-        "en": "He put it together himself from a body and a neck bought from Charvel. Guitar World lists it in his recording rig on the first three Van Halen albums, and he said he had retired it by the time of 1984.",
+        "en": "He put it together himself from a body and a neck bought from Charvel. Guitar World lists it in his recording rig on the first three Van Halen albums, and he said it was already retired when the band made 1984.",
         "es": "La armó él mismo con un cuerpo y un mástil comprados a Charvel. Guitar World la sitúa en su equipo de grabación de los tres primeros discos de Van Halen, y él contó que cuando grabaron 1984 ya la había retirado.",
         "de": "Er baute sie selbst aus Korpus und Hals zusammen, die er bei Charvel gekauft hatte. Laut Guitar World gehörte sie auf den ersten drei Van-Halen-Alben zu seiner Studioausrüstung, und als 1984 entstand, hatte er sie nach eigener Aussage schon ausgemustert.",
         "fr": "Il l'avait montée lui-même avec un corps et un manche achetés chez Charvel. Guitar World la compte dans son matériel d'enregistrement des trois premiers albums de Van Halen, et d'après lui, elle était déjà au placard quand le groupe a enregistré 1984."
@@ -355,7 +355,7 @@
       "brand": "EVH",
       "model": "Wolfgang USA",
       "note": {
-        "en": "Guitar World calls a Stealth Black one his main guitar on the 2012 tour and a relic'd Ivory one his main guitar on the 2015 tour.",
+        "en": "Guitar World names a Stealth Black one as his main guitar on the 2012 tour, and a relic'd Ivory one on the 2015 tour.",
         "es": "Guitar World dice que una en Stealth Black fue su guitarra principal en la gira de 2012, y otra en Ivory con acabado envejecido, en la de 2015.",
         "de": "Laut Guitar World war eine in Stealth Black seine Hauptgitarre auf der Tour 2012 und eine künstlich gealterte in Ivory die auf der Tour 2015.",
         "fr": "D'après Guitar World, une Stealth Black a été sa guitare principale sur la tournée de 2012, et une Ivory au fini vieilli sur celle de 2015."
@@ -369,7 +369,7 @@
       "note": {
         "en": "A copy of a Gibson Explorer, which he said in 1978 he had cut into with a chainsaw. In 2016 he called it the Shark, and said he had wired its two pickups straight to the pot because he could not work out the toggle switch.",
         "es": "Una copia de la Gibson Explorer a la que, según contó en 1978, le había metido la motosierra. En 2016 la llamaba la Shark y contaba que conectó sus dos pastillas directamente al potenciómetro porque no supo cablearlas al selector.",
-        "de": "Eine Kopie der Gibson Explorer, in die er nach eigener Aussage von 1978 mit der Kettensäge geschnitten hatte. 2016 nannte er sie die Shark und erzählte, er habe ihre beiden Tonabnehmer direkt ans Poti angeschlossen, weil er mit dem Wahlschalter nicht klarkam.",
+        "de": "Eine Kopie der Gibson Explorer, aus der er, wie er 1978 erzählte, mit der Kettensäge ein Stück herausgeschnitten hatte. 2016 nannte er sie die Shark und erzählte, er habe ihre beiden Tonabnehmer direkt ans Poti angeschlossen, weil er mit dem Wahlschalter nicht klarkam.",
         "fr": "Une copie de Gibson Explorer qu'il avait, disait-il en 1978, entaillée à la tronçonneuse. En 2016, il l'appelait la Shark et racontait avoir branché ses deux micros directement sur le potentiomètre, faute de savoir les câbler au sélecteur."
       },
       "sources": ["gp-1978", "mr-last"]
@@ -463,10 +463,10 @@
       "brand": "Dunlop",
       "model": "EVH Max-Grip .60mm",
       "note": {
-        "en": "On Tattoo (2012), in Guitar World's list of the gear on the recording.",
-        "es": "En Tattoo (2012), según la lista de Guitar World del equipo usado en la grabación.",
-        "de": "Auf Tattoo (2012), laut der Liste von Guitar World mit der Ausrüstung bei der Aufnahme.",
-        "fr": "Sur Tattoo (2012), d'après la liste de Guitar World du matériel utilisé pour l'enregistrement."
+        "en": "Guitar World lists it in the gear he used to record Tattoo (2012).",
+        "es": "Guitar World la incluye en el equipo con el que grabó Tattoo (2012).",
+        "de": "Guitar World führt es in der Ausrüstung auf, mit der er Tattoo (2012) aufnahm.",
+        "fr": "Guitar World le cite dans le matériel qu'il a utilisé pour enregistrer Tattoo (2012)."
       },
       "sources": ["gw-tattoo"]
     }
