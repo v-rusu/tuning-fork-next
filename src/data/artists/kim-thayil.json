@@ -151,6 +151,13 @@
       "title": "Polara Kim Thayil Signature Artist Series Electric Guitar",
       "publisher": "Guild Guitars",
       "read": "2026-12-09"
+    },
+    {
+      "id": "mesa-2011",
+      "url": "https://web.archive.org/web/20260606131207/https://legacy.mesaboogie.com/amplitudes/2011/August/soundgarden-kim-thayil-san-francisco-ca-july-21-2011.html",
+      "title": "Video: Soundgarden & Kim Thayil Rig ~ San Francisco, CA ~ July 21, 2011",
+      "publisher": "Mesa/Boogie (Internet Archive copy)",
+      "read": "2026-12-09"
     }
   ],
   "tunings": [
@@ -433,18 +440,6 @@
       "sources": ["tg-2012", "pg-rig-rundown"]
     },
     {
-      "kind": "guitar",
-      "brand": "Gibson",
-      "model": "Firebird",
-      "note": {
-        "en": "On the 2013 tour he also carried the red Firebird he had played in the 1990s, as a backup.",
-        "es": "En la gira de 2013 llevaba además, como guitarra de reserva, la Firebird roja que había tocado en los noventa.",
-        "de": "Auf der Tour 2013 hatte er außerdem die rote Firebird dabei, die er in den Neunzigern gespielt hatte, als Ersatzgitarre.",
-        "fr": "Lors de la tournée de 2013, il emportait aussi, en secours, la Firebird rouge dont il jouait dans les années 1990."
-      },
-      "sources": ["pg-rig-rundown"]
-    },
-    {
       "kind": "amp",
       "brand": "Peavey",
       "model": "VTM",
@@ -551,6 +546,18 @@
         "fr": "Lors de la tournée de 2013, il lui donnait les sons de Leslie de Black Hole Sun, branché dans la boucle d'effets de l'Electra Dyne, si bien qu'un ampli sonnait avec l'effet et l'autre sans."
       },
       "sources": ["pg-rig-rundown"]
+    },
+    {
+      "kind": "tuner",
+      "brand": "Boss",
+      "model": "TU-2",
+      "note": {
+        "en": "Mesa/Boogie's report on his rig at a 2011 Soundgarden show in San Francisco puts it first after the wireless, ahead of his pedals.",
+        "es": "El reportaje de Mesa/Boogie sobre su equipo en un concierto de Soundgarden en San Francisco, en 2011, lo coloca justo después del inalámbrico, antes de sus pedales.",
+        "de": "Im Bericht von Mesa/Boogie über sein Rig bei einem Soundgarden-Konzert 2011 in San Francisco sitzt es gleich hinter der Funkstrecke, noch vor seinen Pedalen.",
+        "fr": "Le compte rendu de Mesa/Boogie sur son matériel lors d'un concert de Soundgarden à San Francisco, en 2011, le place juste après le système sans fil, avant ses pédales."
+      },
+      "sources": ["mesa-2011"]
     }
   ],
   "text": {
