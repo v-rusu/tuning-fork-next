@@ -11,6 +11,10 @@
  *   allowed only for a title of plain ASCII characters that gives a non-empty
  *   slug: the rule keeps only ASCII letters and digits, so it would drop any
  *   other letter silently ("Ænema" would give "nema").
+ * - A band's slug, the name of its band file, is the name by the same rule. A
+ *   band name with a character that is not plain ASCII, or without a letter or
+ *   digit, needs its slug written in `artistSlugOverrides`
+ *   (`src/lib/data/artistSlugs.ts`), which `getArtistSlug` reads.
  * - A band and its songs are published when a band file names the band. The
  *   catalogue holds only published bands and songs, but the slug rules are
  *   checked for every entry that has a band, so adding a band file never
@@ -20,7 +24,7 @@
  * `src/lib/data/bands.ts` reads the band files and calls `buildCatalogue`.
  */
 import type { Artist, ArtistSong } from '../data/artistModel';
-import { getArtistSlug } from '../data/artistSlugs';
+import { artistSlugOverrides, getArtistSlug } from '../data/artistSlugs';
 
 /** One entry of one artist file: a guitarist's part in a song. */
 export interface SongPart {
@@ -77,8 +81,12 @@ export class CatalogueError extends Error {
 }
 
 const BAND_FIELDS = ['name'];
-/** Printable ASCII: a title of only these may make its own slug. */
+/** Printable ASCII: a title or a band name of only these may make its own slug. */
 const PLAIN_ASCII = /^[\x20-\x7e]*$/;
+/** Lower-case ASCII letters and digits in groups joined by single hyphens. */
+const SLUG = /^[a-z0-9]+(-[a-z0-9]+)*$/;
+/** Where a band name that cannot make its own slug gets one; `getArtistSlug` reads it. */
+const WRITTEN_SLUGS = 'artistSlugOverrides in src/lib/data/artistSlugs.ts';
 
 type Json = Record<string, unknown>;
 const isObject = (value: unknown): value is Json => typeof value === 'object' && value !== null && !Array.isArray(value);
@@ -127,8 +135,18 @@ export function buildCatalogue(artists: Artist[], bandFiles: Record<string, unkn
       problems.push(`${file}: name: missing (the band's name, as the artist files' bands write it)`);
       continue;
     }
+    // A name that is not plain ASCII, or has no letter or digit, cannot make its
+    // own slug (the rule would drop letters, as for titles): it needs one written
+    // in `artistSlugOverrides`, which `getArtistSlug` then gives everywhere.
+    const written = Object.hasOwn(artistSlugOverrides, name) ? artistSlugOverrides[name] : undefined;
     const slug = getArtistSlug(name);
-    if (baseName(file) !== slug) {
+    if (written !== undefined && !SLUG.test(written)) {
+      problems.push(`${file}: name: the slug written for "${name}" in ${WRITTEN_SLUGS}, ${JSON.stringify(written)}, must be lower-case ASCII letters and digits joined by hyphens`);
+    } else if (written === undefined && derivedSlug(name) === undefined) {
+      problems.push(
+        `${file}: name: ${whyNoSlug(name, `the band name "${name}"`)}; write the band's slug, in lower-case ASCII letters and digits joined by hyphens, in ${WRITTEN_SLUGS} (${JSON.stringify(name)}: "<slug>"), and name this file <slug>.json`,
+      );
+    } else if (baseName(file) !== slug) {
       problems.push(`${file}: name: the file name must be the slug of "${name}": ${slug}.json, not ${baseName(file)}.json`);
     }
     filesByName.set(name, [...(filesByName.get(name) ?? []), file]);
@@ -232,13 +250,14 @@ function derivedSlug(title: string): string | undefined {
   return getArtistSlug(title) || undefined;
 }
 
-function whyNoSlug(title: string): string {
-  if (!PLAIN_ASCII.test(title)) {
-    const others = [...new Set([...title].filter((char) => !PLAIN_ASCII.test(char)))];
+/** Why `text` (a title, or a band name named by `subject`) cannot make its own slug. */
+function whyNoSlug(text: string, subject = `the title "${text}"`): string {
+  if (!PLAIN_ASCII.test(text)) {
+    const others = [...new Set([...text].filter((char) => !PLAIN_ASCII.test(char)))];
     const which = others.length === 1 ? 'a character that is' : 'characters that are';
-    return `the title "${title}" has ${which} not plain ASCII (${quoted(others)}), and the slug rule keeps only ASCII letters and digits`;
+    return `${subject} has ${which} not plain ASCII (${quoted(others)}), and the slug rule keeps only ASCII letters and digits`;
   }
-  return `the title "${title}" has no letter or digit to make a slug of`;
+  return `${subject} has no letter or digit to make a slug of`;
 }
 
 /** Every entry of these songs, `<file> songs[<index>]`, in order. */

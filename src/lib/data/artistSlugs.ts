@@ -15,8 +15,11 @@ export function generateArtistSlug(name: string): string {
 }
 
 /**
- * Common artist slug overrides for cleaner URLs
- * Maps artist name to preferred slug
+ * Names whose slug is written here instead of made by `generateArtistSlug`
+ * (name to slug). A band name with a character that is not plain ASCII, or
+ * without a letter or digit, must have an entry ("Motörhead" would otherwise
+ * be `mot-rhead`): `buildCatalogue` in `src/lib/songs/catalogue.ts` fails on
+ * its band file without one.
  */
 export const artistSlugOverrides: Record<string, string> = {
   'Stone Gossard & Mike McCready': 'stone-gossard-mike-mccready',
