@@ -355,6 +355,13 @@
       "noBand": [
         "{name}: afinación, calibre de cuerdas y equipo",
         "{name}: afinación y cuerdas"
+      ],
+      "bandNoStrings": [
+        "{name}: afinación y equipo ({band})",
+        "{name}: afinación y equipo"
+      ],
+      "noBandNoStrings": [
+        "{name}: afinación y equipo"
       ]
     },
     "artistTuningsLead": {

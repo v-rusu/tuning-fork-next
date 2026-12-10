@@ -331,6 +331,16 @@
       "noBand": [
         "{name} Tuning, String Gauge & Guitar Setup",
         "{name} Tuning & String Gauge"
+      ],
+      "bandNoStrings": [
+        "{name} Tuning & Guitar Setup ({band})",
+        "{name} Tuning & Setup ({band})",
+        "{name} Tuning & Guitar Setup",
+        "{name} Tuning & Setup"
+      ],
+      "noBandNoStrings": [
+        "{name} Tuning & Guitar Setup",
+        "{name} Tuning & Setup"
       ]
     },
     "artistTuningsLead": {
