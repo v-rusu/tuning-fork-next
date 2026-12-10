@@ -5,6 +5,11 @@
  * the others by score, the limit counting the whole list. `scoreRule` is a
  * copy of the rule from before bandmates came first, kept here to compare
  * with: the list of an artist without a bandmate is exactly what it gives.
+ *
+ * Every check finds the bandmates in the artist files (`bandmatesOf`), so a
+ * new artist, bandmate or not, needs no edit here. The six guitarists named
+ * below are checked only as pairs that share a band, whose bandmates open the
+ * list.
  */
 import { describe, expect, it } from 'vitest';
 import { getAllArtists, getArtistBySlug, getSimilarArtists, type Artist } from '../../src/lib/data/artists';
@@ -12,8 +17,8 @@ import { getAllArtists, getArtistBySlug, getSimilarArtists, type Artist } from '
 /** The limit `ArtistPage.astro` passes. */
 const PAGE_LIMIT = 5;
 
-/** The guitarists who share a band on the site today, each with the bandmate who must come first. */
-const BANDMATES: [string, string][] = [
+/** Guitarists who share a band, each with a bandmate: the three bands that had two guitarists on 2026-12-10. */
+const NAMED_PAIRS: [string, string][] = [
   ['chris-cornell', 'kim-thayil'],
   ['kim-thayil', 'chris-cornell'],
   ['james-hetfield', 'kirk-hammett'],
@@ -46,17 +51,16 @@ describe('similar guitarists', () => {
   const limits = Array.from({ length: artists.length + 2 }, (_, index) => index);
   const bandmatesOf = (artist: Artist) => artists.filter((other) => shareABand(artist, other));
 
-  it('the guitarists who share a band are the six listed here', () => {
-    const withBandmates = artists.filter((artist) => bandmatesOf(artist).length > 0);
-    expect(slugs(withBandmates).sort()).toEqual(BANDMATES.map(([slug]) => slug).sort());
-    for (const [slug, bandmate] of BANDMATES) expect(slugs(bandmatesOf(getArtistBySlug(slug)!))).toEqual([bandmate]);
-  });
-
-  for (const [slug, bandmate] of BANDMATES) {
-    it(`${slug}: ${bandmate} comes first`, () => {
+  for (const [slug, bandmate] of NAMED_PAIRS) {
+    it(`${slug}: shares a band with ${bandmate}, and the list opens with the bandmates`, () => {
       const artist = getArtistBySlug(slug)!;
-      expect(slugs(getSimilarArtists(artist, PAGE_LIMIT))[0]).toBe(bandmate);
-      expect(slugs(getSimilarArtists(artist, 1))).toEqual([bandmate]);
+      const bandmates = slugs(bandmatesOf(artist));
+      expect(bandmates).toContain(bandmate);
+      // The bandmate's place in the list is its place among the bandmates: first while it is the only one.
+      expect(slugs(getSimilarArtists(artist, Infinity)).indexOf(bandmate)).toBe(bandmates.indexOf(bandmate));
+      const shown = slugs(getSimilarArtists(artist, PAGE_LIMIT));
+      expect(shown.slice(0, bandmates.length)).toEqual(bandmates.slice(0, PAGE_LIMIT));
+      expect(slugs(getSimilarArtists(artist, 1))).toEqual([bandmates[0]]);
     });
   }
 
@@ -71,9 +75,7 @@ describe('similar guitarists', () => {
   });
 
   it('an artist without a bandmate gets exactly what the score rule gives', () => {
-    const without = artists.filter((artist) => bandmatesOf(artist).length === 0);
-    expect(without.length).toBe(artists.length - BANDMATES.length);
-    for (const artist of without) {
+    for (const artist of artists.filter((a) => bandmatesOf(a).length === 0)) {
       for (const limit of limits) {
         expect(slugs(getSimilarArtists(artist, limit)), `${artist.slug}, ${limit}`).toEqual(slugs(scoreRule(artist, limit)));
       }
@@ -96,14 +98,17 @@ describe('similar guitarists', () => {
     }
   });
 
-  it('a bandmate with a score of 0 is still listed first', () => {
-    // A made-up classic rock guitarist of Sonic Youth: the real members are grunge and have no site tuning in common.
-    const madeUp: Artist = { ...getArtistBySlug('eric-clapton')!, slug: 'made-up', name: 'Made Up', bands: ['Sonic Youth'], band: 'Sonic Youth' };
-    expect(slugs(scoreRule(madeUp, Infinity))).not.toContain('thurston-moore');
-    expect(slugs(scoreRule(madeUp, Infinity))).not.toContain('lee-ranaldo');
-    expect(slugs(getSimilarArtists(madeUp, PAGE_LIMIT))).toEqual(
-      slugs([getArtistBySlug('thurston-moore')!, getArtistBySlug('lee-ranaldo')!, ...scoreRule(madeUp, PAGE_LIMIT - 2)]),
-    );
-    expect(slugs(getSimilarArtists(madeUp, 1))).toEqual(['thurston-moore']);
+  it('a bandmate with a score of 0 is still listed, first', () => {
+    // A made-up guitarist of each band of the files, in a genre no artist has and with no site tuning:
+    // every other artist scores 0, so the list is the band's members, in list order, and nobody else.
+    const bands = [...new Set(artists.flatMap((artist) => artist.bands))];
+    for (const band of bands) {
+      const madeUp: Artist = { ...artists[0], slug: 'made-up', name: 'Made Up', bands: [band], band, genreId: 'made-up-genre', siteTunings: [] };
+      const members = artists.filter((artist) => artist.bands.includes(band));
+      expect(scoreRule(madeUp, Infinity)).toEqual([]);
+      for (const limit of limits) {
+        expect(slugs(getSimilarArtists(madeUp, limit)), `${band}, ${limit}`).toEqual(slugs(members).slice(0, limit));
+      }
+    }
   });
 });
