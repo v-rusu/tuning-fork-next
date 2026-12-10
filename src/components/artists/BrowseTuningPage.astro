@@ -5,17 +5,49 @@
  * `src/pages/[locale]/browse/tuning/[tuning].astro` (es, de, fr), which only
  * set `locale` and find the tuning.
  *
+ * Top to bottom: the `<h1>`, the tuning's description, the counts, the notes
+ * and the tuner link; the guitarists who list the tuning (`getArtistsByTuning`),
+ * as cards; the songs in the tuning (`getTuningSongs` in
+ * `src/lib/data/tuningSongs.ts`), grouped by guitarist in the order of the
+ * cards, each group headed by the guitarist's name linked to the artist page,
+ * each row the title (linked to its song page where the catalogue has one),
+ * the band in brackets where the entry names one, and the row's citations;
+ * then the page's Sources list. A guitarist without songs in the tuning has
+ * no group; a page without songs has no songs section and no Sources list,
+ * and its counts line names only the guitarists, as text.
+ *
+ * The rows are cited as the band pages cite theirs: `pageSources` numbers the
+ * sources of the rows for this page, in the order of the rows, one entry per
+ * URL, and `PageCite` and `PageSources` (`src/components/songs/`) show them.
+ * A song's note stays on the artist and song pages.
+ *
+ * The counts line links `#guitarists` and `#songs`. The number of songs is
+ * `tuningSongCount`, the different titles among the rows: a song under two
+ * guitarists is listed twice and counted once. Both sections have a scroll
+ * margin of 80px (`scroll-mt-20`), more than the 65px of the site header,
+ * which stays at the top of the window: a jump to a section shows its heading
+ * under the header. The songs expression starts right after the cards'
+ * `</section>`, with no text between them, so that a page without songs has
+ * the markup it had before the songs were added.
+ *
  * Chrome, including the `<h1>`: `browse` and `artists` namespaces
- * (`./copy.ts`). The tuning's name and description: `src/lib/i18n/names.ts`,
- * the same name as in the title and the JSON-LD breadcrumb.
+ * (`./copy.ts`); the Sources heading and the citations' labels: `songs`
+ * namespace. The tuning's name and description: `src/lib/i18n/names.ts`, the
+ * same name as in the title and the JSON-LD breadcrumb.
  */
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import { getLocalizedPath, type Locale } from '@/i18n/utils';
 import { getArtistsByTuning } from '@/lib/data/artists';
 import type { Tuning } from '@/lib/data/instruments';
+import { getTuningSongs, tuningSongCount, tuningSongParts } from '@/lib/data/tuningSongs';
+import { withLinks } from '@/lib/i18n/withLinks';
 import { browseTuningMeta } from '@/lib/seo/meta';
+import { songPath } from '@/lib/seo/songs';
 import { browseTuningJsonLd } from '@/lib/seo/structured-data';
+import { pageSources } from '@/lib/songs/sources';
 import { guitarTuningDescription, tuningName } from '@/lib/i18n/names';
+import PageCite from '@/components/songs/PageCite.astro';
+import PageSources from '@/components/songs/PageSources.astro';
 import ArtistCard from './ArtistCard.astro';
 import { pageCopy } from './copy';
 
@@ -30,7 +62,33 @@ const artistsCopy = pageCopy(locale, 'artists');
 const name = tuningName(locale, tuning);
 
 const artists = getArtistsByTuning(tuning);
-const { title, description } = browseTuningMeta(locale, tuning, artists);
+const groups = getTuningSongs(tuning);
+const { sources, cites } = pageSources(tuningSongParts(groups));
+const songCount = tuningSongCount(groups);
+
+const artistsCount = artistsCopy.count('artistsCount', artists.length);
+// Each count links to its section; a page without songs shows the guitarist count alone, as text.
+const counts =
+  songCount > 0
+    ? withLinks(locale, 'browse', 'tuningCounts', {
+        artists: { href: '#guitarists', text: artistsCount },
+        songs: { href: '#songs', text: browse.count('songsCount', songCount) },
+      })
+    : [artistsCount];
+
+// Each row's part is one that `tuningSongParts` gave `pageSources`, so `cites` has its numbers.
+const songGroups = groups.map((group) => ({
+  name: group.artist.name,
+  href: getLocalizedPath(`/artists/${group.artist.slug}`, locale),
+  rows: group.rows.map((row) => ({
+    title: row.part.song.title,
+    href: row.song && getLocalizedPath(songPath(row.song), locale),
+    band: row.part.song.band,
+    numbers: cites.get(row.part)!,
+  })),
+}));
+
+const { title, description } = browseTuningMeta(locale, tuning, artists, songCount);
 const jsonLd = browseTuningJsonLd(Astro.site, locale, tuning, artists);
 ---
 <BaseLayout title={title} description={description} locale={locale} jsonLd={jsonLd}>
@@ -53,7 +111,9 @@ const jsonLd = browseTuningJsonLd(Astro.site, locale, tuning, artists);
         {guitarTuningDescription(locale, tuning)}
       </p>
       <p class="text-sm text-primary-500 mt-2">
-        {artistsCopy.count('artistsCount', artists.length)}
+        {counts.map((part) =>
+          typeof part === 'string' ? part : <a href={part.href} class="underline hover:text-primary-400">{part.text}</a>,
+        )}
       </p>
 
       <!-- Tuning notes -->
@@ -78,7 +138,7 @@ const jsonLd = browseTuningJsonLd(Astro.site, locale, tuning, artists);
     </header>
 
     <!-- Artists Grid -->
-    <section>
+    <section id="guitarists" class="scroll-mt-20">
       <h2 class="text-xl font-semibold text-white mb-4">
         {browse.t('tuningArtists', { tuning: name })}
       </h2>
@@ -93,6 +153,34 @@ const jsonLd = browseTuningJsonLd(Astro.site, locale, tuning, artists);
           ))}
         </div>
       )}
-    </section>
+    </section>{songGroups.length > 0 && (
+      <div class="max-w-2xl mt-10 space-y-10">
+        <section id="songs" class="scroll-mt-20">
+          <h2 class="text-xl font-semibold text-white mb-4">{browse.t('tuningSongs', { tuning: name })}</h2>
+          <ul class="space-y-4">
+            {songGroups.map((group) => (
+              <li class="bg-tuner-card rounded-lg p-5">
+                <h3 class="font-semibold text-white">
+                  <a href={group.href} class="text-primary-500 hover:text-primary-400">{group.name}</a>
+                </h3>
+                <ul class="mt-4 pt-4 border-t border-tuner-faded/30 space-y-2">
+                  {group.rows.map((row) => (
+                    <li class="text-text-secondary">
+                      {row.href ? (
+                        <a href={row.href} class="text-primary-500 hover:text-primary-400">{row.title}</a>
+                      ) : (
+                        <span class="text-white">{row.title}</span>
+                      )}{row.band && <> ({row.band})</>}<PageCite locale={locale} numbers={row.numbers} />
+                    </li>
+                  ))}
+                </ul>
+              </li>
+            ))}
+          </ul>
+        </section>
+
+        <PageSources locale={locale} sources={sources} />
+      </div>
+    )}
   </div>
 </BaseLayout>

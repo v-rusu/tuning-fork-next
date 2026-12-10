@@ -102,6 +102,7 @@
     "sharp": "Alto",
     "cents": "cents",
     "noSignal": "Toca una nota",
+    "playString": "Reproducir {note} ({frequency} Hz)",
     "errors": {
       "denied": "El navegador ha bloqueado el micrófono. Permítelo en los ajustes del sitio y vuelve a pulsar el botón.",
       "notFound": "No se encuentra ningún micrófono.",
@@ -355,6 +356,13 @@
       "noBand": [
         "{name}: afinación, calibre de cuerdas y equipo",
         "{name}: afinación y cuerdas"
+      ],
+      "bandNoStrings": [
+        "{name}: afinación y equipo ({band})",
+        "{name}: afinación y equipo"
+      ],
+      "noBandNoStrings": [
+        "{name}: afinación y equipo"
       ]
     },
     "artistTuningsLead": {
@@ -402,11 +410,26 @@
       ]
     },
     "artistHeading": "{name}: afinación, cuerdas y equipo",
-    "browseTuningTitle": "{tuning}: canciones y guitarristas",
+    "browseTuningTitle": {
+      "songs": "{tuning}: canciones y guitarristas",
+      "noSongs": {
+        "one": ["{tuning}: afinación usada por {artists}", "{tuning}: un guitarrista que usó esta afinación"],
+        "other": "{tuning}: guitarristas que usaron esta afinación"
+      }
+    },
     "browseTuningDescription": {
-      "one": "{tuning}: la afinación de {artists} en parte de su repertorio, con su calibre de cuerdas y un enlace al afinador.",
-      "all": "{tuning}: la usan {count} guitarristas, {artists}. Mira sus calibres de cuerda o abre el afinador.",
-      "some": "{tuning}: la usan {count} guitarristas, entre ellos {artists}. Mira sus calibres de cuerda o abre el afinador."
+      "one": "{tuning}: afinación usada por {artists}, {songs} y un enlace al afinador.",
+      "all": "{tuning}: {songs}, {count} guitarristas que usaron esta afinación ({artists}) y un enlace al afinador.",
+      "some": "{tuning}: {songs}, {count} guitarristas que usaron esta afinación (entre ellos {artists}) y un enlace al afinador.",
+      "songCount": {
+        "one": "1 canción con sus fuentes",
+        "other": "{count} canciones con sus fuentes"
+      },
+      "noSongs": {
+        "one": "{tuning}: afinación usada por {artists}, la nota de cada cuerda y un enlace al afinador.",
+        "all": "{tuning}: {count} guitarristas que usaron esta afinación ({artists}), la nota de cada cuerda y un enlace al afinador.",
+        "some": "{tuning}: {count} guitarristas que usaron esta afinación (entre ellos {artists}), la nota de cada cuerda y un enlace al afinador."
+      }
     },
     "browseGenreTitle": [
       "Guitarristas de {genre}: afinaciones, cuerdas y equipo",
@@ -543,7 +566,7 @@
         "sawmill": "Afinador de {instrumentLower} en Sawmill"
       },
       "howToHeading": "Cómo afinar cuerda a cuerda",
-      "howToText": "Pulsa el botón del micrófono y da permiso cuando el navegador te lo pida. Toca las cuerdas de una en una y déjalas sonar: el afinador muestra la nota que oye y cuántos cents estás alto o bajo. Cuando el punto se queda en el centro y se pone verde, la cuerda está afinada. Los botones de arriba son las cuerdas de la afinación elegida, y se ilumina la que estás tocando.",
+      "howToText": "Pulsa el botón del micrófono y da permiso cuando el navegador te lo pida. Toca las cuerdas de una en una y déjalas sonar: el afinador muestra la nota que oye y cuántos cents estás alto o bajo. Cuando el punto se queda en el centro y se pone verde, la cuerda está afinada. Los botones de arriba son las cuerdas de la afinación elegida, y se ilumina la que estás tocando. Pulsa uno para oír su nota durante dos segundos y afinar de oído.",
       "allTunings": "Todas las afinaciones de {instrumentLower}:",
       "stringN": "Cuerda {number}",
       "tuningNotes": "Nota y frecuencia de cada cuerda",
@@ -626,6 +649,12 @@
     "genreHeading": "Guitarristas de {genre}",
     "openTuner": "Abrir el afinador con esta afinación",
     "tuningArtists": "Guitarristas que usaron esta afinación",
+    "tuningSongs": "Canciones con esta afinación",
+    "songsCount": {
+      "one": "1 canción",
+      "other": "{count} canciones"
+    },
+    "tuningCounts": "{artists} y {songs}",
     "empty": "No hay guitarristas en la lista.",
     "genreDescriptions": {
       "classic_rock": "Rock de los años 60 a los 80, en buena parte con raíces en el blues.",

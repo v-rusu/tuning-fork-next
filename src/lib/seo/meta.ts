@@ -37,6 +37,7 @@ import {
   type PageMeta,
   type Params,
 } from '@/lib/seo/meta-core';
+import { browseTuningDescriptionCandidates, browseTuningTitleCandidates } from '@/components/artists/BrowseTuningMeta';
 
 // Moved to `meta-core.ts`; still exported here for the modules that import them
 // from this one (`copy.ts`, `names.ts`, `HomePage.astro`, the pages, `structured-data.ts`).
@@ -272,16 +273,30 @@ export function artistsIndexMeta(locale: Locale, artists: Artist[]): PageMeta {
 }
 
 /**
- * `/artists/{artist}/`, from the artist model. The title is the name and the
- * first band. The description is the list of the artist's tunings (names in
- * the page's language), never a "main" one, and the outer gauges of its first
- * strings entry (`src/components/artists/sourcedDescription.ts` has the
- * wording and the rule that cuts a long list). The templates that promise a
- * tuner set up to match are used only when the first tuning is a site tuning.
+ * The title of `/artists/{artist}/`: the name and the first band
+ * (`seo.artistTitle.band`), or the name alone (`.noBand`). An artist without a
+ * strings entry takes `.bandNoStrings` or `.noBandNoStrings` instead: the same
+ * forms with the strings and the gauge taken out and no other word put in, so
+ * they name the tuning and the setup (en, de, fr) or the gear ("equipo", es).
+ * `tests/artists/artistTitle.test.ts` checks that every such artist has setup
+ * notes and gear.
+ */
+export function artistTitle(locale: Locale, artist: Pick<Artist, 'name' | 'band' | 'strings'>): string {
+  const params: Params = artist.band ? { name: artist.name, band: artist.band } : { name: artist.name };
+  const form = (artist.band ? 'band' : 'noBand') + (artist.strings.length > 0 ? '' : 'NoStrings');
+  return titleFrom(locale, 'seo', `artistTitle.${form}`, params);
+}
+
+/**
+ * `/artists/{artist}/`, from the artist model. The title is `artistTitle`.
+ * The description is the list of the artist's tunings (names in the page's
+ * language), never a "main" one, and the outer gauges of its first strings
+ * entry (`src/components/artists/sourcedDescription.ts` has the wording and
+ * the rule that cuts a long list). The templates that promise a tuner set up
+ * to match are used only when the first tuning is a site tuning.
  */
 export function artistMeta(locale: Locale, artist: Artist): PageMeta {
-  const titleParams: Params = artist.band ? { name: artist.name, band: artist.band } : { name: artist.name };
-  const title = titleFrom(locale, 'seo', artist.band ? 'artistTitle.band' : 'artistTitle.noBand', titleParams);
+  const title = artistTitle(locale, artist);
   const candidates = sourcedDescriptionCandidates(
     locale,
     {
@@ -301,14 +316,23 @@ export function artistHeading(locale: Locale, artist: Artist): string {
   return fill(templates(locale, 'seo', 'artistHeading')[0], { name: artist.name });
 }
 
-/** `/browse/tuning/{tuning}/`: artists who list this tuning first (`tunings[0]`) are named first. */
-export function browseTuningMeta(locale: Locale, tuning: Tuning, artists: Artist[]): PageMeta {
+/**
+ * `/browse/tuning/{tuning}/`: `artists` are the page's guitarists and `songs`
+ * the number of songs it lists (`tuningSongCount` in
+ * `src/lib/data/tuningSongs.ts`: different titles, so a song under two
+ * guitarists counts once). The title has the word for songs only when
+ * there are songs; the wording and the order of the candidates are in
+ * `src/components/artists/BrowseTuningMeta.ts`. Artists who list this tuning
+ * first (`tunings[0]`) are named first.
+ */
+export function browseTuningMeta(locale: Locale, tuning: Tuning, artists: Artist[], songs: number): PageMeta {
   const listsFirst = (artist: Artist) => artist.firstTuning.ref.kind === 'site' && artist.firstTuning.ref.tuning.id === tuning.id;
   const firstTuningFirst = [...artists].sort((a, b) => Number(listsFirst(b)) - Number(listsFirst(a)));
-  const params = { tuning: tuningName(locale, tuning) };
+  const input = { tuning: tuningName(locale, tuning), artists: firstTuningFirst.map((artist) => artist.name), songs };
+  const strings = { templates: (key: string) => templates(locale, 'seo', key), fill };
   return {
-    title: titleFrom(locale, 'seo', 'browseTuningTitle', params),
-    description: pickDescription(exampleArtistCandidates(locale, 'browseTuningDescription', firstTuningFirst, params)),
+    title: pickTitle(browseTuningTitleCandidates(locale, input, strings)),
+    description: pickDescription(browseTuningDescriptionCandidates(locale, input, strings)),
   };
 }
 

@@ -102,6 +102,7 @@
     "sharp": "Trop haut",
     "cents": "cents",
     "noSignal": "Jouez une note",
+    "playString": "Écouter {note} ({frequency} Hz)",
     "errors": {
       "denied": "Le navigateur bloque le micro. Autorisez-le dans les paramètres du site, puis appuyez de nouveau sur le bouton.",
       "notFound": "Aucun micro détecté.",
@@ -355,6 +356,13 @@
       "noBand": [
         "{name} : accordage, tirant de cordes et setup",
         "{name} : accordage et cordes"
+      ],
+      "bandNoStrings": [
+        "{name} : accordage et setup ({band})",
+        "{name} : accordage et setup"
+      ],
+      "noBandNoStrings": [
+        "{name} : accordage et setup"
       ]
     },
     "artistTuningsLead": {
@@ -406,11 +414,26 @@
       ]
     },
     "artistHeading": "{name} : accordage, cordes et setup guitare",
-    "browseTuningTitle": "{tuning} : morceaux et guitaristes",
+    "browseTuningTitle": {
+      "songs": "{tuning} : morceaux et guitaristes",
+      "noSongs": {
+        "one": ["{tuning} : accordage utilisé par {artists}", "{tuning} : un guitariste qui a utilisé cet accordage"],
+        "other": "{tuning} : guitaristes qui ont utilisé cet accordage"
+      }
+    },
     "browseTuningDescription": {
-      "one": "{tuning} : l'accordage de {artists} sur une partie de ses morceaux, avec son tirant de cordes et un lien vers l'accordeur.",
-      "all": "{tuning} : l'accordage de {count} guitaristes, {artists}. Avec leurs tirants de cordes et un lien vers l'accordeur.",
-      "some": "{tuning} : l'accordage de {count} guitaristes, dont {artists}. Avec leurs tirants de cordes et un lien vers l'accordeur."
+      "one": "{tuning} : accordage utilisé par {artists}, {songs} et un lien vers l'accordeur.",
+      "all": "{tuning} : {songs}, {count} guitaristes qui ont utilisé cet accordage ({artists}) et un lien vers l'accordeur.",
+      "some": "{tuning} : {songs}, {count} guitaristes qui ont utilisé cet accordage (dont {artists}) et un lien vers l'accordeur.",
+      "songCount": {
+        "one": "{count} morceau avec ses sources",
+        "other": "{count} morceaux avec leurs sources"
+      },
+      "noSongs": {
+        "one": "{tuning} : accordage utilisé par {artists}, la note de chaque corde et un lien vers l'accordeur.",
+        "all": "{tuning} : {count} guitaristes qui ont utilisé cet accordage ({artists}), la note de chaque corde et un lien vers l'accordeur.",
+        "some": "{tuning} : {count} guitaristes qui ont utilisé cet accordage (dont {artists}), la note de chaque corde et un lien vers l'accordeur."
+      }
     },
     "browseGenreTitle": [
       "Guitaristes de {genre} : accordages, cordes et setups",
@@ -547,7 +570,7 @@
         "sawmill": "Accordeur pour {instrumentLower} en Sawmill"
       },
       "howToHeading": "Accorder corde par corde",
-      "howToText": "Appuyez sur le bouton du micro et autorisez l'accès quand le navigateur le demande. Jouez les cordes une par une en les laissant sonner : l'accordeur affiche la note entendue et de combien de cents elle est trop haute ou trop basse. Quand le point s'arrête au centre et passe au vert, la corde est juste. Les boutons au-dessus sont les cordes de l'accordage choisi ; celle que vous jouez s'allume.",
+      "howToText": "Appuyez sur le bouton du micro et autorisez l'accès quand le navigateur le demande. Jouez les cordes une par une en les laissant sonner : l'accordeur affiche la note entendue et de combien de cents elle est trop haute ou trop basse. Quand le point s'arrête au centre et passe au vert, la corde est juste. Les boutons au-dessus sont les cordes de l'accordage choisi ; celle que vous jouez s'allume. Appuyez sur l'un d'eux pour entendre sa note pendant deux secondes et accorder à l'oreille.",
       "allTunings": "Tous les accordages pour {instrumentLower} :",
       "stringN": "Corde {number}",
       "tuningNotes": "Note et fréquence de chaque corde",
@@ -630,6 +653,12 @@
     "genreHeading": "Guitaristes de {genre}",
     "openTuner": "Ouvrir l'accordeur réglé sur cet accordage",
     "tuningArtists": "Guitaristes qui ont utilisé cet accordage",
+    "tuningSongs": "Morceaux dans cet accordage",
+    "songsCount": {
+      "one": "{count} morceau",
+      "other": "{count} morceaux"
+    },
+    "tuningCounts": "{artists} et {songs}",
     "empty": "Aucun guitariste dans la liste.",
     "genreDescriptions": {
       "classic_rock": "Le rock des années 60 aux années 80, souvent ancré dans le blues.",

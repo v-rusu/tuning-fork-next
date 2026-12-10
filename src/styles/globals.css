@@ -71,6 +71,11 @@ body {
   .string-button-inactive {
     @apply border-tuner-faded text-text-secondary hover:border-primary-500;
   }
+
+  /* The string whose note the page plays (StringIndicator): not the yellow of the string the tuner hears. */
+  .string-button-sounding {
+    @apply bg-accent/20 border-accent text-white;
+  }
 }
 
 @layer utilities {

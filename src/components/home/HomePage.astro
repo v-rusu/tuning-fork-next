@@ -154,7 +154,7 @@ const chip = 'px-4 py-2 bg-tuner-card rounded-lg hover:bg-tuner-faded transition
     <section class="card sm:p-6">
       <h2 class={toolHeading}>{t('tuner.heading')}</h2>
       <p class="text-sm text-text-secondary mt-1 mb-6">{t('tuner.text')}</p>
-      <HomeTuner client:load messages={tunerMessages} />
+      <HomeTuner client:load decimalSeparator={required(locale, 'tools', 'decimalSeparator')} messages={tunerMessages} />
     </section>
   </div>
 
