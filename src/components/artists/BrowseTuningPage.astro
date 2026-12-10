@@ -23,10 +23,10 @@
  *
  * The counts line links `#guitarists` and `#songs`. The number of songs is
  * `tuningSongCount`, the different titles among the rows: a song under two
- * guitarists is listed twice and counted once. Each of the two sections
- * has 72px above its heading inside it (its top padding and the heading's top
- * margin), more than the 65px of the site header, which stays at the top of
- * the window: a jump to the section shows the heading just under it.
+ * guitarists is listed twice and counted once. Both sections have a scroll
+ * margin of 80px (`scroll-mt-20`), more than the 65px of the site header,
+ * which stays at the top of the window: a jump to a section shows its heading
+ * under the header.
  *
  * Chrome, including the `<h1>`: `browse` and `artists` namespaces
  * (`./copy.ts`); the Sources heading and the citations' labels: `songs`
@@ -101,7 +101,7 @@ const jsonLd = browseTuningJsonLd(Astro.site, locale, tuning, artists);
     </nav>
 
     <!-- Header -->
-    <header>
+    <header class="mb-8">
       <h1 class="text-3xl sm:text-4xl font-bold text-white mb-3">
         {browse.t('tuningHeading', { tuning: name })}
       </h1>
@@ -136,8 +136,8 @@ const jsonLd = browseTuningJsonLd(Astro.site, locale, tuning, artists);
     </header>
 
     <!-- Artists Grid -->
-    <section id="guitarists" class="pt-8">
-      <h2 class="text-xl font-semibold text-white mt-10 mb-4">
+    <section id="guitarists" class="scroll-mt-20">
+      <h2 class="text-xl font-semibold text-white mb-4">
         {browse.t('tuningArtists', { tuning: name })}
       </h2>
       {artists.length === 0 ? (
@@ -154,9 +154,9 @@ const jsonLd = browseTuningJsonLd(Astro.site, locale, tuning, artists);
     </section>
 
     {songGroups.length > 0 && (
-      <div class="max-w-2xl space-y-10">
-        <section id="songs" class="pt-8">
-          <h2 class="text-xl font-semibold text-white mt-10 mb-4">{browse.t('tuningSongs', { tuning: name })}</h2>
+      <div class="max-w-2xl mt-10 space-y-10">
+        <section id="songs" class="scroll-mt-20">
+          <h2 class="text-xl font-semibold text-white mb-4">{browse.t('tuningSongs', { tuning: name })}</h2>
           <ul class="space-y-4">
             {songGroups.map((group) => (
               <li class="bg-tuner-card rounded-lg p-5">
