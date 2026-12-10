@@ -356,6 +356,16 @@
       "noBand": [
         "{name}: Stimmung, Saitenstärke & Gitarren-Setup",
         "{name}: Stimmung, Saiten & Setup"
+      ],
+      "bandNoStrings": [
+        "{name}: Stimmung & Gitarren-Setup ({band})",
+        "{name}: Stimmung & Setup ({band})",
+        "{name}: Stimmung & Gitarren-Setup",
+        "{name}: Stimmung & Setup"
+      ],
+      "noBandNoStrings": [
+        "{name}: Stimmung & Gitarren-Setup",
+        "{name}: Stimmung & Setup"
       ]
     },
     "artistTuningsLead": {
@@ -403,11 +413,26 @@
       ]
     },
     "artistHeading": "{name}: Stimmung, Saiten & Gitarren-Setup",
-    "browseTuningTitle": "{tuning}: Songs und Gitarristen",
+    "browseTuningTitle": {
+      "songs": "{tuning}: Songs und Gitarristen",
+      "noSongs": {
+        "one": ["{tuning}: gespielt von {artists}", "{tuning}: ein Gitarrist, der in dieser Stimmung spielte"],
+        "other": "{tuning}: Gitarristen, die in dieser Stimmung spielten"
+      }
+    },
     "browseTuningDescription": {
-      "one": "{tuning}: gespielt von {artists}, mit Saitenstärke und einem Link zum passenden Stimmgerät.",
-      "all": "{tuning}: gespielt von {count} Gitarristen, {artists}. Mit Saitenstärken und Link zum Stimmgerät.",
-      "some": "{tuning}: gespielt von {count} Gitarristen, darunter {artists}. Mit Saitenstärken und Link zum Stimmgerät."
+      "one": "{tuning}: gespielt von {artists}, dazu {songs} und ein Link zum Stimmgerät.",
+      "all": "{tuning}: {songs}, {count} Gitarristen, die in dieser Stimmung spielten ({artists}), und ein Link zum Stimmgerät.",
+      "some": "{tuning}: {songs}, {count} Gitarristen, die in dieser Stimmung spielten (darunter {artists}), und ein Link zum Stimmgerät.",
+      "songCount": {
+        "one": "1 Song mit Quellenangaben",
+        "other": "{count} Songs mit Quellenangaben"
+      },
+      "noSongs": {
+        "one": "{tuning}: gespielt von {artists}, dazu der Ton jeder Saite und ein Link zum Stimmgerät.",
+        "all": "{tuning}: {count} Gitarristen, die in dieser Stimmung spielten ({artists}), der Ton jeder Saite und ein Link zum Stimmgerät.",
+        "some": "{tuning}: {count} Gitarristen, die in dieser Stimmung spielten (darunter {artists}), der Ton jeder Saite und ein Link zum Stimmgerät."
+      }
     },
     "browseGenreTitle": [
       "{genre}-Gitarristen: Stimmungen, Saiten und Setups",
@@ -627,6 +652,12 @@
     "genreHeading": "{genre}-Gitarristen",
     "openTuner": "Stimmgerät mit dieser Stimmung öffnen",
     "tuningArtists": "Gitarristen, die in dieser Stimmung spielten",
+    "tuningSongs": "Songs in dieser Stimmung",
+    "songsCount": {
+      "one": "1 Song",
+      "other": "{count} Songs"
+    },
+    "tuningCounts": "{artists} und {songs}",
     "empty": "Keine Gitarristen eingetragen.",
     "genreDescriptions": {
       "classic_rock": "Rock der 60er- bis 80er-Jahre, oft mit Wurzeln im Blues.",

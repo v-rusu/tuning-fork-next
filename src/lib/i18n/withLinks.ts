@@ -1,8 +1,10 @@
 /**
  * A sentence of the locale files with several links in it, for the pages that
  * render one at build time: `home.tones.more` on the home page
- * (`src/components/home/HomePage.astro`) and `artists.songPages` on
- * `/artists/` (`src/components/artists/ArtistsIndexPage.astro`).
+ * (`src/components/home/HomePage.astro`), `artists.songPages` on
+ * `/artists/` (`src/components/artists/ArtistsIndexPage.astro`) and
+ * `browse.tuningCounts` on the browse-by-tuning pages
+ * (`src/components/artists/BrowseTuningPage.astro`).
  */
 import type { Locale } from '@/i18n/utils';
 import { required } from '@/lib/seo/meta-core';

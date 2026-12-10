@@ -332,6 +332,16 @@
       "noBand": [
         "{name} Tuning, String Gauge & Guitar Setup",
         "{name} Tuning & String Gauge"
+      ],
+      "bandNoStrings": [
+        "{name} Tuning & Guitar Setup ({band})",
+        "{name} Tuning & Setup ({band})",
+        "{name} Tuning & Guitar Setup",
+        "{name} Tuning & Setup"
+      ],
+      "noBandNoStrings": [
+        "{name} Tuning & Guitar Setup",
+        "{name} Tuning & Setup"
       ]
     },
     "artistTuningsLead": {
@@ -379,11 +389,32 @@
       ]
     },
     "artistHeading": "{name} Tuning, Strings & Guitar Setup",
-    "browseTuningTitle": "Songs and Guitarists in {tuning} Tuning",
+    "browseTuningTitle": {
+      "songs": "Songs and Guitarists in {tuning} Tuning",
+      "noSongs": {
+        "one": ["{tuning} Tuning as Used by {artists}", "A Guitarist Who Used {tuning} Tuning"],
+        "other": "Guitarists Who Used {tuning} Tuning"
+      }
+    },
     "browseTuningDescription": {
-      "one": "{tuning} tuning as used by {artists}, with the string gauge and a link to the {tuning} tuner.",
-      "all": "{tuning} tuning as used by {count} guitarists: {artists}. See their string gauges or open the tuner.",
-      "some": "{tuning} tuning as used by {count} guitarists, including {artists}. See their string gauges or open the tuner."
+      "one": [
+        "{tuning} tuning as used by {artists}: {songs} and a link to the {tuning} tuner.",
+        "{tuning} tuning as used by {artists}: {songs} and a link to the tuner."
+      ],
+      "all": "{tuning} tuning: {songs}, {count} guitarists who used it ({artists}), and a link to the tuner.",
+      "some": "{tuning} tuning: {songs}, {count} guitarists who used it (including {artists}), and a link to the tuner.",
+      "songCount": {
+        "one": "1 song with its sources",
+        "other": "{count} songs with their sources"
+      },
+      "noSongs": {
+        "one": [
+          "{tuning} tuning as used by {artists}: the note of each string and a link to the {tuning} tuner.",
+          "{tuning} tuning as used by {artists}: the note of each string and a link to the tuner."
+        ],
+        "all": "{tuning} tuning: {count} guitarists who used it ({artists}), the note of each string, and a link to the tuner.",
+        "some": "{tuning} tuning: {count} guitarists who used it (including {artists}), the note of each string, and a link to the tuner."
+      }
     },
     "browseGenreTitle": "{genre} Guitarists: Tunings, Strings and Setups",
     "browseGenreDescription": {
@@ -595,6 +626,12 @@
     "genreHeading": "{genre} guitarists",
     "openTuner": "Open the {tuning} tuner",
     "tuningArtists": "Guitarists who used {tuning} tuning",
+    "tuningSongs": "Songs in {tuning} tuning",
+    "songsCount": {
+      "one": "1 song",
+      "other": "{count} songs"
+    },
+    "tuningCounts": "{artists} and {songs}",
     "empty": "No guitarists listed.",
     "genreDescriptions": {
       "classic_rock": "Rock guitar from the 1960s to the 1980s, much of it rooted in the blues.",
