@@ -102,6 +102,7 @@
     "sharp": "Zu hoch",
     "cents": "Cent",
     "noSignal": "Spielen Sie einen Ton",
+    "playString": "{note} abspielen ({frequency} Hz)",
     "errors": {
       "denied": "Der Browser blockiert das Mikrofon. Erlauben Sie den Zugriff in den Website-Einstellungen und drücken Sie dann erneut die Taste.",
       "notFound": "Kein Mikrofon gefunden.",
@@ -543,7 +544,7 @@
         "sawmill": "{instrument} auf Sawmill stimmen"
       },
       "howToHeading": "Saite für Saite stimmen",
-      "howToText": "Drücken Sie die Mikrofontaste und erlauben Sie den Zugriff, wenn der Browser fragt. Spielen Sie eine Saite nach der anderen und lassen Sie sie klingen: Das Stimmgerät zeigt den erkannten Ton und wie viele Cent er zu hoch oder zu tief ist. Bleibt der Punkt in der Mitte stehen und wird grün, ist die Saite gestimmt. Die Tasten darüber sind die Saiten der gewählten Stimmung; die gespielte Saite leuchtet auf.",
+      "howToText": "Drücken Sie die Mikrofontaste und erlauben Sie den Zugriff, wenn der Browser fragt. Spielen Sie eine Saite nach der anderen und lassen Sie sie klingen: Das Stimmgerät zeigt den erkannten Ton und wie viele Cent er zu hoch oder zu tief ist. Bleibt der Punkt in der Mitte stehen und wird grün, ist die Saite gestimmt. Die Tasten darüber sind die Saiten der gewählten Stimmung; die gespielte Saite leuchtet auf. Wenn Sie eine Taste drücken, erklingt der Ton dieser Saite zwei Sekunden lang, und Sie können nach Gehör stimmen.",
       "allTunings": "Alle Stimmungen für {instrument}:",
       "stringN": "Saite {number}",
       "tuningNotes": "Ton und Frequenz jeder Saite",

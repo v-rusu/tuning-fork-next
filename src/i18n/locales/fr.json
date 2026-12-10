@@ -102,6 +102,7 @@
     "sharp": "Trop haut",
     "cents": "cents",
     "noSignal": "Jouez une note",
+    "playString": "Écouter {note} ({frequency} Hz)",
     "errors": {
       "denied": "Le navigateur bloque le micro. Autorisez-le dans les paramètres du site, puis appuyez de nouveau sur le bouton.",
       "notFound": "Aucun micro détecté.",
@@ -547,7 +548,7 @@
         "sawmill": "Accordeur pour {instrumentLower} en Sawmill"
       },
       "howToHeading": "Accorder corde par corde",
-      "howToText": "Appuyez sur le bouton du micro et autorisez l'accès quand le navigateur le demande. Jouez les cordes une par une en les laissant sonner : l'accordeur affiche la note entendue et de combien de cents elle est trop haute ou trop basse. Quand le point s'arrête au centre et passe au vert, la corde est juste. Les boutons au-dessus sont les cordes de l'accordage choisi ; celle que vous jouez s'allume.",
+      "howToText": "Appuyez sur le bouton du micro et autorisez l'accès quand le navigateur le demande. Jouez les cordes une par une en les laissant sonner : l'accordeur affiche la note entendue et de combien de cents elle est trop haute ou trop basse. Quand le point s'arrête au centre et passe au vert, la corde est juste. Les boutons au-dessus sont les cordes de l'accordage choisi ; celle que vous jouez s'allume. Appuyez sur l'un d'eux pour entendre sa note pendant deux secondes et accorder à l'oreille.",
       "allTunings": "Tous les accordages pour {instrumentLower} :",
       "stringN": "Corde {number}",
       "tuningNotes": "Note et fréquence de chaque corde",

@@ -102,6 +102,7 @@
     "sharp": "Sharp",
     "cents": "cents",
     "noSignal": "Play a note",
+    "playString": "Play {note} ({frequency} Hz)",
     "errors": {
       "denied": "The browser has blocked the microphone. Allow it in the site settings, then press the button again.",
       "notFound": "No microphone found.",
@@ -511,7 +512,7 @@
         "sawmill": "Sawmill {instrumentLower} tuner"
       },
       "howToHeading": "Tuning string by string",
-      "howToText": "Press the microphone button and allow access when the browser asks. Play one string at a time and let it ring: the tuner shows the note it hears and how many cents sharp or flat it is. When the dot stays in the middle and turns green, the string is in tune. The buttons above are the strings of the chosen tuning; the one you are playing lights up.",
+      "howToText": "Press the microphone button and allow access when the browser asks. Play one string at a time and let it ring: the tuner shows the note it hears and how many cents sharp or flat it is. When the dot stays in the middle and turns green, the string is in tune. The buttons above are the strings of the chosen tuning; the one you are playing lights up. Press one to hear its note for two seconds and tune to it by ear.",
       "allTunings": "All {instrumentLower} tunings:",
       "stringN": "String {number}",
       "tuningNotes": "Note and frequency of each string",
