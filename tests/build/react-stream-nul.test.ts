@@ -5,17 +5,21 @@
  * under Node, encodes the markup into 2048-byte views, and when a multi-byte
  * character does not fit in what is left of a view it writes the whole view,
  * the unused zero bytes at its end included. renderToString builds a string
- * and has no such view.
+ * and has no such view. renderToReadableStream of React's browser build,
+ * which `astro build` uses through the alias of scripts/react-server-alias.mjs,
+ * encodes each chunk whole and writes none either.
  *
  * Both of the installed builds are tested: the development build, which
- * Vitest loads for `react-dom/server`, and the production build, which
- * `astro build` loads (it sets NODE_ENV to production).
+ * Vitest loads for `react-dom/server` and `react-dom/server.browser`, and the
+ * production build, which `astro build` loads (it sets NODE_ENV to
+ * production).
  */
 import { createRequire } from 'node:module';
 import { dirname, join } from 'node:path';
 import { Writable } from 'node:stream';
-import { createElement, type ReactElement } from 'react';
+import { createElement, useId, type ReactElement } from 'react';
 import * as development from 'react-dom/server';
+import * as browserDevelopment from 'react-dom/server.browser';
 import { describe, expect, it } from 'vitest';
 
 const require = createRequire(import.meta.url);
@@ -24,6 +28,10 @@ const production = {
   ...require(join(cjs, 'react-dom-server-legacy.node.production.min.js')),
   ...require(join(cjs, 'react-dom-server.node.production.min.js')),
 } as typeof development;
+const browserProduction = {
+  ...require(join(cjs, 'react-dom-server-legacy.browser.production.min.js')),
+  ...require(join(cjs, 'react-dom-server.browser.production.min.js')),
+} as typeof browserDevelopment;
 
 /** The size of the views react-dom 18's Node stream writer encodes into (`VIEW_SIZE`). */
 const VIEW = 2048;
@@ -53,11 +61,16 @@ function padForBoundary(server: typeof development) {
   return pad;
 }
 
-/** Every byte that renderToPipeableStream writes for `node`. */
-function pipeableBytes(server: typeof development, node: ReactElement): Promise<Buffer> {
+/** Every byte that renderToPipeableStream writes for `node`, once all is ready, as @astrojs/react pipes it. */
+function pipeableBytes(
+  server: typeof development,
+  node: ReactElement,
+  options?: { identifierPrefix?: string },
+): Promise<Buffer> {
   return new Promise((resolve, reject) => {
     const chunks: Buffer[] = [];
     const stream = server.renderToPipeableStream(node, {
+      ...options,
       onShellError: reject,
       onError: reject,
       onAllReady() {
@@ -78,25 +91,52 @@ function pipeableBytes(server: typeof development, node: ReactElement): Promise<
   });
 }
 
+/**
+ * Every byte that renderToReadableStream writes for `node`, read to the end
+ * as @astrojs/react reads it (without waiting for `allReady`).
+ */
+async function readableBytes(
+  server: typeof browserDevelopment,
+  node: ReactElement,
+  options?: { identifierPrefix?: string },
+): Promise<Buffer> {
+  const stream = await server.renderToReadableStream(node, options);
+  const reader = stream.getReader();
+  const chunks: Buffer[] = [];
+  for (;;) {
+    const { done, value } = await reader.read();
+    if (done) return Buffer.concat(chunks);
+    chunks.push(Buffer.from(value));
+  }
+}
+
+/** A component that writes a `useId` id, as the metronome does for its labels. */
+function Labelled() {
+  const id = useId();
+  return createElement('label', { htmlFor: `${id}-bpm` }, 'BPM');
+}
+
 const nulOffsets = (bytes: Buffer) => [...bytes.keys()].filter((i) => bytes[i] === 0);
+const withoutNul = (bytes: Buffer) => Buffer.from(bytes.filter((byte) => byte !== 0));
 
 function bugGone(server: typeof development, build: string) {
   return (
     `react-dom ${server.version} (${build} build): renderToPipeableStream wrote no NUL byte for a two-byte ` +
     `character at byte ${VIEW - 1}, the last byte of the 2048-byte view of react-dom 18.3.1. The bug is gone: ` +
     'React fixed it in 19.0.0 (react/react#26228, "[Fizz Node] Fix null bytes written at text chunk boundaries"). ' +
-    'Reconsider then: agents.md, "Build: control bytes in the HTML", which says the islands render through this ' +
-    'writer and why the build checks for control bytes; astro.config.mjs keeps controlBytesCheck() as a guard ' +
-    'against control bytes from any source, and any renderer setting added there to avoid this bug can go. ' +
-    'Then make this test assert that no NUL is written.'
+    'Reconsider then: in astro.config.mjs, reactServerAliasForBuild() (scripts/react-server-alias.mjs), which ' +
+    "makes the build render with renderToReadableStream of React's browser build only to avoid this writer, can go, " +
+    'after every page built without it is compared with a build with it; controlBytesCheck() stays, as a guard ' +
+    'against control bytes from any source. Update agents.md, "Build: control bytes in the HTML", which explains ' +
+    'the alias by this bug. Then make this test assert that no NUL is written.'
   );
 }
 
-for (const [build, server] of [
-  ['development', development],
-  ['production', production],
+for (const [build, server, browser] of [
+  ['development', development, browserDevelopment],
+  ['production', production, browserProduction],
 ] as const) {
-  describe(`react-dom/server, ${build} build`, () => {
+  describe(`react-dom/server and react-dom/server.browser, ${build} builds`, () => {
     it('is the Node build, the one @astrojs/react uses under Node: renderToPipeableStream, no renderToReadableStream', () => {
       // @astrojs/react 4.4.2 (server.js) takes renderToReadableStream when the
       // module has it, else renderToPipeableStream.
@@ -130,6 +170,31 @@ for (const [build, server] of [
       for (const other of [pad - 1, pad + 1]) {
         expect(nulOffsets(await pipeableBytes(server, element(other))), `padding ${other}`).toEqual([]);
       }
+    });
+
+    it('renderToReadableStream of react-dom/server.browser writes no NUL, and the same bytes as the other two less the NUL', async () => {
+      // The whole output, byte for byte, of the same element with the same
+      // padding: this element has no Suspense boundary and no useId, so the
+      // three renderers write the same markup.
+      const pad = padForBoundary(server);
+      const bytes = await readableBytes(browser, element(pad));
+      expect(nulOffsets(bytes)).toEqual([]);
+      expect(offsetOfE(bytes.toString('utf8'))).toBe(VIEW - 1);
+      const piped = await pipeableBytes(server, element(pad));
+      expect(bytes).toEqual(withoutNul(piped));
+      expect(bytes).toEqual(bytesOf(server.renderToString(element(pad))));
+    });
+
+    it('renderToReadableStream with the island\'s identifierPrefix writes the useId ids of renderToPipeableStream; renderToString as @astrojs/react calls it does not', async () => {
+      // @astrojs/react 4.4.2 passes the island's prefix to both stream
+      // renderers and to the browser's hydrateRoot, but calls
+      // renderToString(vnode) without it (experimentalDisableStreaming).
+      const options = { identifierPrefix: 'r5' };
+      const readable = (await readableBytes(browser, createElement(Labelled), options)).toString('utf8');
+      const piped = (await pipeableBytes(server, createElement(Labelled), options)).toString('utf8');
+      expect(readable).toBe('<label for=":r5R0:-bpm">BPM</label>');
+      expect(piped).toBe(readable);
+      expect(server.renderToString(createElement(Labelled))).toBe('<label for=":R0:-bpm">BPM</label>');
     });
   });
 }
