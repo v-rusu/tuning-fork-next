@@ -2,8 +2,14 @@
  * The title of an artist page (`artistTitle` and `artistMeta` in
  * `src/lib/seo/meta.ts`): it names strings only when the artist has a strings
  * entry. An artist with `"strings": []` takes `seo.artistTitle.bandNoStrings`
- * or `.noBandNoStrings`, which name the gear and the setup instead, so every
- * such artist must have both on the page.
+ * or `.noBandNoStrings`: the forms of `.band` and `.noBand` with the strings
+ * and the gauge taken out and no other word put in. They say "setup" in en, de
+ * and fr and "equipo" (the gear) in es, so every such artist must have setup
+ * notes and gear on the page.
+ *
+ * The checks on the real artist files hold for any data; the two cases (with
+ * and without a band) are checked on made-up artists, so none of them needs
+ * a real artist without strings.
  *
  * Vitest runs without the `@/` alias that `meta.ts` and the modules it uses
  * import by: the mocks hand them the real modules.
@@ -35,9 +41,15 @@ const STRINGS_WORDS: Record<Locale, RegExp> = {
   fr: /\bcordes?\b|\btirant/i,
 };
 
-/** The page's words for the gear (`artists.gear`) and the setup (`artists.gearNotes`). */
-const GEAR_WORDS: Record<Locale, RegExp> = { en: /\bgear\b/i, es: /\bequipo\b/i, de: /\bequipment\b/i, fr: /\bmatériel\b/i };
-const SETUP_WORDS: Record<Locale, RegExp> = { en: /\bsetup\b/i, es: /\bajuste\b/i, de: /\bsetup\b/i, fr: /\bréglages\b/i };
+/**
+ * What the forms without strings say instead: the setup in en, de and fr
+ * ("Guitar Setup", "Gitarren-Setup", "setup"), and in es "equipo", the word of
+ * the page's gear heading (`artists.gear`).
+ */
+const NO_STRINGS_WORDS: Record<Locale, RegExp> = { en: /\bsetup\b/i, es: /\bequipo\b/i, de: /\bsetup\b/i, fr: /\bsetup\b/i };
+
+/** The words of a form, placeholders included. */
+const words = (form: string) => form.toLocaleLowerCase().split(/[^\p{L}]+/u).filter(Boolean);
 
 const MAX_TITLE = 70;
 const MAX_BRANDED_TITLE = 60;
@@ -50,28 +62,39 @@ function expectWithinLengthRule(title: string) {
   if (title.endsWith(BRAND_SUFFIX)) expect(length(title)).toBeLessThanOrEqual(MAX_BRANDED_TITLE);
 }
 
-/**
- * The title worked out here from the locale file: the case by band and strings
- * entry, then the first form of at most 70 characters, branded within 60.
- */
-function expectedTitle(locale: Locale, artist: { name: string; band?: string; strings: unknown[] }): string {
+/** What `artistTitle` reads of an artist. */
+type TitleArtist = Parameters<typeof artistTitle>[1];
+
+/** The forms of an artist's case: by band, and by strings entry. */
+function formsOf(locale: Locale, artist: TitleArtist): string[] {
   const forms = LOCALES[locale].seo.artistTitle;
-  const list = artist.band
-    ? artist.strings.length > 0 ? forms.band : forms.bandNoStrings
-    : artist.strings.length > 0 ? forms.noBand : forms.noBandNoStrings;
-  const filled = list.map((form) => form.replace('{name}', artist.name).replace('{band}', artist.band ?? ''));
-  const title = filled.find((candidate) => length(candidate) <= MAX_TITLE)!;
+  if (artist.band) return artist.strings.length > 0 ? forms.band : forms.bandNoStrings;
+  return artist.strings.length > 0 ? forms.noBand : forms.noBandNoStrings;
+}
+
+/** The first of `forms`, filled, of at most 70 characters; undefined when none fits. */
+const firstFit = (forms: string[], artist: TitleArtist) =>
+  forms
+    .map((form) => form.replace('{name}', artist.name).replace('{band}', artist.band ?? ''))
+    .find((candidate) => length(candidate) <= MAX_TITLE);
+
+/** The title worked out here from the locale file: the first form of the artist's case that fits, branded within 60. */
+function expectedTitle(locale: Locale, artist: TitleArtist): string {
+  const title = firstFit(formsOf(locale, artist), artist);
+  if (title === undefined) throw new Error(`no form fits ${artist.name}`);
   return length(title + BRAND_SUFFIX) <= MAX_BRANDED_TITLE ? title + BRAND_SUFFIX : title;
 }
 
+/** Made-up artists: short and long names, with and without a band. */
+const SHORT_NAME = 'Ann Lee';
+const LONG_NAME = 'Bartholomew Featherstone & Ines Oakhurst';
+const SHORT_BAND = 'The Fens';
+const LONG_BAND = 'The Quiet Unravelling Orchestra';
+const madeUp = (name: string, band: string | undefined, strings: TitleArtist['strings']): TitleArtist => ({ name, band, strings });
+const A_STRINGS_ENTRY: TitleArtist['strings'] = [{ brand: 'Maker', set: 'Regular', gauges: [0.01, 0.046], range: true, sources: ['mag'] }];
+
 describe('artist titles', () => {
   const artists = getAllArtists();
-  const withoutStrings = artists.filter((artist) => artist.strings.length === 0);
-
-  it('the real data has artists without strings, with and without a band', () => {
-    expect(withoutStrings.some((artist) => artist.band)).toBe(true);
-    expect(withoutStrings.some((artist) => !artist.band)).toBe(true);
-  });
 
   for (const locale of locales) {
     it(`${locale}: names strings if and only if the artist has a strings entry`, () => {
@@ -90,24 +113,63 @@ describe('artist titles', () => {
       }
     });
 
-    it(`${locale}: every form without strings names the gear and no strings, and the longer ones the setup`, () => {
+    it(`${locale}: the forms without strings are the forms with strings less the strings: no new word`, () => {
       const forms = LOCALES[locale].seo.artistTitle;
+      const present = new Set([...forms.band, ...forms.noBand].flatMap(words));
       for (const key of ['bandNoStrings', 'noBandNoStrings'] as const) {
-        expect(forms[key].length).toBeGreaterThan(1);
+        expect(forms[key].length).toBeGreaterThan(0);
         for (const form of forms[key]) {
           expect(form.startsWith('{name}'), form).toBe(true);
-          expect(GEAR_WORDS[locale].test(form), form).toBe(true);
           expect(STRINGS_WORDS[locale].test(form), form).toBe(false);
+          expect(NO_STRINGS_WORDS[locale].test(form), form).toBe(true);
+          expect(words(form).filter((word) => !present.has(word)), form).toEqual([]);
         }
-        expect(SETUP_WORDS[locale].test(forms[key][0]), forms[key][0]).toBe(true);
+      }
+      expect(forms.bandNoStrings.some((form) => form.includes('({band})'))).toBe(true);
+      expect(forms.bandNoStrings.some((form) => !form.includes('{band}'))).toBe(true);
+    });
+
+    it(`${locale}: made-up artists, short and long names, with and without a band`, () => {
+      for (const name of [SHORT_NAME, LONG_NAME]) {
+        for (const band of [SHORT_BAND, LONG_BAND, undefined]) {
+          const withoutStrings = madeUp(name, band, []);
+          const title = artistTitle(locale, withoutStrings);
+          expect(title).toBe(expectedTitle(locale, withoutStrings));
+          expectWithinLengthRule(title);
+          expect(title.startsWith(name), title).toBe(true);
+          expect(STRINGS_WORDS[locale].test(title), title).toBe(false);
+          expect(NO_STRINGS_WORDS[locale].test(title), title).toBe(true);
+          if (band && name === SHORT_NAME) expect(title, title).toContain(`(${band})`);
+          if (!band) expect(title, title).not.toContain('(');
+        }
+        // With a strings entry the same made-up artists name strings. Not the long name with a band: the
+        // `band` forms with strings fit it only in en with the short band, and throw in es, de and fr.
+        for (const band of name === SHORT_NAME ? [SHORT_BAND, undefined] : [undefined]) {
+          const withStrings = madeUp(name, band, A_STRINGS_ENTRY);
+          const title = artistTitle(locale, withStrings);
+          expect(title).toBe(expectedTitle(locale, withStrings));
+          expect(STRINGS_WORDS[locale].test(title), title).toBe(true);
+        }
+      }
+    });
+
+    it(`${locale}: any name the forms with strings fit, the forms without strings fit too`, () => {
+      for (let size = 1; size <= MAX_TITLE; size++) {
+        const name = 'x'.repeat(size);
+        for (const band of [SHORT_BAND, LONG_BAND, undefined]) {
+          const withStrings = madeUp(name, band, A_STRINGS_ENTRY);
+          const withoutStrings = madeUp(name, band, []);
+          if (firstFit(formsOf(locale, withStrings), withStrings) === undefined) continue;
+          expect(firstFit(formsOf(locale, withoutStrings), withoutStrings), `${size} ${band}`).toBeDefined();
+        }
       }
     });
   }
 
-  it('every artist without strings has gear and setup notes, which the forms without strings name', () => {
-    for (const artist of withoutStrings) {
-      expect(artist.gear.length, artist.slug).toBeGreaterThan(0);
+  it('every artist without strings has setup notes and gear, which the forms without strings name (setup; es "equipo")', () => {
+    for (const artist of artists.filter((a) => a.strings.length === 0)) {
       expect(artist.text.setup.length, artist.slug).toBeGreaterThan(0);
+      expect(artist.gear.length, artist.slug).toBeGreaterThan(0);
     }
   });
 
@@ -115,22 +177,6 @@ describe('artist titles', () => {
     for (const locale of locales) {
       const titles = artists.map((artist) => artistTitle(locale, artist));
       expect(new Set(titles).size).toBe(titles.length);
-    }
-  });
-
-  it('a made-up artist without strings, with a long name and band, gets a title within the length rule', () => {
-    const name = 'Bartholomew Featherstone & Ines Oakhurst';
-    const band = 'The Quiet Unravelling Orchestra';
-    expect(length(name)).toBeGreaterThan(Math.max(...artists.map((artist) => length(artist.name))));
-    expect(length(band)).toBeGreaterThan(Math.max(...artists.map((artist) => length(artist.band ?? ''))));
-    for (const locale of locales) {
-      for (const madeUp of [{ name, band, strings: [] }, { name, band: undefined, strings: [] }]) {
-        const title = artistTitle(locale, madeUp);
-        expectWithinLengthRule(title);
-        expect(title.startsWith(name), title).toBe(true);
-        expect(STRINGS_WORDS[locale].test(title), title).toBe(false);
-        expect(GEAR_WORDS[locale].test(title), title).toBe(true);
-      }
     }
   });
 });

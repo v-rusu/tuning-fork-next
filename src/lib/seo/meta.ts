@@ -274,10 +274,11 @@ export function artistsIndexMeta(locale: Locale, artists: Artist[]): PageMeta {
 /**
  * The title of `/artists/{artist}/`: the name and the first band
  * (`seo.artistTitle.band`), or the name alone (`.noBand`). An artist without a
- * strings entry takes `.bandNoStrings` or `.noBandNoStrings` instead, which
- * name no strings and no gauge, only the tunings, the gear and the setup;
- * `tests/artists/artistTitle.test.ts` checks that every such artist has gear
- * and setup notes.
+ * strings entry takes `.bandNoStrings` or `.noBandNoStrings` instead: the same
+ * forms with the strings and the gauge taken out and no other word put in, so
+ * they name the tuning and the setup (en, de, fr) or the gear ("equipo", es).
+ * `tests/artists/artistTitle.test.ts` checks that every such artist has setup
+ * notes and gear.
  */
 export function artistTitle(locale: Locale, artist: Pick<Artist, 'name' | 'band' | 'strings'>): string {
   const params: Params = artist.band ? { name: artist.name, band: artist.band } : { name: artist.name };

@@ -357,14 +357,11 @@
         "{name} : accordage et cordes"
       ],
       "bandNoStrings": [
-        "{name} : accordage, matériel et réglages ({band})",
-        "{name} : accordage et matériel ({band})",
-        "{name} : accordage, matériel et réglages",
-        "{name} : accordage et matériel"
+        "{name} : accordage et setup ({band})",
+        "{name} : accordage et setup"
       ],
       "noBandNoStrings": [
-        "{name} : accordage, matériel et réglages",
-        "{name} : accordage et matériel"
+        "{name} : accordage et setup"
       ]
     },
     "artistTuningsLead": {

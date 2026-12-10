@@ -333,14 +333,14 @@
         "{name} Tuning & String Gauge"
       ],
       "bandNoStrings": [
-        "{name} Tuning, Gear & Setup ({band})",
-        "{name} Tuning & Gear ({band})",
-        "{name} Tuning, Gear & Setup",
-        "{name} Tuning & Gear"
+        "{name} Tuning & Guitar Setup ({band})",
+        "{name} Tuning & Setup ({band})",
+        "{name} Tuning & Guitar Setup",
+        "{name} Tuning & Setup"
       ],
       "noBandNoStrings": [
-        "{name} Tuning, Gear & Setup",
-        "{name} Tuning & Gear"
+        "{name} Tuning & Guitar Setup",
+        "{name} Tuning & Setup"
       ]
     },
     "artistTuningsLead": {

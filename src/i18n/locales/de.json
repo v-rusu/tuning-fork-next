@@ -357,14 +357,14 @@
         "{name}: Stimmung, Saiten & Setup"
       ],
       "bandNoStrings": [
-        "{name}: Stimmung, Equipment & Setup ({band})",
-        "{name}: Stimmung & Equipment ({band})",
-        "{name}: Stimmung, Equipment & Setup",
-        "{name}: Stimmung & Equipment"
+        "{name}: Stimmung & Gitarren-Setup ({band})",
+        "{name}: Stimmung & Setup ({band})",
+        "{name}: Stimmung & Gitarren-Setup",
+        "{name}: Stimmung & Setup"
       ],
       "noBandNoStrings": [
-        "{name}: Stimmung, Equipment & Setup",
-        "{name}: Stimmung & Equipment"
+        "{name}: Stimmung & Gitarren-Setup",
+        "{name}: Stimmung & Setup"
       ]
     },
     "artistTuningsLead": {

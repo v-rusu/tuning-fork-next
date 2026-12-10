@@ -357,13 +357,10 @@
         "{name}: afinación y cuerdas"
       ],
       "bandNoStrings": [
-        "{name}: afinación, equipo y ajuste ({band})",
         "{name}: afinación y equipo ({band})",
-        "{name}: afinación, equipo y ajuste",
         "{name}: afinación y equipo"
       ],
       "noBandNoStrings": [
-        "{name}: afinación, equipo y ajuste",
         "{name}: afinación y equipo"
       ]
     },
