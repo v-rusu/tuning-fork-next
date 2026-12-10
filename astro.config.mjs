@@ -3,6 +3,8 @@ import react from '@astrojs/react';
 import tailwind from '@astrojs/tailwind';
 import sitemap from '@astrojs/sitemap';
 import { lastmodSerializer, readArtistDates } from './scripts/sitemap-lastmod.mjs';
+import { controlBytesCheck } from './scripts/control-bytes.mjs';
+import { reactServerAliasForBuild } from './scripts/react-server-alias.mjs';
 
 const defaultLocale = 'en';
 const locales = ['en', 'es', 'de', 'fr'];
@@ -40,12 +42,37 @@ export default defineConfig({
     format: 'directory',
   },
   integrations: [
+    // `astro build` renders the React islands with renderToReadableStream.
+    // @astrojs/react renders an island with renderToReadableStream when
+    // `react-dom/server` has it, else with renderToPipeableStream. React's Node
+    // build, which Node resolves `react-dom/server` to, has only the second,
+    // and its writer in react-dom 18 writes NUL bytes before a multi-byte
+    // character that falls on the end of its 2048-byte buffer.
+    // reactServerAliasForBuild() (scripts/react-server-alias.mjs) adds a Vite
+    // alias for the build only that points exactly `react-dom/server` at
+    // React's browser build, which has renderToReadableStream and writes no
+    // such byte. The built pages are byte for byte those the default renderer
+    // writes, less the stray NUL bytes (with the `uid` of each island and the
+    // hashes of /_astro/ names set aside, which can differ between two builds
+    // of the same code). `astro dev` fails with the alias, so it keeps the Node
+    // renderer. The integration's experimental option
+    // `experimentalDisableStreaming` is not used: it calls renderToString
+    // without the island's id prefix, so useId gives other ids in the HTML
+    // than in the browser. agents.md, "Build: control bytes in the HTML", has
+    // the details.
     react(),
+    reactServerAliasForBuild(),
     tailwind(),
     sitemap({
       filter: (page) => !isRedirectStub(page),
       serialize: lastmodSerializer(artistDates, { defaultLocale, locales }),
     }),
+    // Last, after every file is written: fails the build if a built .html
+    // file holds a control byte other than tab, line feed and carriage return,
+    // such as the NUL bytes react-dom 18's stream writer can put before an
+    // accented letter (scripts/control-bytes.mjs; agents.md, "Build: control
+    // bytes in the HTML"). It changes no file.
+    controlBytesCheck(),
   ],
   i18n: {
     defaultLocale,
