@@ -39,9 +39,10 @@ export const STRING_TONE_WAVEFORM: WaveformType = 'triangle';
 export const TONE_FADE_MS = 120;
 
 /**
- * Room for the audio path, in ms: the tone reaches the speaker, and the sound
- * the microphone picks up reaches the analyser, some tens of milliseconds late
- * on a phone's or a laptop's own speaker and microphone.
+ * Room for the audio path, in ms: the time the tone takes to reach the
+ * speaker, and the microphone's sound to reach the analyser, which the page
+ * does not measure. A margin, not a measurement; a Bluetooth speaker can be
+ * slower than that.
  */
 export const AUDIO_PATH_MS = 100;
 
