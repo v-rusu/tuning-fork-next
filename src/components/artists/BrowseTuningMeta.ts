@@ -4,7 +4,7 @@
  * `browseTuningMeta` in `src/lib/seo/meta.ts` calls these with the `seo`
  * templates and takes the first candidate that meets the length rules (title
  * at most 70 characters, description 70 to 160). Pure code without imports,
- * so `tests/artists/browseTuningMeta.test.ts` checks it on the locale files.
+ * so `tests/artists/browseTuning.test.ts` checks it on the locale files.
  *
  * Each text says only what its page shows: the tuning, the songs in it with
  * their sources where the page lists songs, the guitarists who used it, the
@@ -19,7 +19,7 @@
  * - `browseTuningDescription.one`, `.all` and `.some`: the description of a
  *   page that lists songs, naming one guitarist (the only one), all of them or
  *   some of them; `{songs}` is `browseTuningDescription.songCount.one` or
- *   `.other` ("77 songs with their sources"), a whole template per plural
+ *   `.other` ("72 songs with their sources"), a whole template per plural
  *   form; `browseTuningDescription.noSongs.one`, `.all` and `.some`: the same
  *   for a page without songs, with no `{songs}`.
  *
@@ -41,7 +41,7 @@ export interface BrowseTuningInput {
   tuning: string;
   /** The guitarists of the page, in the order the description may name them; at least one. */
   artists: string[];
-  /** The number of songs the page lists (its rows). */
+  /** The number of songs the page lists: `tuningSongCount`, the different titles among its rows. */
   songs: number;
 }
 

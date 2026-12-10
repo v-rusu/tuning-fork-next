@@ -21,7 +21,9 @@
  * URL, and `PageCite` and `PageSources` (`src/components/songs/`) show them.
  * A song's note stays on the artist and song pages.
  *
- * The counts line links `#guitarists` and `#songs`. Each of the two sections
+ * The counts line links `#guitarists` and `#songs`. The number of songs is
+ * `tuningSongCount`, the different titles among the rows: a song under two
+ * guitarists is listed twice and counted once. Each of the two sections
  * has 72px above its heading inside it (its top padding and the heading's top
  * margin), more than the 65px of the site header, which stays at the top of
  * the window: a jump to the section shows the heading just under it.
@@ -35,7 +37,7 @@ import BaseLayout from '@/layouts/BaseLayout.astro';
 import { getLocalizedPath, type Locale } from '@/i18n/utils';
 import { getArtistsByTuning } from '@/lib/data/artists';
 import type { Tuning } from '@/lib/data/instruments';
-import { getTuningSongs, tuningSongParts } from '@/lib/data/tuningSongs';
+import { getTuningSongs, tuningSongCount, tuningSongParts } from '@/lib/data/tuningSongs';
 import { withLinks } from '@/lib/i18n/withLinks';
 import { browseTuningMeta } from '@/lib/seo/meta';
 import { songPath } from '@/lib/seo/songs';
@@ -60,7 +62,7 @@ const name = tuningName(locale, tuning);
 const artists = getArtistsByTuning(tuning);
 const groups = getTuningSongs(tuning);
 const { sources, cites } = pageSources(tuningSongParts(groups));
-const songCount = groups.reduce((sum, group) => sum + group.rows.length, 0);
+const songCount = tuningSongCount(groups);
 
 const artistsCount = artistsCopy.count('artistsCount', artists.length);
 // Each count links to its section; a page without songs shows the guitarist count alone, as text.

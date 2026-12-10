@@ -63,3 +63,15 @@ export function getTuningSongs(tuning: Tuning): TuningSongGroup[] {
 export function tuningSongParts(groups: TuningSongGroup[]): SongPart[] {
   return groups.flatMap((group) => group.rows.map((row) => row.part));
 }
+
+/**
+ * The number of songs the page lists: the number of different titles among
+ * its rows (exact strings). A song that two guitarists of the page played has
+ * a row under each and counts once (Until It Sleeps, under James Hetfield and
+ * Kirk Hammett). The limit of the rule: two different songs with the same
+ * title would count as one. The counts line, the title and the description
+ * take this number; the list keeps every row.
+ */
+export function tuningSongCount(groups: TuningSongGroup[]): number {
+  return new Set(groups.flatMap((group) => group.rows.map((row) => row.part.song.title))).size;
+}

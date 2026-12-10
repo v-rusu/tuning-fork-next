@@ -304,7 +304,9 @@ export function artistHeading(locale: Locale, artist: Artist): string {
 
 /**
  * `/browse/tuning/{tuning}/`: `artists` are the page's guitarists and `songs`
- * the number of songs it lists. The title has the word for songs only when
+ * the number of songs it lists (`tuningSongCount` in
+ * `src/lib/data/tuningSongs.ts`: different titles, so a song under two
+ * guitarists counts once). The title has the word for songs only when
  * there are songs; the wording and the order of the candidates are in
  * `src/components/artists/BrowseTuningMeta.ts`. Artists who list this tuning
  * first (`tunings[0]`) are named first.

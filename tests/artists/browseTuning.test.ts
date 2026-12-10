@@ -4,7 +4,8 @@
  * files and against the catalogue, and their titles and descriptions
  * (`src/components/artists/BrowseTuningMeta.ts`) on the real `seo` strings of
  * the four locale files. The tests check rules on today's files, not today's
- * numbers: an artist or a song added changes nothing here.
+ * numbers or which pages have songs: an artist or a song added changes
+ * nothing here. What a page without songs does is shown on made-up data.
  */
 import { readdirSync, readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
@@ -12,12 +13,11 @@ import en from '../../src/i18n/locales/en.json';
 import es from '../../src/i18n/locales/es.json';
 import de from '../../src/i18n/locales/de.json';
 import fr from '../../src/i18n/locales/fr.json';
-import { getAllUsedTunings, getArtistsByTuning, guitarTunings, type Artist } from '../../src/lib/data/artists';
-import { getAllSongs, getSongBySlug, getSongOfEntry } from '../../src/lib/data/bands';
+import { getAllArtists, getAllUsedTunings, getArtistsByTuning, guitarTunings, type Artist, type ArtistSong } from '../../src/lib/data/artists';
+import { getAllSongs, getSongBySlug, getSongOfEntry, type Song } from '../../src/lib/data/bands';
 import type { Tuning } from '../../src/lib/data/instruments';
-import { getTuningSongs, tuningSongGroups, tuningSongParts } from '../../src/lib/data/tuningSongs';
+import { getTuningSongs, tuningSongCount, tuningSongGroups, tuningSongParts } from '../../src/lib/data/tuningSongs';
 import { pageSources } from '../../src/lib/songs/sources';
-import { startsWithVowel } from '../../src/components/artists/sourcedDescription';
 import {
   browseTuningDescriptionCandidates,
   browseTuningTitleCandidates,
@@ -56,14 +56,42 @@ const directRead = (tuning: Tuning) =>
 const rowKeys = (tuning: Tuning) =>
   getTuningSongs(tuning).flatMap((group) => group.rows.map((row) => `${group.artist.name} | ${row.part.song.title}`));
 
+/** The number of different titles among the song entries of the files in this tuning, read directly. */
+const directTitleCount = (tuning: Tuning) =>
+  new Set(RAW.flatMap(([, artist]) => artist.songs.filter((song) => song.tuning === tuning.id).map((song) => song.title))).size;
+
+// ---------------------------------------------------------------- made-up pages
+
+const tuningById = (id: string) => guitarTunings.find((tuning) => tuning.id === id)!;
+const DROP_D = tuningById('dropD');
+const STANDARD = tuningById('standard');
+
+/**
+ * A made-up guitarist: a real artist object with another name and these
+ * songs, each citing the first source of that artist's file.
+ */
+function madeUpArtist(name: string, songs: { title: string; tuning: Tuning; band?: string }[]): Artist {
+  const base = getAllArtists()[0];
+  return {
+    ...base,
+    name,
+    slug: name.toLowerCase().replace(/[^a-z0-9]+/g, '-'),
+    songs: songs.map(
+      (song): ArtistSong => ({
+        title: song.title,
+        ref: { kind: 'site', tuning: song.tuning },
+        ...(song.band !== undefined && { band: song.band }),
+        sources: [base.sources[0].id],
+      }),
+    ),
+  };
+}
+
 // ---------------------------------------------------------------- the songs of a page
 
 describe('browse-by-tuning pages: the songs', () => {
-  it('there are pages, and at least one of them lists songs and one lists none (else these tests say little)', () => {
-    const pages = getAllUsedTunings();
-    expect(pages.length).toBeGreaterThan(0);
-    expect(pages.some((tuning) => directRead(tuning).length > 0)).toBe(true);
-    expect(pages.some((tuning) => directRead(tuning).length === 0)).toBe(true);
+  it('there are pages to check (else the tests on the real files say nothing)', () => {
+    expect(getAllUsedTunings().length).toBeGreaterThan(0);
   });
 
   it('every page lists exactly the song entries in its tuning that a direct read of the files gives: count and titles', () => {
@@ -90,13 +118,58 @@ describe('browse-by-tuning pages: the songs', () => {
     }
   });
 
-  it('a tuning without songs gives no rows and no group', () => {
+  it('the number of songs of every page is the number of different titles a direct read of the files gives', () => {
+    for (const tuning of getAllUsedTunings()) {
+      expect(tuningSongCount(getTuningSongs(tuning)), tuning.slug).toBe(directTitleCount(tuning));
+    }
+  });
+
+  it('a tuning without songs in the files gives no rows, no group and no song', () => {
     for (const tuning of guitarTunings.filter((tuning) => directRead(tuning).length === 0)) {
       expect(getTuningSongs(tuning), tuning.slug).toEqual([]);
     }
-    const dropB = guitarTunings.find((tuning) => tuning.id === 'dropB')!;
-    const someone: Artist = { ...getArtistsByTuning(dropB)[0], songs: [] };
-    expect(tuningSongGroups([someone], dropB, () => undefined)).toEqual([]);
+  });
+
+  it('made up: a page whose guitarists have no song in its tuning has no rows, no Sources and no song to count', () => {
+    const artists = [madeUpArtist('Test Player', [{ title: 'Elsewhere', tuning: STANDARD }]), madeUpArtist('Other Player', [])];
+    const groups = tuningSongGroups(artists, DROP_D, () => undefined);
+    expect(groups).toEqual([]);
+    expect(tuningSongParts(groups)).toEqual([]);
+    expect(pageSources(tuningSongParts(groups)).sources).toEqual([]);
+    expect(tuningSongCount(groups)).toBe(0);
+  });
+
+  it('made up: a title two guitarists share is a row under each and counts once', () => {
+    const artists = [
+      madeUpArtist('Test Player', [
+        { title: 'Shared Song', tuning: DROP_D },
+        { title: 'Own Song', tuning: DROP_D },
+        { title: 'Elsewhere', tuning: STANDARD },
+      ]),
+      madeUpArtist('Other Player', [{ title: 'Shared Song', tuning: DROP_D }]),
+    ];
+    const groups = tuningSongGroups(artists, DROP_D, () => undefined);
+    expect(groups.map((group) => [group.artist.name, group.rows.map((row) => row.part.song.title)])).toEqual([
+      ['Test Player', ['Shared Song', 'Own Song']],
+      ['Other Player', ['Shared Song']],
+    ]);
+    expect(tuningSongParts(groups)).toHaveLength(3);
+    expect(tuningSongCount(groups)).toBe(2);
+  });
+
+  it('made up: a row carries the song page its entry has, and none where there is none', () => {
+    const artist = madeUpArtist('Test Player', [
+      { title: 'Published', tuning: DROP_D, band: 'Test Band' },
+      { title: 'Unpublished', tuning: DROP_D, band: 'Test Band' },
+      { title: 'Solo', tuning: DROP_D },
+    ]);
+    const song = { slug: 'test-band-published', title: 'Published' } as Song;
+    const groups = tuningSongGroups([artist], DROP_D, (entry) => (entry.title === 'Published' ? song : undefined));
+    expect(groups[0].rows.map((row) => [row.part.song.title, row.part.song.band, row.song])).toEqual([
+      ['Published', 'Test Band', song],
+      ['Unpublished', 'Test Band', undefined],
+      ['Solo', undefined, undefined],
+    ]);
   });
 
   it('a linked row links a song page of the catalogue, the song its entry is a part of', () => {
@@ -113,12 +186,10 @@ describe('browse-by-tuning pages: the songs', () => {
   });
 
   it('every entry the catalogue has a page for is linked, and only those', () => {
-    let linked = 0;
     for (const tuning of getAllUsedTunings()) {
       const rows = getTuningSongs(tuning).flatMap((group) => group.rows);
       for (const row of rows) {
         expect(row.song, `${tuning.slug}: ${row.part.artist.name} ${row.part.song.title}`).toBe(getSongOfEntry(row.part.song));
-        if (row.song) linked++;
       }
       // From the catalogue's side: each part of a published song in this tuning is a linked row.
       for (const song of getAllSongs()) {
@@ -128,7 +199,6 @@ describe('browse-by-tuning pages: the songs', () => {
         }
       }
     }
-    expect(linked, 'some rows are linked').toBeGreaterThan(0);
   });
 
   it('every row cites at least one source; the citations and the Sources list match, both ways', () => {
@@ -194,14 +264,18 @@ function description(locale: Locale, input: BrowseTuningInput): string {
   return found;
 }
 
-/** What `browseTuningMeta` in `meta.ts` gives the page: its tuning's name, its guitarists (those who list it first, first) and its rows. */
+/**
+ * What `browseTuningMeta` in `meta.ts` gets for the page: its tuning's name,
+ * its guitarists (those who list it first, first) and its number of songs, as
+ * `BrowseTuningPage.astro` counts them (`tuningSongCount`).
+ */
 function pageInput(locale: Locale, tuning: Tuning): BrowseTuningInput {
   const listsFirst = (artist: Artist) => artist.firstTuning.ref.kind === 'site' && artist.firstTuning.ref.tuning.id === tuning.id;
   const artists = [...getArtistsByTuning(tuning)].sort((a, b) => Number(listsFirst(b)) - Number(listsFirst(a)));
   return {
     tuning: (LOCALES[locale].tunings as Record<string, string>)[tuning.id],
     artists: artists.map((artist) => artist.name),
-    songs: getTuningSongs(tuning).reduce((sum, group) => sum + group.rows.length, 0),
+    songs: tuningSongCount(getTuningSongs(tuning)),
   };
 }
 
@@ -273,21 +347,43 @@ describe('browse-by-tuning pages: titles and descriptions', () => {
     }
   });
 
-  it('a description names the number of songs where the page lists songs, and no string gauge or "part of the repertoire"', () => {
+  it('a description gives the number of different titles a direct read of the files finds, where the page lists songs', () => {
+    for (const locale of LOCALE_IDS) {
+      const form = (count: number) => (new Intl.PluralRules(locale).select(count) === 'one' ? 'one' : 'other');
+      for (const tuning of getAllUsedTunings()) {
+        const count = directTitleCount(tuning);
+        const text = description(locale, pageInput(locale, tuning));
+        expect(hasSongWord(locale, text), `${locale} ${tuning.slug}: ${text}`).toBe(count > 0);
+        if (count === 0) continue;
+        const songs = strings(locale).fill(strings(locale).templates(`browseTuningDescription.songCount.${form(count)}`)[0], { count });
+        expect(text, `${locale} ${tuning.slug}`).toContain(songs);
+      }
+    }
+  });
+
+  it('no description names a string gauge or a part of the repertoire', () => {
     for (const locale of LOCALE_IDS) {
       for (const tuning of getAllUsedTunings()) {
-        const input = pageInput(locale, tuning);
-        const text = description(locale, input);
-        expect(hasSongWord(locale, text), `${locale} ${tuning.slug}: ${text}`).toBe(input.songs > 0);
-        if (input.songs > 0) expect(text, `${locale} ${tuning.slug}`).toContain(String(input.songs));
+        const text = description(locale, pageInput(locale, tuning));
         expect(text, `${locale} ${tuning.slug}`).not.toMatch(/gauge|calibre|Saitenstärke|tirant|repertorio|répertoire|partie de ses/i);
       }
     }
   });
 
+  it('made up: a page whose guitarists have no song in its tuning gets the title and description without songs', () => {
+    const artists = [madeUpArtist('Test Player', [{ title: 'Elsewhere', tuning: STANDARD }]), madeUpArtist('Other Player', [])];
+    const songs = tuningSongCount(tuningSongGroups(artists, DROP_D, () => undefined));
+    for (const locale of LOCALE_IDS) {
+      for (const names of [['Test Player'], ['Test Player', 'Other Player']]) {
+        const input = { tuning: (LOCALES[locale].tunings as Record<string, string>).dropD, artists: names, songs };
+        expect(hasSongWord(locale, title(locale, input)), `${locale}: ${title(locale, input)}`).toBe(false);
+        expect(hasSongWord(locale, description(locale, input)), `${locale}: ${description(locale, input)}`).toBe(false);
+        expect(browseTuningDescriptionCandidates(locale, input, strings(locale))).toContain(description(locale, input));
+      }
+    }
+  });
+
   it('no French description or title puts "de" before a name that starts with a vowel, on the real pages', () => {
-    const vowelNames = getAllUsedTunings().flatMap((tuning) => getArtistsByTuning(tuning)).filter((artist) => startsWithVowel(artist.name));
-    expect(vowelNames.length, 'some guitarist of a page has a name that starts with a vowel').toBeGreaterThan(0);
     for (const tuning of getAllUsedTunings()) {
       const input = pageInput('fr', tuning);
       for (const text of [
@@ -320,7 +416,7 @@ describe('browse-by-tuning pages: titles and descriptions', () => {
       for (const page of MADE_UP) {
         const input = { tuning: 'Half Step Down', artists: [...page.artists], songs: page.songs };
         expect(() => title(locale, input), `${locale} ${page.what}`).not.toThrow();
-        expect(() => description(locale, input), `${locale} ${page.what}`).not.toThrow();
+        expect(hasSongWord(locale, description(locale, input)), `${locale} ${page.what}: ${description(locale, input)}`).toBe(page.songs > 0);
       }
     }
   });
