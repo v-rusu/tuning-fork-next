@@ -1,4 +1,5 @@
 import { useTuner } from '@/hooks/useTuner';
+import { useStringTone } from '@/hooks/useStringTone';
 import { TunerDisplay } from '@/components/tuner/TunerDisplay';
 import { StringIndicator } from '@/components/tuner/StringIndicator';
 import { MicrophoneButton } from '@/components/tuner/MicrophoneButton';
@@ -59,6 +60,10 @@ export function TuningTunerPageIsland({
     stopListening,
   } = useTuner();
 
+  // While the page's own note sounds, and a little after, the microphone hears it: no pitch is shown.
+  const stringTone = useStringTone();
+  const pitch = stringTone.held ? null : currentPitch;
+
   if (!instrument || !tuning) {
     return <div className="container mx-auto px-4 py-8 text-center text-text-secondary">Not found</div>;
   }
@@ -85,15 +90,18 @@ export function TuningTunerPageIsland({
         <p className="text-text-secondary text-center mb-8">{text.description}</p>
 
         <div className="mb-8">
-          <TunerDisplay pitch={currentPitch} isListening={isListening} messages={messages} />
+          <TunerDisplay pitch={pitch} isListening={isListening} messages={messages} />
         </div>
 
         <div className="mb-8">
           <StringIndicator
             strings={tuning.strings}
-            activeNote={currentPitch?.note}
-            activeOctave={currentPitch?.octave}
+            activeNote={pitch?.note}
+            activeOctave={pitch?.octave}
+            soundingFrequency={stringTone.soundingFrequency}
+            onStringSelect={stringTone.play}
             decimalSeparator={decimalSeparator}
+            messages={messages}
           />
         </div>
 

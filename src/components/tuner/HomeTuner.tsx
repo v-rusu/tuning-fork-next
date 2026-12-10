@@ -1,5 +1,6 @@
 import { useState, useCallback } from 'react';
 import { useTuner } from '@/hooks/useTuner';
+import { useStringTone } from '@/hooks/useStringTone';
 import { TunerDisplay } from './TunerDisplay';
 import { StringIndicator } from './StringIndicator';
 import { MicrophoneButton } from './MicrophoneButton';
@@ -13,6 +14,8 @@ import {
 } from '@/lib/data/instruments';
 
 interface HomeTunerProps {
+  /** Decimal sign of the frequencies in the string buttons' labels: `tools.decimalSeparator`. */
+  decimalSeparator: string;
   messages: { tuner: Record<string, any>; tunings: Record<string, any>; instruments: Record<string, any> };
 }
 
@@ -22,9 +25,10 @@ interface HomeTunerProps {
  * the first instrument (guitar) in its default tuning, set when the state is
  * created rather than in an effect, so the server render already shows those
  * strings and the first client render matches it. The microphone is requested
- * only when the start button is clicked (`useTuner().startListening`).
+ * only when the start button is clicked (`useTuner().startListening`). A
+ * string button plays its note (`useStringTone`), which never opens the microphone.
  */
-export function HomeTuner({ messages }: HomeTunerProps) {
+export function HomeTuner({ decimalSeparator, messages }: HomeTunerProps) {
   const [selectedInstrument, setSelectedInstrument] = useState<Instrument>(instruments[0]);
   const [selectedTuning, setSelectedTuning] = useState<Tuning>(() => getDefaultTuning(instruments[0]));
 
@@ -36,6 +40,10 @@ export function HomeTuner({ messages }: HomeTunerProps) {
     startListening,
     stopListening,
   } = useTuner();
+
+  // While the page's own note sounds, and a little after, the microphone hears it: no pitch is shown.
+  const stringTone = useStringTone();
+  const pitch = stringTone.held ? null : currentPitch;
 
   const handleInstrumentChange = useCallback((instrument: Instrument) => {
     setSelectedInstrument(instrument);
@@ -57,14 +65,18 @@ export function HomeTuner({ messages }: HomeTunerProps) {
         messages={messages}
       />
 
-      <TunerDisplay pitch={currentPitch} isListening={isListening} messages={messages} />
+      <TunerDisplay pitch={pitch} isListening={isListening} messages={messages} />
 
       {/* Six string buttons need 328px: on phones they use the card's full width, padding included. */}
       <div className="-mx-4 sm:mx-0">
         <StringIndicator
           strings={selectedTuning.strings}
-          activeNote={currentPitch?.note}
-          activeOctave={currentPitch?.octave}
+          activeNote={pitch?.note}
+          activeOctave={pitch?.octave}
+          soundingFrequency={stringTone.soundingFrequency}
+          onStringSelect={stringTone.play}
+          decimalSeparator={decimalSeparator}
+          messages={messages}
         />
       </div>
 

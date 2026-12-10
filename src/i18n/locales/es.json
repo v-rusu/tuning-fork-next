@@ -102,6 +102,7 @@
     "sharp": "Alto",
     "cents": "cents",
     "noSignal": "Toca una nota",
+    "playString": "Reproducir {note} ({frequency} Hz)",
     "errors": {
       "denied": "El navegador ha bloqueado el micrófono. Permítelo en los ajustes del sitio y vuelve a pulsar el botón.",
       "notFound": "No se encuentra ningún micrófono.",
@@ -565,7 +566,7 @@
         "sawmill": "Afinador de {instrumentLower} en Sawmill"
       },
       "howToHeading": "Cómo afinar cuerda a cuerda",
-      "howToText": "Pulsa el botón del micrófono y da permiso cuando el navegador te lo pida. Toca las cuerdas de una en una y déjalas sonar: el afinador muestra la nota que oye y cuántos cents estás alto o bajo. Cuando el punto se queda en el centro y se pone verde, la cuerda está afinada. Los botones de arriba son las cuerdas de la afinación elegida, y se ilumina la que estás tocando.",
+      "howToText": "Pulsa el botón del micrófono y da permiso cuando el navegador te lo pida. Toca las cuerdas de una en una y déjalas sonar: el afinador muestra la nota que oye y cuántos cents estás alto o bajo. Cuando el punto se queda en el centro y se pone verde, la cuerda está afinada. Los botones de arriba son las cuerdas de la afinación elegida, y se ilumina la que estás tocando. Pulsa uno para oír su nota durante dos segundos y afinar de oído.",
       "allTunings": "Todas las afinaciones de {instrumentLower}:",
       "stringN": "Cuerda {number}",
       "tuningNotes": "Nota y frecuencia de cada cuerda",

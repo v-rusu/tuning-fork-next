@@ -1,5 +1,6 @@
 import { useState, useCallback } from 'react';
 import { useTuner } from '@/hooks/useTuner';
+import { useStringTone } from '@/hooks/useStringTone';
 import { TunerDisplay } from '@/components/tuner/TunerDisplay';
 import { StringIndicator } from '@/components/tuner/StringIndicator';
 import { InstrumentSelector } from '@/components/tuner/InstrumentSelector';
@@ -39,6 +40,10 @@ export function TunerPageIsland({ heading, decimalSeparator, messages }: TunerPa
     stopListening,
   } = useTuner();
 
+  // While the page's own note sounds, and a little after, the microphone hears it: no pitch is shown.
+  const stringTone = useStringTone();
+  const pitch = stringTone.held ? null : currentPitch;
+
   const handleInstrumentChange = useCallback((instrument: Instrument) => {
     setSelectedInstrument(instrument);
     setSelectedTuning(getDefaultTuning(instrument));
@@ -54,15 +59,18 @@ export function TunerPageIsland({ heading, decimalSeparator, messages }: TunerPa
         <h1 className="text-2xl sm:text-3xl font-bold text-white text-center mb-8">{heading}</h1>
 
         <div className="mb-8">
-          <TunerDisplay pitch={currentPitch} isListening={isListening} messages={messages} />
+          <TunerDisplay pitch={pitch} isListening={isListening} messages={messages} />
         </div>
 
         <div className="mb-8">
           <StringIndicator
             strings={selectedTuning.strings}
-            activeNote={currentPitch?.note}
-            activeOctave={currentPitch?.octave}
+            activeNote={pitch?.note}
+            activeOctave={pitch?.octave}
+            soundingFrequency={stringTone.soundingFrequency}
+            onStringSelect={stringTone.play}
             decimalSeparator={decimalSeparator}
+            messages={messages}
           />
         </div>
 
