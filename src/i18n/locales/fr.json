@@ -406,11 +406,26 @@
       ]
     },
     "artistHeading": "{name} : accordage, cordes et setup guitare",
-    "browseTuningTitle": "{tuning} : morceaux et guitaristes",
+    "browseTuningTitle": {
+      "songs": "{tuning} : morceaux et guitaristes",
+      "noSongs": {
+        "one": ["{tuning} : accordage utilisé par {artists}", "{tuning} : un guitariste qui a utilisé cet accordage"],
+        "other": "{tuning} : guitaristes qui ont utilisé cet accordage"
+      }
+    },
     "browseTuningDescription": {
-      "one": "{tuning} : l'accordage de {artists} sur une partie de ses morceaux, avec son tirant de cordes et un lien vers l'accordeur.",
-      "all": "{tuning} : l'accordage de {count} guitaristes, {artists}. Avec leurs tirants de cordes et un lien vers l'accordeur.",
-      "some": "{tuning} : l'accordage de {count} guitaristes, dont {artists}. Avec leurs tirants de cordes et un lien vers l'accordeur."
+      "one": "{tuning} : accordage utilisé par {artists}, {songs} et un lien vers l'accordeur.",
+      "all": "{tuning} : {songs}, {count} guitaristes qui ont utilisé cet accordage ({artists}) et un lien vers l'accordeur.",
+      "some": "{tuning} : {songs}, {count} guitaristes qui ont utilisé cet accordage (dont {artists}) et un lien vers l'accordeur.",
+      "songCount": {
+        "one": "{count} morceau avec ses sources",
+        "other": "{count} morceaux avec leurs sources"
+      },
+      "noSongs": {
+        "one": "{tuning} : accordage utilisé par {artists}, la note de chaque corde et un lien vers l'accordeur.",
+        "all": "{tuning} : {count} guitaristes qui ont utilisé cet accordage ({artists}), la note de chaque corde et un lien vers l'accordeur.",
+        "some": "{tuning} : {count} guitaristes qui ont utilisé cet accordage (dont {artists}), la note de chaque corde et un lien vers l'accordeur."
+      }
     },
     "browseGenreTitle": [
       "Guitaristes de {genre} : accordages, cordes et setups",
@@ -630,6 +645,12 @@
     "genreHeading": "Guitaristes de {genre}",
     "openTuner": "Ouvrir l'accordeur réglé sur cet accordage",
     "tuningArtists": "Guitaristes qui ont utilisé cet accordage",
+    "tuningSongs": "Morceaux dans cet accordage : {tuning}",
+    "songsCount": {
+      "one": "{count} morceau",
+      "other": "{count} morceaux"
+    },
+    "tuningCounts": "{artists} et {songs}",
     "empty": "Aucun guitariste dans la liste.",
     "genreDescriptions": {
       "classic_rock": "Le rock des années 60 aux années 80, souvent ancré dans le blues.",
