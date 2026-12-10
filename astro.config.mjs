@@ -3,6 +3,7 @@ import react from '@astrojs/react';
 import tailwind from '@astrojs/tailwind';
 import sitemap from '@astrojs/sitemap';
 import { lastmodSerializer, readArtistDates } from './scripts/sitemap-lastmod.mjs';
+import { controlBytesCheck } from './scripts/control-bytes.mjs';
 
 const defaultLocale = 'en';
 const locales = ['en', 'es', 'de', 'fr'];
@@ -46,6 +47,12 @@ export default defineConfig({
       filter: (page) => !isRedirectStub(page),
       serialize: lastmodSerializer(artistDates, { defaultLocale, locales }),
     }),
+    // Last, after every file is written: fails the build if a built .html
+    // file holds a control byte other than tab, line feed and carriage return,
+    // such as the NUL bytes react-dom 18's stream writer can put before an
+    // accented letter (scripts/control-bytes.mjs; agents.md, "Build: control
+    // bytes in the HTML"). It changes no file.
+    controlBytesCheck(),
   ],
   i18n: {
     defaultLocale,
