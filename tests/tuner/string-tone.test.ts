@@ -33,6 +33,8 @@ const [E2, A2, D3] = [createString('E', 2), createString('A', 2), createString('
 
 let fake: ReturnType<typeof fakeNavigator>;
 let getUserMedia: ReturnType<typeof vi.fn>;
+/** The unmount of every island the test made, which may be called twice. */
+const mounted: (() => void)[] = [];
 
 beforeEach(() => {
   vi.useFakeTimers();
@@ -46,12 +48,15 @@ beforeEach(() => {
 });
 
 afterEach(() => {
-  // A press never asks for the microphone.
-  expect(getUserMedia).not.toHaveBeenCalled();
-  // Never left on playback after silence: the page instance lives for the whole file.
-  expect(pageAudioSession.type).toBe('auto');
+  // Never left on playback after silence: the page instance lives for the whole file. A test that
+  // failed before its unmount is cleaned up here, so that the next one starts from auto.
+  const type = pageAudioSession.type;
+  for (const unmount of mounted.splice(0)) unmount();
   vi.useRealTimers();
   vi.unstubAllGlobals();
+  expect(type).toBe('auto');
+  // A press never asks for the microphone.
+  expect(getUserMedia).not.toHaveBeenCalled();
 });
 
 /** Lets pending promises settle. */
@@ -72,17 +77,19 @@ function buttons() {
   const views: StringToneView[] = [];
   const tone = new StringTone(generator, (view) => views.push(view));
   const oscillators = () => FakeAudioContext.created[0]?.oscillators ?? [];
+  /** What the island does on unmount. */
+  const unmount = () => {
+    tone.dispose();
+    generator.dispose();
+  };
+  mounted.push(unmount);
   return {
     tone,
     views,
     oscillators,
     /** The frequencies of the oscillators that sound. */
     sounding: () => oscillators().filter((oscillator) => oscillator.running).map((oscillator) => oscillator.frequency.value),
-    /** What the island does on unmount. */
-    unmount: () => {
-      tone.dispose();
-      generator.dispose();
-    },
+    unmount,
   };
 }
 
