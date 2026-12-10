@@ -37,6 +37,7 @@ import {
   type PageMeta,
   type Params,
 } from '@/lib/seo/meta-core';
+import { browseTuningDescriptionCandidates, browseTuningTitleCandidates } from '@/components/artists/BrowseTuningMeta';
 
 // Moved to `meta-core.ts`; still exported here for the modules that import them
 // from this one (`copy.ts`, `names.ts`, `HomePage.astro`, the pages, `structured-data.ts`).
@@ -315,14 +316,23 @@ export function artistHeading(locale: Locale, artist: Artist): string {
   return fill(templates(locale, 'seo', 'artistHeading')[0], { name: artist.name });
 }
 
-/** `/browse/tuning/{tuning}/`: artists who list this tuning first (`tunings[0]`) are named first. */
-export function browseTuningMeta(locale: Locale, tuning: Tuning, artists: Artist[]): PageMeta {
+/**
+ * `/browse/tuning/{tuning}/`: `artists` are the page's guitarists and `songs`
+ * the number of songs it lists (`tuningSongCount` in
+ * `src/lib/data/tuningSongs.ts`: different titles, so a song under two
+ * guitarists counts once). The title has the word for songs only when
+ * there are songs; the wording and the order of the candidates are in
+ * `src/components/artists/BrowseTuningMeta.ts`. Artists who list this tuning
+ * first (`tunings[0]`) are named first.
+ */
+export function browseTuningMeta(locale: Locale, tuning: Tuning, artists: Artist[], songs: number): PageMeta {
   const listsFirst = (artist: Artist) => artist.firstTuning.ref.kind === 'site' && artist.firstTuning.ref.tuning.id === tuning.id;
   const firstTuningFirst = [...artists].sort((a, b) => Number(listsFirst(b)) - Number(listsFirst(a)));
-  const params = { tuning: tuningName(locale, tuning) };
+  const input = { tuning: tuningName(locale, tuning), artists: firstTuningFirst.map((artist) => artist.name), songs };
+  const strings = { templates: (key: string) => templates(locale, 'seo', key), fill };
   return {
-    title: titleFrom(locale, 'seo', 'browseTuningTitle', params),
-    description: pickDescription(exampleArtistCandidates(locale, 'browseTuningDescription', firstTuningFirst, params)),
+    title: pickTitle(browseTuningTitleCandidates(locale, input, strings)),
+    description: pickDescription(browseTuningDescriptionCandidates(locale, input, strings)),
   };
 }
 

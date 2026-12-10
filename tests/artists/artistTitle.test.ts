@@ -28,6 +28,7 @@ vi.mock('@/lib/data/frequencies', () => import('../../src/lib/data/frequencies')
 vi.mock('@/lib/data/chords', () => import('../../src/lib/data/chords'));
 vi.mock('@/lib/data/artistModel', () => import('../../src/lib/data/artistModel'));
 vi.mock('@/components/artists/sourcedDescription', () => import('../../src/components/artists/sourcedDescription'));
+vi.mock('@/components/artists/BrowseTuningMeta', () => import('../../src/components/artists/BrowseTuningMeta'));
 
 const LOCALES = { en, es, de, fr } as const;
 type Locale = keyof typeof LOCALES;
