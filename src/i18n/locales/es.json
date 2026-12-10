@@ -641,7 +641,7 @@
     "genreHeading": "Guitarristas de {genre}",
     "openTuner": "Abrir el afinador con esta afinación",
     "tuningArtists": "Guitarristas que usaron esta afinación",
-    "tuningSongs": "Canciones con esta afinación: {tuning}",
+    "tuningSongs": "Canciones con esta afinación",
     "songsCount": {
       "one": "1 canción",
       "other": "{count} canciones"

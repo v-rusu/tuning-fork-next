@@ -641,7 +641,7 @@
     "genreHeading": "{genre}-Gitarristen",
     "openTuner": "Stimmgerät mit dieser Stimmung öffnen",
     "tuningArtists": "Gitarristen, die in dieser Stimmung spielten",
-    "tuningSongs": "Songs in dieser Stimmung: {tuning}",
+    "tuningSongs": "Songs in dieser Stimmung",
     "songsCount": {
       "one": "1 Song",
       "other": "{count} Songs"

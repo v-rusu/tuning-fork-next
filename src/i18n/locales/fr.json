@@ -645,7 +645,7 @@
     "genreHeading": "Guitaristes de {genre}",
     "openTuner": "Ouvrir l'accordeur réglé sur cet accordage",
     "tuningArtists": "Guitaristes qui ont utilisé cet accordage",
-    "tuningSongs": "Morceaux dans cet accordage : {tuning}",
+    "tuningSongs": "Morceaux dans cet accordage",
     "songsCount": {
       "one": "{count} morceau",
       "other": "{count} morceaux"
