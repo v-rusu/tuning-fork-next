@@ -355,6 +355,13 @@
       "noBand": [
         "{name} : accordage, tirant de cordes et setup",
         "{name} : accordage et cordes"
+      ],
+      "bandNoStrings": [
+        "{name} : accordage et setup ({band})",
+        "{name} : accordage et setup"
+      ],
+      "noBandNoStrings": [
+        "{name} : accordage et setup"
       ]
     },
     "artistTuningsLead": {

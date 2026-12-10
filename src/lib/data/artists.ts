@@ -80,10 +80,18 @@ export function getUnusedGuitarTunings(): Tuning[] {
   return guitarTunings.filter((tuning) => !used.has(tuning.id));
 }
 
-/** Other artists by similarity: the same genre counts 3, each shared site tuning 1; ties keep list order. */
+/**
+ * The artist page's "Similar guitarists", at most `limit` of them. First the
+ * bandmates, the artists who share a name in `bands` with this one, in list
+ * order, whatever their score. Then the others by similarity: the same genre
+ * counts 3, each shared site tuning 1, a score of 0 is left out, and ties keep
+ * list order.
+ */
 export function getSimilarArtists(artist: Artist, limit = 4): Artist[] {
-  return getAllArtists()
-    .filter((other) => other.slug !== artist.slug)
+  const others = getAllArtists().filter((other) => other.slug !== artist.slug);
+  const bandmates = others.filter((other) => other.bands.some((band) => artist.bands.includes(band)));
+  const similar = others
+    .filter((other) => !bandmates.includes(other))
     .map((other) => ({
       artist: other,
       score:
@@ -92,8 +100,8 @@ export function getSimilarArtists(artist: Artist, limit = 4): Artist[] {
     }))
     .filter((entry) => entry.score > 0)
     .sort((a, b) => b.score - a.score)
-    .slice(0, limit)
     .map((entry) => entry.artist);
+  return [...bandmates, ...similar].slice(0, limit);
 }
 
 /** The home page's artist cards: the first artists of each genre, in list order. */
