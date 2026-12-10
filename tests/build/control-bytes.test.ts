@@ -19,7 +19,7 @@ import {
 
 const utf8 = (text: string) => new TextEncoder().encode(text);
 
-/** The bytes of the button in fr/tools/tuner/banjo/double-c/index.html of the build that had the NUL. */
+/** A string button as react-dom 18's stream writer can write it: a NUL before the "É" of its aria-label. */
 const BUTTON = utf8('<button aria-pressed="false" aria-label="\u0000Écouter C4 (261,6 Hz)">');
 
 describe('isControlByte', () => {
