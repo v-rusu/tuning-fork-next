@@ -272,16 +272,29 @@ export function artistsIndexMeta(locale: Locale, artists: Artist[]): PageMeta {
 }
 
 /**
- * `/artists/{artist}/`, from the artist model. The title is the name and the
- * first band. The description is the list of the artist's tunings (names in
- * the page's language), never a "main" one, and the outer gauges of its first
- * strings entry (`src/components/artists/sourcedDescription.ts` has the
- * wording and the rule that cuts a long list). The templates that promise a
- * tuner set up to match are used only when the first tuning is a site tuning.
+ * The title of `/artists/{artist}/`: the name and the first band
+ * (`seo.artistTitle.band`), or the name alone (`.noBand`). An artist without a
+ * strings entry takes `.bandNoStrings` or `.noBandNoStrings` instead, which
+ * name no strings and no gauge, only the tunings, the gear and the setup;
+ * `tests/artists/artistTitle.test.ts` checks that every such artist has gear
+ * and setup notes.
+ */
+export function artistTitle(locale: Locale, artist: Pick<Artist, 'name' | 'band' | 'strings'>): string {
+  const params: Params = artist.band ? { name: artist.name, band: artist.band } : { name: artist.name };
+  const form = (artist.band ? 'band' : 'noBand') + (artist.strings.length > 0 ? '' : 'NoStrings');
+  return titleFrom(locale, 'seo', `artistTitle.${form}`, params);
+}
+
+/**
+ * `/artists/{artist}/`, from the artist model. The title is `artistTitle`.
+ * The description is the list of the artist's tunings (names in the page's
+ * language), never a "main" one, and the outer gauges of its first strings
+ * entry (`src/components/artists/sourcedDescription.ts` has the wording and
+ * the rule that cuts a long list). The templates that promise a tuner set up
+ * to match are used only when the first tuning is a site tuning.
  */
 export function artistMeta(locale: Locale, artist: Artist): PageMeta {
-  const titleParams: Params = artist.band ? { name: artist.name, band: artist.band } : { name: artist.name };
-  const title = titleFrom(locale, 'seo', artist.band ? 'artistTitle.band' : 'artistTitle.noBand', titleParams);
+  const title = artistTitle(locale, artist);
   const candidates = sourcedDescriptionCandidates(
     locale,
     {

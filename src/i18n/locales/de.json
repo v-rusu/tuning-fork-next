@@ -355,6 +355,16 @@
       "noBand": [
         "{name}: Stimmung, Saitenstärke & Gitarren-Setup",
         "{name}: Stimmung, Saiten & Setup"
+      ],
+      "bandNoStrings": [
+        "{name}: Stimmung, Equipment & Setup ({band})",
+        "{name}: Stimmung & Equipment ({band})",
+        "{name}: Stimmung, Equipment & Setup",
+        "{name}: Stimmung & Equipment"
+      ],
+      "noBandNoStrings": [
+        "{name}: Stimmung, Equipment & Setup",
+        "{name}: Stimmung & Equipment"
       ]
     },
     "artistTuningsLead": {
