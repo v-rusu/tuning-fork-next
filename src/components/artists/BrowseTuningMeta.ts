@@ -71,7 +71,7 @@ export function browseTuningDescriptionCandidates(locale: string, input: BrowseT
   checked(input);
   const count = input.artists.length;
   const prefix = input.songs > 0 ? 'browseTuningDescription' : 'browseTuningDescription.noSongs';
-  const songs =
+  const songs: Record<string, string> =
     input.songs > 0
       ? { songs: strings.fill(strings.templates(`browseTuningDescription.songCount.${pluralForm(locale, input.songs)}`)[0], { count: input.songs }) }
       : {};
