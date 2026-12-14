@@ -4,7 +4,7 @@
     "Metallica"
   ],
   "genre": "metal",
-  "checked": "2026-12-09",
+  "checked": "2026-12-14",
   "status": "sourced",
   "sources": [
     {
@@ -12,175 +12,189 @@
       "url": "https://www.ernieball.com/stringtheory/kirk-hammett",
       "title": "Kirk Hammett, String Theory",
       "publisher": "Ernie Ball",
-      "read": "2026-12-04"
+      "read": "2026-12-14"
     },
     {
       "id": "gw-string-theory",
       "url": "https://www.guitarworld.com/gear/kirk-hammett-five-things-we-learned-his-ernie-ball-string-theory-clip",
       "title": "Kirk Hammett: five things we learned from his Ernie Ball String Theory clip",
       "publisher": "Guitar World",
-      "read": "2026-12-04"
+      "read": "2026-12-14"
     },
     {
       "id": "eb-papa-het",
       "url": "https://www.ernieball.com/guitar-strings/electric-guitar-strings/papa-hets-signature-guitar-strings",
       "title": "Papa Het's Hardwired Master Cores Signature Strings 11-50 Gauge",
       "publisher": "Ernie Ball",
-      "read": "2026-12-04"
+      "read": "2026-12-14"
     },
     {
       "id": "gp-hardwired",
       "url": "https://www.guitarplayer.com/players/metallicas-james-hetfield-and-kirk-hammett-talk-axe-fx-rigs-censored-songs-and-making-hardwired",
       "title": "Metallica's James Hetfield and Kirk Hammett Talk Axe-Fx Rigs, Censored Songs and Making Hardwired...",
       "publisher": "Guitar Player",
-      "read": "2026-12-04"
+      "read": "2026-12-14"
     },
     {
       "id": "mr-hardwired",
       "url": "https://www.musicradar.com/news/guitars/metallicas-james-hetfield-and-kirk-hammett-on-their-tonal-evolution-the-art-of-the-riff-and-justice-for-lars-646024",
       "title": "Interview: Metallica's James Hetfield and Kirk Hammett on their tonal evolution, the art of the riff and justice for Lars",
       "publisher": "MusicRadar",
-      "read": "2026-12-04"
+      "read": "2026-12-14"
     },
     {
       "id": "gw-death-magnetic",
       "url": "https://www.guitarworld.com/features/james-hetfield-death-magnetic-2008",
       "title": "James Hetfield: “I’m on this eternal quest to get the best guitar sound in the world, but my vision of what is ‘the best’ changes every time I go into the studio”",
       "publisher": "Guitar World",
-      "read": "2026-12-04"
+      "read": "2026-12-14"
     },
     {
       "id": "gw-black-album",
       "url": "https://www.guitarworld.com/features/metallica-the-black-album",
       "title": "Metallica’s James Hetfield and Kirk Hammett look back on 30 years of The Black Album",
       "publisher": "Guitar World",
-      "read": "2026-12-04"
+      "read": "2026-12-14"
     },
     {
       "id": "gw-master-lesson",
       "url": "https://www.guitarworld.com/lessons/how-to-play-master-of-puppets-on-guitar",
       "title": "How to play Master of Puppets on guitar",
       "publisher": "Guitar World",
-      "read": "2026-12-04"
+      "read": "2026-12-14"
     },
     {
       "id": "mn-sad-but-true",
       "url": "https://www.musicnotes.com/sheetmusic/metallica/sad-but-true/MN0076579",
       "title": "Sad But True, guitar tab, page 1 (publisher's preview)",
       "publisher": "Musicnotes",
-      "read": "2026-12-04"
+      "read": "2026-12-14"
     },
     {
       "id": "mn-dream-no-more",
       "url": "https://www.musicnotes.com/sheetmusic/metallica/dream-no-more/MN0170387",
       "title": "Dream No More, guitar tab, page 1 (publisher's preview)",
       "publisher": "Musicnotes",
-      "read": "2026-12-04"
+      "read": "2026-12-14"
     },
     {
       "id": "gw-load",
       "url": "https://www.guitarworld.com/gw-archive/archive-metallicas-james-hetfield-and-kirk-hammett-discuss-their-1996-album-load",
       "title": "From the Archive: Metallica's James Hetfield and Kirk Hammett Discuss Their 1996 Album, 'Load'",
       "publisher": "Guitar World",
-      "read": "2026-12-04"
+      "read": "2026-12-14"
     },
     {
       "id": "gw-zaemisch",
       "url": "https://www.guitarworld.com/features/metallica-chad-zaemisch-72-seasons-live-guitar-rig",
       "title": "James Hetfield guitar tech Chad Zaemisch shows you his 72 Seasons live rig",
       "publisher": "Guitar World",
-      "read": "2026-12-04"
+      "read": "2026-12-14"
     },
     {
       "id": "mn-until-it-sleeps",
       "url": "https://www.musicnotes.com/sheetmusic/metallica/until-it-sleeps/MN0074651",
       "title": "Until It Sleeps, piano, vocal and guitar sheet music, page 1 (publisher's preview)",
       "publisher": "Musicnotes",
-      "read": "2026-12-04"
+      "read": "2026-12-14"
     },
     {
       "id": "mn-king-nothing",
       "url": "https://www.musicnotes.com/sheetmusic/metallica/king-nothing/MN0186098",
       "title": "King Nothing, guitar tab, page 1 (publisher's preview)",
       "publisher": "Musicnotes",
-      "read": "2026-12-04"
+      "read": "2026-12-14"
     },
     {
       "id": "mn-fuel",
       "url": "https://www.musicnotes.com/sheetmusic/metallica/fuel/MN0186096",
       "title": "Fuel, guitar tab, page 1 (publisher's preview)",
       "publisher": "Musicnotes",
-      "read": "2026-12-04"
+      "read": "2026-12-14"
     },
     {
       "id": "mn-st-anger",
       "url": "https://www.musicnotes.com/sheetmusic/metallica/st-anger/MN0064890",
       "title": "St. Anger, guitar tab, page 1 (publisher's preview)",
       "publisher": "Musicnotes",
-      "read": "2026-12-04"
+      "read": "2026-12-14"
     },
     {
       "id": "gw-dm-hammett",
       "url": "https://www.guitarworld.com/features/interview-kirk-hammett-discusses-metallicas-death-magnetic",
       "title": "Interview: Kirk Hammett Discusses Metallica's 'Death Magnetic'",
       "publisher": "Guitar World",
-      "read": "2026-12-09"
+      "read": "2026-12-14"
     },
     {
       "id": "gw-72s-hammett",
       "url": "https://www.guitarworld.com/features/metallica-kirk-hammett-robert-trujillo-72-seasons",
       "title": "Metallica’s Kirk Hammett: “With 72 Seasons, I improvised 20, 30 solos, gave them all to Lars and Greg Fidelman, and went, ‘You guys edit them!’”",
       "publisher": "Guitar World",
-      "read": "2026-12-09"
+      "read": "2026-12-14"
     },
     {
       "id": "gc-bone-breaker",
       "url": "https://guitar.com/news/kirk-hammett-has-a-new-emg-signature-pickup-set/",
       "title": "Kirk Hammett has a new EMG signature pickup set",
       "publisher": "Guitar.com",
-      "read": "2026-12-09"
+      "read": "2026-12-14"
     },
     {
       "id": "gc-metallica-facts",
       "url": "https://guitar.com/features/artist-rigs/metallica-gear-facts/",
       "title": "5 Metallica gear facts only superfans will know",
       "publisher": "Guitar.com",
-      "read": "2026-12-09"
+      "read": "2026-12-14"
     },
     {
       "id": "gw-fidelman",
       "url": "https://www.guitarworld.com/features/greg-fidelman-metallica-72-seasons-gear-secrets",
       "title": "The guitar gear secrets behind James Hetfield and Kirk Hammett’s tones on 72 Seasons",
       "publisher": "Guitar World",
-      "read": "2026-12-09"
+      "read": "2026-12-14"
     },
     {
       "id": "gw-crew",
       "url": "https://www.guitarworld.com/news/kirk-hammett-tech-justin-crew-on-why-metallica-use-fractal-axe-fx",
       "title": "“We can do things with a Fractal that we can’t do with a real amp”: Kirk Hammett’s guitar tech reveals why Metallica converted to Axe-Fx",
       "publisher": "Guitar World",
-      "read": "2026-12-09"
+      "read": "2026-12-14"
     },
     {
       "id": "gw-fav-wah",
       "url": "https://www.guitarworld.com/news/kirk-hammett-favorite-wah-pedal",
       "title": "“It’s the greatest wah, for me, that’s ever been made”: Kirk Hammett owns 200 wah pedals, but this is his studio go-to – and it’s not his signature Cry Baby",
       "publisher": "Guitar World",
-      "read": "2026-12-09"
+      "read": "2026-12-14"
     },
     {
       "id": "dunlop-kh-jazz3",
       "url": "https://www.jimdunlop.com/kirk-hammett-jazz-iii-yellow-glitter-pick-1-38mm/",
       "title": "Kirk Hammett Jazz III Yellow Glitter Pick 1.38mm",
       "publisher": "Dunlop",
-      "read": "2026-12-09"
+      "read": "2026-12-14"
     },
     {
       "id": "gw-kh-pick",
       "url": "https://www.guitarworld.com/gear/kirk-hammett-guitar-pick-was-best-thing-happen-my-playing",
       "title": "Kirk Hammett: “This Guitar Pick Was the Best Thing to Happen to My Playing”",
       "publisher": "Guitar World",
-      "read": "2026-12-09"
+      "read": "2026-12-14"
+    },
+    {
+      "id": "hl-memory-remains",
+      "url": "https://www.sheetmusicdirect.com/en-US/se/ID_No/77984/Product.aspx",
+      "title": "The Memory Remains, guitar tab transcription, page 1",
+      "publisher": "Hal Leonard (Sheet Music Direct)",
+      "read": "2026-12-14"
+    },
+    {
+      "id": "hl-whiskey-in-the-jar",
+      "url": "https://www.sheetmusicdirect.com/en-US/se/ID_No/69054/Product.aspx",
+      "title": "Whiskey in the Jar, guitar tab transcription, page 1",
+      "publisher": "Hal Leonard (Sheet Music Direct)",
+      "read": "2026-12-14"
     }
   ],
   "tunings": [
@@ -353,6 +367,22 @@
       },
       "sources": [
         "mn-st-anger"
+      ]
+    },
+    {
+      "title": "The Memory Remains",
+      "tuning": "halfStepDown",
+      "band": "Metallica",
+      "sources": [
+        "hl-memory-remains"
+      ]
+    },
+    {
+      "title": "Whiskey in the Jar",
+      "tuning": "fullStepDown",
+      "band": "Metallica",
+      "sources": [
+        "hl-whiskey-in-the-jar"
       ]
     }
   ],
