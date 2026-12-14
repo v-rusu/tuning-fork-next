@@ -61,7 +61,7 @@ Sheet music previews (ids starting `mn-` and `hl-`) are page-1 images that were 
 | (same) | eb-stringtheory | same | "And the reason for that is, you know, as a lead guitar player, I need to be able to like bend out the light strings." |
 | With .011s Hammett's hand tires over a tour | eb-stringtheory | same | "And if I have 11s on, I notice that over the course of a tour, my hand gets fatigued." |
 
-The summary repeats facts from the rows above: the tunings (gw-death-magnetic, gp-hardwired, gw-sad-but-true, mn-dream-no-more, gw-load, mn-fuel, mn-st-anger), the half step down on stage (gw-zaemisch) and the signature set (eb-papa-het).
+The summary repeats facts from the rows above: the tunings (gw-death-magnetic, gp-hardwired, gw-sad-but-true, mn-dream-no-more, hl-whiskey-in-the-jar, gw-load, mn-fuel, hl-memory-remains, mn-st-anger), the half step down on stage (gw-zaemisch) and the signature set (eb-papa-het).
 
 ## Old data that was wrong
 

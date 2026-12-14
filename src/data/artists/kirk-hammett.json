@@ -214,10 +214,10 @@
     {
       "tuning": "fullStepDown",
       "note": {
-        "en": "Sad But True and Dream No More. Hammett says both are in D tuning and that being in D may be what makes him solo the way he does on them.",
-        "es": "Sad But True y Dream No More. Hammett dice que las dos están afinadas en Re y que quizá sea eso lo que le hace tocar los solos como los toca en ellas.",
-        "de": "Sad But True und Dream No More. Hammett sagt, beide stünden in D-Stimmung, und vielleicht sei es gerade das D, das ihn auf diesen Songs so solieren lässt.",
-        "fr": "Sad But True et Dream No More. Hammett dit que les deux sont accordés en Ré et que c'est peut-être ce Ré qui lui fait jouer ses solos comme il les joue sur ces morceaux."
+        "en": "Hammett says Sad But True and Dream No More are both in D tuning and that being in D may be what makes him solo the way he does on them.",
+        "es": "Hammett dice que Sad But True y Dream No More están afinadas las dos en Re y que quizá sea eso lo que le hace tocar los solos como los toca en ellas.",
+        "de": "Hammett sagt, Sad But True und Dream No More stünden beide in D-Stimmung, und vielleicht sei es gerade das D, das ihn auf diesen Songs so solieren lässt.",
+        "fr": "Hammett dit que Sad But True et Dream No More sont tous deux accordés en Ré et que c'est peut-être ce Ré qui lui fait jouer ses solos comme il les joue sur ces morceaux."
       },
       "sources": [
         "mn-sad-but-true",
@@ -586,17 +586,19 @@
   ],
   "text": {
     "summary": {
-      "en": "Kirk Hammett has recorded with Metallica in standard tuning, a whole step down (Sad But True, Dream No More), a half step down (all of Load, and Fuel) and drop C (St. Anger), and the band tunes a half step down on stage. He uses Ernie Ball strings, taking the top three from a .010 set and the bottom three from a .048 set, because .011s tire his hand over a tour.",
-      "es": "Kirk Hammett ha grabado con Metallica en afinación estándar, un tono abajo (Sad But True, Dream No More), medio tono abajo (todo Load, y Fuel) y drop C (St. Anger), y en directo el grupo afina medio tono abajo. Usa cuerdas Ernie Ball: las tres agudas de un juego del .010 y las tres graves de un juego del .048, porque con las del .011 se le cansa la mano a lo largo de una gira.",
-      "de": "Kirk Hammett hat mit Metallica in Standardstimmung aufgenommen, einen Ganzton tiefer (Sad But True, Dream No More), einen Halbton tiefer (das ganze Album Load, dazu Fuel) und in Drop C (St. Anger); live stimmt die Band einen Halbton tiefer. Er spielt Saiten von Ernie Ball, die drei hohen aus einem .010er-Satz und die drei tiefen aus einem .048er-Satz, weil ihm mit .011ern über eine Tour die Hand ermüdet.",
-      "fr": "Kirk Hammett a enregistré avec Metallica en accordage standard, un ton plus bas (Sad But True, Dream No More), un demi-ton plus bas (tout l'album Load, plus Fuel) et en drop C (St. Anger), et en concert le groupe s'accorde un demi-ton plus bas. Il joue des cordes Ernie Ball, les trois aiguës tirées d'un jeu de .010 et les trois graves d'un jeu de .048, parce qu'avec des .011 sa main se fatigue au fil d'une tournée.",
+      "en": "Kirk Hammett has recorded with Metallica in standard tuning, a whole step down (Sad But True, Dream No More, Whiskey in the Jar), a half step down (all of Load, plus Fuel and The Memory Remains) and drop C (St. Anger), and the band tunes a half step down on stage. He uses Ernie Ball strings, taking the top three from a .010 set and the bottom three from a .048 set, because .011s tire his hand over a tour.",
+      "es": "Kirk Hammett ha grabado con Metallica en afinación estándar, un tono abajo (Sad But True, Dream No More, Whiskey in the Jar), medio tono abajo (todo Load, más Fuel y The Memory Remains) y drop C (St. Anger), y en directo el grupo afina medio tono abajo. Usa cuerdas Ernie Ball: las tres agudas de un juego del .010 y las tres graves de un juego del .048, porque con las del .011 se le cansa la mano a lo largo de una gira.",
+      "de": "Kirk Hammett hat mit Metallica in Standardstimmung aufgenommen, einen Ganzton tiefer (Sad But True, Dream No More, Whiskey in the Jar), einen Halbton tiefer (das ganze Album Load, dazu Fuel und The Memory Remains) und in Drop C (St. Anger); live stimmt die Band einen Halbton tiefer. Er spielt Saiten von Ernie Ball, die drei hohen aus einem .010er-Satz und die drei tiefen aus einem .048er-Satz, weil ihm mit .011ern über eine Tour die Hand ermüdet.",
+      "fr": "Kirk Hammett a enregistré avec Metallica en accordage standard, un ton plus bas (Sad But True, Dream No More, Whiskey in the Jar), un demi-ton plus bas (tout l'album Load, plus Fuel et The Memory Remains) et en drop C (St. Anger), et en concert le groupe s'accorde un demi-ton plus bas. Il joue des cordes Ernie Ball, les trois aiguës tirées d'un jeu de .010 et les trois graves d'un jeu de .048, parce qu'avec des .011 sa main se fatigue au fil d'une tournée.",
       "sources": [
         "gw-death-magnetic",
         "gp-hardwired",
         "mn-sad-but-true",
         "mr-hardwired",
+        "hl-whiskey-in-the-jar",
         "gw-load",
         "mn-fuel",
+        "hl-memory-remains",
         "mn-st-anger",
         "gw-zaemisch",
         "eb-stringtheory"

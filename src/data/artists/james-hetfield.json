@@ -602,17 +602,19 @@
   ],
   "text": {
     "summary": {
-      "en": "James Hetfield has recorded with Metallica in standard tuning, a whole step down (Sad But True, Dream No More), a half step down (all of Load, and Fuel) and drop C (St. Anger). On stage the band tunes a half step down. His Ernie Ball signature set, Papa Het's Hardwired Master Cores, runs .011 to .050.",
-      "es": "James Hetfield ha grabado con Metallica en afinación estándar, un tono abajo (Sad But True, Dream No More), medio tono abajo (todo Load, y Fuel) y drop C (St. Anger). En directo el grupo afina medio tono abajo. Su juego signature de Ernie Ball, Papa Het's Hardwired Master Cores, va del .011 al .050.",
-      "de": "James Hetfield hat mit Metallica in Standardstimmung aufgenommen, einen Ganzton tiefer (Sad But True, Dream No More), einen Halbton tiefer (das ganze Album Load, dazu Fuel) und in Drop C (St. Anger). Live stimmt die Band einen Halbton tiefer. Sein Signature-Satz von Ernie Ball, Papa Het's Hardwired Master Cores, reicht von .011 bis .050.",
-      "fr": "James Hetfield a enregistré avec Metallica en accordage standard, un ton plus bas (Sad But True, Dream No More), un demi-ton plus bas (tout l'album Load, plus Fuel) et en drop C (St. Anger). En concert, le groupe s'accorde un demi-ton plus bas. Son jeu signature Ernie Ball, Papa Het's Hardwired Master Cores, va du .011 au .050.",
+      "en": "James Hetfield has recorded with Metallica in standard tuning, a whole step down (Sad But True, Dream No More, Whiskey in the Jar), a half step down (all of Load, plus Fuel and The Memory Remains) and drop C (St. Anger). On stage the band tunes a half step down. His Ernie Ball signature set, Papa Het's Hardwired Master Cores, runs .011 to .050.",
+      "es": "James Hetfield ha grabado con Metallica en afinación estándar, un tono abajo (Sad But True, Dream No More, Whiskey in the Jar), medio tono abajo (todo Load, más Fuel y The Memory Remains) y drop C (St. Anger). En directo el grupo afina medio tono abajo. Su juego signature de Ernie Ball, Papa Het's Hardwired Master Cores, va del .011 al .050.",
+      "de": "James Hetfield hat mit Metallica in Standardstimmung aufgenommen, einen Ganzton tiefer (Sad But True, Dream No More, Whiskey in the Jar), einen Halbton tiefer (das ganze Album Load, dazu Fuel und The Memory Remains) und in Drop C (St. Anger). Live stimmt die Band einen Halbton tiefer. Sein Signature-Satz von Ernie Ball, Papa Het's Hardwired Master Cores, reicht von .011 bis .050.",
+      "fr": "James Hetfield a enregistré avec Metallica en accordage standard, un ton plus bas (Sad But True, Dream No More, Whiskey in the Jar), un demi-ton plus bas (tout l'album Load, plus Fuel et The Memory Remains) et en drop C (St. Anger). En concert, le groupe s'accorde un demi-ton plus bas. Son jeu signature Ernie Ball, Papa Het's Hardwired Master Cores, va du .011 au .050.",
       "sources": [
         "gw-death-magnetic",
         "gp-hardwired",
         "gw-sad-but-true",
         "mn-dream-no-more",
+        "hl-whiskey-in-the-jar",
         "gw-load",
         "mn-fuel",
+        "hl-memory-remains",
         "mn-st-anger",
         "gw-zaemisch",
         "eb-papa-het"
