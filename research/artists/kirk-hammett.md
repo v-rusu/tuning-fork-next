@@ -83,6 +83,23 @@ The summary repeats facts from the rows above: the tunings (gw-death-magnetic, g
 - Could not open: https://ernieball.co.uk/stringtheory/kirk-hammett and Ernie Ball's blog post on String Theory (https://blog.ernieball.com/music/the-top-six-things-we-learned-from-watching-ernie-ball-string-theory-featuring-kirk-hammett/) both answered with a bot check ("Just a moment..."); curl got 403 on www.ernieball.com, so the String Theory page was opened in headless Chromium.
 - Wikipedia was not used.
 
+## Band of each song
+
+Each song entry's `band`, with the words of a source the entry cites that show the song is the band's recording. The sources were opened on 2026-12-14 with curl under a generic browser user agent and read as page text; the Musicnotes and Sheet Music Direct product pages the same way. A transcription counts through its product page, which sells it under the band's name.
+
+| Song | Band | Source id | Words that show the band |
+| --- | --- | --- | --- |
+| Enter Sandman | Metallica | gw-black-album | The headline, "Metallica’s James Hetfield and Kirk Hammett look back on 30 years of The Black Album", and the question he answers: "Kirk, you wrote the main Enter Sandman riff, and your early versions of it, which differ a bit from what we ultimately hear on The Black Album version" |
+| Master of Puppets | Metallica | gw-master-lesson | "Master of Puppets, the title track from Metallica’s landmark 1986 album, is widely regarded as one of the greatest riffs of all time" |
+| Sad But True | Metallica | mn-sad-but-true, mr-hardwired | mn-sad-but-true: the product page's title, "Metallica "Sad But True" Guitar Tab in E Minor - Download & Print - SKU: MN0076579", and "Appears On" "Metallica - Metallica". mr-hardwired: the headline, "Interview: Metallica's James Hetfield and Kirk Hammett on their tonal evolution, the art of the riff and justice for Lars", and the question "Dream No More even has a little pause before your solo that's reminiscent of Sad But True" |
+| Dream No More | Metallica | gp-hardwired, mr-hardwired, mn-dream-no-more | gp-hardwired: the headline, "Metallica's James Hetfield and Kirk Hammett Talk Axe-Fx Rigs, Censored Songs and Making Hardwired", and Hetfield's "Having one song that’s tuned down—“Dream No More”—creates some good diversity". mr-hardwired: the question quoted in the row above. mn-dream-no-more: the product page's title, "Metallica "Dream No More" Guitar Tab in G Major - Download & Print - SKU: MN0170387"; the preview is headed "from Metallica - Hardwired...To Self-Destruct" |
+| Until It Sleeps | Metallica | mn-until-it-sleeps | The product page's title, "Metallica "Until It Sleeps" Sheet Music in A Minor (transposable) - Download & Print - SKU: MN0074651", and "Appears On" "Metallica - Load" |
+| King Nothing | Metallica | mn-king-nothing | "Metallica "King Nothing" Guitar Tab in E Minor - Download & Print - SKU: MN0186098", and "Appears On" "Metallica - Load" |
+| Fuel | Metallica | mn-fuel | "Metallica "Fuel" Guitar Tab in G Major - Download & Print - SKU: MN0186096", and "Appears On" "Metallica - Reload" |
+| St. Anger | Metallica | mn-st-anger | "Metallica "St. Anger" Guitar Tab in D Minor - Download & Print - SKU: MN0064890", and "Appears On" "Metallica - St. Anger" |
+
+No entry is unassigned.
+
 ## Gear
 
 The sources of this section were opened on 2026-12-09. Each page was fetched with curl under a generic user agent, its HTML turned into plain text, and the words below were searched for in that text and found as quoted. `gp-hardwired`, `mr-hardwired` and `gw-black-album`, already sources of the file, were read again that day; the ids marked new were added to the end of the file's `sources`. Greg Fidelman is introduced as `gw-fidelman` does ("that Greg took on the role of co-producer alongside guitarist James Hetfield and drummer Lars Ulrich", continuing on "this year’s 72 Seasons"), Justin Crew as `gw-crew` does ("Kirk Hammett’s long-serving tech, Justin Crew"), Dimebag Darrell as `gw-fav-wah` does ("the Pantera man"), and James Hetfield, in the Dual Rectifier note, as `gw-fidelman` does ("guitarist James Hetfield"). The models are named as the sources write them; the Les Paul is a "Standard" after `gp-hardwired` ("the famous ’59 Standard"). The Solodallas unit is filed as an effect: Hammett calls it "a type of preamp compression unit", but it sits in front of the amp as a boost, and the amp entries are the heads and the modeller. He is living, so every note about gear in use gives the year of its source.

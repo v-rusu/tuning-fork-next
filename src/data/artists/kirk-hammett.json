@@ -255,6 +255,7 @@
     {
       "title": "Enter Sandman",
       "tuning": "standard",
+      "band": "Metallica",
       "note": {
         "en": "Hammett wrote the main riff and says he was in standard tuning, not drop D, when it came to him.",
         "es": "Hammett compuso el riff principal y cuenta que estaba en afinación estándar, no en drop D, cuando le salió.",
@@ -268,6 +269,7 @@
     {
       "title": "Master of Puppets",
       "tuning": "standard",
+      "band": "Metallica",
       "note": {
         "en": "Guitar World's lesson teaches the riff in standard tuning.",
         "es": "La lección de Guitar World enseña el riff en afinación estándar.",
@@ -281,6 +283,7 @@
     {
       "title": "Sad But True",
       "tuning": "fullStepDown",
+      "band": "Metallica",
       "note": {
         "en": "The published tab gives D G C F A D, and Hammett says the song is in D tuning.",
         "es": "La tablatura publicada da Re Sol Do Fa La Re, y Hammett dice que la canción está afinada en Re.",
@@ -295,6 +298,7 @@
     {
       "title": "Dream No More",
       "tuning": "fullStepDown",
+      "band": "Metallica",
       "note": {
         "en": "The one tuned-down song on Hardwired... to Self-Destruct, according to James Hetfield. Asked about the pause before his solo, which recalls Sad But True, Hammett said both songs are in D tuning.",
         "es": "La única canción con la afinación bajada en Hardwired... to Self-Destruct, según James Hetfield. Cuando le preguntaron por la pausa antes de su solo, que recuerda a Sad But True, Hammett dijo que las dos canciones están afinadas en Re.",
@@ -310,6 +314,7 @@
     {
       "title": "Until It Sleeps",
       "tuning": "halfStepDown",
+      "band": "Metallica",
       "note": {
         "en": "The published sheet music is written in A minor and notes that the song was recorded a half step lower.",
         "es": "La partitura publicada está escrita en La menor e indica que la canción se grabó medio tono más abajo.",
@@ -323,6 +328,7 @@
     {
       "title": "King Nothing",
       "tuning": "halfStepDown",
+      "band": "Metallica",
       "sources": [
         "mn-king-nothing"
       ]
@@ -330,6 +336,7 @@
     {
       "title": "Fuel",
       "tuning": "halfStepDown",
+      "band": "Metallica",
       "sources": [
         "mn-fuel"
       ]
@@ -337,6 +344,7 @@
     {
       "title": "St. Anger",
       "tuning": "dropC",
+      "band": "Metallica",
       "note": {
         "en": "The published tab puts all guitars in drop D tuned a whole step down: C G C F A D.",
         "es": "La tablatura publicada pone todas las guitarras en drop D un tono más abajo: Do Sol Do Fa La Re.",
