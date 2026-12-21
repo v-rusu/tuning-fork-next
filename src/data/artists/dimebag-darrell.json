@@ -144,6 +144,13 @@
       "title": "Dimebag Darrell's best advice from 42 lesson columns",
       "publisher": "Guitar World",
       "read": "2026-12-21"
+    },
+    {
+      "id": "al-walk",
+      "url": "https://www.alfred.com/products/walk-00-psg-000889",
+      "title": "Walk, Authentic Guitar TAB, page 1, from The Greatest Modern Metal Guitar",
+      "publisher": "Alfred Music",
+      "read": "2026-12-21"
     }
   ],
   "tunings": [
@@ -274,12 +281,12 @@
       "tuning": "fullStepDown",
       "band": "Pantera",
       "note": {
-        "en": "Guitar World says he tuned a little more than a whole step down for it. Hal Leonard's transcription notes that the record sounds flat of D standard.",
-        "es": "Según Guitar World, para esta canción bajó algo más de un tono. La transcripción de Hal Leonard señala que el disco suena más grave que la afinación de Re estándar.",
-        "de": "Laut Guitar World stimmte er dafür etwas mehr als einen Ganzton tiefer. Die Transkription von Hal Leonard vermerkt, dass die Aufnahme tiefer klingt als D-Standard.",
-        "fr": "D'après Guitar World, il descendait un peu plus d'un ton pour ce morceau. La transcription de Hal Leonard précise que le disque sonne plus bas que le Ré standard."
+        "en": "In his Riffer Madness column he wrote that they tuned the whole guitar down a whole step for it, and Guitar World says he went a little more than a whole step down. Hal Leonard's transcription notes that the record sounds flat of D standard. Alfred's transcription has only the sixth string tuned down, to D.",
+        "es": "En su columna Riffer Madness escribió que para esta canción bajaron toda la guitarra un tono, y según Guitar World bajó algo más de un tono. La transcripción de Hal Leonard señala que el disco suena más grave que la afinación de Re estándar. La de Alfred solo baja la sexta cuerda, a Re.",
+        "de": "In seiner Riffer-Madness-Kolumne schrieb er, dass sie dafür die ganze Gitarre einen Ganzton tiefer stimmten. Laut Guitar World war es etwas mehr als ein Ganzton. Die Transkription von Hal Leonard vermerkt, dass die Aufnahme tiefer klingt als D-Standard. In der Transkription von Alfred wird nur die sechste Saite auf D heruntergestimmt.",
+        "fr": "Dans sa chronique Riffer Madness, il a écrit que le groupe avait accordé toute la guitare un ton plus bas pour ce morceau. D'après Guitar World, il descendait un peu plus d'un ton. La transcription de Hal Leonard précise que le disque sonne plus bas que le Ré standard. Dans celle d'Alfred, seule la sixième corde est descendue en Ré."
       },
-      "sources": ["gw-pump", "gw-25", "hl-walk"]
+      "sources": ["gw-pump", "gw-25", "hl-walk", "al-walk"]
     },
     {
       "title": "A New Level",
