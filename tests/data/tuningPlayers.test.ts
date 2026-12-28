@@ -16,7 +16,11 @@ import type { Song } from '../../src/lib/data/bands';
 import { instruments, type Tuning } from '../../src/lib/data/instruments';
 import { getTuningSongs, tuningSongCount, tuningSongGroups } from '../../src/lib/data/tuningSongs';
 import { SHOWN, countsText, getTuningPlayers, tuningPlayers, tuningPlayersCard, type TuningPlayers } from '../../src/lib/data/tuningPlayers';
-import { getLocalizedPath, locales } from '../../src/i18n/utils';
+import { getLocalizedPath, locales, type Locale } from '../../src/i18n/utils';
+import en from '../../src/i18n/locales/en.json';
+import es from '../../src/i18n/locales/es.json';
+import de from '../../src/i18n/locales/de.json';
+import fr from '../../src/i18n/locales/fr.json';
 
 vi.mock('@/i18n/utils', () => import('../../src/i18n/utils'));
 
@@ -24,6 +28,13 @@ const tuningById = (id: string) => guitarTunings.find((tuning) => tuning.id === 
 const DROP_D = tuningById('dropD');
 const STANDARD = tuningById('standard');
 const HALF_STEP_DOWN = tuningById('halfStepDown');
+const OPEN_G = tuningById('openG');
+
+const FILES = { en, es, de, fr };
+
+/** The card's heading as the locale file writes it: `heading.songs` or `heading.noSongs`, the tuning's name filled in. */
+const heading = (locale: Locale, form: 'songs' | 'noSongs', tuning: string) =>
+  FILES[locale].tools.tunerPages.players.heading[form].replace('{tuning}', tuning);
 
 /** The song page path the tests give `tuningPlayers`, as `songPath` writes it. */
 const pathOf = (song: Song) => `/songs/${song.slug}`;
@@ -208,6 +219,29 @@ describe('tuner page card of guitarists and songs: the real files', () => {
     }
   });
 
+  it('the heading names songs exactly when the card names one, in every language', () => {
+    for (const tuning of withGuitarists) {
+      const players = getTuningPlayers(tuning, pathOf)!;
+      for (const locale of locales) {
+        const card = tuningPlayersCard(locale, tuning, 'Test Tuning', players);
+        const form = players.songs.length > 0 ? 'songs' : 'noSongs';
+        expect(card.heading, `${locale} ${tuning.slug}`).toBe(heading(locale, form, 'Test Tuning'));
+      }
+    }
+  });
+
+  it('Open G: songs on the browse page and no song page give the guitarists\' heading, and the sentence keeps both numbers', () => {
+    const players = getTuningPlayers(OPEN_G, pathOf)!;
+    expect([players.guitaristCount, players.songCount, songPages(OPEN_G), players.songs.length]).toEqual([3, 6, 0, 0]);
+    for (const locale of locales) {
+      const card = tuningPlayersCard(locale, OPEN_G, 'Open G', players);
+      expect(card.heading, locale).toBe(heading(locale, 'noSongs', 'Open G'));
+      expect(card.counts.link, locale).toEqual({ href: getLocalizedPath('/browse/tuning/open-g', locale), text: countsText(locale, 3, 6) });
+      expect(card.songs, locale).toEqual([]);
+      expect(card, locale).not.toHaveProperty('more');
+    }
+  });
+
   it('Half Step Down: Until It Sleeps, under James Hetfield and Kirk Hammett, is named once', () => {
     const rows = getTuningSongs(HALF_STEP_DOWN).flatMap((group) => group.rows);
     const untilItSleeps = rows.filter((row) => row.part.song.title === 'Until It Sleeps' && row.song);
@@ -251,7 +285,7 @@ describe('tuner page card of guitarists and songs: the text', () => {
     it(`${locale}: the heading names the tuning, the sentence links the browse page with its numbers, the lists link their pages`, () => {
       const card = tuningPlayersCard(locale, DROP_D, 'Test Tuning', cut);
       const browse = getLocalizedPath('/browse/tuning/drop-d', locale);
-      expect(card.heading).toContain('Test Tuning');
+      expect(card.heading).toBe(heading(locale, 'songs', 'Test Tuning'));
       expect(card.counts.link).toEqual({ href: browse, text: countsText(locale, 17, 78) });
       expect(`${card.counts.before}${card.counts.after}`).not.toMatch(/[{}]/);
       expect(card.guitarists).toEqual([{ href: getLocalizedPath('/artists/test-player', locale), text: 'Test Player' }]);
@@ -263,15 +297,23 @@ describe('tuner page card of guitarists and songs: the text', () => {
       expect(card.more?.text).toContain(countsText(locale, 17, 78));
     });
 
-    it(`${locale}: without songs the heading is the other one; nothing cut, no second link to the browse page`, () => {
+    it(`${locale}: without songs the guitarists' heading; nothing cut, no second link to the browse page`, () => {
       const withSongs = tuningPlayersCard(locale, DROP_D, 'Test Tuning', { ...cut, guitaristsCut: false });
       const withoutSongs = tuningPlayersCard(locale, DROP_D, 'Test Tuning', small);
-      expect(withoutSongs.heading).toContain('Test Tuning');
-      expect(withoutSongs.heading).not.toBe(withSongs.heading);
+      expect(heading(locale, 'noSongs', 'Test Tuning')).not.toBe(heading(locale, 'songs', 'Test Tuning'));
+      expect(withoutSongs.heading).toBe(heading(locale, 'noSongs', 'Test Tuning'));
       expect(withoutSongs.counts.link.text).toBe(countsText(locale, 2, 0));
       expect(withSongs).not.toHaveProperty('more');
       expect(withoutSongs).not.toHaveProperty('more');
       expect(withoutSongs.songs).toEqual([]);
+    });
+
+    it(`${locale}: songs counted but none with a page: the guitarists' heading, and the sentence keeps both numbers`, () => {
+      const card = tuningPlayersCard(locale, DROP_D, 'Test Tuning', { ...cut, guitaristCount: 3, songCount: 6, guitaristsCut: false, songs: [] });
+      expect(card.heading).toBe(heading(locale, 'noSongs', 'Test Tuning'));
+      expect(card.counts.link).toEqual({ href: getLocalizedPath('/browse/tuning/drop-d', locale), text: countsText(locale, 3, 6) });
+      expect(card.songs).toEqual([]);
+      expect(card).not.toHaveProperty('more');
     });
 
     it(`${locale}: a cut song list alone also gives the second link`, () => {

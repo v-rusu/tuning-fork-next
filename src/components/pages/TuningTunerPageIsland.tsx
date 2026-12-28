@@ -37,7 +37,7 @@ export interface CardLink {
  * links, so the island carries no artist data.
  */
 export interface TuningPlayersCard {
-  /** The `<h2>`, with the tuning's name. */
+  /** The `<h2>`, with the tuning's name: guitarists and songs when `songs` is not empty, else guitarists. */
   heading: string;
   /** The sentence with the browse page's numbers: the text around the link to that page. */
   counts: { before: string; link: CardLink; after: string };

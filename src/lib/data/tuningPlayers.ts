@@ -126,7 +126,10 @@ export function countsText(locale: Locale, guitarists: number, songs: number): s
  * The card in the page's language, from `tools.tunerPages.players`; `name` is
  * the tuning's name (`tuningName`), as the browse page names it. A missing
  * key fails the build.
- * - `heading.songs` or `heading.noSongs`, with `{tuning}`: the `<h2>`;
+ * - `heading.songs`, with `{tuning}`: the `<h2>` when the card names a song
+ *   (`songs` is not empty), else `heading.noSongs`, which names the guitarists
+ *   alone. A tuning whose songs on the browse page have no song page takes
+ *   `noSongs` too; its sentence still gives both numbers;
  * - `counts`, with `{counts}` once and no other placeholder: the sentence
  *   with the browse page's numbers (`countsText`), which link to that page;
  * - `more`, with `{counts}`: the text of a second link to the browse page,
@@ -139,7 +142,7 @@ export function tuningPlayersCard(locale: Locale, tuning: Tuning, name: string, 
   const sentence = required(locale, 'tools', key('counts')).split('{counts}');
   if (sentence.length !== 2) throw new Error(`tools.${key('counts')} in the ${locale} locale file must contain {counts} exactly once`);
   return {
-    heading: fill(required(locale, 'tools', key(players.songCount > 0 ? 'heading.songs' : 'heading.noSongs')), { tuning: name }),
+    heading: fill(required(locale, 'tools', key(players.songs.length > 0 ? 'heading.songs' : 'heading.noSongs')), { tuning: name }),
     // `fill` with no values: any other placeholder in the sentence fails the build.
     counts: { before: fill(sentence[0], {}), link: { href, text: counts }, after: fill(sentence[1], {}) },
     guitarists: players.guitarists.map((artist) => ({ href: getLocalizedPath(`/artists/${artist.slug}`, locale), text: artist.name })),
