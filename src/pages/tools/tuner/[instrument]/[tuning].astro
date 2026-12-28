@@ -6,6 +6,9 @@ import { instruments, getInstrumentBySlug, getTuningBySlug } from '@/lib/data/in
 import { TuningTunerPageIsland, type TuningTunerText } from '@/components/pages/TuningTunerPageIsland';
 import { fill, instrumentParams, required, tuningTunerMeta } from '@/lib/seo/meta';
 import { tuningTunerHeading, tuningTunerJsonLd } from '@/lib/seo/structured-data';
+import { getTuningPlayers, tuningPlayersCard } from '@/lib/data/tuningPlayers';
+import { tuningName } from '@/lib/i18n/names';
+import { songPath } from '@/lib/seo/songs';
 
 export const getStaticPaths: GetStaticPaths = () => {
   return instruments.flatMap((i) =>
@@ -37,6 +40,10 @@ const text: TuningTunerText = {
   stringN: required(locale, 'tools', 'tunerPages.stringN'),
   otherTunings: t('otherTunings', names),
 };
+// The guitarists and songs of a guitar tuning that guitarists list, as on its browse page
+// (`src/lib/data/tuningPlayers.ts`). Every other tuner page passes no `players` prop.
+const playersData = getTuningPlayers(tuning, songPath);
+const players = playersData && tuningPlayersCard(locale, tuning, tuningName(locale, tuning), playersData);
 ---
 <BaseLayout title={title} description={description} locale={locale} jsonLd={jsonLd}>
   <TuningTunerPageIsland
@@ -47,5 +54,6 @@ const text: TuningTunerText = {
     decimalSeparator={required(locale, 'tools', 'decimalSeparator')}
     text={text}
     messages={{ tuner, tunings }}
+    {...(players && { players })}
   />
 </BaseLayout>

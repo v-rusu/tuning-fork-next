@@ -547,7 +547,15 @@
       "allTunings": "All {instrumentLower} tunings:",
       "stringN": "String {number}",
       "tuningNotes": "Note and frequency of each string",
-      "otherTunings": "Other {instrumentLower} tunings"
+      "otherTunings": "Other {instrumentLower} tunings",
+      "players": {
+        "heading": {
+          "songs": "Guitarists and songs in {tuning} tuning",
+          "noSongs": "Guitarists who used {tuning} tuning"
+        },
+        "counts": "This site lists {counts} for this tuning.",
+        "more": "The full list: {counts}"
+      }
     },
     "forkPages": {
       "hubHeading": "Online Tuning Fork: 440 Hz and other reference pitches",
