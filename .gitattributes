@@ -1,0 +1,7 @@
+# The open dataset is compared byte for byte: the two files with what
+# `npm run data` writes (tests/data/tuningDataset.test.ts), the licence with
+# the legal code as creativecommons.org serves it. Keep their line feeds on
+# every checkout, whatever core.autocrlf says. No other file is named here.
+/data/guitar-tunings.json text eol=lf
+/data/guitar-tunings.csv text eol=lf
+/data/LICENSE text eol=lf
