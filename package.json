@@ -6,7 +6,8 @@
     "dev": "astro dev",
     "build": "astro build",
     "preview": "astro preview",
-    "test": "vitest run"
+    "test": "vitest run",
+    "data": "node scripts/write-tuning-dataset.mjs"
   },
   "dependencies": {
     "@astrojs/react": "^4.2.0",
