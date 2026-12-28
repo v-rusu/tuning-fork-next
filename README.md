@@ -1,6 +1,15 @@
 # TuningFork
 
-This repository is the source of [tuningfork.co](https://tuningfork.co/), a music site in English, Spanish, German and French. Its tools are a tuner that listens through the microphone, with pages for guitar, bass, five-string bass, ukulele, banjo, violin and mandolin; a tuning fork; a metronome; a tone generator; chord charts for guitar and ukulele; and pages on the frequencies of notes. It also has pages on guitarists, bands and songs that give their guitar tunings and the sources for them.
+This repository is the source of [tuningfork.co](https://tuningfork.co/), a music site in English, Spanish, German and French. Its tools:
+
+- [Tuner](https://tuningfork.co/tools/tuner/): shows the note you play into the microphone and how far sharp or flat it is, with pages for guitar, bass, five-string bass, ukulele, banjo, violin and mandolin.
+- [Tuning fork](https://tuningfork.co/tools/tuning-fork/): plays A at 440 Hz or another reference pitch.
+- [Metronome](https://tuningfork.co/tools/metronome/): keeps time, with a pendulum that shows when the next click lands.
+- [Tone generator](https://tuningfork.co/tools/tone-generator/): plays the frequency you type in or set with the slider.
+- [Chord charts](https://tuningfork.co/tools/chords/): fingering charts for guitar and ukulele chords.
+- [Note frequencies](https://tuningfork.co/notes/): the frequency of single notes, and where to play each one on guitar, bass and ukulele.
+
+It also has pages on [guitarists](https://tuningfork.co/artists/), [bands](https://tuningfork.co/bands/) and [songs](https://tuningfork.co/songs/) that give their guitar tunings and the sources for them.
 
 ## Open data
 
