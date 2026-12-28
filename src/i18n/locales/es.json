@@ -570,7 +570,15 @@
       "allTunings": "Todas las afinaciones de {instrumentLower}:",
       "stringN": "Cuerda {number}",
       "tuningNotes": "Nota y frecuencia de cada cuerda",
-      "otherTunings": "Otras afinaciones de {instrumentLower}"
+      "otherTunings": "Otras afinaciones de {instrumentLower}",
+      "players": {
+        "heading": {
+          "songs": "{tuning}: guitarristas y canciones",
+          "noSongs": "{tuning}: guitarristas"
+        },
+        "counts": "En este sitio hay {counts} con esta afinación.",
+        "more": "La lista completa: {counts}"
+      }
     },
     "forkPages": {
       "hubHeading": "Diapasón online con La 440 Hz y otras frecuencias",

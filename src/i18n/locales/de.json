@@ -573,7 +573,15 @@
       "allTunings": "Alle Stimmungen für {instrument}:",
       "stringN": "Saite {number}",
       "tuningNotes": "Ton und Frequenz jeder Saite",
-      "otherTunings": "Weitere Stimmungen für {instrument}"
+      "otherTunings": "Weitere Stimmungen für {instrument}",
+      "players": {
+        "heading": {
+          "songs": "{tuning}: Gitarristen und Songs",
+          "noSongs": "{tuning}: Gitarristen"
+        },
+        "counts": "Für diese Stimmung eingetragen: {counts}.",
+        "more": "Die vollständige Liste: {counts}"
+      }
     },
     "forkPages": {
       "hubHeading": "Stimmgabel online: Kammerton 440 Hz und weitere Stimmtöne",
