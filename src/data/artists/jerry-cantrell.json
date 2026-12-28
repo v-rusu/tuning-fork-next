@@ -214,6 +214,13 @@
       "title": "Junkhead, guitar tab transcription, page 1",
       "publisher": "Hal Leonard (Sheet Music Direct)",
       "read": "2026-12-28"
+    },
+    {
+      "id": "hl-rain-when-i-die",
+      "url": "https://www.sheetmusicdirect.com/en-US/se/ID_No/166470/Product.aspx",
+      "title": "Rain When I Die, guitar tab transcription, page 1",
+      "publisher": "Hal Leonard (Sheet Music Direct)",
+      "read": "2026-12-28"
     }
   ],
   "tunings": [
@@ -416,6 +423,18 @@
         "fr": "Extrait de Facelift."
       },
       "sources": ["hl-we-die-young", "mn-we-die-young"]
+    },
+    {
+      "title": "Rain When I Die",
+      "tuning": "dropCSharp",
+      "band": "Alice in Chains",
+      "note": {
+        "en": "Dirt. Hal Leonard's transcription has drop D tuned down a half step. MusicRadar's lesson on Dirt differs: it has the album a half step down, with only Them Bones and Dam That River in drop D♭.",
+        "es": "Del disco Dirt. La transcripción de Hal Leonard la pone en drop D bajado medio tono. La lección de MusicRadar sobre Dirt no coincide: pone el disco medio tono abajo y solo Them Bones y Dam That River en drop D♭.",
+        "de": "Aus Dirt. Die Transkription von Hal Leonard steht in Drop D, einen Halbton tiefer. Die Lektion von MusicRadar zu Dirt weicht davon ab: Dort ist das Album einen Halbton tiefer gestimmt, und nur Them Bones und Dam That River stehen in Drop D♭.",
+        "fr": "Extrait de Dirt. La transcription de Hal Leonard est en drop D descendu d'un demi-ton. La leçon de MusicRadar sur Dirt diffère : elle donne l'album un demi-ton plus bas, avec seulement Them Bones et Dam That River en drop D♭."
+      },
+      "sources": ["hl-rain-when-i-die", "mr-dirt"]
     },
     {
       "title": "Over Now",
