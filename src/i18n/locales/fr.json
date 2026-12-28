@@ -574,7 +574,15 @@
       "allTunings": "Tous les accordages pour {instrumentLower} :",
       "stringN": "Corde {number}",
       "tuningNotes": "Note et fréquence de chaque corde",
-      "otherTunings": "Autres accordages pour {instrumentLower}"
+      "otherTunings": "Autres accordages pour {instrumentLower}",
+      "players": {
+        "heading": {
+          "songs": "{tuning} : guitaristes et morceaux",
+          "noSongs": "{tuning} : guitaristes"
+        },
+        "counts": "Ce site recense {counts} pour cet accordage.",
+        "more": "La liste complète : {counts}"
+      }
     },
     "forkPages": {
       "hubHeading": "Diapason en ligne : La 440 Hz et d'autres fréquences",
