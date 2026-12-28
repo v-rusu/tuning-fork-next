@@ -2,7 +2,7 @@
   "name": "Jerry Cantrell",
   "bands": ["Alice in Chains"],
   "genre": "grunge_alt_rock",
-  "checked": "2026-12-09",
+  "checked": "2026-12-28",
   "status": "sourced",
   "sources": [
     {
@@ -10,147 +10,217 @@
       "url": "https://www.guitarworld.com/features/jerry-cantrell-facelift",
       "title": "Jerry Cantrell: Facelift",
       "publisher": "Guitar World",
-      "read": "2026-12-04"
+      "read": "2026-12-28"
     },
     {
       "id": "gw-brighten",
       "url": "https://www.guitarworld.com/features/jerry-cantrell-brighten-tg",
       "title": "Jerry Cantrell: I'm a guitar player who loves kickass riffs",
       "publisher": "Guitar World",
-      "read": "2026-12-04"
+      "read": "2026-12-28"
     },
     {
       "id": "hl-man-in-the-box",
       "url": "https://www.sheetmusicdirect.com/en-US/se/ID_No/65360/Product.aspx",
       "title": "Man in the Box, guitar tab transcription, page 1",
       "publisher": "Hal Leonard (Sheet Music Direct)",
-      "read": "2026-12-04"
+      "read": "2026-12-28"
     },
     {
       "id": "hl-rooster",
       "url": "https://www.sheetmusicdirect.com/en-US/se/ID_No/166457/Product.aspx",
       "title": "Rooster, guitar tab transcription, page 1",
       "publisher": "Hal Leonard (Sheet Music Direct)",
-      "read": "2026-12-04"
+      "read": "2026-12-28"
     },
     {
       "id": "hl-would",
       "url": "https://www.sheetmusicdirect.com/en-US/se/ID_No/184120/Product.aspx",
       "title": "Would?, guitar tab transcription, page 1",
       "publisher": "Hal Leonard (Sheet Music Direct)",
-      "read": "2026-12-04"
+      "read": "2026-12-28"
     },
     {
       "id": "hl-down-in-a-hole",
       "url": "https://www.sheetmusicdirect.com/en-US/se/ID_No/68749/Product.aspx",
       "title": "Down in a Hole, guitar tab transcription, page 1",
       "publisher": "Hal Leonard (Sheet Music Direct)",
-      "read": "2026-12-04"
+      "read": "2026-12-28"
     },
     {
       "id": "mr-dirt",
       "url": "https://www.musicradar.com/how-to/alice-in-chains-dirt-guitar-lesson-jerry-cantrell",
       "title": "Learn to play every song from the classic Alice In Chains album Dirt on guitar",
       "publisher": "MusicRadar",
-      "read": "2026-12-04"
+      "read": "2026-12-28"
     },
     {
       "id": "hl-no-excuses",
       "url": "https://www.sheetmusicdirect.com/en-US/se/ID_No/65380/Product.aspx",
       "title": "No Excuses, guitar tab transcription, page 1",
       "publisher": "Hal Leonard (Sheet Music Direct)",
-      "read": "2026-12-04"
+      "read": "2026-12-28"
     },
     {
       "id": "hl-nutshell",
       "url": "https://www.sheetmusicdirect.com/en-US/se/ID_No/1722282/Product.aspx",
       "title": "Nutshell, guitar tab transcription, page 1",
       "publisher": "Hal Leonard (Sheet Music Direct)",
-      "read": "2026-12-04"
+      "read": "2026-12-28"
     },
     {
       "id": "hl-grind",
       "url": "https://www.sheetmusicdirect.com/en-US/se/ID_No/165070/Product.aspx",
       "title": "Grind, guitar tab transcription, page 1",
       "publisher": "Hal Leonard (Sheet Music Direct)",
-      "read": "2026-12-04"
+      "read": "2026-12-28"
     },
     {
       "id": "hl-them-bones",
       "url": "https://www.sheetmusicdirect.com/en-US/se/ID_No/71904/Product.aspx",
       "title": "Them Bones, guitar tab transcription, page 1",
       "publisher": "Hal Leonard (Sheet Music Direct)",
-      "read": "2026-12-04"
+      "read": "2026-12-28"
     },
     {
       "id": "hl-sludge-factory",
       "url": "https://www.sheetmusicdirect.com/en-US/se/ID_No/165508/Product.aspx",
       "title": "Sludge Factory, guitar tab transcription, page 1",
       "publisher": "Hal Leonard (Sheet Music Direct)",
-      "read": "2026-12-04"
+      "read": "2026-12-28"
     },
     {
       "id": "hl-nothin-song",
       "url": "https://www.sheetmusicdirect.com/en-US/se/ID_No/165548/Product.aspx",
       "title": "Nothin' Song, guitar tab transcription, page 1",
       "publisher": "Hal Leonard (Sheet Music Direct)",
-      "read": "2026-12-04"
+      "read": "2026-12-28"
     },
     {
       "id": "pg-2024",
       "url": "https://www.premierguitar.com/features/artist-features/jerry-cantrell-i-want-blood",
       "title": "Alice in Chains' Jerry Cantrell Elevates His Hard-Rock Legacy",
       "publisher": "Premier Guitar",
-      "read": "2026-12-04"
+      "read": "2026-12-28"
     },
     {
       "id": "eb-string-theory",
       "url": "https://www.ernieball.com/stringtheory/jerry-cantrell",
       "title": "Jerry Cantrell, String Theory",
       "publisher": "Ernie Ball",
-      "read": "2026-12-04"
+      "read": "2026-12-28"
     },
     {
       "id": "pg-rr-2024",
       "url": "https://www.premierguitar.com/videos/rig-rundown/jerry-cantrell-2024",
       "title": "Jerry Cantrell's Epic Rig Rundown [2024]",
       "publisher": "Premier Guitar",
-      "read": "2026-12-09"
+      "read": "2026-12-28"
     },
     {
       "id": "pg-rr-2009",
       "url": "https://www.premierguitar.com/rig-rundown-alice-in-chains-jerry-cantrell",
       "title": "Rig Rundown - Alice in Chains' Jerry Cantrell",
       "publisher": "Premier Guitar",
-      "read": "2026-12-09"
+      "read": "2026-12-28"
     },
     {
       "id": "gw-rig-2019",
       "url": "https://www.guitarworld.com/artists/get-an-up-close-and-personal-look-at-jerry-cantrell-guitar-rig",
       "title": "Get an Up Close and Personal Look at Jerry Cantrell's Guitar Rig",
       "publisher": "Guitar World",
-      "read": "2026-12-09"
+      "read": "2026-12-28"
     },
     {
       "id": "sd-jb-rock",
       "url": "https://www.seymourduncan.com/blog/latest-updates/the-jb-the-sound-of-rock",
       "title": "The JB: The Sound of ROCK",
       "publisher": "Seymour Duncan",
-      "read": "2026-12-09"
+      "read": "2026-12-28"
     },
     {
       "id": "sd-jb-solos",
       "url": "https://www.seymourduncan.com/blog/latest-updates/classic-solos-played-with-the-jb-humbucker",
       "title": "Classic Solos Played With The JB Humbucker",
       "publisher": "Seymour Duncan",
-      "read": "2026-12-09"
+      "read": "2026-12-28"
     },
     {
       "id": "gc-rig-2010",
       "url": "https://guitar.com/rig-diagrams/rig-diagram-jerry-cantrell-alice-in-chains-2010/",
       "title": "Rig Diagram: Jerry Cantrell, Alice In Chains (2010)",
       "publisher": "Guitar.com",
-      "read": "2026-12-09"
+      "read": "2026-12-28"
+    },
+    {
+      "id": "hl-acoustic",
+      "url": "https://www.halleonard.com/product/690178/alice-in-chains-acoustic",
+      "title": "Alice in Chains – Acoustic, table of contents and sample pages",
+      "publisher": "Hal Leonard",
+      "read": "2026-12-28"
+    },
+    {
+      "id": "aic-self-titled",
+      "url": "https://www.aliceinchains.com/music/alice-in-chains",
+      "title": "Alice in Chains (album), track list",
+      "publisher": "aliceinchains.com",
+      "read": "2026-12-28"
+    },
+    {
+      "id": "mn-angry-chair",
+      "url": "https://www.musicnotes.com/sheetmusic/alice-in-chains/angry-chair/MN0059208",
+      "title": "Angry Chair, guitar tab transcription, page 1",
+      "publisher": "Musicnotes",
+      "read": "2026-12-28"
+    },
+    {
+      "id": "hl-we-die-young",
+      "url": "https://www.sheetmusicdirect.com/en-US/se/ID_No/166715/Product.aspx",
+      "title": "We Die Young, guitar tab transcription, page 1",
+      "publisher": "Hal Leonard (Sheet Music Direct)",
+      "read": "2026-12-28"
+    },
+    {
+      "id": "mn-we-die-young",
+      "url": "https://www.musicnotes.com/sheetmusic/alice-in-chains/we-die-young/MN0059204",
+      "title": "We Die Young, guitar tab transcription, page 1",
+      "publisher": "Musicnotes",
+      "read": "2026-12-28"
+    },
+    {
+      "id": "hl-heaven-beside-you",
+      "url": "https://www.sheetmusicdirect.com/en-US/se/ID_No/165075/Product.aspx",
+      "title": "Heaven Beside You, guitar tab transcription, page 1",
+      "publisher": "Hal Leonard (Sheet Music Direct)",
+      "read": "2026-12-28"
+    },
+    {
+      "id": "hl-got-me-wrong",
+      "url": "https://www.sheetmusicdirect.com/en-US/se/ID_No/1722284/Product.aspx",
+      "title": "Got Me Wrong, guitar tab transcription, page 1",
+      "publisher": "Hal Leonard (Sheet Music Direct)",
+      "read": "2026-12-28"
+    },
+    {
+      "id": "hl-again",
+      "url": "https://www.sheetmusicdirect.com/en-US/se/ID_No/165531/Product.aspx",
+      "title": "Again, guitar tab transcription, page 1",
+      "publisher": "Hal Leonard (Sheet Music Direct)",
+      "read": "2026-12-28"
+    },
+    {
+      "id": "hl-junkhead",
+      "url": "https://www.sheetmusicdirect.com/en-US/se/ID_No/166465/Product.aspx",
+      "title": "Junkhead, guitar tab transcription, page 1",
+      "publisher": "Hal Leonard (Sheet Music Direct)",
+      "read": "2026-12-28"
+    },
+    {
+      "id": "hl-rain-when-i-die",
+      "url": "https://www.sheetmusicdirect.com/en-US/se/ID_No/166470/Product.aspx",
+      "title": "Rain When I Die, guitar tab transcription, page 1",
+      "publisher": "Hal Leonard (Sheet Music Direct)",
+      "read": "2026-12-28"
     }
   ],
   "tunings": [
@@ -189,16 +259,19 @@
     {
       "title": "Man in the Box",
       "tuning": "halfStepDown",
+      "band": "Alice in Chains",
       "sources": ["hl-man-in-the-box"]
     },
     {
       "title": "Rooster",
       "tuning": "halfStepDown",
+      "band": "Alice in Chains",
       "sources": ["hl-rooster"]
     },
     {
       "title": "Would?",
       "tuning": "halfStepDown",
+      "band": "Alice in Chains",
       "note": {
         "en": "Dirt.",
         "es": "Del disco Dirt.",
@@ -210,6 +283,7 @@
     {
       "title": "Down in a Hole",
       "tuning": "halfStepDown",
+      "band": "Alice in Chains",
       "note": {
         "en": "Hal Leonard's transcription is of the MTV Unplugged version. MusicRadar's lesson on Dirt teaches the album version a half step down, which shows the fingering rather than the pitch of the record.",
         "es": "La transcripción de Hal Leonard es de la versión de MTV Unplugged. La lección de MusicRadar sobre Dirt enseña la versión del disco medio tono abajo, lo que muestra la digitación, no la altura de la grabación.",
@@ -221,21 +295,91 @@
     {
       "title": "No Excuses",
       "tuning": "halfStepDown",
+      "band": "Alice in Chains",
       "sources": ["hl-no-excuses"]
     },
     {
       "title": "Nutshell",
       "tuning": "halfStepDown",
-      "sources": ["hl-nutshell"]
+      "band": "Alice in Chains",
+      "note": {
+        "en": "Hal Leonard's transcription is of the MTV Unplugged version.",
+        "es": "La transcripción de Hal Leonard es de la versión de MTV Unplugged.",
+        "de": "Die Transkription von Hal Leonard gibt die Version von MTV Unplugged wieder.",
+        "fr": "La transcription de Hal Leonard est celle de la version MTV Unplugged."
+      },
+      "sources": ["hl-nutshell", "hl-acoustic"]
     },
     {
       "title": "Grind",
       "tuning": "halfStepDown",
+      "band": "Alice in Chains",
       "sources": ["hl-grind"]
+    },
+    {
+      "title": "Angry Chair",
+      "tuning": "halfStepDown",
+      "band": "Alice in Chains",
+      "note": {
+        "en": "Dirt.",
+        "es": "Del disco Dirt.",
+        "de": "Aus Dirt.",
+        "fr": "Extrait de Dirt."
+      },
+      "sources": ["mn-angry-chair"]
+    },
+    {
+      "title": "Heaven Beside You",
+      "tuning": "halfStepDown",
+      "band": "Alice in Chains",
+      "note": {
+        "en": "Hal Leonard's transcription is of the MTV Unplugged version.",
+        "es": "La transcripción de Hal Leonard es de la versión de MTV Unplugged.",
+        "de": "Die Transkription von Hal Leonard gibt die Version von MTV Unplugged wieder.",
+        "fr": "La transcription de Hal Leonard est celle de la version MTV Unplugged."
+      },
+      "sources": ["hl-heaven-beside-you", "hl-acoustic"]
+    },
+    {
+      "title": "Got Me Wrong",
+      "tuning": "halfStepDown",
+      "band": "Alice in Chains",
+      "note": {
+        "en": "Hal Leonard's transcription is of the MTV Unplugged version.",
+        "es": "La transcripción de Hal Leonard es de la versión de MTV Unplugged.",
+        "de": "Die Transkription von Hal Leonard gibt die Version von MTV Unplugged wieder.",
+        "fr": "La transcription de Hal Leonard est celle de la version MTV Unplugged."
+      },
+      "sources": ["hl-got-me-wrong", "hl-acoustic"]
+    },
+    {
+      "title": "Again",
+      "tuning": "halfStepDown",
+      "band": "Alice in Chains",
+      "note": {
+        "en": "From the band's album Alice in Chains.",
+        "es": "Del disco homónimo de la banda, Alice in Chains.",
+        "de": "Aus dem gleichnamigen Album der Band, Alice in Chains.",
+        "fr": "Extrait de l'album éponyme du groupe, Alice in Chains."
+      },
+      "sources": ["hl-again", "aic-self-titled"]
+    },
+    {
+      "title": "Junkhead",
+      "tuning": "halfStepDown",
+      "band": "Alice in Chains",
+      "note": {
+        "en": "Dirt.",
+        "es": "Del disco Dirt.",
+        "de": "Aus Dirt.",
+        "fr": "Extrait de Dirt."
+      },
+      "sources": ["hl-junkhead", "mr-dirt"]
     },
     {
       "title": "Them Bones",
       "tuning": "dropCSharp",
+      "band": "Alice in Chains",
       "note": {
         "en": "Dirt. Hal Leonard's transcription has drop D tuned down a half step.",
         "es": "Del disco Dirt. La transcripción de Hal Leonard la pone en drop D bajado medio tono.",
@@ -247,6 +391,7 @@
     {
       "title": "Dam That River",
       "tuning": "dropCSharp",
+      "band": "Alice in Chains",
       "note": {
         "en": "He names it as a heavy song that gets its weight from the dropped low string.",
         "es": "Él mismo la cita como canción pesada que saca su peso de la sexta cuerda bajada.",
@@ -258,22 +403,55 @@
     {
       "title": "Sludge Factory",
       "tuning": "dropCSharp",
-      "sources": ["hl-sludge-factory"]
+      "band": "Alice in Chains",
+      "note": {
+        "en": "Hal Leonard's transcription is of the MTV Unplugged version.",
+        "es": "La transcripción de Hal Leonard es de la versión de MTV Unplugged.",
+        "de": "Die Transkription von Hal Leonard gibt die Version von MTV Unplugged wieder.",
+        "fr": "La transcription de Hal Leonard est celle de la version MTV Unplugged."
+      },
+      "sources": ["hl-sludge-factory", "hl-acoustic"]
+    },
+    {
+      "title": "We Die Young",
+      "tuning": "dropCSharp",
+      "band": "Alice in Chains",
+      "note": {
+        "en": "Facelift.",
+        "es": "Del disco Facelift.",
+        "de": "Aus Facelift.",
+        "fr": "Extrait de Facelift."
+      },
+      "sources": ["hl-we-die-young", "mn-we-die-young"]
+    },
+    {
+      "title": "Rain When I Die",
+      "tuning": "dropCSharp",
+      "band": "Alice in Chains",
+      "note": {
+        "en": "Dirt. Hal Leonard's transcription has drop D tuned down a half step. MusicRadar's lesson on Dirt differs: it has the album a half step down, with only Them Bones and Dam That River in drop D♭.",
+        "es": "Del disco Dirt. La transcripción de Hal Leonard la pone en drop D bajado medio tono. La lección de MusicRadar sobre Dirt no coincide: pone el disco medio tono abajo y solo Them Bones y Dam That River en drop D♭.",
+        "de": "Aus Dirt. Die Transkription von Hal Leonard steht in Drop D, einen Halbton tiefer. Die Lektion von MusicRadar zu Dirt weicht davon ab: Dort ist das Album einen Halbton tiefer gestimmt, und nur Them Bones und Dam That River stehen in Drop D♭.",
+        "fr": "Extrait de Dirt. La transcription de Hal Leonard est en drop D descendu d'un demi-ton. La leçon de MusicRadar sur Dirt diffère : elle donne l'album un demi-ton plus bas, avec seulement Them Bones et Dam That River en drop D♭."
+      },
+      "sources": ["hl-rain-when-i-die", "mr-dirt"]
     },
     {
       "title": "Over Now",
       "tuning": { "label": "C#G#C#FG#C#", "notes": ["C#2", "G#2", "C#3", "F3", "G#3", "C#4"] },
+      "band": "Alice in Chains",
       "note": {
-        "en": "In his own words, one of the songs he recorded in this tuning.",
-        "es": "Según él mismo, una de las canciones que grabó con esta afinación.",
-        "de": "Nach seinen eigenen Worten einer der Songs, die er in dieser Stimmung aufgenommen hat.",
-        "fr": "Selon ses propres mots, l'un des morceaux qu'il a enregistrés dans cet accordage."
+        "en": "From the band's album Alice in Chains. In his own words, one of the songs he recorded in this tuning.",
+        "es": "Del disco homónimo de la banda, Alice in Chains. Según él mismo, una de las canciones que grabó con esta afinación.",
+        "de": "Aus dem gleichnamigen Album der Band, Alice in Chains. Nach seinen eigenen Worten einer der Songs, die er in dieser Stimmung aufgenommen hat.",
+        "fr": "Extrait de l'album éponyme du groupe, Alice in Chains. Selon ses propres mots, l'un des morceaux qu'il a enregistrés dans cet accordage."
       },
-      "sources": ["gw-brighten"]
+      "sources": ["gw-brighten", "aic-self-titled"]
     },
     {
       "title": "Nothin' Song",
       "tuning": { "label": "C#G#C#FG#C#", "notes": ["C#2", "G#2", "C#3", "F3", "G#3", "C#4"] },
+      "band": "Alice in Chains",
       "note": {
         "en": "Hal Leonard writes it as open D tuned down a half step, and he names it among his songs in this tuning.",
         "es": "Hal Leonard la escribe como Re abierto bajado medio tono, y él la nombra entre sus canciones con esta afinación.",
