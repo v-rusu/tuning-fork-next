@@ -1,10 +1,10 @@
 # TuningFork
 
-This repository is the source of [tuningfork.co](https://tuningfork.co/), a music site in English, Spanish, German and French. Its tools are a tuner that listens through the microphone, for guitar, bass, five-string bass, ukulele, banjo, violin and mandolin, a tuning fork, a metronome, a tone generator, chord charts for guitar and ukulele, and pages on the frequencies of notes. It also has pages on guitarists, bands and songs that give their guitar tunings and the sources for them.
+This repository is the source of [tuningfork.co](https://tuningfork.co/), a music site in English, Spanish, German and French. Its tools are a tuner that listens through the microphone, with pages for guitar, bass, five-string bass, ukulele, banjo, violin and mandolin; a tuning fork; a metronome; a tone generator; chord charts for guitar and ukulele; and pages on the frequencies of notes. It also has pages on guitarists, bands and songs that give their guitar tunings and the sources for them.
 
 ## Open data
 
-The guitar tuning of each song on the guitarist pages is published in [`data/`](data/) as a dataset, in two files, `guitar-tunings.json` and `guitar-tunings.csv`, under the Creative Commons Attribution 4.0 licence (CC BY 4.0). The credit line is:
+The guitar tuning of each song on the guitarist pages is also published as a dataset in [`data/`](data/), in two files, `guitar-tunings.json` and `guitar-tunings.csv`, under the Creative Commons Attribution 4.0 licence (CC BY 4.0). Credit it with this line:
 
 `Guitar tunings by song, tuningfork.co (https://tuningfork.co/), CC BY 4.0`
 
@@ -13,7 +13,7 @@ The guitar tuning of each song on the guitarist pages is published in [`data/`](
 ## What is here
 
 - `src/`: the site, Astro pages with React islands for the parts that run in the browser, such as the tuner.
-- `src/data/`: the data the guitarist, band and song pages are built from, one JSON file per guitarist and one per band.
+- `src/data/`: the data the guitarist, band and song pages are built from, one JSON file per guitarist and one per band that has a page.
 - `research/`: the research note of each guitarist, with the sources that were opened and the sentences the facts rest on.
 - `tests/`: the tests, run with Vitest.
 - `scripts/`: the scripts the build and the deployment use, and the one that writes the dataset (`npm run data`).
